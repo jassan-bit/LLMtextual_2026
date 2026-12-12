@@ -1,0 +1,110 @@
+tabla,variable,tipo,dimension,descripcion,unidad,dominio,faltantes,transformacion,uso
+corpus_btc_v1.csv,id_noticia,cadena,135940 × 1,Clave de historia,versión,texto o identificador,0,Conservar original,agrupación y control
+corpus_btc_v1.csv,id_version,cadena,135940 × 1,Clave de versión,versión,texto o identificador,0,Conservar original,agrupación y control
+corpus_btc_v1.csv,fuente_id,categoría,135940 × 1,Colección,versión,"BS, CDA, CP, DOJ, GD, KAG, KAT, MOU, OP, WEB, YAH",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,genero_documental,categoría,135940 × 1,Tipo editorial,versión,"boletin_tecnico, comunicado_institucional, ficha_del_medio, noticia_o_analisis",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,medio_original,cadena,135940 × 1,Medio que publicó,versión,texto o identificador,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,agregador,categoría,135940 × 1,Plataforma agregadora,versión,"Bluesky, CoinDesk Data / CryptoCompare, CryptoPanic, GDELT, Katelabs, Yahoo Finance, alphavantage, finnhub, guardian",4935,Conservar original,trazabilidad
+corpus_btc_v1.csv,distribuidor,categoría,135940 × 1,Distribuidor de la copia,versión,texto o identificador,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,url_original,cadena,135940 × 1,Dirección de origen,versión,texto o identificador,21562,Conservar original,trazabilidad
+corpus_btc_v1.csv,url_registro,cadena,135940 × 1,Registro del agregador,versión,texto o identificador,111689,Conservar original,trazabilidad
+corpus_btc_v1.csv,idioma,categoría,135940 × 1,Idioma declarado,versión,"crs, da, el, en, es, fr, id, no, und",0,Conservar original,agrupación y control
+corpus_btc_v1.csv,origen_idioma,categoría,135940 × 1,Método de identificación lingüística,versión,"CLD2, edicion, ficha, html_lang, medio, pendiente",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,titular,cadena,135940 × 1,Título de referencia,versión,texto o identificador,0,Conservar original,"referencia, entrada solo si autorizada"
+corpus_btc_v1.csv,texto_entregado,cadena,135940 × 1,Cuerpo conservado si procede,versión,texto o identificador,135125,vista normalizada separada,longitud y NLP autorizado
+corpus_btc_v1.csv,tipo_texto_en_fuente,categoría,135940 × 1,Contenido en el origen,versión,"campo_cuerpo, campo_cuerpo_o_extracto, cuerpo, descripcion, resumen, texto_o_extracto, titular",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,cuerpo_completo_verificado,entero,135940 × 1,Cuerpo íntegro verificado,versión,"0, 1",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,permiso_o_condicion,categoría,135940 × 1,Código de condiciones,versión,"CC BY-NC 4.0 de Katelabs, MET-BS, MET-CDA, MET-CP, MET-GD, MET-KAG, MET-MOU, MET-WEB, MET-YAH, MIT con aviso, texto oficial DOJ",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,uso_texto,categoría,135940 × 1,Uso admisible según ficha,versión,"solo_metadatos, texto_academico",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,fecha_publicacion_original,fecha/hora,135940 × 1,Fecha sin transformación,versión,marca de origen o UTC explícito,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,dia_publicacion_reportado,fecha/hora,135940 × 1,Día de publicación declarado,versión,marca de origen o UTC explícito,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,publicado_en_utc,fecha/hora,135940 × 1,Publicación con hora UTC conocida,versión,marca de origen o UTC explícito,114973,Conservar original,trazabilidad
+corpus_btc_v1.csv,zona_horaria_publicacion,categoría,135940 × 1,Zona de origen,versión,"UTC, dia_editorial, dia_editorial_API, pendiente",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,primera_disponibilidad_verificada_utc,fecha/hora,135940 × 1,Primer acceso comprobable a la versión,versión,marca de origen o UTC explícito,38,día UTC siguiente,elegibilidad
+corpus_btc_v1.csv,tipo_evidencia_temporal,categoría,135940 × 1,Tipo de prueba horaria,versión,texto o identificador,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,estado_disponibilidad,categoría,135940 × 1,Calidad de la fecha,versión,"pendiente_captura_historica, solo_instantanea_retrospectiva, testigo_temporal_de_version",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,prueba_de_version,cadena,135940 × 1,Localizador de la versión,versión,texto o identificador,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,fuente_evidencia_temporal,categoría,135940 × 1,Fuente de la traza,versión,"BS, CDA, CP, DOJ, GD, KAG, KAT, MOU, OP, WEB, YAH",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,corte_minimo_por_disponibilidad_utc,fecha/hora,135940 × 1,Primera medianoche posterior al acceso,versión,marca de origen o UTC explícito,124014,Conservar original,trazabilidad
+corpus_btc_v1.csv,objetivo_nueva_historia_con_permiso_utc,fecha/hora,135940 × 1,Corte de la primera historia admisible,versión,marca de origen o UTC explícito,124784,Conservar original,trazabilidad
+corpus_btc_v1.csv,motivo_btc,categoría,135940 × 1,Vínculo con BTC,versión,texto o identificador,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,id_registro_fuente,cadena,135940 × 1,Identificador externo,versión,texto o identificador,0,Conservar original,agrupación y control
+corpus_btc_v1.csv,observaciones_adicionales,cadena,135940 × 1,Notas auxiliares,versión,texto o identificador,133984,Conservar original,trazabilidad
+corpus_btc_v1.csv,n_caracteres_texto_en_fuente,entero,135940 × 1,Longitud reportada en origen,versión,0 a 72547,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,sha256_version_textual,huella,135940 × 1,Huella textual archivada,versión,SHA-256 según proveedor,0,Conservar original,trazabilidad
+corpus_btc_v1.csv,familia_cruza_periodos,entero,135940 × 1,Familia entre periodos,versión,"0, 1",0,Conservar original,trazabilidad
+corpus_btc_v1.csv,notas,cadena,135940 × 1,Advertencias de uso,versión,texto o identificador,124453,Conservar original,trazabilidad
+cobertura_diaria_btc.csv,fecha_objetivo_utc,fecha/hora,1339 × 1,Fecha objetivo,día,marca de origen o UTC explícito,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,cohorte_DL,categoría,1339 × 1,Cohorte original de pronóstico,día,"calibracion, entrenamiento, fuera_de_cohorte, prueba",0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,periodo,categoría,1339 × 1,Etapa temporal,día,"2025, 2026, desarrollo",0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,dia_informacion_previo_utc,fecha/hora,1339 × 1,Día anterior al objetivo,día,marca de origen o UTC explícito,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,corte_exclusivo_utc,fecha/hora,1339 × 1,Frontera UTC excluida,día,marca de origen o UTC explícito,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,dia_pub_con_registro_inicial,entero,1339 × 1,Registro en inventario inicial,día,"0, 1",0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,dia_pub_con_registro_v1,entero,1339 × 1,Registro en archivo v1,día,1,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,historias_por_dia_publicacion_reportado,entero,1339 × 1,Historias publicadas según fecha declarada,día,1 a 515,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,versiones_por_dia_publicacion_reportado,entero,1339 × 1,Versiones por fecha declarada,día,1 a 547,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,historias_publicacion_utc_verificada,entero,1339 × 1,Historias con fecha UTC verificada,día,0 a 238,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,historias_con_cuerpo_completo_publicadas,entero,1339 × 1,Historias publicadas completas,día,"0, 1, 2, 3",0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,historias_con_texto_permitido_publicadas,entero,1339 × 1,Historias publicadas con permiso,día,0 a 238,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,fuentes_por_dia_de_publicacion,cadena,1339 × 1,Fuentes por día,día,texto o identificador,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,nuevas_fuentes_detectadas_en_hueco,categoría,1339 × 1,Fuentes añadidas a día vacío,día,"GD, GD|BS, GD|BS|DOJ",1239,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,fue_hueco_de_publicacion_original,entero,1339 × 1,Hueco previo,día,"0, 1",0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,continua_hueco_de_publicacion,entero,1339 × 1,Hueco restante,día,0,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,recuperacion_tras_filtro_estricto,categoría,1339 × 1,Cobertura recuperada tras filtros,día,"GD, WEB",1334,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,n_versiones_con_traza_en_ventana_anterior,entero,1339 × 1,Versiones con disponibilidad,día,0 a 237,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,n_versiones_con_traza_y_permiso_en_ventana_anterior,entero,1339 × 1,Versiones con permiso y disponibilidad,día,0 a 237,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,historias_nuevas_con_traza_al_corte,entero,1339 × 1,Historias nuevas con traza,día,0 a 237,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,historias_nuevas_con_traza_y_permiso_al_corte,entero,1339 × 1,Historias nuevas admisibles,día,0 a 237,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,historias_con_version_en_ventana,entero,1339 × 1,Historias con versión vista,día,0 a 237,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,historias_con_version_y_permiso_en_ventana,entero,1339 × 1,Historias con permiso en ventana,día,0 a 237,0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,A_texto,entero,1339 × 1,Hay algún texto admisible,día,"0, 1",0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,A_historia_nueva,entero,1339 × 1,Hay primera historia admisible,día,"0, 1",0,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,fuentes_traza_historias_nuevas,categoría,1339 × 1,Fuentes de historias nuevas con traza,día,"BS|GD, GD, KAT, KAT|OP, OP",970,Conservar original,auditoría temporal
+cobertura_diaria_btc.csv,fuentes_texto_historias_nuevas,categoría,1339 × 1,Fuentes de historias nuevas con permiso,día,"KAT, KAT|OP, OP",1073,Conservar original,auditoría temporal
+fuentes_y_condiciones.csv,fuente_id,categoría,12 × 1,Identificador de colección,colección,"BS, CDA, CN, CP, DOJ, GD, KAG, KAT, MOU, OP, WEB, YAH",0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,medio_original,categoría,12 × 1,Editor de origen,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,agregador,categoría,12 × 1,Agregador,colección,texto o identificador,3,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,distribuidor,categoría,12 × 1,Distribuidor,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,url_datos,categoría,12 × 1,Ruta de adquisición,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,url_condiciones_o_documentacion,categoría,12 × 1,Condiciones de uso,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,condiciones,categoría,12 × 1,Resumen de restricciones,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,material_entregado,categoría,12 × 1,Contenido entregado,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,tratamiento_temporal,categoría,12 × 1,Criterio de corte,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,acceso,categoría,12 × 1,Modo de acceso,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,archivo_o_localizador,categoría,12 × 1,Nombre del archivo o localizador,colección,texto o identificador,1,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,sha256_archivo_descargado,huella,12 × 1,Huella de descarga,colección,SHA-256 según proveedor,6,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,atribucion_y_aviso,categoría,12 × 1,Atribución requerida,colección,texto o identificador,0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,observaciones_fuente_incluidas,entero,12 × 1,Filas fuente,colección,"0, 10050, 10947, 13765, 176, 2, 25, 36, 4121, 644, 779, 97482",0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,versiones_representadas_por_fuente,entero,12 × 1,Versiones en el inventario,colección,"0, 10947, 13614, 175, 2, 25, 36, 4118, 644, 779, 95756, 9844",0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,historias_representadas,entero,12 × 1,Historias representadas,colección,"0, 10947, 13608, 175, 189, 2, 25, 35, 4103, 559, 95164, 9779",0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,historias_con_cuerpo_completo,entero,12 × 1,Historias con cuerpo,colección,"0, 189, 35",0,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,desde_dia_reportado,fecha/hora,12 × 1,Primer día declarado,colección,marca de origen o UTC explícito,1,Conservar original,trazabilidad
+fuentes_y_condiciones.csv,hasta_dia_reportado,fecha/hora,12 × 1,Último día declarado,colección,marca de origen o UTC explícito,1,Conservar original,trazabilidad
+anclas_historicas_btc.csv,id_familia,cadena,180 × 1,Familia histórica,familia × señal,texto o identificador,0,Conservar original,agrupación y control
+anclas_historicas_btc.csv,id_version,cadena,180 × 1,Versión del pasaje,familia × señal,texto o identificador,0,Conservar original,agrupación y control
+anclas_historicas_btc.csv,particion,categoría,180 × 1,Grupo histórico,familia × señal,"ajuste, comprobacion",0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,fecha_publicacion,fecha/hora,180 × 1,Fecha de fuente,familia × señal,marca de origen o UTC explícito,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,medio_original,cadena,180 × 1,Medio,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,distribuidor,cadena,180 × 1,Distribuidor,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,evento,cadena,180 × 1,Descripción del hecho,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,entidad,cadena,180 × 1,Sujeto,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,vinculo_btc,cadena,180 × 1,Nexo con el activo,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,url,cadena,180 × 1,Localizador web,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,idioma,categoría,180 × 1,Idioma,familia × señal,en,0,Conservar original,agrupación y control
+anclas_historicas_btc.csv,version_documental,categoría,180 × 1,Alcance de versión,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,localizador,cadena,180 × 1,Ubicación en la fuente,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,oracion_literal,cadena,180 × 1,Ventana de evidencia,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,tipo_pasaje,categoría,180 × 1,Tipo de recorte,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,sha256_pasaje,huella,180 × 1,Huella del recorte,familia × señal,SHA-256 según proveedor,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,codigo,categoría,180 × 1,Código M C L R U,familia × señal,"C, L, M, R, U",0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,dimension,categoría,180 × 1,Señal evaluada,familia × señal,"Crédito o contraparte, Incertidumbre, Liquidez, Mercado, Regulatorio o legal",0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,nivel,categoría,180 × 1,Grado provisional,familia × señal,"0, 1, 2, 3, NE",0,ordinal con NE separado,diagnóstico anterior
+anclas_historicas_btc.csv,regla_aplicada,cadena,180 × 1,Fundamento de la lectura,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+anclas_historicas_btc.csv,tipo_valoracion,categoría,180 × 1,Procedencia del juicio,familia × señal,texto o identificador,0,Conservar original,trazabilidad
+Noticias_Bitcoin_CryptoPanic.csv,id_archivo,entero,31162 × 1,Identificador de la captura,registro externo,887 a 259184,0,Conservar original,agrupación y control
+Noticias_Bitcoin_CryptoPanic.csv,fecha_hora_segun_archivo,fecha/hora,31162 × 1,Hora sin convertir a UTC,registro externo,marca de origen o UTC explícito,0,Conservar original,trazabilidad
+Noticias_Bitcoin_CryptoPanic.csv,titular,cadena,31162 × 1,Titular de referencia,registro externo,texto o identificador,0,Conservar original,"referencia, entrada solo si autorizada"
+Noticias_Bitcoin_CryptoPanic.csv,dominio_medio,cadena,31162 × 1,Dominio del medio,registro externo,texto o identificador,0,Conservar original,trazabilidad
+Noticias_Bitcoin_CryptoPanic.csv,url_original,cadena,31162 × 1,Localizador original,registro externo,texto o identificador,24359,Conservar original,trazabilidad
+Noticias_Bitcoin_CryptoPanic.csv,url_cryptopanic,cadena,31162 × 1,Página de agregación,registro externo,texto o identificador,0,Conservar original,trazabilidad
+Noticias_Bitcoin_CryptoPanic.csv,monedas_etiquetadas,cadena,31162 × 1,Activos identificados,registro externo,texto o identificador,0,Conservar original,trazabilidad

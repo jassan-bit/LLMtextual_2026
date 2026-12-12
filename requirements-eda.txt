@@ -1,0 +1,14 @@
+-r jbook/requirements.txt
+-r replication/requirements.txt
+matplotlib==3.10.8
+seaborn==0.13.2
+PyYAML==6.0.3
+requests==2.34.2
+statsmodels==0.15.0
+transformers==4.57.3
+tokenizers==0.22.2
+sentencepiece==0.2.3
+protobuf==7.37.0
+langid==1.1.6
+krippendorff==0.9.0
+datasketch==2.0.0

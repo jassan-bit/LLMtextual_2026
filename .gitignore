@@ -20,3 +20,7 @@ __pycache__/
 /jbook/_static/study.js
 /book-dist/
 /.book-env/
+/tokcache/
+/results/figures/
+/eda-assets/
+/offline-test/
