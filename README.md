@@ -1,28 +1,84 @@
-# Fuentes de noticias sobre Bitcoin para la rama textual de la tesis
+# Cinco señales de riesgo de Bitcoin a partir de noticias
+
+[Leer el artículo en PDF](paper/llm_bitcoin.pdf) · [Editar el manuscrito en LaTeX](paper/llm_bitcoin.tex) · [Consultar los modelos](protocol/models.csv) · [Consultar la rúbrica](protocol/rubrica_v2.md)
+
+**Extracting five Bitcoin risk signals from financial news with ten large language models**
+
+Borrador de investigación del 12 de diciembre de 2026. La rama textual de la tesis estudia la evidencia que contiene cada versión de una noticia. La selección del modelo y la evaluación del pronóstico financiero son experimentos separados.
+
+## Estado de la investigación
+
+| Componente | Avance y evidencia |
+|---|---|
+| Inventario y calendario | [135.940 versiones](replication/results/inventory.csv) de 125.897 historias. En [608 fechas de evaluación](replication/results/availability.csv), 276 tienen algún texto admisible y 168 tienen un documento completo en inglés. |
+| Diagnóstico retrospectivo | [36 familias históricas](replication/results/grade_counts.csv) con valoraciones provisionales de IA. En 2022, la regla [siempre NE](replication/results/always_NE.csv) coincide en 65 de 85 decisiones y pierde los 20 casos evaluables. |
+| Comparación | Se proponen [diez candidatos y tres LLM de referencia](protocol/models.csv) más un control clásico y uno trivial. Los identificadores M1 a M10 indican el orden del registro. Las versiones exactas deben fijarse antes de ejecutar la comparación. |
+| Modelo propuesto | El [verificador ordinal](replication/verifier.py) agrupa la evidencia por episodio. Las pruebas comprueban sus operaciones matemáticas con datos artificiales. No hay pesos entrenados con noticias ni un ganador empírico. |
+| Pendiente | Completar la revisión de la rúbrica, adjudicar etiquetas, cerrar el protocolo y evaluar con familias nuevas. |
+
+## Qué produce una lectura
+
+El vector sigue el orden **M, C, L, R, U**. Cada componente admite un nivel de 0 a 3 cuando el texto permite juzgar el episodio. NE indica evidencia insuficiente. El cero exige evidencia de normalidad, cumplimiento o resolución. Una fecha sin documentos conserva su propio indicador de disponibilidad.
+
+| Señal | Pregunta para el lector |
+|---|---|
+| M · Mercado | ¿Qué ocurrió con el precio o la valoración de una exposición a BTC? |
+| C · Crédito o contraparte | ¿Qué obligación existía y qué ocurrió con su cumplimiento? |
+| L · Liquidez | ¿Era posible negociar, retirar fondos o ejecutar el pago? |
+| R · Regulatorio o legal | ¿Qué actuación aplicable a BTC realizó una autoridad y en qué fase estaba? |
+| U · Incertidumbre | ¿Qué desenlace económico relevante sigue abierto o se resolvió? |
+
+La [instrucción común propuesta](protocol/prompt.md) conserva la cita, el sujeto y el episodio. La sección 6 del artículo define la métrica de selección. La sección 8 distingue el primer lugar en validación de una superioridad confirmada.
+
+## Reproducir los resultados
+
+Desde la raíz del repositorio, con Python 3.12 en un entorno virtual, ejecutar
+
+```bash
+python -m pip install -r replication/requirements.txt
+cd replication
+python audit.py
+python -m unittest -v test_verifier
+```
+
+La ejecución predeterminada utiliza [datos derivados](replication/derived) sin prosa de terceros. Reconstruye los conteos, la cobertura, la comparación condicional de Wordscores y los diagnósticos de regresión logística. [Instrucciones para replicar desde los archivos originales](replication/README.md).
+
+Para compilar el artículo con TeX Live y pdfLaTeX, desde la raíz del repositorio ejecutar
+
+```bash
+cd paper
+latexmk -pdf -interaction=nonstopmode -halt-on-error llm_bitcoin.tex
+```
+
+El archivo fuente contiene las figuras vectoriales y las referencias. Se conserva la clase de Elsevier de la plantilla original. La lista de autores es provisional.
+
+---
+
+## Catálogo de fuentes conservado del 11 de diciembre
 
 Revisión del 11 de diciembre de 2026. Este catálogo reúne tres fuentes con acceso gratuito para estudiar noticias relacionadas con Bitcoin (BTC).
 
-## Bitcoin News · artículos en inglés
+### Bitcoin News · artículos en inglés
 
 Repositorio de datos: https://huggingface.co/datasets/edaschau/bitcoin_news
 Archivo revisado: https://huggingface.co/datasets/edaschau/bitcoin_news/blob/b436ba3f8af941a3bc125b8cb1d7c5297fd01e13/BTC_match_title.csv
 
 El archivo incluye titular, cuerpo, medio, URL y hora de publicación en UTC. De las 30.626 filas del archivo de titulares, se conservaron 28.781 registros con texto entre el 22 de junio de 2011 y el 3 de junio de 2025. El filtro exige una mención explícita de Bitcoin, BTC o XBT en el titular y excluye menciones exclusivas a bifurcaciones como Bitcoin Cash. Se eliminaron duplicados por URL o por coincidencia de título y día. El cuerpo permite identificar la frase que respalda cada señal de riesgo.
 
-## CryptoPanic · titulares históricos
+### CryptoPanic · titulares históricos
 
 Vista pública de BTC: https://cryptopanic.com/news/bitcoin
 Instantánea de terceros: https://github.com/soheilrahsaz/cryptoNewsDataset/tree/a3cac04997702dd5a05c312647e2038b3629caff/csvOutput
 
 El archivo combinado contiene 31.162 registros distintos etiquetados con BTC entre el 29 de septiembre de 2017 y el 3 de diciembre de 2025. Algunos abarcan varias monedas. Hay 6.803 registros con enlace directo al medio original. La fecha y hora se conservan tal como aparecen en el archivo. Queda pendiente verificar su zona horaria antes de agregarlas por día UTC.
 
-## CriptoNoticias · artículos en español
+### CriptoNoticias · artículos en español
 
 Medio original: https://www.criptonoticias.com/
 RSS: https://www.criptonoticias.com/feed/
 
 El medio publica noticias sobre Bitcoin y otros activos. Para esta rama se seleccionan artículos de acceso abierto relevantes para BTC. El RSS sirve para detectar publicaciones recientes. Para construir un histórico se debe comprobar la cobertura del archivo del medio.
 
-## Cobertura para la tesis
+### Cobertura para la tesis
 
 Las dos instantáneas históricas incluyen registros del periodo de desarrollo 2023–2024. Bitcoin News llega a junio de 2025 y la recopilación de CryptoPanic a diciembre de 2025. La cobertura diaria y el histórico de enero a agosto de 2026 quedan por verificar. Para la evaluación temporal conviene registrar por separado la fecha de publicación y la primera disponibilidad verificable de cada versión del texto.
