@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex,nofollow">
+<title>{{ title|striptags }} · Jupyter Book</title>
+<link rel="stylesheet" href="_static/reader.css">
+<script defer src="_static/study.js"></script>
+<script defer src="_static/reader.js"></script>
+</head>
+{% set links = [
+('index','Avance general','M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'),
+('senales','Señales de riesgo','M3 12h4l3-8 4 16 3-8h4'),
+('corpus','Corpus y cobertura','M4 5c0-4 16-4 16 0s-16 4-16 0v14c0 4 16 4 16 0V5 M4 12c0 4 16 4 16 0'),
+('modelos','Diez candidatos','M12 3 2 8l10 5 10-5-10-5ZM2 12l10 5 10-5 M2 16l10 5 10-5'),
+('piloto','Diagnóstico histórico','M3 3v18h18M8 16v-4m5 4V5m5 11V9'),
+('verificador','Modelo propuesto','M12 2 3 6v6c0 5 6 9 9 10 3-1 9-5 9-10V6l-9-4ZM8 12l3 3 5-6'),
+('validacion','Validación y selección','M7 3H4v18h16V3h-3M8 2h8v4H8z M8 13l3 3 5-6'),
+('manuscrito','Artículo y bitácora','M5 2h9l5 5v15H5z M14 2v6h5 M9 13h6m-6 4h6')
+] %}
+<body data-page="{{pagename}}">
+<a class="skip" href="#article">Ir al contenido</a>
+<aside id="side" aria-label="Índice del libro">
+<div class="brand"><svg width="40" height="40" viewBox="0 0 42 42" fill="none" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#104c49"/><path d="M9 12q6-2 12 2 6-4 12-2v18q-6-2-12 2-6-4-12-2Z M21 14v18" stroke="#c3f4df" stroke-width="1.7" stroke-linejoin="round"/><path d="M13 19h4m-4 4h4m8 0 3-4 2 2" stroke="#eae8b6" stroke-width="1.7" stroke-linecap="round"/></svg><div>Bitcoin <span>·</span> LLM<small>Jupyter Book</small></div><button class="mobile" id="close" aria-label="Cerrar índice">×</button></div>
+<button id="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg> Buscar en el libro <kbd>/</kbd></button>
+<nav>
+{% for key,name,icon in links %}
+{% if key == 'senales' %}<div class="cap">Investigación</div>{% elif key == 'piloto' %}<div class="cap">Evaluación</div>{% elif key == 'manuscrito' %}<div class="cap">Documentación</div>{% endif %}
+<a href="{{ key }}.html" {% if key==pagename %}aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><path d="{{icon}}"/></svg>{{ name }}</a>
+{% endfor %}
+</nav>
+<div class="author"><strong>Jassan A. Arteta</strong><small>Maestría en Matemáticas<br>Universidad del Norte</small></div>
+</aside>
+<div id="veil" hidden></div>
+<div class="shell">
+<header><div class="row">
+<button class="mobile" id="menu" aria-expanded="false" aria-controls="side" aria-label="Abrir índice"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<span class="crumb">Cuaderno de investigación <i>/</i></span>
+{% for key,name,icon in links %}{% if key==pagename %}<strong>{{name}}</strong>{% endif %}{% endfor %}
+<div class="tools">
+<a class="repo" href="https://github.com/jassan-bit/LLMtextual_2026" aria-label="Repositorio en GitHub" title="Repositorio en GitHub"><svg viewBox="0 0 24 24"><path d="M8 20c-5 1-4-3-6-3M15 22v-4a4 4 0 0 0-1-3c4-.5 7-2 7-7a6 6 0 0 0-2-4l-.2-3-4 2c-2-.5-4-.5-6 0l-4-2L5 4A6 6 0 0 0 3 8c0 5 3 6.5 7 7a4 4 0 0 0-1 3v4"/></svg><span>GitHub</span></a>
+<button id="theme" aria-label="Cambiar tema" title="Cambiar tema"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></button>
+<a class="download" href="llm_bitcoin.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 13h6m-6 4h6"/></svg><span>Artículo </span>PDF</a></div>
+</div></header>
+<main id="article">
+<div class="eyebrow">{% if pagename=='index' %}Tesis de maestría &nbsp; / &nbsp; Rama textual{% else %}Bitcoin &nbsp; / &nbsp; Modelos de lenguaje{% endif %}<time datetime="2026-12-12">12 dic 2026</time></div>
+<article>{{body}}</article>
+<footer>
+{% for key,name,icon in links %}{% if key==pagename %}
+{% if not loop.first %}<a href="{{links[loop.index0-1][0]}}.html"><small>Anterior</small>{{links[loop.index0-1][1]}}</a>{% endif %}
+{% if not loop.last %}<a class="next" href="{{links[loop.index0+1][0]}}.html"><small>Siguiente</small>{{links[loop.index0+1][1]}}</a>{% else %}<a class="next" href="index.html"><small>Volver al inicio</small>Avance general</a>{% endif %}
+{% endif %}{% endfor %}
+</footer>
+</main>
+</div>
+<dialog aria-label="Buscar en el libro"><form method="dialog"><input type="search" id="query" aria-label="Buscar una palabra" placeholder="Buscar en los capítulos…" autocomplete="off"><button aria-label="Cerrar búsqueda">×</button></form><div id="matches"></div></dialog>
+</body></html>

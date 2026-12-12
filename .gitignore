@@ -14,3 +14,9 @@ __pycache__/
 *.blg
 *.pt
 *.safetensors
+
+# Salidas regenerables de Jupyter Book
+/jbook/_build/
+/jbook/_static/study.js
+/book-dist/
+/.book-env/

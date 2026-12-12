@@ -1,0 +1,16 @@
+format: jb-book
+root: index
+parts:
+  - caption: Investigación
+    chapters:
+    - file: senales
+    - file: corpus
+    - file: modelos
+  - caption: Evaluación
+    chapters:
+    - file: piloto
+    - file: verificador
+    - file: validacion
+  - caption: Documentación
+    chapters:
+    - file: manuscrito

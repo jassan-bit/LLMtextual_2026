@@ -1,5 +1,9 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+**[Abrir el Jupyter Book de avances](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site)** · [Descargar la copia sin conexión](jbook/Jupyter_Book_Bitcoin.zip) · [Fuentes y compilación](jbook/README.md)
+
+El enlace de lectura es privado. El libro presenta el estado del estudio, la cobertura mensual, los diez candidatos, el diagnóstico histórico y una demostración del verificador.
+
 [Leer el artículo en PDF](paper/llm_bitcoin.pdf) · [Editar el manuscrito en LaTeX](paper/llm_bitcoin.tex) · [Consultar los modelos](protocol/models.csv) · [Consultar la rúbrica](protocol/rubrica_v2.md)
 
 **Extracting five Bitcoin risk signals from financial news with ten large language models**
