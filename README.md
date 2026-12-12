@@ -2,6 +2,8 @@
 
 **[Abrir el Jupyter Book de avances](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site)** · [Descargar la copia sin conexión](jbook/Jupyter_Book_Bitcoin.zip) · [Fuentes y compilación](jbook/README.md)
 
+[Entregable 1 · Fundamentos y formulación del problema](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-01.html) · [26 ejercicios sintéticos](protocol/casos_sinteticos.csv) · [38 fichas de literatura](protocol/literatura.csv) · [Notebooks](notebooks)
+
 El enlace de lectura es privado. El libro presenta el estado del estudio, la cobertura mensual, los diez candidatos, el diagnóstico histórico y una demostración del verificador.
 
 [Leer el artículo en PDF](paper/llm_bitcoin.pdf) · [Editar el manuscrito en LaTeX](paper/llm_bitcoin.tex) · [Consultar los modelos](protocol/models.csv) · [Consultar la rúbrica](protocol/rubrica_v2.md)
@@ -32,7 +34,7 @@ El vector sigue el orden **M, C, L, R, U**. Cada componente admite un nivel de 0
 | R · Regulatorio o legal | ¿Qué actuación aplicable a BTC realizó una autoridad y en qué fase estaba? |
 | U · Incertidumbre | ¿Qué desenlace económico relevante sigue abierto o se resolvió? |
 
-La [instrucción común propuesta](protocol/prompt.md) conserva la cita, el sujeto y el episodio. La sección 6 del artículo define la métrica de selección. La sección 8 distingue el primer lugar en validación de una superioridad confirmada.
+La [instrucción v2 propuesta](protocol/prompt_v2.txt), con su [contrato JSON](protocol/extraction.schema.json), conserva la cita, el sujeto y el episodio. La sección 6 del artículo define la métrica de selección. La sección 8 distingue el primer lugar en validación de una superioridad confirmada.
 
 ## Reproducir los resultados
 
@@ -42,7 +44,7 @@ Desde la raíz del repositorio, con Python 3.12 en un entorno virtual, ejecutar
 python -m pip install -r replication/requirements.txt
 cd replication
 python audit.py
-python -m unittest -v test_verifier
+python -m unittest -v
 ```
 
 La ejecución predeterminada utiliza [datos derivados](replication/derived) sin prosa de terceros. Reconstruye los conteos, la cobertura, la comparación condicional de Wordscores y los diagnósticos de regresión logística. [Instrucciones para replicar desde los archivos originales](replication/README.md).

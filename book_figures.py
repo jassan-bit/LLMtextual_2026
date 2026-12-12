@@ -77,7 +77,7 @@ label(532,94,'BTC fell.',23,ink,True)
 for i,(token,span,idx) in enumerate([('BTC','[0, 3)',7),('␣fell','[3, 8)',4),('.','[8, 9)',9)]):
     x=175+i*246
     arrow(x+111,112,x+111,137)
-    box(x,140,222,token.replace('␣','␣'),span,blue)
+    box(x,140,222,token,span,blue)
     label(x+111,257,'ID  '+str(idx),21,green,True)
 label(32,183,'Tramo',18,gray,True,'start')
 label(32,257,'Índice',18,gray,True,'start')
@@ -97,7 +97,7 @@ for i,(name,idx,v) in enumerate([('BTC',7,'1       0'),('fell',4,'1       1')]):
 end('f3')
 
 start('Autoatención causal   ·   Q = K = V = X',363)
-for j,(name,vals) in enumerate([('Logits Z',('0,707','−∞','0,707','1,414')),('Softmax por fila',('1','0','0,330','0,670')),('Resultado AV',('1','0','1','0,670'))]):
+for j,(name,vals) in enumerate([('Logits Z',('0.707','−∞','0.707','1.414')),('Softmax por fila',('1','0','0.330','0.670')),('Resultado AV',('1','0','1','0.670'))]):
     x=43+j*312
     label(x+105,94,name,20,ink,True)
     for i,v in enumerate(vals):
@@ -107,12 +107,12 @@ for j,(name,vals) in enumerate([('Logits Z',('0,707','−∞','0,707','1,414')),
         label(xx+52,yy+37,v,20,green if j else ink,True)
     if j<2: arrow(x+222,177,x+295,177)
 label(460,278,'Fila 1   ·   «BTC» solo puede usar su propio valor.',18,gray)
-label(460,315,'Fila 2   ·   «fell» combina 0,330 × (1, 0) + 0,670 × (1, 1) = (1, 0,670).',18,green,True)
+label(460,315,'Fila 2   ·   «fell» combina 0.330 × (1, 0) + 0.670 × (1, 1) = (1, 0.670).',18,green,True)
 end('f4')
 
 start('Dos cabezas de una coordenada cada una',304)
 box(28,122,140,'Estado X','2 × 2')
-for y,j,desc,result in [(67,1,'(1, 0)ᵀ','[1, 1]ᵀ'),(197,2,'(0, 1)ᵀ','[0, 0,731]ᵀ')]:
+for y,j,desc,result in [(67,1,'(1, 0)ᵀ','[1, 1]ᵀ'),(197,2,'(0, 1)ᵀ','[0, 0.731]ᵀ')]:
     arrow(168,160,195,160,195,y+38,219,y+38)
     box(222,y,178,'Cabeza '+str(j),desc,pale)
     arrow(401,y+38,435,y+38)

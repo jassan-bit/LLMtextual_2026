@@ -18,7 +18,7 @@
 <text x="311.0" y="255.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">(0, 1)ᵀ</text>
 <polyline points="401 235 435 235" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
 <rect x="438" y="197" width="179" height="76" rx="10" fill="#eaf2fb"/>
-<text x="527.5" y="230.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">[0, 0,731]ᵀ</text>
+<text x="527.5" y="230.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">[0, 0.731]ᵀ</text>
 <text x="527.5" y="255.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">2 × 1</text>
 <polyline points="620 235 650 235 650 160 681 160" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
 <rect x="684" y="122" width="208" height="76" rx="10" fill="#dcf4ea"/>

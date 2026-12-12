@@ -1,6 +1,6 @@
 """Build the Jupyter Book and its portable version from repository inputs."""
+from book_support import portable, verify, enrich
 import csv
-import html
 import json
 from pathlib import Path
 import re
@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent
 BOOK = ROOT / "jbook"
 RESULTS = ROOT / "replication" / "results"
 OUT = ROOT / "book-dist"
-PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split()
+PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,15)]
 
 
 def read(path):
@@ -53,6 +53,7 @@ def bundle():
 
 def main():
     data = bundle()
+    enrich(ROOT, data)
     entries = []
     for page in PAGES:
         md = (BOOK/(page+".md")).read_text(encoding="utf-8")
@@ -62,6 +63,8 @@ def main():
             content += " " + " ".join(r["model_id"] for r in data["models"])
         if page=="senales":
             content += " " + " ".join(data["rubric"].values())
+        if page=="e1-14": content += " " + " ".join(" ".join(r.values()) for r in data["refs"])
+        if page=="e1-08": content += " " + " ".join(" ".join(r.values()) for r in data["cases"])
         entries.append([page,title," ".join(content.split())])
     data["search"] = entries
     (BOOK / "_static/study.js").write_text(
@@ -75,26 +78,44 @@ def main():
     shutil.copy2(pdf,built/pdf.name)
     shutil.copy2(pdf,OUT/pdf.name)
     files = [pdf.name]
-    for asset in ("reader.css","reader.js","study.js"):
+    for asset in ("reader.css","reader.js","study.js","entrega.js"):
         rel = "_static/"+asset
         shutil.copy2(built/rel,OUT/rel)
+        files.append(rel)
+    for path in sorted((BOOK/"figures").glob("*.svg")):
+        rel = "figures/"+path.name
+        (OUT/"figures").mkdir(exist_ok=True)
+        shutil.copy2(path,OUT/rel)
+        files.append(rel)
+    for src in ("protocol/literatura.csv","protocol/casos_sinteticos.csv","protocol/prompt_v2.txt",
+                "protocol/demo.document.json","protocol/demo.response.json","protocol/extraction.schema.json",
+                "notebooks/01_atencion.ipynb","notebooks/02_evidencia.ipynb"):
+        rel = "recursos/"+Path(src).name
+        (OUT/"recursos").mkdir(exist_ok=True)
+        shutil.copy2(ROOT/src,OUT/rel)
         files.append(rel)
     for page in PAGES:
         name=page+".html"
         source=(built/name).read_text(encoding="utf-8")
         source=re.sub(r'<script type="text/x-thebe-config">.*?</script>\s*<script>kernelName.*?</script>',"",source,flags=re.S)
         assert 'data-page="'+page+'"' in source and '<h1>' in source
+        source=portable(source,data)
         (OUT/name).write_text(source,encoding="utf-8")
         files.append(name)
-    for page in PAGES:
-        source=(OUT/(page+'.html')).read_text(encoding='utf-8')
-        for link in re.findall(r'(?:src|href)="([^"]+)"',source):
-            link=html.unescape(link).split('#')[0]
-            if link and not link.startswith("https://"):
-                assert link in files, (page,link)
+    verify(OUT,PAGES,files)
     with zipfile.ZipFile(OUT/"Jupyter_Book_Bitcoin.zip","w",zipfile.ZIP_DEFLATED) as z:
-        for name in files:
-            z.write(OUT/name,name)
+        def add(path,name):
+            info = zipfile.ZipInfo(name, date_time=(2026,12,12,0,0,0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o100644 << 16
+            z.writestr(info, path.read_bytes())
+        for name in sorted(files):
+            add(OUT/name,name)
+        for name in ("protocol/casos_sinteticos.csv","protocol/prompt_v2.txt","protocol/demo.document.json",
+                     "protocol/demo.response.json","protocol/extraction.schema.json","replication/verifier.py",
+                     "replication/extraction.py","jbook/requirements.txt","run_notebooks.py",
+                     "notebooks/01_atencion.ipynb","notebooks/02_evidencia.ipynb"):
+            add(ROOT/name,name)
     print("Verified",len(PAGES),"chapters. Open",OUT/"index.html")
 
 

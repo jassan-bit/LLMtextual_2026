@@ -14,3 +14,19 @@ parts:
   - caption: Documentación
     chapters:
     - file: manuscrito
+  - caption: Entregable 1 – Fundamentos y formulación del problema
+    chapters:
+    - file: e1-01
+    - file: e1-02
+    - file: e1-03
+    - file: e1-04
+    - file: e1-05
+    - file: e1-06
+    - file: e1-07
+    - file: e1-08
+    - file: e1-09
+    - file: e1-10
+    - file: e1-11
+    - file: e1-12
+    - file: e1-13
+    - file: e1-14

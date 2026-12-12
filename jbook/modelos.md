@@ -19,4 +19,4 @@ En conjunto, el protocolo inicial compara **15 sistemas**. El modelo con verific
 
 Se mantienen la versión documental, las ventanas de texto, la numeración de oraciones y el criterio de revisión. Para las entradas largas se proponen segmentos comunes con una oración compartida y una reserva de 1.024 tokens de salida por solicitud. Se registran fallos, costo por mil documentos y latencia.
 
-[Registro de modelos](https://github.com/jassan-bit/LLMtextual_2026/blob/main/protocol/models.csv) · [Instrucción común](https://github.com/jassan-bit/LLMtextual_2026/blob/main/protocol/prompt.md) · [Criterio de selección](validacion.md)
+[Registro de modelos](https://github.com/jassan-bit/LLMtextual_2026/blob/main/protocol/models.csv) · [Instrucción v2](e1-09.md) · [Borrador anterior](https://github.com/jassan-bit/LLMtextual_2026/blob/main/protocol/prompt.md) · [Criterio de selección](validacion.md)

@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="_static/reader.css">
 <script defer src="_static/study.js"></script>
 <script defer src="_static/reader.js"></script>
+<script defer src="_static/entrega.js"></script>
 </head>
 {% set links = [
 ('index','Avance general','M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'),
@@ -20,13 +21,28 @@
 ('validacion','Validación y selección','M7 3H4v18h16V3h-3M8 2h8v4H8z M8 13l3 3 5-6'),
 ('manuscrito','Artículo y bitácora','M5 2h9l5 5v15H5z M14 2v6h5 M9 13h6m-6 4h6')
 ] %}
+{% set base = links %}
+{% set e1 = [
+('e1-01','Introducción','01'),('e1-02','Problema','02'),('e1-03','Objetivos e hipótesis','03'),
+('e1-04','Fundamentos LLM','04'),('e1-05','Transformer','05'),('e1-06','Matemáticas','06'),
+('e1-07','Señales financieras','07'),('e1-08','Ejercicio guiado','08'),('e1-09','Prompt experimental','09'),
+('e1-10','Robustez','10'),('e1-11','Aprendizaje','11'),('e1-12','Ruta metodológica','12'),
+('e1-13','Métricas','13'),('e1-14','Referencias','14')
+] %}
+{% set links = base + e1 %}
 <body data-page="{{pagename}}">
 <a class="skip" href="#article">Ir al contenido</a>
 <aside id="side" aria-label="Índice del libro">
 <div class="brand"><svg width="40" height="40" viewBox="0 0 42 42" fill="none" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#104c49"/><path d="M9 12q6-2 12 2 6-4 12-2v18q-6-2-12 2-6-4-12-2Z M21 14v18" stroke="#c3f4df" stroke-width="1.7" stroke-linejoin="round"/><path d="M13 19h4m-4 4h4m8 0 3-4 2 2" stroke="#eae8b6" stroke-width="1.7" stroke-linecap="round"/></svg><div>Bitcoin <span>·</span> LLM<small>Jupyter Book</small></div><button class="mobile" id="close" aria-label="Cerrar índice">×</button></div>
 <button id="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg> Buscar en el libro <kbd>/</kbd></button>
 <nav>
-{% for key,name,icon in links %}
+<a href="index.html" {% if pagename=='index' %}aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><path d="{{base[0][2]}}"/></svg>Avance general</a>
+<details class="group" {% if pagename.startswith('e1-') or pagename=='index' %}open{% endif %}><summary>Entregable 1</summary>
+{% for key,name,num in e1 %}
+<a href="{{ key }}.html" {% if key==pagename %}aria-current="page"{% endif %}><span class="num">{{num}}</span>{{name}}</a>
+{% endfor %}
+</details>
+{% for key,name,icon in base[1:] %}
 {% if key == 'senales' %}<div class="cap">Investigación</div>{% elif key == 'piloto' %}<div class="cap">Evaluación</div>{% elif key == 'manuscrito' %}<div class="cap">Documentación</div>{% endif %}
 <a href="{{ key }}.html" {% if key==pagename %}aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><path d="{{icon}}"/></svg>{{ name }}</a>
 {% endfor %}
@@ -45,7 +61,7 @@
 <a class="download" href="llm_bitcoin.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 13h6m-6 4h6"/></svg><span>Artículo </span>PDF</a></div>
 </div></header>
 <main id="article">
-<div class="eyebrow">{% if pagename=='index' %}Tesis de maestría &nbsp; / &nbsp; Rama textual{% else %}Bitcoin &nbsp; / &nbsp; Modelos de lenguaje{% endif %}<time datetime="2026-12-12">12 dic 2026</time></div>
+<div class="eyebrow">{% if pagename.startswith('e1-') %}Entregable 1 &nbsp; / &nbsp; {{pagename[-2:]}} de 14{% elif pagename=='index' %}Tesis de maestría &nbsp; / &nbsp; Rama textual{% else %}Bitcoin &nbsp; / &nbsp; Modelos de lenguaje{% endif %}<time datetime="2026-12-12">12 dic 2026</time></div>
 <article>{{body}}</article>
 <footer>
 {% for key,name,icon in links %}{% if key==pagename %}

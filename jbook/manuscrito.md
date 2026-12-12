@@ -12,6 +12,7 @@
 - Se reprodujeron los controles retrospectivos y se registraron los diez candidatos y las tres referencias.
 - Se implementó el verificador ordinal y pasaron cinco pruebas numéricas.
 - Se compiló el artículo de 11 páginas y se preparó este Jupyter Book.
+- Se añadió el [Entregable 1](e1-01.md) con las derivaciones, los ejercicios sintéticos, la matriz bibliográfica y el contrato v2. Las etiquetas históricas conservan su versión de origen.
 
 [Revisión del artículo en GitHub](https://github.com/jassan-bit/LLMtextual_2026/commit/d60a1e9922f481068d45ba36b3e47a252139aae6) · [Historial completo](https://github.com/jassan-bit/LLMtextual_2026/commits/main/)
 
