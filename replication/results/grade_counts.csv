@@ -1,0 +1,11 @@
+particion,codigo,0,1,2,3,NE
+ajuste,C,2,0,1,1,15
+ajuste,L,2,0,0,1,16
+ajuste,M,1,0,3,2,13
+ajuste,R,1,1,2,1,14
+ajuste,U,3,1,2,0,13
+comprobacion,C,1,0,0,2,14
+comprobacion,L,1,1,1,1,13
+comprobacion,M,1,0,3,0,13
+comprobacion,R,1,0,3,1,12
+comprobacion,U,1,2,1,0,13

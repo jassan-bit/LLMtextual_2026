@@ -1,0 +1,6 @@
+codigo,n,common,historico_mae,historico_correct,sintetico_mae,sintetico_correct,mediana_mae,mediana_correct
+M,4,4,1.25,1,0.75,2,0.5,3
+C,3,3,3.0,0,1.6666666666666667,0,2.0,1
+L,4,3,0.6666666666666666,1,1.0,0,1.6666666666666667,1
+R,5,1,0.0,1,0.0,1,2.0,0
+U,4,0,,0,,0,,0
