@@ -85,6 +85,8 @@ def drift():
     save(dict(metric=['JS_bits','PSI','KS','W1_words','MMD2'],value=value,screen95=threshold,alert=value>threshold),STA/'drift.csv')
 def agreement(a,b):
     a,b=np.array(a),np.array(b)
+    if a.ndim!=1 or a.shape!=b.shape or not len(a) or not set(a.tolist()+b.tolist())<=set(['NE','0','1','2','3']):
+        raise ValueError('Expected paired, complete grades for one dimension')
     ok=(a!='NE')&(b!='NE')
     def kap(x,y,**kw):
         return cohen_kappa_score(x,y,**kw) if len(x)>0 and len(set(x)|set(y))>1 else np.nan
@@ -93,6 +95,24 @@ def agreement(a,b):
     data=np.stack((a[ok],b[ok])).astype(int)
     out['alpha_ord']=krippendorff.alpha(reliability_data=data,level_of_measurement='ordinal') if len(np.unique(data))>1 else np.nan
     return out
+def agreement_ci(a,b,groups,B=10000):
+    """Two complete paired readings, one dimension at a time. Resample whole families."""
+    a,b=np.asarray(a),np.asarray(b)
+    point=agreement(a,b)
+    if len(groups)!=len(a) or B<1: raise ValueError('Check families and replicates')
+    families=list(dict.fromkeys(groups))
+    if len(families)<2 or any(pd.isna(k) or k=='' for k in families):
+        raise ValueError('At least two identified families required')
+    ids=[np.flatnonzero(np.asarray(groups)==k) for k in families]
+    rng=np.random.default_rng(SEED)
+    values={k:[] for k in point if k!='mutual'}
+    for _ in range(B):
+        ix=np.concatenate([ids[j] for j in rng.integers(0,len(ids),size=len(ids))])
+        r=agreement(a[ix],b[ix])
+        for k in values:
+            if np.isfinite(r[k]):values[k].append(r[k])
+    return {k:dict(estimate=point[k],unsupported=B-len(v),
+            ci=np.quantile(v,[.025,.975]).tolist() if len(v)==B else None) for k,v in values.items()}
 def holm(p):
     p=np.asarray(p,dtype=float)
     if np.any(~np.isfinite(p)) or np.any((p<0)|(p>1)): raise ValueError('Invalid p')

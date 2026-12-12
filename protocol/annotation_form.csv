@@ -1,0 +1,1 @@
+reader_id,reader_type,round,document_id,event_family,version_hash,rubric_version,dimension,actor,exposure,event,subtype,grade,missing_fact,sentence_ids,quote,start_char,end_char,reason,reviewer_blinded,adjudicated_grade,adjudication_reason,date_utc

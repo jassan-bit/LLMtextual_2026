@@ -85,7 +85,7 @@ def run():
         for y,s in [(.77,1),(.21,-1)]:a.annotate('',(x+.024*s,y),(x-.024*s,y),arrowprops=dict(arrowstyle='->',color=navy))
     a.annotate('',(.84,.4),(.84,.57),arrowprops=dict(arrowstyle='->',color=navy))
     finish(f,1)
-    for idx,k in [(2,'fuente_id'),(5,'idioma')]:
+    for idx,k in [(2,'fuente_id')]:
         tmp=tab[tab.group==k].sort_values('versions',ascending=False)
         f,a=canvas(idx,'Inventario v1 · 135.940 versiones · frecuencias absolutas en escala logarítmica',5.2)
         horiz(a,tmp.value,tmp.versions,True);a.set_xlabel('Versiones · escala log₁₀');finish(f,idx)
@@ -98,6 +98,10 @@ def run():
     heat=day.english.gt(0).groupby([day.fecha_objetivo_utc.str[:4],day.month]).mean().unstack()*100
     sns.heatmap(heat,cmap='GnBu',annot=True,fmt='.0f',ax=a,cbar_kws={'label':'% de días'},annot_kws={'size':10},linewidths=1)
     a.set_xlabel('Mes del corte UTC');a.set_ylabel('');a.tick_params(axis='y',rotation=0);finish(f,4)
+    for idx,k in [(5,'idioma')]:
+        tmp=tab[tab.group==k].sort_values('versions',ascending=False)
+        f,a=canvas(idx,'Inventario v1 · 135.940 versiones · frecuencias absolutas en escala logarítmica',5.2)
+        horiz(a,tmp.value,tmp.versions,True);a.set_xlabel('Versiones · escala log₁₀');finish(f,idx)
     m=read(TAB/'missing.csv').groupby('field').missing.sum().nlargest(8)
     f,a=canvas(6,'Inventario v1 · vacíos por campo entre 135.940 versiones · los campos opcionales pueden no aplicar',5.3)
     f.subplots_adjust(left=.38)
@@ -136,7 +140,7 @@ def run():
     for k,a in enumerate(axs,1):
         w=gram[gram.n==k].head(5)
         for n,r in enumerate(w.itertuples()):
-            a.text(0,n-.24,r.term,fontsize=10);a.barh(n,r['count'] if isinstance(r,dict) else r.count,color=[blue,teal,navy][k-1],height=.23)
+            a.text(0,n-.24,r.term,fontsize=10);a.barh(n,r.count,color=[blue,teal,navy][k-1],height=.23)
             a.text(r.count+max(w['count'])*.025,n,str(r.count),va='center',size=9)
         a.set_ylim(4.5,-.65);a.set_xlim(0,1.25*w['count'].max());a.set_yticks([]);a.set_xticks([]);a.set_xlabel(['Unigramas','Bigramas','Trigramas'][k-1]+' · conteo')
     finish(f,12)
@@ -184,7 +188,7 @@ def run():
     f,a=canvas(21,dev+' · salida reservada de 1.024')
     a.scatter(ts.id,ts.ventana-ts.reserva,label='Capacidad útil',color=navy,s=68,marker='D')
     a.scatter(ts.id,ts.p95,label='P95 observado',color=teal,s=58)
-    a.set_yscale('log');a.set_ylim(1700,450000);a.set_ylabel('Tokens · escala log');a.legend(loc='upper left',ncol=2);finish(f,21)
+    a.set_yscale('log');a.set_ylim(1700,600000);a.set_ylabel('Tokens · escala log');a.legend(loc='upper right',ncol=2,bbox_to_anchor=(1,1.08));finish(f,21)
     f,a=canvas(22,dev+' · solo mediciones nativas')
     b=a.bar(ts.id,ts.porcentaje,color=[teal if x==0 else blue for x in ts.porcentaje])
     a.bar_label(b,fmt='%.0f%%',padding=4);a.set_ylim(0,70);a.set_ylabel('% de entradas que exceden el límite')

@@ -27,10 +27,13 @@ def obtain(row):
     out.mkdir(exist_ok=True,parents=True)
     mid=row['model_id']
     f=out/'meta.json'
-    state=fetch('https://huggingface.co/api/models/'+mid,f)
+    url='https://huggingface.co/api/models/'+mid
+    state=fetch(url+'/revision/'+lock[code] if code in lock else url,f)
+    if not f.exists() and code in lock: state=fetch(url,f)
     if not f.exists():return (code,state)
     obj=json.loads(f.read_bytes())
     rev=lock.get(code,obj['sha'])
+    if obj['sha']!=rev: raise ValueError(f'{code}: revision differs from manifest')
     present={i['rfilename'] for i in obj['siblings']}
     res={}
     for name in files:

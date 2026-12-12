@@ -1,4 +1,4 @@
-"""Run every cell of the two teaching notebooks in separate IPython processes."""
+"""Run all teaching notebook cells in separate IPython processes."""
 from pathlib import Path
 import subprocess
 import sys
