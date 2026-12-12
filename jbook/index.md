@@ -2,7 +2,11 @@
 
 <div class="intro">El estudio comparará diez modelos de lenguaje para identificar cinco señales de riesgo y respaldar cada calificación con una cita del texto original.</div>
 
-<a class="newbook" href="e1-01.html"><span><small>ENTREGABLE 1</small>Fundamentos y formulación del problema</span><span>14 capítulos →</span></a>
+<a class="newbook" href="e1-15.html"><span><small>ENTREGABLE 1 · SEGUNDA PARTE</small>Problema y análisis exploratorio del corpus</span><span>Capítulos 15–33 →</span></a>
+
+<a class="quickeda" href="e1-31.html">Explorar el tablero interactivo del corpus →</a>
+
+<a class="newbook"  href="e1-01.html"><span><small>ENTREGABLE 1</small>Fundamentos y formulación del problema</span><span>Capítulos 1–14 →</span></a>
 
 <div id="summary"></div>
 

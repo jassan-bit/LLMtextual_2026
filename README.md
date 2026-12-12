@@ -2,7 +2,9 @@
 
 **[Abrir el Jupyter Book de avances](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site)** · [Descargar la copia sin conexión](jbook/Jupyter_Book_Bitcoin.zip) · [Fuentes y compilación](jbook/README.md)
 
-[Entregable 1 · Fundamentos y formulación del problema](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-01.html) · [26 ejercicios sintéticos](protocol/casos_sinteticos.csv) · [38 fichas de literatura](protocol/literatura.csv) · [Notebooks](notebooks)
+[Parte 1 · Fundamentos](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-01.html) · [Parte 2 · Problema y corpus](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-15.html) · [Tablero del EDA](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-31.html)
+
+[Prerregistro interno](protocol/preregistration.md) · [Matriz de cumplimiento y autoevaluación](protocol/cumplimiento_e1_parte2.md) · [64 referencias](protocol/literatura_ampliada.csv) · [Atlas de 25 figuras](jbook/figuras_eda.pdf) · [12 notebooks](notebooks) · [26 ejercicios sintéticos](protocol/casos_sinteticos.csv)
 
 El enlace de lectura es privado. El libro presenta el estado del estudio, la cobertura mensual, los diez candidatos, el diagnóstico histórico y una demostración del verificador.
 
@@ -18,6 +20,8 @@ Borrador de investigación del 12 de diciembre de 2026. La rama textual de la te
 |---|---|
 | Inventario y calendario | [135.940 versiones](replication/results/inventory.csv) de 125.897 historias. En [608 fechas de evaluación](replication/results/availability.csv), 276 tienen algún texto admisible y 168 tienen un documento completo en inglés. |
 | Diagnóstico retrospectivo | [36 familias históricas](replication/results/grade_counts.csv) con valoraciones provisionales de IA. En 2022, la regla [siempre NE](replication/results/always_NE.csv) coincide en 65 de 85 decisiones y pierde los 20 casos evaluables. |
+| Selección documental | El [manifiesto](protocol/split_manifest.csv) incluye 186 historias inglesas de Bitcoin Optech. Hay 76 para ajuste, 17 para validación, 7 para calibración, 51 reservadas en 2025 y 35 en 2026. Falta revisar familias de eventos entre historias. |
+| Exploración | Se estudiaron 223 cuerpos de desarrollo y de la colección auxiliar. Las [800 mediciones de tokens](results/tables/token_summary.csv) usan los 100 cuerpos ingleses de desarrollo con hora verificable. En M9 se excede la capacidad de entrada en 57 casos. |
 | Comparación | Se proponen [diez candidatos y tres LLM de referencia](protocol/models.csv) más un control clásico y uno trivial. Los identificadores M1 a M10 indican el orden del registro. Las versiones exactas deben fijarse antes de ejecutar la comparación. |
 | Modelo propuesto | El [verificador ordinal](replication/verifier.py) agrupa la evidencia por episodio. Las pruebas comprueban sus operaciones matemáticas con datos artificiales. No hay pesos entrenados con noticias ni un ganador empírico. |
 | Pendiente | Completar la revisión de la rúbrica, adjudicar etiquetas, cerrar el protocolo y evaluar con familias nuevas. |
@@ -36,7 +40,11 @@ El vector sigue el orden **M, C, L, R, U**. Cada componente admite un nivel de 0
 
 La [instrucción v2 propuesta](protocol/prompt_v2.txt), con su [contrato JSON](protocol/extraction.schema.json), conserva la cita, el sujeto y el episodio. La sección 6 del artículo define la métrica de selección. La sección 8 distingue el primer lugar en validación de una superioridad confirmada.
 
-## Reproducir los resultados
+## Reproducir los resultados del Entregable 1
+
+La [guía de ejecución](jbook/README.md) distingue la reproducción con derivados de la reconstrucción con los originales autorizados. Las [decisiones de esta edición](protocol/methodology_log.md) y el [diccionario de datos](protocol/data_dictionary.csv) dejan constancia de las unidades, los cortes y las limitaciones. El análisis se realizó sin generar predicciones de LLM. La comparación de desempeño y el pronóstico de riesgo financiero siguen pendientes.
+
+## Reproducir los diagnósticos históricos y el artículo
 
 Desde la raíz del repositorio, con Python 3.12 en un entorno virtual, ejecutar
 

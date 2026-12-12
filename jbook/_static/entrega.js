@@ -4,7 +4,7 @@
   const active=e('.group a[aria-current]');
   if(active && active.offsetTop > e('#side').clientHeight-100) e('#side').scrollTop=active.offsetTop-230;
   if(e('#guide-index')){
-    e('#guide-index').innerHTML=pages.search.slice(8).map(([k,name],i)=>
+    e('#guide-index').innerHTML=pages.search.slice(8,22).map(([k,name],i)=>
       '<a href="'+k+'.html"><span>'+String(i+1).padStart(2,'0')+'</span>'+text(name)+'</a>').join('');
   }
   if(e('#model-notes')){

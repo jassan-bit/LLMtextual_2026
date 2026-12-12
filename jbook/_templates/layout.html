@@ -10,6 +10,9 @@
 <script defer src="_static/study.js"></script>
 <script defer src="_static/reader.js"></script>
 <script defer src="_static/entrega.js"></script>
+<link rel="stylesheet" href="_static/eda.css">
+<script defer src="_static/edadata.js"></script>
+<script defer src="_static/eda.js"></script>
 </head>
 {% set links = [
 ('index','Avance general','M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'),
@@ -29,7 +32,8 @@
 ('e1-10','Robustez','10'),('e1-11','Aprendizaje','11'),('e1-12','Ruta metodológica','12'),
 ('e1-13','Métricas','13'),('e1-14','Referencias','14')
 ] %}
-{% set links = base + e1 %}
+{% set eda = [('e1-15', 'Problema formal', '15'), ('e1-16', 'Hipótesis y costos', '16'), ('e1-17', 'Prerregistro', '17'), ('e1-18', 'Corpus y fuentes', '18'), ('e1-19', 'Diccionario de datos', '19'), ('e1-20', 'Descriptivos', '20'), ('e1-21', 'Evolución temporal', '21'), ('e1-22', 'Calidad del texto', '22'), ('e1-23', 'Análisis lingüístico', '23'), ('e1-24', 'Distribución de riesgos', '24'), ('e1-25', 'Asociaciones', '25'), ('e1-26', 'Tokens y contexto', '26'), ('e1-27', 'Duplicados', '27'), ('e1-28', 'Particiones', '28'), ('e1-29', 'Deriva y exposición', '29'), ('e1-30', 'Anotación', '30'), ('e1-31', 'Tablero del corpus', '31'), ('e1-32', 'Conclusiones', '32'), ('e1-33', 'Literatura adicional', '33')] %}
+{% set links = base + e1 + eda %}
 <body data-page="{{pagename}}">
 <a class="skip" href="#article">Ir al contenido</a>
 <aside id="side" aria-label="Índice del libro">
@@ -37,8 +41,13 @@
 <button id="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg> Buscar en el libro <kbd>/</kbd></button>
 <nav>
 <a href="index.html" {% if pagename=='index' %}aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><path d="{{base[0][2]}}"/></svg>Avance general</a>
-<details class="group" {% if pagename.startswith('e1-') or pagename=='index' %}open{% endif %}><summary>Entregable 1</summary>
+<details class="group" {% if pagename.startswith('e1-') and pagename<'e1-15' %}open{% endif %}><summary>E1 · Fundamentos</summary>
 {% for key,name,num in e1 %}
+<a href="{{ key }}.html" {% if key==pagename %}aria-current="page"{% endif %}><span class="num">{{num}}</span>{{name}}</a>
+{% endfor %}
+</details>
+<details class="group" {% if (pagename.startswith('e1-') and pagename>='e1-15') or pagename=='index' %}open{% endif %}><summary>E1 · Problema y corpus</summary>
+{% for key,name,num in eda %}
 <a href="{{ key }}.html" {% if key==pagename %}aria-current="page"{% endif %}><span class="num">{{num}}</span>{{name}}</a>
 {% endfor %}
 </details>
@@ -61,7 +70,7 @@
 <a class="download" href="llm_bitcoin.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 13h6m-6 4h6"/></svg><span>Artículo </span>PDF</a></div>
 </div></header>
 <main id="article">
-<div class="eyebrow">{% if pagename.startswith('e1-') %}Entregable 1 &nbsp; / &nbsp; {{pagename[-2:]}} de 14{% elif pagename=='index' %}Tesis de maestría &nbsp; / &nbsp; Rama textual{% else %}Bitcoin &nbsp; / &nbsp; Modelos de lenguaje{% endif %}<time datetime="2026-12-12">12 dic 2026</time></div>
+<div class="eyebrow">{% if pagename.startswith('e1-') %}Entregable 1 &nbsp; / &nbsp; {{pagename[-2:]}} de 33{% elif pagename=='index' %}Tesis de maestría &nbsp; / &nbsp; Rama textual{% else %}Bitcoin &nbsp; / &nbsp; Modelos de lenguaje{% endif %}<time datetime="2026-12-12">12 dic 2026</time></div>
 <article>{{body}}</article>
 <footer>
 {% for key,name,icon in links %}{% if key==pagename %}

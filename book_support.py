@@ -60,6 +60,8 @@ def portable(source,data):
     source = re.sub(r'<(div|span) class="math notranslate nohighlight">(.*?)</\1>',mathml,source,flags=re.S)
     if 'id="literature"' in source:
         source = source.replace('<div id="literature"></div>',bib(data['refs']))
+    if 'id="lit-extra"' in source:
+        source=source.replace('<div id="lit-extra"></div>',bib(data["more"]))
     return source
 
 
@@ -83,7 +85,7 @@ def verify(out,pages,files):
                 if url.fragment.startswith("ref-"):
                     refs.add(int(url.fragment[4:]))
             total+=1
-    assert refs==set(range(1,39)),refs
+    assert refs==set(range(1,65)),refs
     assert maths>100, maths
     print(total, "local links and resources checked,", maths, "MathML expressions,",len(refs),"references")
 

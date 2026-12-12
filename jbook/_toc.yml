@@ -30,3 +30,24 @@ parts:
     - file: e1-12
     - file: e1-13
     - file: e1-14
+  - caption: Entregable 1 – Definición del problema y análisis exploratorio del corpus
+    chapters:
+    - file: e1-15
+    - file: e1-16
+    - file: e1-17
+    - file: e1-18
+    - file: e1-19
+    - file: e1-20
+    - file: e1-21
+    - file: e1-22
+    - file: e1-23
+    - file: e1-24
+    - file: e1-25
+    - file: e1-26
+    - file: e1-27
+    - file: e1-28
+    - file: e1-29
+    - file: e1-30
+    - file: e1-31
+    - file: e1-32
+    - file: e1-33

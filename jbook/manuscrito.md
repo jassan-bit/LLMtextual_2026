@@ -14,6 +14,8 @@
 - Se compiló el artículo de 11 páginas y se preparó este Jupyter Book.
 - Se añadió el [Entregable 1](e1-01.md) con las derivaciones, los ejercicios sintéticos, la matriz bibliográfica y el contrato v2. Las etiquetas históricas conservan su versión de origen.
 
+- La [segunda parte del Entregable 1](e1-15.md) añade 19 capítulos, 25 figuras y un [tablero de cuatro vistas](e1-31.md). La comparación de modelos permanece pendiente.
+
 [Revisión del artículo en GitHub](https://github.com/jassan-bit/LLMtextual_2026/commit/d60a1e9922f481068d45ba36b3e47a252139aae6) · [Historial completo](https://github.com/jassan-bit/LLMtextual_2026/commits/main/)
 
 ## Próximo hito

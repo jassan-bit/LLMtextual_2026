@@ -2,7 +2,13 @@
 
 [Abrir la edición privada](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site) · [Descargar el ZIP](Jupyter_Book_Bitcoin.zip)
 
-Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Los 22 capítulos, las tablas interactivas, la búsqueda y el artículo en PDF funcionan con los archivos incluidos. Los enlaces a GitHub y a las fichas de los modelos requieren conexión.
+Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 33 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, el tablero, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
+
+## Entregable 1 · Definición del problema y análisis exploratorio
+
+La [segunda parte](e1-15.md) cubre las páginas 4 a 7 de la guía. Los capítulos 15 a 17 presentan el problema, la métrica y el registro interno. Los capítulos 18 a 25 examinan inventario, calidad, lenguaje y soporte de los juicios históricos. Los capítulos 26 a 30 documentan tokenización, control de fugas, deriva y anotación. El [tablero](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-31.html), las [conclusiones](e1-32.md) y la [ampliación bibliográfica](e1-33.md) cierran el recorrido.
+
+[Atlas de figuras 9 a 33](figuras_eda.pdf) · [Matriz de cumplimiento](../protocol/cumplimiento_e1_parte2.md) · [Historial de decisiones](../protocol/methodology_log.md) · [Prerregistro](../protocol/preregistration.md)
 
 ## Entregable 1 · Fundamentos y formulación del problema
 
@@ -26,16 +32,38 @@ Las 14 secciones nuevas se pueden abrir desde [la introducción](e1-01.md). La e
 Usa Python 3.12 y un entorno virtual separado para Jupyter Book. Desde la raíz del repositorio, con el entorno activo, ejecuta
 
 ```bash
-python -m pip install -r jbook/requirements.txt
+python -m pip install -r requirements-eda.txt
 python book_figures.py
+python -m src.visualization
 python run_notebooks.py
 python -m unittest discover -s replication -v
+python -m unittest discover -s tests -v
 python build_book.py
 ```
 
-Los cuadernos se ejecutan por separado con IPython sin servicios externos. En el ZIP, tras instalar los mismos requisitos, se pueden ejecutar con el mismo comando desde la carpeta extraída. El segundo notebook necesita los módulos y el contrato incluidos en el ZIP. La copia alojada sirve material estático y ejercicios en el navegador.
+Los cuadernos se ejecutan por separado con IPython sin servicios externos. En la raíz del ZIP extraído también funcionan la instalación desde `requirements-eda.txt`, la ejecución de `run_notebooks.py`, la regeneración de las 25 figuras con `python -m src.visualization` y las pruebas de `tests`. Para compilar de nuevo el libro y ejecutar las pruebas de `replication` usa el repositorio completo. La copia alojada sirve material estático y ejercicios en el navegador.
 
 El programa compila el libro con Jupyter Book 1, lee los archivos CSV de la investigación, valida los enlaces locales y crea la versión navegable en `book-dist/index.html`. El HTML intermedio de Sphinx todavía no incluye la transformación a MathML, las fichas ni la copia de los recursos, por lo que se utiliza siempre la carpeta de salida final. El ZIP queda en `book-dist/Jupyter_Book_Bitcoin.zip`. Para actualizar la copia descargable del repositorio, sustituye el ZIP de esta carpeta por el nuevo archivo.
+
+## Reconstruir desde archivos originales autorizados
+
+Los derivados incluidos bastan para los pasos anteriores. Para repetir desde el origen se necesitan los ocho archivos enumerados en [input_hashes.sha256](../protocol/input_hashes.sha256) en la carpeta local `data`. El [catálogo](../protocol/sources.csv) documenta la procedencia y las restricciones. El código de descarga solo solicita metadatos, plantillas y configuraciones de tokenización públicas. No envía textos a los proveedores ni descarga pesos. En un entorno de réplica separado, con los archivos locales disponibles, ejecutar desde la raíz en el orden indicado.
+
+```bash
+sha256sum -c protocol/input_hashes.sha256
+python -m src.inventory
+python -m src.dictionary
+python -m src.language
+python -m src.review
+python -m src.evaluation
+python -m src.fetch_tokenizers
+python -m src.tokens
+python -m src.checks
+python -m src.visualization
+python -m unittest discover -s tests -v
+```
+
+Las revisiones y huellas esperadas se encuentran en [tokenizers.csv](../protocol/tokenizers.csv). Los escenarios de los cinco modelos con acceso restringido solo describen el presupuesto. Una diferencia de revisión o de hash requiere comparar el insumo en una copia separada. El [registro experimental](../protocol/preregistration.json) fija el diseño de esta edición y se conserva para contrastar la reproducción. Las figuras vectoriales quedan en `results/figures`. El ZIP y la edición web las incorporan junto a las tablas.
 
 ## Mantener los avances
 
