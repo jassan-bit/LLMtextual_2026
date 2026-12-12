@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 331" width="920" height="331" font-family="Arial, sans-serif"><title>Generación de tres símbolos bajo la regla de la cadena</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#426e85"/></marker></defs><rect width="920" height="331" rx="16" fill="white"/>
+<text x="28" y="39" font-size="23" font-weight="600" fill="#103c62" text-anchor="start">Generación de tres símbolos bajo la regla de la cadena</text>
+<rect x="28" y="70" width="262" height="76" rx="10" fill="#f3f6f8"/>
+<text x="159.0" y="103.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Noticia de BTC</text>
+<text x="159.0" y="128.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">prefijo del paso 1</text>
+<polyline points="159 147 159 179" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="182" width="262" height="76" rx="10" fill="#dcf4ea"/>
+<text x="159.0" y="215.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">M</text>
+<text x="159.0" y="240.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">probabilidad 0,8</text>
+<polyline points="292 220 309 220 309 108 327 108" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="329" y="70" width="262" height="76" rx="10" fill="#f3f6f8"/>
+<text x="460.0" y="103.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Noticia + M</text>
+<text x="460.0" y="128.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">prefijo del paso 2</text>
+<polyline points="460 147 460 179" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="329" y="182" width="262" height="76" rx="10" fill="#dcf4ea"/>
+<text x="460.0" y="215.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">2</text>
+<text x="460.0" y="240.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">probabilidad 0,5</text>
+<polyline points="593 220 610 220 610 108 628 108" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="630" y="70" width="262" height="76" rx="10" fill="#f3f6f8"/>
+<text x="761.0" y="103.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Noticia + M + 2</text>
+<text x="761.0" y="128.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">prefijo del paso 3</text>
+<polyline points="761 147 761 179" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="630" y="182" width="262" height="76" rx="10" fill="#dcf4ea"/>
+<text x="761.0" y="215.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">EOS</text>
+<text x="761.0" y="240.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">probabilidad 0,9</text>
+<text x="460" y="302" font-size="20" font-weight="600" fill="#103c62" text-anchor="middle">Probabilidad de esta secuencia   ·   0,8 × 0,5 × 0,9 = 0,36</text></svg>

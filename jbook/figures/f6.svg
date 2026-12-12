@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 407" width="920" height="407" font-family="Arial, sans-serif"><title>Bloque Transformer causal   ·   variante pre-norm</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#426e85"/></marker></defs><rect width="920" height="407" rx="16" fill="white"/>
+<text x="28" y="39" font-size="23" font-weight="600" fill="#103c62" text-anchor="start">Bloque Transformer causal   ·   variante pre-norm</text>
+<rect x="28" y="79" width="94" height="76" rx="10" fill="#eaf2fb"/>
+<text x="75.0" y="112.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">X</text>
+<text x="75.0" y="137.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n × d</text>
+<rect x="180" y="79" width="152" height="76" rx="10" fill="#f3f6f8"/>
+<text x="256.0" y="112.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Norma 1</text>
+<text x="256.0" y="137.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">por fila</text>
+<rect x="387" y="79" width="214" height="76" rx="10" fill="#eaf2fb"/>
+<text x="494.0" y="112.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Atención causal</text>
+<text x="494.0" y="137.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n × d</text>
+<rect x="657" y="79" width="77" height="76" rx="10" fill="#dcf4ea"/>
+<text x="695.5" y="124.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">+</text>
+<rect x="795" y="79" width="97" height="76" rx="10" fill="#dcf4ea"/>
+<text x="843.5" y="112.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">H</text>
+<text x="843.5" y="137.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n × d</text>
+<polyline points="122 117 178 117" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="332 117 385 117" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="601 117 655 117" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="734 117 793 117" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="149 117 149 186 695 186 695 158" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="413" y="209" font-size="16" font-weight="400" fill="#425e74" text-anchor="middle">Conexión residual</text>
+<rect x="28" y="262" width="94" height="76" rx="10" fill="#eaf2fb"/>
+<text x="75.0" y="295.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">H</text>
+<text x="75.0" y="320.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n × d</text>
+<rect x="180" y="262" width="152" height="76" rx="10" fill="#f3f6f8"/>
+<text x="256.0" y="295.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Norma 2</text>
+<text x="256.0" y="320.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">por fila</text>
+<rect x="387" y="262" width="214" height="76" rx="10" fill="#eaf2fb"/>
+<text x="494.0" y="295.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Feed-forward</text>
+<text x="494.0" y="320.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n × d</text>
+<rect x="657" y="262" width="77" height="76" rx="10" fill="#dcf4ea"/>
+<text x="695.5" y="307.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">+</text>
+<rect x="795" y="262" width="97" height="76" rx="10" fill="#dcf4ea"/>
+<text x="843.5" y="295.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">Y</text>
+<text x="843.5" y="320.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n × d</text>
+<polyline points="122 300 178 300" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="332 300 385 300" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="601 300 655 300" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="734 300 793 300" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="149 300 149 369 695 369 695 341" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="413" y="392" font-size="16" font-weight="400" fill="#425e74" text-anchor="middle">Conexión residual</text>
+<polyline points="844 158 844 228 75 228 75 258" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/></svg>

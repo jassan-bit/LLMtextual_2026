@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" font-family="Arial, sans-serif"><title>Del documento a la distribución del siguiente token</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#426e85"/></marker></defs><rect width="920" height="320" rx="16" fill="white"/>
+<text x="28" y="39" font-size="23" font-weight="600" fill="#103c62" text-anchor="start">Del documento a la distribución del siguiente token</text>
+<rect x="28.0" y="72" width="187.5" height="76" rx="10" fill="#eaf2fb"/>
+<text x="121.75" y="105.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Prefijo</text>
+<text x="121.75" y="130.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">instrucción + BTC</text>
+<rect x="253.5" y="72" width="187.5" height="76" rx="10" fill="#eaf2fb"/>
+<text x="347.25" y="105.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Representación</text>
+<text x="347.25" y="130.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n × d</text>
+<polyline points="217.5 110 249.5 110" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="479.0" y="72" width="187.5" height="76" rx="10" fill="#eaf2fb"/>
+<text x="572.75" y="105.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Bloques causales</text>
+<text x="572.75" y="130.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n × d → n × d</text>
+<polyline points="443.0 110 475.0 110" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="704.5" y="72" width="187.5" height="76" rx="10" fill="#dcf4ea"/>
+<text x="798.25" y="105.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">Vocabulario</text>
+<text x="798.25" y="130.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">m probabilidades</text>
+<polyline points="668.5 110 700.5 110" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="795 149 795 194 520 194" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="294" y="161" width="223" height="68" rx="10" fill="#dcf4ea"/>
+<text x="405.5" y="190.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">Elegir token</text>
+<text x="405.5" y="215.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">máximo o muestra</text>
+<polyline points="291 195 121 195 121 150" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="184" y="220" font-size="16" font-weight="400" fill="#425e74" text-anchor="middle">añadir al prefijo</text>
+<rect x="28" y="248" width="864" height="48" rx="10" fill="#f3f6f8"/>
+<text x="460" y="279" font-size="18" font-weight="400" fill="#103c62" text-anchor="middle">EOS o límite de salida   →   analizar JSON   →   cotejar oraciones y revisar evidencia</text></svg>

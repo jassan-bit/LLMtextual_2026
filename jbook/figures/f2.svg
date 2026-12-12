@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, sans-serif"><title>Segmentación de una oración financiera</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#426e85"/></marker></defs><rect width="920" height="300" rx="16" fill="white"/>
+<text x="28" y="39" font-size="23" font-weight="600" fill="#103c62" text-anchor="start">Segmentación de una oración financiera</text>
+<text x="32" y="93" font-size="18" font-weight="600" fill="#096857" text-anchor="start">S001</text>
+<rect x="175" y="61" width="714" height="50" rx="10" fill="#f3f6f8"/>
+<text x="532" y="94" font-size="23" font-weight="600" fill="#103c62" text-anchor="middle">BTC fell.</text>
+<polyline points="286 112 286 137" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="175" y="140" width="222" height="76" rx="10" fill="#eaf2fb"/>
+<text x="286.0" y="173.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">BTC</text>
+<text x="286.0" y="198.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">[0, 3)</text>
+<text x="286" y="257" font-size="21" font-weight="600" fill="#096857" text-anchor="middle">ID  7</text>
+<polyline points="532 112 532 137" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="421" y="140" width="222" height="76" rx="10" fill="#eaf2fb"/>
+<text x="532.0" y="173.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">␣fell</text>
+<text x="532.0" y="198.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">[3, 8)</text>
+<text x="532" y="257" font-size="21" font-weight="600" fill="#096857" text-anchor="middle">ID  4</text>
+<polyline points="778 112 778 137" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="667" y="140" width="222" height="76" rx="10" fill="#eaf2fb"/>
+<text x="778.0" y="173.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">.</text>
+<text x="778.0" y="198.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">[8, 9)</text>
+<text x="778" y="257" font-size="21" font-weight="600" fill="#096857" text-anchor="middle">ID  9</text>
+<text x="32" y="183" font-size="18" font-weight="600" fill="#425e74" text-anchor="start">Tramo</text>
+<text x="32" y="257" font-size="18" font-weight="600" fill="#425e74" text-anchor="start">Índice</text></svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 304" width="920" height="304" font-family="Arial, sans-serif"><title>Dos cabezas de una coordenada cada una</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#426e85"/></marker></defs><rect width="920" height="304" rx="16" fill="white"/>
+<text x="28" y="39" font-size="23" font-weight="600" fill="#103c62" text-anchor="start">Dos cabezas de una coordenada cada una</text>
+<rect x="28" y="122" width="140" height="76" rx="10" fill="#eaf2fb"/>
+<text x="98.0" y="155.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Estado X</text>
+<text x="98.0" y="180.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">2 × 2</text>
+<polyline points="168 160 195 160 195 105 219 105" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="222" y="67" width="178" height="76" rx="10" fill="#f3f6f8"/>
+<text x="311.0" y="100.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Cabeza 1</text>
+<text x="311.0" y="125.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">(1, 0)ᵀ</text>
+<polyline points="401 105 435 105" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="438" y="67" width="179" height="76" rx="10" fill="#eaf2fb"/>
+<text x="527.5" y="100.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">[1, 1]ᵀ</text>
+<text x="527.5" y="125.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">2 × 1</text>
+<polyline points="620 105 650 105 650 160 681 160" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="168 160 195 160 195 235 219 235" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="222" y="197" width="178" height="76" rx="10" fill="#f3f6f8"/>
+<text x="311.0" y="230.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">Cabeza 2</text>
+<text x="311.0" y="255.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">(0, 1)ᵀ</text>
+<polyline points="401 235 435 235" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="438" y="197" width="179" height="76" rx="10" fill="#eaf2fb"/>
+<text x="527.5" y="230.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">[0, 0,731]ᵀ</text>
+<text x="527.5" y="255.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">2 × 1</text>
+<polyline points="620 235 650 235 650 160 681 160" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="684" y="122" width="208" height="76" rx="10" fill="#dcf4ea"/>
+<text x="788.0" y="155.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">Concatenar · Wₒ</text>
+<text x="788.0" y="180.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">2 × 2 → 2 × 2</text></svg>

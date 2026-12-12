@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 642" width="920" height="642" font-family="Arial, sans-serif"><title>De la versión fechada al vector de riesgo de Bitcoin</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#426e85"/></marker></defs><rect width="920" height="642" rx="16" fill="white"/>
+<text x="28" y="39" font-size="23" font-weight="600" fill="#103c62" text-anchor="start">De la versión fechada al vector de riesgo de Bitcoin</text>
+<rect x="28" y="74" width="258" height="84" rx="10" fill="#eaf2fb"/>
+<text x="157.0" y="111.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">1 · Noticia BTC</text>
+<text x="157.0" y="136.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">fuente y versión UTC</text>
+<polyline points="288 116 328 116" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="331" y="74" width="258" height="84" rx="10" fill="#eaf2fb"/>
+<text x="460.0" y="111.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">2 · Validar y preparar</text>
+<text x="460.0" y="136.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">texto + IDs de oración</text>
+<polyline points="591 116 631 116" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="634" y="74" width="258" height="84" rx="10" fill="#eaf2fb"/>
+<text x="763.0" y="111.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">3 · Tokenizar</text>
+<text x="763.0" y="136.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">n identificadores</text>
+<polyline points="762 159 762 204" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="634" y="208" width="258" height="84" rx="10" fill="#eaf2fb"/>
+<text x="763.0" y="245.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">4 · Embeddings</text>
+<text x="763.0" y="270.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">matriz n × d</text>
+<polyline points="631 250 593 250" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="331" y="208" width="258" height="84" rx="10" fill="#eaf2fb"/>
+<text x="460.0" y="245.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">5 · Bloques Transformer</text>
+<text x="460.0" y="270.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">estados n × d</text>
+<polyline points="328 250 290 250" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="208" width="258" height="84" rx="10" fill="#eaf2fb"/>
+<text x="157.0" y="245.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">6 · Interpretar contexto</text>
+<text x="157.0" y="270.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">negación y modalidad</text>
+<polyline points="156 293 156 338" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="342" width="258" height="84" rx="10" fill="#dcf4ea"/>
+<text x="157.0" y="379.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">7 · Entidades y eventos</text>
+<text x="157.0" y="404.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">actor, obligación y fase</text>
+<polyline points="288 384 328 384" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="331" y="342" width="258" height="84" rx="10" fill="#dcf4ea"/>
+<text x="460.0" y="379.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">8 · Evidencia literal</text>
+<text x="460.0" y="404.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">oraciones y fragmentos</text>
+<polyline points="591 384 631 384" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="634" y="342" width="258" height="84" rx="10" fill="#dcf4ea"/>
+<text x="763.0" y="379.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">9 · Graduar severidad</text>
+<text x="763.0" y="404.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">un juicio por dimensión</text>
+<polyline points="762 427 762 472" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="634" y="476" width="258" height="84" rx="10" fill="#dcf4ea"/>
+<text x="763.0" y="513.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">10 · Validar respuesta</text>
+<text x="763.0" y="538.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">JSON, citas y revisión</text>
+<polyline points="631 518 593 518" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="331" y="476" width="258" height="84" rx="10" fill="#dcf4ea"/>
+<text x="460.0" y="513.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">11 · Vector financiero</text>
+<text x="460.0" y="538.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">M, C, L, R, U</text>
+<text x="157" y="533" font-size="18" font-weight="400" fill="#425e74" text-anchor="middle">Ejemplo sintético</text>
+<text x="157" y="563" font-size="22" font-weight="600" fill="#096857" text-anchor="middle">(2, NE, 3, NE, NE)</text>
+<polyline points="327 518 286 518" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="460" y="617" font-size="18" font-weight="400" fill="#103c62" text-anchor="middle">La salida conserva los episodios y las oraciones que respaldan cada grado.</text></svg>

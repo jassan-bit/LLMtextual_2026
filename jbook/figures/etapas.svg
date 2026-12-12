@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 302" width="920" height="302" font-family="Arial, sans-serif"><title>Tres decisiones y una reserva independiente</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#426e85"/></marker></defs><rect width="920" height="302" rx="16" fill="white"/>
+<text x="28" y="39" font-size="23" font-weight="600" fill="#103c62" text-anchor="start">Tres decisiones y una reserva independiente</text>
+<rect x="28.0" y="72" width="262.6666666666667" height="76" rx="10" fill="#eaf2fb"/>
+<text x="159.33333333333334" y="105.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">E1 · Medir</text>
+<text x="159.33333333333334" y="130.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">3 LLM de referencia</text>
+<rect x="328.6666666666667" y="72" width="262.6666666666667" height="76" rx="10" fill="#eaf2fb"/>
+<text x="460.0" y="105.0" font-size="19" font-weight="600" fill="#103c62" text-anchor="middle">E2 · Seleccionar</text>
+<text x="460.0" y="130.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">10 candidatos nuevos</text>
+<polyline points="292.6666666666667 110 324.6666666666667 110" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="629.3333333333334" y="72" width="262.6666666666667" height="76" rx="10" fill="#dcf4ea"/>
+<text x="760.6666666666667" y="105.0" font-size="19" font-weight="600" fill="#096857" text-anchor="middle">E3 · Confirmar</text>
+<text x="760.6666666666667" y="130.0" font-size="17" font-weight="400" fill="#425e74" text-anchor="middle">Base + verificador</text>
+<polyline points="593.3333333333334 110 625.3333333333334 110" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="159 150 159 181" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="159" y="210" font-size="18" font-weight="600" fill="#103c62" text-anchor="middle">Corpus + rúbrica + S</text>
+<polyline points="460 150 460 181" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="460" y="210" font-size="18" font-weight="600" fill="#103c62" text-anchor="middle">Validación cerrada</text>
+<polyline points="761 150 761 181" stroke="#426e85" fill="none" stroke-linejoin="round" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="761" y="210" font-size="18" font-weight="600" fill="#103c62" text-anchor="middle">Prueba por familias</text>
+<rect x="28" y="235" width="864" height="48" rx="10" fill="#dcf4ea"/>
+<text x="460" y="266" font-size="18" font-weight="400" fill="#096857" text-anchor="middle">Protocolo común   ·   mismos documentos, trazabilidad, costo e incertidumbre</text></svg>
