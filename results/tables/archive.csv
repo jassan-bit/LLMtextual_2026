@@ -1,0 +1,37 @@
+id_familia,fecha_publicacion,medio_original,idioma,particion,length,M,C,L,R,U
+shav,2013-07-23,SEC,en,ajuste,20,NE,NE,NE,2,NE
+g14,2014-03-20,MtGox,en,ajuste,25,NE,2,NE,NE,1
+cfpb,2014-08-11,CFPB,en,ajuste,21,2,NE,NE,NE,NE
+bits,2015-01-13,Bitstamp,en,ajuste,20,NE,NE,0,NE,0
+cftbf,2016-06-02,CFTC,en,ajuste,23,NE,NE,NE,3,NE
+bfx,2016-08-02,Bitfinex,en,ajuste,15,NE,NE,NE,NE,2
+ledger,2017-07-24,CFTC,en,ajuste,16,NE,NE,NE,0,NE
+cbfork,2017-11-16,Coinbase,en,ajuste,19,NE,NE,NE,NE,2
+bnb,2019-05-07,Binance,en,ajuste,19,NE,0,3,NE,NE
+ukcons,2019-07-03,FCA,en,ajuste,18,NE,NE,NE,1,NE
+quad,2020-06-11,Ontario Securities Commission,en,ajuste,23,NE,3,NE,2,NE
+ok,2020-11-27,OKEx,en,ajuste,11,NE,NE,0,NE,0
+g20,2020-11-30,Glassnode,en,ajuste,19,0,NE,NE,NE,NE
+nice,2020-12-17,CoinDesk,en,ajuste,22,NE,0,NE,NE,0
+nold,2021-01-14,Bitcoin Core,en,ajuste,16,NE,NE,NE,NE,NE
+tesla,2021-04-28,Tesla,en,ajuste,17,2,NE,NE,NE,NE
+gmay,2021-05-28,Glassnode,en,ajuste,24,3,NE,NE,NE,NE
+flash,2021-10-25,K33 / Arcane Research,en,ajuste,21,2,NE,NE,NE,NE
+gdec,2021-12-06,Glassnode,en,ajuste,25,3,NE,NE,NE,NE
+gjan,2022-01-17,Glassnode,en,comprobacion,15,2,NE,NE,NE,NE
+louis,2022-01-21,Departamento de Justicia de EE. UU.,en,comprobacion,20,NE,3,NE,3,NE
+nnewdate,2022-04-25,Bitcoin Core,en,comprobacion,9,NE,NE,NE,NE,NE
+secgray,2022-05-04,SEC,en,comprobacion,20,NE,NE,NE,2,1
+grate,2022-05-09,Glassnode,en,comprobacion,24,2,NE,NE,NE,NE
+gem,2022-06-02,CFTC,en,comprobacion,20,NE,NE,NE,2,NE
+bloom,2022-06-07,Bloomberg,en,comprobacion,17,NE,NE,NE,0,NE
+bchain,2022-06-13,Binance,en,comprobacion,18,NE,NE,2,NE,NE
+mstr,2022-06-15,Reuters,en,comprobacion,25,NE,0,NE,NE,0
+voy,2022-06-27,Voyager Digital,en,comprobacion,23,NE,3,0,NE,NE
+mirror,2022-06-30,CFTC,en,comprobacion,14,NE,NE,NE,2,NE
+gjun,2022-07-04,Glassnode,en,comprobacion,20,2,NE,NE,NE,NE
+gjuly,2022-07-25,Glassnode,en,comprobacion,19,0,NE,NE,NE,NE
+vauld,2022-08-25,Vauld / Defi Payments,en,comprobacion,18,NE,NE,NE,NE,2
+pl,2022-09-05,The Block,en,comprobacion,23,NE,NE,3,NE,NE
+gquiet,2022-10-17,Glassnode,en,comprobacion,24,NE,NE,NE,NE,1
+khold,2022-11-21,The Block,en,comprobacion,22,NE,NE,1,NE,NE

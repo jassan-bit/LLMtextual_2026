@@ -1,0 +1,10 @@
+{
+ "documents": 303,
+ "n_candidates": 831,
+ "same": 342,
+ "lsh": 342,
+ "exact": 193,
+ "revisions": 201,
+ "suspicious": 0,
+ "different_max": 0.140625
+}

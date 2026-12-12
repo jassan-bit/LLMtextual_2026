@@ -1,0 +1,176 @@
+by,group,d,n,NE,0,1,2,3,p_NE,p_0,p_1,p_2,p_3,evaluable,entropy,rare
+all,all,C,36,29,3,0,1,3,0.80555556,0.083333333,0,0.027777778,0.083333333,0.19444444,0.99239101,1 2
+all,all,L,36,29,3,1,1,2,0.80555556,0.083333333,0.027777778,0.027777778,0.055555556,0.19444444,1.0689157,1 2 3
+all,all,M,36,26,2,0,6,2,0.72222222,0.055555556,0,0.16666667,0.055555556,0.27777778,1.2332248,0 1 3
+all,all,R,36,26,2,1,5,2,0.72222222,0.055555556,0.027777778,0.13888889,0.055555556,0.27777778,1.3415619,0 1 3
+all,all,U,36,26,4,3,3,0,0.72222222,0.11111111,0.083333333,0.083333333,0,0.27777778,1.2887803,3
+medio_original,Binance,C,2,1,1,0,0,0,0.5,0.5,0,0,0,0.5,1,NE 0 1 2 3
+medio_original,Binance,L,2,0,0,0,1,1,0,0,0,0.5,0.5,1,1,NE 0 1 2 3
+medio_original,Binance,M,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Binance,R,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Binance,U,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitcoin Core,C,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitcoin Core,L,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitcoin Core,M,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitcoin Core,R,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitcoin Core,U,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitfinex,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitfinex,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitfinex,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitfinex,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitfinex,U,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,Bitstamp,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitstamp,L,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,Bitstamp,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitstamp,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bitstamp,U,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,Bloomberg,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bloomberg,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bloomberg,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Bloomberg,R,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,Bloomberg,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,CFPB,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,CFPB,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,CFPB,M,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,CFPB,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,CFPB,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,CFTC,C,4,4,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+medio_original,CFTC,L,4,4,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+medio_original,CFTC,M,4,4,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+medio_original,CFTC,R,4,0,1,0,2,1,0,0.25,0,0.5,0.25,1,1.5,NE 0 1 2 3
+medio_original,CFTC,U,4,4,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+medio_original,CoinDesk,C,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,CoinDesk,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,CoinDesk,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,CoinDesk,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,CoinDesk,U,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,Coinbase,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Coinbase,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Coinbase,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Coinbase,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Coinbase,U,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,Departamento de Justicia de EE. UU.,C,1,0,0,0,0,1,0,0,0,0,1,1,0,NE 0 1 2 3
+medio_original,Departamento de Justicia de EE. UU.,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Departamento de Justicia de EE. UU.,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Departamento de Justicia de EE. UU.,R,1,0,0,0,0,1,0,0,0,0,1,1,0,NE 0 1 2 3
+medio_original,Departamento de Justicia de EE. UU.,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,FCA,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,FCA,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,FCA,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,FCA,R,1,0,0,1,0,0,0,0,1,0,0,1,0,NE 0 1 2 3
+medio_original,FCA,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Glassnode,C,8,8,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+medio_original,Glassnode,L,8,8,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+medio_original,Glassnode,M,8,1,2,0,3,2,0.125,0.25,0,0.375,0.25,0.875,1.9056391,NE 0 1 3
+medio_original,Glassnode,R,8,8,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+medio_original,Glassnode,U,8,7,0,1,0,0,0.875,0,0.125,0,0,0.125,0.54356444,0 1 2 3
+medio_original,K33 / Arcane Research,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,K33 / Arcane Research,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,K33 / Arcane Research,M,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,K33 / Arcane Research,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,K33 / Arcane Research,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,MtGox,C,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,MtGox,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,MtGox,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,MtGox,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,MtGox,U,1,0,0,1,0,0,0,0,1,0,0,1,0,NE 0 1 2 3
+medio_original,OKEx,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,OKEx,L,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,OKEx,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,OKEx,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,OKEx,U,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,Ontario Securities Commission,C,1,0,0,0,0,1,0,0,0,0,1,1,0,NE 0 1 2 3
+medio_original,Ontario Securities Commission,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Ontario Securities Commission,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Ontario Securities Commission,R,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,Ontario Securities Commission,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Reuters,C,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,Reuters,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Reuters,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Reuters,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Reuters,U,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,SEC,C,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,SEC,L,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,SEC,M,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,SEC,R,2,0,0,0,2,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,SEC,U,2,1,0,1,0,0,0.5,0,0.5,0,0,0.5,1,NE 0 1 2 3
+medio_original,Tesla,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Tesla,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Tesla,M,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,Tesla,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Tesla,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,The Block,C,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,The Block,L,2,0,0,1,0,1,0,0,0.5,0,0.5,1,1,NE 0 1 2 3
+medio_original,The Block,M,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,The Block,R,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,The Block,U,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Vauld / Defi Payments,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Vauld / Defi Payments,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Vauld / Defi Payments,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Vauld / Defi Payments,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Vauld / Defi Payments,U,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+medio_original,Voyager Digital,C,1,0,0,0,0,1,0,0,0,0,1,1,0,NE 0 1 2 3
+medio_original,Voyager Digital,L,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+medio_original,Voyager Digital,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Voyager Digital,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+medio_original,Voyager Digital,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2013,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2013,L,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2013,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2013,R,1,0,0,0,1,0,0,0,0,1,0,1,0,NE 0 1 2 3
+period,2013,U,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2014,C,2,1,0,0,1,0,0.5,0,0,0.5,0,0.5,1,NE 0 1 2 3
+period,2014,L,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2014,M,2,1,0,0,1,0,0.5,0,0,0.5,0,0.5,1,NE 0 1 2 3
+period,2014,R,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2014,U,2,1,0,1,0,0,0.5,0,0.5,0,0,0.5,1,NE 0 1 2 3
+period,2015,C,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2015,L,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+period,2015,M,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2015,R,1,1,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2015,U,1,0,1,0,0,0,0,1,0,0,0,1,0,NE 0 1 2 3
+period,2016,C,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2016,L,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2016,M,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2016,R,2,1,0,0,0,1,0.5,0,0,0,0.5,0.5,1,NE 0 1 2 3
+period,2016,U,2,1,0,0,1,0,0.5,0,0,0.5,0,0.5,1,NE 0 1 2 3
+period,2017,C,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2017,L,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2017,M,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2017,R,2,1,1,0,0,0,0.5,0.5,0,0,0,0.5,1,NE 0 1 2 3
+period,2017,U,2,1,0,0,1,0,0.5,0,0,0.5,0,0.5,1,NE 0 1 2 3
+period,2019,C,2,1,1,0,0,0,0.5,0.5,0,0,0,0.5,1,NE 0 1 2 3
+period,2019,L,2,1,0,0,0,1,0.5,0,0,0,0.5,0.5,1,NE 0 1 2 3
+period,2019,M,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2019,R,2,1,0,1,0,0,0.5,0,0.5,0,0,0.5,1,NE 0 1 2 3
+period,2019,U,2,2,0,0,0,0,1,0,0,0,0,0,0,NE 0 1 2 3
+period,2020,C,4,2,1,0,0,1,0.5,0.25,0,0,0.25,0.5,1.5,NE 0 1 2 3
+period,2020,L,4,3,1,0,0,0,0.75,0.25,0,0,0,0.25,0.81127812,0 1 2 3
+period,2020,M,4,3,1,0,0,0,0.75,0.25,0,0,0,0.25,0.81127812,0 1 2 3
+period,2020,R,4,3,0,0,1,0,0.75,0,0,0.25,0,0.25,0.81127812,0 1 2 3
+period,2020,U,4,2,2,0,0,0,0.5,0.5,0,0,0,0.5,1,NE 0 1 2 3
+period,2021,C,5,5,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+period,2021,L,5,5,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+period,2021,M,5,1,0,0,2,2,0.2,0,0,0.4,0.4,0.8,1.5219281,NE 0 1 2 3
+period,2021,R,5,5,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+period,2021,U,5,5,0,0,0,0,1,0,0,0,0,0,0,0 1 2 3
+period,2022,C,17,14,1,0,0,2,0.82352941,0.058823529,0,0,0.11764706,0.17647059,0.83434702,0 1 2 3
+period,2022,L,17,13,1,1,1,1,0.76470588,0.058823529,0.058823529,0.058823529,0.058823529,0.23529412,1.2577148,0 1 2 3
+period,2022,M,17,13,1,0,3,0,0.76470588,0.058823529,0,0.17647059,0,0.23529412,0.97801556,0 1 3
+period,2022,R,17,12,1,0,3,1,0.70588235,0.058823529,0,0.17647059,0.058823529,0.29411765,1.2772018,0 1 3
+period,2022,U,17,13,1,2,1,0,0.76470588,0.058823529,0.11764706,0.058823529,0,0.23529412,1.1400678,0 1 2 3
+idioma,en,C,36,29,3,0,1,3,0.80555556,0.083333333,0,0.027777778,0.083333333,0.19444444,0.99239101,1 2
+idioma,en,L,36,29,3,1,1,2,0.80555556,0.083333333,0.027777778,0.027777778,0.055555556,0.19444444,1.0689157,1 2 3
+idioma,en,M,36,26,2,0,6,2,0.72222222,0.055555556,0,0.16666667,0.055555556,0.27777778,1.2332248,0 1 3
+idioma,en,R,36,26,2,1,5,2,0.72222222,0.055555556,0.027777778,0.13888889,0.055555556,0.27777778,1.3415619,0 1 3
+idioma,en,U,36,26,4,3,3,0,0.72222222,0.11111111,0.083333333,0.083333333,0,0.27777778,1.2887803,3
+particion,ajuste,C,19,15,2,0,1,1,0.78947368,0.10526316,0,0.052631579,0.052631579,0.21052632,1.058277,0 1 2 3
+particion,ajuste,L,19,16,2,0,0,1,0.84210526,0.10526316,0,0,0.052631579,0.15789474,0.7742433,0 1 2 3
+particion,ajuste,M,19,13,1,0,3,2,0.68421053,0.052631579,0,0.15789474,0.10526316,0.31578947,1.3605273,0 1 3
+particion,ajuste,R,19,14,1,1,2,1,0.73684211,0.052631579,0.052631579,0.10526316,0.052631579,0.26315789,1.3372449,0 1 2 3
+particion,ajuste,U,19,13,3,1,2,0,0.68421053,0.15789474,0.052631579,0.10526316,0,0.31578947,1.3605273,1 2 3
+particion,comprobacion,C,17,14,1,0,0,2,0.82352941,0.058823529,0,0,0.11764706,0.17647059,0.83434702,0 1 2 3
+particion,comprobacion,L,17,13,1,1,1,1,0.76470588,0.058823529,0.058823529,0.058823529,0.058823529,0.23529412,1.2577148,0 1 2 3
+particion,comprobacion,M,17,13,1,0,3,0,0.76470588,0.058823529,0,0.17647059,0,0.23529412,0.97801556,0 1 3
+particion,comprobacion,R,17,12,1,0,3,1,0.70588235,0.058823529,0,0.17647059,0.058823529,0.29411765,1.2772018,0 1 3
+particion,comprobacion,U,17,13,1,2,1,0,0.76470588,0.058823529,0.11764706,0.058823529,0,0.23529412,1.1400678,0 1 2 3

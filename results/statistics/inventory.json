@@ -1,0 +1,22 @@
+{
+ "versions": 135940,
+ "stories": 125897,
+ "hashes": 135858,
+ "sources": 11,
+ "titles": 135940,
+ "restricted": 124178,
+ "body": 815,
+ "timed_body": 779,
+ "allowed": 11762,
+ "dates": 608,
+ "any": 276,
+ "en": 168,
+ "first": 86,
+ "cp_rows": 31162,
+ "cp_ids": 31162,
+ "cp_original": 6803,
+ "cp_links": 6784,
+ "cp_first": "2017-09-29 13:30:08",
+ "cp_last": "2025-12-03 10:28:51",
+ "multi_source_stories": 8567
+}
