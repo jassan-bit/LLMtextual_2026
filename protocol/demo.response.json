@@ -1,0 +1,63 @@
+[
+  {
+    "dimension": "M",
+    "grade": "2",
+    "justification": "The close fell against the previous close.",
+    "missing_fact": null,
+    "episodes": [
+      {
+        "actor": "BTC market",
+        "event": "price decline",
+        "exposure": "BTC close",
+        "grade": "2",
+        "sentence_ids": [
+          "S002"
+        ],
+        "quotes": [
+          "BTC closed 8% below its previous close."
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "C",
+    "grade": "NE",
+    "justification": "There is no identified overdue debt or evidence of coverage.",
+    "missing_fact": "There is no identified overdue debt or evidence of coverage.",
+    "episodes": []
+  },
+  {
+    "dimension": "L",
+    "grade": "3",
+    "justification": "The suspension affects all BTC withdrawals at Atlas.",
+    "missing_fact": null,
+    "episodes": [
+      {
+        "actor": "Atlas",
+        "event": "full withdrawal suspension",
+        "exposure": "BTC withdrawals",
+        "grade": "3",
+        "sentence_ids": [
+          "S001"
+        ],
+        "quotes": [
+          "Atlas halted all BTC withdrawals for maintenance."
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "R",
+    "grade": "NE",
+    "justification": "No authority or legal action is identified.",
+    "missing_fact": "No authority or legal action is identified.",
+    "episodes": []
+  },
+  {
+    "dimension": "U",
+    "grade": "NE",
+    "justification": "No specific uncertain economic outcome is described.",
+    "missing_fact": "No specific uncertain economic outcome is described.",
+    "episodes": []
+  }
+]

@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 5,
+  "maxItems": 5,
+  "prefixItems": [
+    {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "dimension": {
+          "const": "M"
+        }
+      }
+    },
+    {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "dimension": {
+          "const": "C"
+        }
+      }
+    },
+    {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "dimension": {
+          "const": "L"
+        }
+      }
+    },
+    {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "dimension": {
+          "const": "R"
+        }
+      }
+    },
+    {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "dimension": {
+          "const": "U"
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "record": {
+      "type": "object",
+      "required": [
+        "dimension",
+        "grade",
+        "justification",
+        "missing_fact",
+        "episodes"
+      ],
+      "properties": {
+        "dimension": {
+          "enum": [
+            "M",
+            "C",
+            "L",
+            "R",
+            "U"
+          ]
+        },
+        "grade": {
+          "enum": [
+            "NE",
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "justification": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "missing_fact": {},
+        "episodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/episode"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "grade": {
+            "const": "NE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "missing_fact": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "episodes": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "missing_fact": {
+            "type": "null"
+          },
+          "episodes": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "episode": {
+      "type": "object",
+      "required": [
+        "actor",
+        "event",
+        "exposure",
+        "grade",
+        "sentence_ids",
+        "quotes"
+      ],
+      "properties": {
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "event": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "exposure": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "grade": {
+          "enum": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(S[0-9]{3,}|T000)$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

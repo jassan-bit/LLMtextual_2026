@@ -27,3 +27,15 @@ La auditoría verifica las huellas de los cuatro insumos y los pasajes, reconstr
 
 [verifier.py](verifier.py) implementa la puntuación, la función de pérdida enmascarada, el ajuste de la red sobre vectores previamente extraídos y la decisión ordinal por episodio. La extracción de vectores de los diez modelos, la anotación independiente y la ejecución comparativa siguen abiertas. [Las pruebas](test_verifier.py) cubren la monotonía, los duplicados, la separación entre episodios, el tratamiento de NE, la diferenciación numérica y un ajuste con matrices artificiales. Sus resultados no estiman la precisión en noticias reales.
 
+
+## Contrato experimental v2
+
+El [texto en inglés](../protocol/prompt_v2.txt) incorpora las anclas de la rúbrica v2 como borrador operativo sujeto a revisión bilingüe. Mantiene el [borrador inicial](../protocol/prompt.md) en el historial y añade evento y justificación explícitos. El ejemplo de entrada y salida es sintético, sin predicciones de modelos. Desde la raíz del repositorio, con los requisitos de replicación instalados, ejecutar
+
+```bash
+python replication/extraction.py protocol/demo.document.json protocol/demo.response.json
+cd replication
+python -m unittest -v
+```
+
+El objeto de origen es un mapa ordenado de identificadores únicos a texto literal. Preservar el orden del original. La función `prompt` compone la solicitud. El validador inspecciona el [esquema](../protocol/extraction.schema.json) y las citas. Una lista ininterpretable, incompleta o con dimensiones desplazadas invalida la solicitud entera. Un fallo localizado invalida su señal y preserva las demás. El estado semántico queda sin informar hasta la revisión independiente. Conservar siempre la respuesta original y los fallos.
