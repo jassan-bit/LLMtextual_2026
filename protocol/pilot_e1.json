@@ -1,0 +1,35 @@
+{
+  "id": "E1-P3-VAL-01",
+  "created": "2026-12-12",
+  "timezone": "America/Bogota",
+  "base": "df0ede4772dde911e6f28d263e9e6218b02493db",
+  "stage": "validation",
+  "mode": "diagnóstico técnico de desarrollo previo al cierre",
+  "main": [
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "enabled": [
+    "B1"
+  ],
+  "pending": "Acceso a B2 y B3, elegibilidad bibliográfica, doble lectura y revisión de eventos",
+  "n": 17,
+  "seed": 1701,
+  "greedy": true,
+  "prompt": "prompt_v2.txt",
+  "examples": 0,
+  "sampling": false,
+  "temperature": null,
+  "top_p": null,
+  "repetition_penalty": 1,
+  "output_limit": 1024,
+  "precision": "BF16",
+  "device": "CPU",
+  "threads": 8,
+  "max_batch": 6,
+  "plan": "29 ventanas del manifiesto de desarrollo previo, con ID originales. Primero los tres documentos más cortos de ventana única por tokens B1. Repetir ese lote sin cambios al final. Resto por longitud de ventana y versión. Coste y latencia excluyen control y carga. No hay inferencia en prueba.",
+  "retry": "Sin reintentos de formato ni contenido. Máximo un reintento de infraestructura. Si falla un lote completo, registrar el evento.",
+  "merge": "Fallo global invalida las cinco dimensiones. Fallo local en alguna ventana invalida esa dimensión del documento. Unir episodios idénticos, máximo numérico por episodio, empate por primera aparición. Solo NE válidos en todas las ventanas producen NE. La cita exacta no determina suficiencia semántica.",
+  "release": "Registro técnico parcial. Revalidar ventanas con los tres tokenizadores antes de comparar. Reservas bloqueadas."
+}

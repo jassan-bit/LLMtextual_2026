@@ -1,0 +1,7 @@
+id,title,url
+Q07-1,Causal Connections: Leveraging Multilingual Fine-Tuning for Financial QA@FinCausal 2026,https://aclanthology.org/2026.fnp-1.13/
+Q07-2,Artículo 2025.naacl-findings.66,https://aclanthology.org/anthology-files/pdf/naacl/2025.naacl-findings.66.pdf#page=2
+Q07-3,"Table 12: Evaluation Results (zero-shot) for Finance Industry Knowledge (Average Similarity(%)). These are objective short-answer question including FTC: Financial Text Classification, FSA: Financial Sentiment Analysis, RE: Relation Extraction, FEE: Financial Event Extraction, NEE: Negative Entity Extraction, CEE: Causal Event Extraction",https://aclanthology.org/2025.naacl-long.318.pdf#page=28
+Q07-4,Table 6: Extended performance metrics of financial large language models with additional models and datasets. Best results are marked in bold.,https://aclanthology.org/2025.findings-emnlp.1227.pdf#page=15
+Q07-5,GPT-FinRE: In-context Learning for Financial Relation Extraction using Large Language Models,https://aclanthology.org/2023.finnlp-2.5/
+Q07-6,GPT-FinRE: In-context Learning for Financial Relation Extraction using Large Language Models,https://aclanthology.org/2023.finnlp-2.5.pdf#page=3

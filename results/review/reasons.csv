@@ -1,0 +1,27 @@
+status,reason,n
+duplicado,Mismo informe o recurso,26
+excluido al cribar,Dominio o tarea ajenos a extracción financiera,18
+excluido al cribar,Extracción supervisada anterior a los referentes generativos,1
+excluido al cribar,Método o antecedente sin experimento generativo pertinente,60
+excluido al cribar,"Sentimiento, predicción, clasificación o tarea distinta",9
+excluido al cribar,Sin generador comparable identificado en el registro,7
+excluido al cribar,"Índice, recurso, revisión o registro sin experimento identificable pertinente",41
+excluido al leer,"Análisis de transmisión de volatilidad, sin evaluación de LLM extractor",1
+excluido al leer,"Clasificación multietiqueta de riesgo por empresa, sin extraer la relación solicitada",1
+excluido al leer,Divulgación sin versión reproducible del modelo,1
+excluido al leer,Dominio hidroeléctrico y regulatorio ajeno a la tarea financiera,1
+excluido al leer,"Fusión para preguntas y respuestas, sin resultado comparable de extracción",1
+excluido al leer,No identifica de forma reproducible el modelo generativo de la tabla 1,1
+excluido al leer,Predicción de tendencias y sentimiento,1
+excluido al leer,Preguntas biomédicas y multietapa,1
+excluido al leer,Presentación del corpus y modelos discriminativos,1
+excluido al leer,"Presentación del corpus, sin referente generativo elegible para el recuento",1
+excluido al leer,Qwen2.5-1.5B-Instruct predice tendencia anual. No se evalúa extracción de hechos.,1
+excluido al leer,"Respuesta causal en lenguaje libre evaluada por juez, sin extracción estructurada comparable",1
+excluido al leer,Resumen multidocumental,1
+excluido al leer,"Revisión conceptual de conocimiento financiero, sin evaluación de extracción comparable",1
+excluido al leer,Texto en chino. PDF recuperado por DOI en https://pdf.hanspub.org/airr_2610700.pdf,1
+incluido,Extracción financiera transferible,9
+no recuperado,DOAJ HTTP 403,1
+no recuperado,Destino IEEE HTTP 202 sin documento,1
+no recuperado,IEEE HTTP 418,3

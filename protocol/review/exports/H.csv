@@ -1,0 +1,65 @@
+id,title,url
+H1,Term-weighting approaches in automatic text retrieval,https://dblp.org/rec/journals/ipm/SaltonB88.html
+H2,"When Is a Liability Not a Liability? Textual Analysis, Dictionaries, and 10-Ks",https://ideas.repec.org/a/bla/jfinan/v66y2011i1p35-65.html
+H3,Extracting Policy Positions from Political Texts Using Words as Data,https://www.cambridge.org/core/journals/american-political-science-review/article/abs/extracting-policy-positions-from-political-texts-using-words-as-data/4F4676E80A79E01EAAB88EF3F2D1B733
+H4,The volatility of Bitcoin and its role as a medium of exchange and a store of value,https://pubmed.ncbi.nlm.nih.gov/33424101/
+H5,Beware the Middleman: Empirical Analysis of Bitcoin-Exchange Risk,https://doi.org/10.1007/978-3-642-39884-1_3
+H6,Testing Stylized Facts of Bitcoin Limit Order Books,https://www.mdpi.com/1911-8074/12/1/25
+H7,Imbalance measure and proactive channel rebalancing algorithm for the Lightning Network,https://arxiv.org/abs/1912.09555
+H8,The Impact of Cryptocurrency Regulation on Trading Markets,https://ideas.repec.org/a/oup/refreg/v7y2021i1p48-99..html
+H9,The cryptocurrency uncertainty index,https://ideas.repec.org/a/eee/finlet/v45y2022ics1544612321002282.html
+H10,SENTiVENT: enabling supervised information extraction of company-specific events in economic and financial news,https://link.springer.com/article/10.1007/s10579-021-09562-4
+H11,Modeling and Detecting Company Risks from News,https://aclanthology.org/2024.naacl-industry.6/
+H12,FinBen: A Holistic Financial Benchmark for Large Language Models,https://papers.nips.cc/paper_files/paper/2024/hash/adb1d9fa8be4576d28703b396b82ba1b-Abstract-Datasets_and_Benchmarks_Track.html
+H13,FinDABench: Benchmarking Financial Data Analysis Ability of Large Language Models,https://aclanthology.org/2025.coling-main.48/
+H14,ERASER: A Benchmark to Evaluate Rationalized NLP Models,https://aclanthology.org/2020.acl-main.408/
+H15,SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing,https://aclanthology.org/D18-2012/
+H16,Attention Is All You Need,https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html
+H17,RoFormer: Enhanced transformer with Rotary Position Embedding,https://dblp.org/rec/journals/ijon/SuALPBL24.html
+H18,Layer Normalization,https://arxiv.org/abs/1607.06450
+H19,Root Mean Square Layer Normalization,https://proceedings.neurips.cc/paper_files/paper/2019/hash/1e8a19426224ca89e83cef47f1e7f53b-Abstract.html
+H20,GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints,https://aclanthology.org/2023.emnlp-main.298/
+H21,Language Models are Few-Shot Learners,https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html
+H22,The Curious Case of Neural Text Degeneration,https://arxiv.org/abs/1904.09751
+H23,Lost in the Middle: How Language Models Use Long Contexts,https://aclanthology.org/2024.tacl-1.9/
+H24,Finetuned Language Models Are Zero-Shot Learners,https://arxiv.org/abs/2109.01652
+H25,Training language models to follow instructions with human feedback,https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html
+H26,LoRA: Low-Rank Adaptation of Large Language Models,https://arxiv.org/abs/2106.09685
+H27,QLoRA: Efficient Finetuning of Quantized LLMs,https://proceedings.neurips.cc/paper_files/paper/2023/hash/1feb87871436031bdc0f2beaa62a049b-Abstract-Conference.html
+H28,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html
+H29,Beyond Accuracy: Behavioral Testing of NLP Models with CheckList,https://aclanthology.org/2020.acl-main.442/
+H30,DCR: Quantifying Data Contamination in LLMs Evaluation,https://aclanthology.org/2025.emnlp-main.1173/
+H31,Survey Article: Inter-Coder Agreement for Computational Linguistics,https://aclanthology.org/J08-4004/
+H32,Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit,https://pubmed.ncbi.nlm.nih.gov/19673146/
+H33,The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing,https://aclanthology.org/P18-1128/
+H34,A Simple Sequentially Rejective Multiple Test Procedure,https://www.jstor.org/stable/4615733
+H35,Deep Neural Networks for Rank-Consistent Ordinal Regression Based On Conditional Probabilities,https://arxiv.org/abs/2111.08851
+H36,Asymptotic Theory for the QMLE in GARCH-X Models With Stationary and Nonstationary Covariates,https://ifs.org.uk/journals/asymptotic-theory-qmle-garch-x-models-stationary-and-nonstationary-covariates
+H37,iTransformer: Inverted Transformers Are Effective for Time Series Forecasting,https://proceedings.iclr.cc/paper_files/paper/2024/hash/2ea18fdc667e0ef2ad82b2b4d65147ad-Abstract-Conference.html
+H38,Techniques for Verifying the Accuracy of Risk Measurement Models,https://ideas.repec.org/p/fip/fedgfe/95-24.html
+H39,Datasheets for Datasets,https://www.microsoft.com/en-us/research/publication/datasheets-for-datasets/
+H40,Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science,https://aclanthology.org/Q18-1041/
+H41,Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI,https://doi.org/10.1145/3531146.3533231
+H42,Cutting the Gordian Knot: The Moving-Average Type–Token Ratio (MATTR),https://doi.org/10.1080/09296171003643098
+H43,Zipf’s word frequency law in natural language: A critical review and future directions,https://doi.org/10.3758/s13423-014-0585-6
+H44,Log-Log Convexity of Type-Token Growth in Zipf’s Systems,https://pubmed.ncbi.nlm.nih.gov/26196834/
+H45,A Mathematical Theory of Communication,https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+H46,"Word Association Norms, Mutual Information, and Lexicography",https://aclanthology.org/J90-1003/
+H47,On the Resemblance and Containment of Documents,https://dblp.org/rec/conf/sequences/Broder97.html
+H48,Similarity estimation techniques from rounding algorithms,https://doi.org/10.1145/509907.509965
+H49,Deduplicating Training Data Makes Language Models Better,https://aclanthology.org/2022.acl-long.577/
+H50,Evaluating time series forecasting models: an empirical study on performance estimation methods,https://doi.org/10.1007/s10994-020-05910-7
+H51,"Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",https://doi.org/10.1111/ecog.02881
+H52,Time Waits for No One! Analysis and Challenges of Temporal Misalignment,https://aclanthology.org/2022.naacl-main.435/
+H53,A survey on concept drift adaptation,https://doi.org/10.1145/2523813
+H54,Divergence measures based on the Shannon entropy,https://doi.org/10.1109/18.61115
+H55,A Kernel Two-Sample Test,https://www.jmlr.org/papers/v13/gretton12a.html
+H56,Learning from Imbalanced Data,https://dblp.org/rec/journals/tkde/HeG09.html
+H57,The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets,https://doi.org/10.1371/journal.pone.0118432
+H58,A Survey of Predictive Modeling on Imbalanced Domains,https://doi.org/10.1145/2907070
+H59,Neural Machine Translation of Rare Words with Subword Units,https://aclanthology.org/P16-1162/
+H60,Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates,https://aclanthology.org/P18-1007/
+H61,Answering the Call for a Standard Reliability Measure for Coding Data,https://doi.org/10.1080/19312450709336664
+H62,Data Contamination: From Memorization to Exploitation,https://aclanthology.org/2022.acl-short.18/
+H63,Investigating Data Contamination in Modern Benchmarks for Large Language Models,https://aclanthology.org/2024.naacl-long.482/
+H64,Benchmarking Large Language Models Under Data Contamination: A Survey from Static to Dynamic Evaluation,https://aclanthology.org/2025.emnlp-main.511/

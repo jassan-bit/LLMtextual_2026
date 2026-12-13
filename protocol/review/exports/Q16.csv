@@ -1,0 +1,6 @@
+id,title,url
+Q16-1,A dataset for document level Chinese financial event extraction,https://pmc.ncbi.nlm.nih.gov/articles/PMC12065892/
+Q16-2,"GitHub - DaVVinCi/EventAlpha-LM: Leakage-aware financial event extraction and event-study research with structured LLM outputs, trading-calendar alignment, and return analysis. · GitHub",https://github.com/DaVVinCi/EventAlpha-LM
+Q16-3,FinEval leaderboard and scores (December 2026) | Benchmark Almanac,https://www.benchmarkalmanac.com/benchmarks/fineval/
+Q16-4,Latent relation-aware graph framework for document-level Chinese financial event extraction - ScienceDirect,https://www.sciencedirect.com/science/article/abs/pii/S0306457326003778
+Q16-5,Paper page - Knowledge Graph Enhanced Event Extraction in Financial Documents,https://huggingface.co/papers/2109.02592

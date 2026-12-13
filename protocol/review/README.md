@@ -1,0 +1,19 @@
+# Revisión dirigida de E1
+
+La instantánea del 12 de diciembre de 2026 describe una búsqueda limitada. Los archivos de exports contienen metadatos y localizadores, sin copiar resúmenes ni PDFs. El identificador H enlaza por número las 64 fichas del proyecto. Q01–Q18 y Q27–Q34 son consultas web. Un filtro de dominio no equivale a una sesión en una base institucional. Los topes se aplicaron por consulta al motor de búsqueda, con un máximo de 2.200 tokens en la salida. Se contaron los resultados identificables con título y URL tal como se devolvieron, no el número total de coincidencias de Internet. Q19 corresponde a Crossref. Q20–Q26 corresponden a OpenAlex. Cinco solicitudes recibieron HTTP 429. Se conserva ND en recuperados y una exportación sin filas para cada una. Q12 devolvió cero resultados. No se consultaron Scopus ni Web of Science directamente.
+
+En [queries.csv](queries.csv) figuran todos los lotes de identificación y el SHA-256 de las exportaciones. Las verificaciones por título, DOI, cita técnica y versión son consultas de localización del mismo trabajo, sin añadir registros al flujo. [screening.csv](screening.csv) contiene decisiones únicas y el enlace al registro conservado para cada duplicado. Los elementos de compilaciones y los índices de un mismo recurso se agruparon a nivel de contenedor. Los informes leídos se identifican por la huella del PDF. La revisión se centró en tarea, diseño y tablas aplicables. Una descarga técnica de un documento fuera de dominio no implica su inclusión.
+
+La revisión fue efectuada por un único asistente de IA. La revisión independiente de elegibilidad y transcripción sigue pendiente. Para replicar el recuento, ejecutar `python -m src.review_flow` desde la raíz. El proceso parte de una búsqueda congelada. Repetir las consultas en otro momento puede cambiar los primeros resultados.
+
+## Resolución de informes
+
+- H12, Q15-1, Q15-3 y Q15-4 identifican la misma publicación de FinBen. El artículo revisado es la versión de NeurIPS.
+- Q07-2 corresponde a [SusGen-GPT](https://aclanthology.org/2025.findings-naacl.66/). El nombre del PDF histórico y la URL de la ficha difieren. La tabla 1 vuelve a citar a FinBen para GPT-4 y Gemini. No se volvieron a contar esas dos celdas.
+- Q07-3, Q20-3, Q27-1 y Q27-2 son vistas del mismo FinEval. Se eligió la condición sin ejemplos de la tabla 12. Q07-4 identifica Golden Touchstone. Su denominación inglesa FinRE se conserva como figura en la tabla 2.
+- Q28-1 y Q34-1 a Q34-3 pertenecen a FinTagging, con dos títulos para el mismo identificador arXiv. Se extrajo la tabla 5 de v5. En S3 y S9 se deja el estado de preprint por falta de publicación final verificada en esta revisión. Un DOI de plantilla impreso en un PDF no se acepta como identificador.
+- Q19-4 se recuperó por el PDF de Hans tras encontrar una página intermedia en el DOI. El texto está en chino y no satisface el requisito de idioma del informe. La restricción se aplica a la publicación, por lo que un trabajo en inglés que evalúa un corpus chino sí puede informar la comparación transferible.
+
+## Alcance de la matriz
+
+[studies.csv](studies.csv) guarda las referencias completas y [matrix.csv](matrix.csv) registra las celdas transcritas para la auditoría. La selección de columnas de bancos multitarea es dirigida, con foco en los sistemas propuestos, modelos pequeños, alternativas y contrastes ilustrativos. No es un censo de cada sistema disponible en el mercado. Se registra una única condición por estudio y versión para evitar duplicar pesos por instrucción. La frecuencia es descriptiva dentro de esta extracción. Los alias sin versión suficiente se separan del recuento. Los estudios que comparten datos tampoco constituyen réplicas independientes de un efecto. Las unidades y escalas heterogéneas impiden comparar o promediar sus valores de desempeño.

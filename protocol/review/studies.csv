@@ -1,0 +1,10 @@
+study,authors,title,year,venue,url,status
+S1,Q. Xie et al.,FinBen: A Holistic Financial Benchmark for Large Language Models,2024,"NeurIPS, Datasets and Benchmarks",https://papers.nips.cc/paper_files/paper/2024/hash/adb1d9fa8be4576d28703b396b82ba1b-Abstract-Datasets_and_Benchmarks_Track.html,publicado
+S2,S. Liu et al.,FinDABench: Benchmarking Financial Data Analysis Ability of Large Language Models,2025,COLING,https://aclanthology.org/2025.coling-main.48/,publicado
+S3,S. Kulkarni y Y. Kulkarni,"Benchmarking Multi-Agent LLM Architectures for Financial Document Processing: A Comparative Study of Orchestration Patterns, Cost-Accuracy Tradeoffs and Production Scaling Strategies",2026,arXiv 2603.22651v1,https://arxiv.org/abs/2603.22651v1,preprint
+S4,Q. Wu et al.,SusGen-GPT: A Data-Centric LLM for Financial NLP and Sustainability Report Generation,2025,Findings of NAACL,https://doi.org/10.18653/v1/2025.findings-naacl.66,publicado
+S5,X. Guo et al.,FinEval: A Chinese Financial Domain Knowledge Evaluation Benchmark for Large Language Models,2025,NAACL,https://doi.org/10.18653/v1/2025.naacl-long.318,publicado
+S6,X. Wu et al.,Golden Touchstone: A Comprehensive Bilingual Benchmark for Evaluating Financial Large Language Models,2025,Findings of EMNLP,https://doi.org/10.18653/v1/2025.findings-emnlp.1227,publicado
+S7,P. K. Rajpoot y A. Parikh,GPT-FinRE: In-context Learning for Financial Relation Extraction using Large Language Models,2023,FinNLP,https://doi.org/10.18653/v1/2023.finnlp-2.5,publicado
+S8,T. Aguda et al.,Large Language Models as Financial Data Annotators: A Study on Effectiveness and Efficiency,2024,LREC-COLING,https://aclanthology.org/2024.lrec-main.885/,publicado
+S9,Y. Wang et al.,FinTagging: Benchmarking LLMs for Extracting and Structuring Financial Information,2026,"arXiv 2505.20650v5, primera versión 2025",https://arxiv.org/abs/2505.20650v5,preprint

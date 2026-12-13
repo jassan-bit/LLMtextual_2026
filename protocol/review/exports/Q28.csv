@@ -1,0 +1,5 @@
+id,title,url
+Q28-1,FinTagging: An LLM-ready Benchmark for Extracting and Structuring Financial Information,https://www.researchgate.net/publication/392133541_FinTagging_An_LLM-ready_Benchmark_for_Extracting_and_Structuring_Financial_Information
+Q28-2,Daily Papers - Hugging Face,https://huggingface.co/papers?q=high-risk+tokens
+Q28-3,Daily Papers - Hugging Face,https://huggingface.co/papers?q=escalation-based+risk
+Q28-4,Daily Papers - Hugging Face,https://alpha-ollama.hf-mirror.com/papers?q=Regulatory+compliance+auditing

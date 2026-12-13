@@ -1,0 +1,16 @@
+{
+ "total": 191,
+ "prior": 64,
+ "new": 127,
+ "duplicates": 26,
+ "screened": 165,
+ "screen_out": 136,
+ "sought": 29,
+ "missing": 5,
+ "assessed": 24,
+ "excluded": 15,
+ "included": 9,
+ "studies": 9,
+ "pairs": 46,
+ "direct": 0
+}

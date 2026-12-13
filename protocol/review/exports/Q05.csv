@@ -1,0 +1,6 @@
+id,title,url
+Q05-1,"Proceedings of the Joint Workshop of the 9th Financial Technology and Natural Language Processing (FinNLP), the 6th Financial Narrative Processing (FNP), and the 1st Workshop on Large Language Models for Finance and Legal (LLMFinLegal)",https://aclanthology.org/2025.finnlp-1.pdf#page=260
+Q05-2,Gemma 2 2B IT — pricing & benchmarks | llminfo,https://llminfo.org/models/gemma-2-2b-it
+Q05-3,"Table 11: Results on Financial QA. All reported results are between [0,100].",https://aclanthology.org/2026.inlg-long.24.pdf#page=15
+Q05-4,Kotichitturu/gemma-2-2b-legal-qa-v2 · Hugging Face,https://huggingface.co/Kotichitturu/gemma-2-2b-legal-qa-v2
+Q05-5,README.md · bharatgenai/FinanceParam at main,https://chutes.b-cdn.net/bharatgenai/FinanceParam/blob/main/README.md
