@@ -1,0 +1,7 @@
+{
+  "plan": "E1-COLAB-VALIDACION-01",
+  "arm": "compact",
+  "model": "B2",
+  "runner": "7b119aab95f119ab2e295c6efa9fcb2f",
+  "max_attempts": 29
+}
