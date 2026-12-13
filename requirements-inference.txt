@@ -1,0 +1,3 @@
+-r requirements-route63.txt
+# Reproducción de E1 parte 5 en CPU. Incluye numpy, scipy y statsmodels.
+beautifulsoup4==4.15.0

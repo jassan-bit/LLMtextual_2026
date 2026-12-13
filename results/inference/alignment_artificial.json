@@ -1,0 +1,4562 @@
+[
+  {
+    "referencia": {
+      "id": "ART-00-0",
+      "group": "ART-00",
+      "date": "2024-02-01",
+      "text_hash": "8d92ab49a7af5a5842fe9d4659d175c38a29a36427283bd77ae48ad9d1e7438c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-00-0",
+      "group": "ART-00",
+      "date": "2024-02-01",
+      "text_hash": "8d92ab49a7af5a5842fe9d4659d175c38a29a36427283bd77ae48ad9d1e7438c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-00-0",
+      "group": "ART-00",
+      "date": "2024-02-01",
+      "text_hash": "8d92ab49a7af5a5842fe9d4659d175c38a29a36427283bd77ae48ad9d1e7438c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-00-0",
+      "group": "ART-00",
+      "date": "2024-02-01",
+      "text_hash": "8d92ab49a7af5a5842fe9d4659d175c38a29a36427283bd77ae48ad9d1e7438c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-00-1",
+      "group": "ART-00",
+      "date": "2024-02-01",
+      "text_hash": "eaa949f3ef17263041819bff95608bc8606602c10df864c749e7711e9371e66c",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento0",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento0",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento0",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento0",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento0",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-00-1",
+      "group": "ART-00",
+      "date": "2024-02-01",
+      "text_hash": "eaa949f3ef17263041819bff95608bc8606602c10df864c749e7711e9371e66c",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento0",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento0",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento0",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento0",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento0",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "B": {
+      "id": "ART-00-1",
+      "group": "ART-00",
+      "date": "2024-02-01",
+      "text_hash": "eaa949f3ef17263041819bff95608bc8606602c10df864c749e7711e9371e66c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento0",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento0",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento0",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento0",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-00-1",
+      "group": "ART-00",
+      "date": "2024-02-01",
+      "text_hash": "eaa949f3ef17263041819bff95608bc8606602c10df864c749e7711e9371e66c",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento0",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento0",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento0",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento0",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento0",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-01-0",
+      "group": "ART-01",
+      "date": "2024-02-02",
+      "text_hash": "e64b0c3af3bc77727ccbddfaffe7d2691cc5b40a12684065d1d24b8c3e6922eb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-01-0",
+      "group": "ART-01",
+      "date": "2024-02-02",
+      "text_hash": "e64b0c3af3bc77727ccbddfaffe7d2691cc5b40a12684065d1d24b8c3e6922eb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-01-0",
+      "group": "ART-01",
+      "date": "2024-02-02",
+      "text_hash": "e64b0c3af3bc77727ccbddfaffe7d2691cc5b40a12684065d1d24b8c3e6922eb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-01-0",
+      "group": "ART-01",
+      "date": "2024-02-02",
+      "text_hash": "e64b0c3af3bc77727ccbddfaffe7d2691cc5b40a12684065d1d24b8c3e6922eb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-01-1",
+      "group": "ART-01",
+      "date": "2024-02-02",
+      "text_hash": "103d8d83dcb850b252404555aee36bb00a919d9882e588d5ce301f22d5db7f29",
+      "stage": "validation",
+      "grades": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento1",
+          "BTC",
+          "M",
+          "1"
+        ],
+        [
+          "actor1",
+          "evento1",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento1",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento1",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento1",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-01-1",
+      "group": "ART-01",
+      "date": "2024-02-02",
+      "text_hash": "103d8d83dcb850b252404555aee36bb00a919d9882e588d5ce301f22d5db7f29",
+      "stage": "validation",
+      "grades": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento1",
+          "BTC",
+          "M",
+          "1"
+        ],
+        [
+          "actor1",
+          "evento1",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento1",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento1",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento1",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-01-1",
+      "group": "ART-01",
+      "date": "2024-02-02",
+      "text_hash": "103d8d83dcb850b252404555aee36bb00a919d9882e588d5ce301f22d5db7f29",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento1",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento1",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento1",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento1",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-01-1",
+      "group": "ART-01",
+      "date": "2024-02-02",
+      "text_hash": "103d8d83dcb850b252404555aee36bb00a919d9882e588d5ce301f22d5db7f29",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-02-0",
+      "group": "ART-02",
+      "date": "2024-02-03",
+      "text_hash": "3bb42db610cdab64c7e032c19f26012e08a1e5c11ad175a6c0240a5c83392f24",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-02-0",
+      "group": "ART-02",
+      "date": "2024-02-03",
+      "text_hash": "3bb42db610cdab64c7e032c19f26012e08a1e5c11ad175a6c0240a5c83392f24",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-02-0",
+      "group": "ART-02",
+      "date": "2024-02-03",
+      "text_hash": "3bb42db610cdab64c7e032c19f26012e08a1e5c11ad175a6c0240a5c83392f24",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-02-0",
+      "group": "ART-02",
+      "date": "2024-02-03",
+      "text_hash": "3bb42db610cdab64c7e032c19f26012e08a1e5c11ad175a6c0240a5c83392f24",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-02-1",
+      "group": "ART-02",
+      "date": "2024-02-03",
+      "text_hash": "d830199a0a24fd247c16983a26a151800aad71c5cebc956b011349af40b6dfeb",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento2",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento2",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento2",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento2",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento2",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-02-1",
+      "group": "ART-02",
+      "date": "2024-02-03",
+      "text_hash": "d830199a0a24fd247c16983a26a151800aad71c5cebc956b011349af40b6dfeb",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento2",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento2",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento2",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento2",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento2",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-02-1",
+      "group": "ART-02",
+      "date": "2024-02-03",
+      "text_hash": "d830199a0a24fd247c16983a26a151800aad71c5cebc956b011349af40b6dfeb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento2",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento2",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento2",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento2",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-02-1",
+      "group": "ART-02",
+      "date": "2024-02-03",
+      "text_hash": "d830199a0a24fd247c16983a26a151800aad71c5cebc956b011349af40b6dfeb",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento2",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento2",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento2",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento2",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento2",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-03-0",
+      "group": "ART-03",
+      "date": "2024-02-04",
+      "text_hash": "84b7503f39da9e7744c43a3e7b82498d29ff82c56e6c8e264a66a87102a9738f",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-03-0",
+      "group": "ART-03",
+      "date": "2024-02-04",
+      "text_hash": "84b7503f39da9e7744c43a3e7b82498d29ff82c56e6c8e264a66a87102a9738f",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-03-0",
+      "group": "ART-03",
+      "date": "2024-02-04",
+      "text_hash": "84b7503f39da9e7744c43a3e7b82498d29ff82c56e6c8e264a66a87102a9738f",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-03-0",
+      "group": "ART-03",
+      "date": "2024-02-04",
+      "text_hash": "84b7503f39da9e7744c43a3e7b82498d29ff82c56e6c8e264a66a87102a9738f",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-03-1",
+      "group": "ART-03",
+      "date": "2024-02-04",
+      "text_hash": "8ed4d50cd77fc6c848591e3079e4c4e2b3dd3479c7d39c36642dd023b756f702",
+      "stage": "validation",
+      "grades": [
+        "3",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento3",
+          "BTC",
+          "M",
+          "3"
+        ],
+        [
+          "actor1",
+          "evento3",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento3",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento3",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento3",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-03-1",
+      "group": "ART-03",
+      "date": "2024-02-04",
+      "text_hash": "8ed4d50cd77fc6c848591e3079e4c4e2b3dd3479c7d39c36642dd023b756f702",
+      "stage": "validation",
+      "grades": [
+        "3",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento3",
+          "BTC",
+          "M",
+          "3"
+        ],
+        [
+          "actor1",
+          "evento3",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento3",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento3",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento3",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-03-1",
+      "group": "ART-03",
+      "date": "2024-02-04",
+      "text_hash": "8ed4d50cd77fc6c848591e3079e4c4e2b3dd3479c7d39c36642dd023b756f702",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento3",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento3",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento3",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento3",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-03-1",
+      "group": "ART-03",
+      "date": "2024-02-04",
+      "text_hash": "8ed4d50cd77fc6c848591e3079e4c4e2b3dd3479c7d39c36642dd023b756f702",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-04-0",
+      "group": "ART-04",
+      "date": "2024-02-05",
+      "text_hash": "66ec6f4f02265f8b8e8f0d29568dcc57103cfd16847bbcf370bdb20c29bbcda4",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-04-0",
+      "group": "ART-04",
+      "date": "2024-02-05",
+      "text_hash": "66ec6f4f02265f8b8e8f0d29568dcc57103cfd16847bbcf370bdb20c29bbcda4",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-04-0",
+      "group": "ART-04",
+      "date": "2024-02-05",
+      "text_hash": "66ec6f4f02265f8b8e8f0d29568dcc57103cfd16847bbcf370bdb20c29bbcda4",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-04-0",
+      "group": "ART-04",
+      "date": "2024-02-05",
+      "text_hash": "66ec6f4f02265f8b8e8f0d29568dcc57103cfd16847bbcf370bdb20c29bbcda4",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-04-1",
+      "group": "ART-04",
+      "date": "2024-02-05",
+      "text_hash": "4456cb035d3c40a4379b0894701866f924e98250d60e3865b7539d7ceedb4763",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento4",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento4",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento4",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento4",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento4",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-04-1",
+      "group": "ART-04",
+      "date": "2024-02-05",
+      "text_hash": "4456cb035d3c40a4379b0894701866f924e98250d60e3865b7539d7ceedb4763",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento4",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento4",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento4",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento4",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento4",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "B": {
+      "id": "ART-04-1",
+      "group": "ART-04",
+      "date": "2024-02-05",
+      "text_hash": "4456cb035d3c40a4379b0894701866f924e98250d60e3865b7539d7ceedb4763",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento4",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento4",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento4",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento4",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-04-1",
+      "group": "ART-04",
+      "date": "2024-02-05",
+      "text_hash": "4456cb035d3c40a4379b0894701866f924e98250d60e3865b7539d7ceedb4763",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento4",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento4",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento4",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento4",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento4",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-05-0",
+      "group": "ART-05",
+      "date": "2024-02-06",
+      "text_hash": "889dfc1a31d3e0661b6465533fb1ef8caa68821000e00498fc04d47f8fadebb6",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-05-0",
+      "group": "ART-05",
+      "date": "2024-02-06",
+      "text_hash": "889dfc1a31d3e0661b6465533fb1ef8caa68821000e00498fc04d47f8fadebb6",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-05-0",
+      "group": "ART-05",
+      "date": "2024-02-06",
+      "text_hash": "889dfc1a31d3e0661b6465533fb1ef8caa68821000e00498fc04d47f8fadebb6",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-05-0",
+      "group": "ART-05",
+      "date": "2024-02-06",
+      "text_hash": "889dfc1a31d3e0661b6465533fb1ef8caa68821000e00498fc04d47f8fadebb6",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-05-1",
+      "group": "ART-05",
+      "date": "2024-02-06",
+      "text_hash": "49d2be35c9d1895d98109d7ff36d8e09a8bccd05c483829a37164c481e9125bc",
+      "stage": "validation",
+      "grades": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento5",
+          "BTC",
+          "M",
+          "1"
+        ],
+        [
+          "actor1",
+          "evento5",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento5",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento5",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento5",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-05-1",
+      "group": "ART-05",
+      "date": "2024-02-06",
+      "text_hash": "49d2be35c9d1895d98109d7ff36d8e09a8bccd05c483829a37164c481e9125bc",
+      "stage": "validation",
+      "grades": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento5",
+          "BTC",
+          "M",
+          "1"
+        ],
+        [
+          "actor1",
+          "evento5",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento5",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento5",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento5",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-05-1",
+      "group": "ART-05",
+      "date": "2024-02-06",
+      "text_hash": "49d2be35c9d1895d98109d7ff36d8e09a8bccd05c483829a37164c481e9125bc",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento5",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento5",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento5",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento5",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-05-1",
+      "group": "ART-05",
+      "date": "2024-02-06",
+      "text_hash": "49d2be35c9d1895d98109d7ff36d8e09a8bccd05c483829a37164c481e9125bc",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-06-0",
+      "group": "ART-06",
+      "date": "2024-02-07",
+      "text_hash": "e7bbe5cccaa9432a966ecc5eafea1c668877b606a0f236851347d79506bfb9b8",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-06-0",
+      "group": "ART-06",
+      "date": "2024-02-07",
+      "text_hash": "e7bbe5cccaa9432a966ecc5eafea1c668877b606a0f236851347d79506bfb9b8",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-06-0",
+      "group": "ART-06",
+      "date": "2024-02-07",
+      "text_hash": "e7bbe5cccaa9432a966ecc5eafea1c668877b606a0f236851347d79506bfb9b8",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-06-0",
+      "group": "ART-06",
+      "date": "2024-02-07",
+      "text_hash": "e7bbe5cccaa9432a966ecc5eafea1c668877b606a0f236851347d79506bfb9b8",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-06-1",
+      "group": "ART-06",
+      "date": "2024-02-07",
+      "text_hash": "4c40db6481fad0ce1bc10d3920e8e5ee526a2fa2e8b737eedeae826a38730d64",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento6",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento6",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento6",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento6",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento6",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-06-1",
+      "group": "ART-06",
+      "date": "2024-02-07",
+      "text_hash": "4c40db6481fad0ce1bc10d3920e8e5ee526a2fa2e8b737eedeae826a38730d64",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento6",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento6",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento6",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento6",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento6",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-06-1",
+      "group": "ART-06",
+      "date": "2024-02-07",
+      "text_hash": "4c40db6481fad0ce1bc10d3920e8e5ee526a2fa2e8b737eedeae826a38730d64",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento6",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento6",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento6",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento6",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-06-1",
+      "group": "ART-06",
+      "date": "2024-02-07",
+      "text_hash": "4c40db6481fad0ce1bc10d3920e8e5ee526a2fa2e8b737eedeae826a38730d64",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento6",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento6",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento6",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento6",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento6",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-07-0",
+      "group": "ART-07",
+      "date": "2024-02-08",
+      "text_hash": "3090db6b010dc84e145303c72a89503269e22b8dbf664dc68ac1e8953af75979",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-07-0",
+      "group": "ART-07",
+      "date": "2024-02-08",
+      "text_hash": "3090db6b010dc84e145303c72a89503269e22b8dbf664dc68ac1e8953af75979",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-07-0",
+      "group": "ART-07",
+      "date": "2024-02-08",
+      "text_hash": "3090db6b010dc84e145303c72a89503269e22b8dbf664dc68ac1e8953af75979",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-07-0",
+      "group": "ART-07",
+      "date": "2024-02-08",
+      "text_hash": "3090db6b010dc84e145303c72a89503269e22b8dbf664dc68ac1e8953af75979",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-07-1",
+      "group": "ART-07",
+      "date": "2024-02-08",
+      "text_hash": "48cf10eaf8d1925e25ff32e905858e09cf66e0cd18a1e0395d638e23ae6494b1",
+      "stage": "validation",
+      "grades": [
+        "3",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento7",
+          "BTC",
+          "M",
+          "3"
+        ],
+        [
+          "actor1",
+          "evento7",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento7",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento7",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento7",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-07-1",
+      "group": "ART-07",
+      "date": "2024-02-08",
+      "text_hash": "48cf10eaf8d1925e25ff32e905858e09cf66e0cd18a1e0395d638e23ae6494b1",
+      "stage": "validation",
+      "grades": [
+        "3",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento7",
+          "BTC",
+          "M",
+          "3"
+        ],
+        [
+          "actor1",
+          "evento7",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento7",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento7",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento7",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-07-1",
+      "group": "ART-07",
+      "date": "2024-02-08",
+      "text_hash": "48cf10eaf8d1925e25ff32e905858e09cf66e0cd18a1e0395d638e23ae6494b1",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento7",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento7",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento7",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento7",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-07-1",
+      "group": "ART-07",
+      "date": "2024-02-08",
+      "text_hash": "48cf10eaf8d1925e25ff32e905858e09cf66e0cd18a1e0395d638e23ae6494b1",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-08-0",
+      "group": "ART-08",
+      "date": "2024-02-09",
+      "text_hash": "42601ca4a8abc07715052e565f8d55b36020e0a0c1e390b19c98f5beda72f962",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-08-0",
+      "group": "ART-08",
+      "date": "2024-02-09",
+      "text_hash": "42601ca4a8abc07715052e565f8d55b36020e0a0c1e390b19c98f5beda72f962",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-08-0",
+      "group": "ART-08",
+      "date": "2024-02-09",
+      "text_hash": "42601ca4a8abc07715052e565f8d55b36020e0a0c1e390b19c98f5beda72f962",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-08-0",
+      "group": "ART-08",
+      "date": "2024-02-09",
+      "text_hash": "42601ca4a8abc07715052e565f8d55b36020e0a0c1e390b19c98f5beda72f962",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-08-1",
+      "group": "ART-08",
+      "date": "2024-02-09",
+      "text_hash": "bf8d88794aba2249001691e768726e370da30b0281ec9e7a1a7344ebb12b87cc",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento8",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento8",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento8",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento8",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento8",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-08-1",
+      "group": "ART-08",
+      "date": "2024-02-09",
+      "text_hash": "bf8d88794aba2249001691e768726e370da30b0281ec9e7a1a7344ebb12b87cc",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento8",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento8",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento8",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento8",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento8",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "B": {
+      "id": "ART-08-1",
+      "group": "ART-08",
+      "date": "2024-02-09",
+      "text_hash": "bf8d88794aba2249001691e768726e370da30b0281ec9e7a1a7344ebb12b87cc",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento8",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento8",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento8",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento8",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-08-1",
+      "group": "ART-08",
+      "date": "2024-02-09",
+      "text_hash": "bf8d88794aba2249001691e768726e370da30b0281ec9e7a1a7344ebb12b87cc",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento8",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento8",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento8",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento8",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento8",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-09-0",
+      "group": "ART-09",
+      "date": "2024-02-10",
+      "text_hash": "d1aa6b3ae7625df4315310daf85d7457dd01c4be4ff7f8d241250cfaa50326eb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-09-0",
+      "group": "ART-09",
+      "date": "2024-02-10",
+      "text_hash": "d1aa6b3ae7625df4315310daf85d7457dd01c4be4ff7f8d241250cfaa50326eb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-09-0",
+      "group": "ART-09",
+      "date": "2024-02-10",
+      "text_hash": "d1aa6b3ae7625df4315310daf85d7457dd01c4be4ff7f8d241250cfaa50326eb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-09-0",
+      "group": "ART-09",
+      "date": "2024-02-10",
+      "text_hash": "d1aa6b3ae7625df4315310daf85d7457dd01c4be4ff7f8d241250cfaa50326eb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-09-1",
+      "group": "ART-09",
+      "date": "2024-02-10",
+      "text_hash": "414f1588dfcaccfd49e20fe0aee47804f92b2686c6e08dbc7d9342ab96c775be",
+      "stage": "validation",
+      "grades": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento9",
+          "BTC",
+          "M",
+          "1"
+        ],
+        [
+          "actor1",
+          "evento9",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento9",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento9",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento9",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-09-1",
+      "group": "ART-09",
+      "date": "2024-02-10",
+      "text_hash": "414f1588dfcaccfd49e20fe0aee47804f92b2686c6e08dbc7d9342ab96c775be",
+      "stage": "validation",
+      "grades": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento9",
+          "BTC",
+          "M",
+          "1"
+        ],
+        [
+          "actor1",
+          "evento9",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento9",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento9",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento9",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-09-1",
+      "group": "ART-09",
+      "date": "2024-02-10",
+      "text_hash": "414f1588dfcaccfd49e20fe0aee47804f92b2686c6e08dbc7d9342ab96c775be",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento9",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento9",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento9",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento9",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-09-1",
+      "group": "ART-09",
+      "date": "2024-02-10",
+      "text_hash": "414f1588dfcaccfd49e20fe0aee47804f92b2686c6e08dbc7d9342ab96c775be",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-10-0",
+      "group": "ART-10",
+      "date": "2024-02-11",
+      "text_hash": "1da52ffa35cf68e97e334f0622b803f366703a94b71690835affb433fc1fd169",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-10-0",
+      "group": "ART-10",
+      "date": "2024-02-11",
+      "text_hash": "1da52ffa35cf68e97e334f0622b803f366703a94b71690835affb433fc1fd169",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-10-0",
+      "group": "ART-10",
+      "date": "2024-02-11",
+      "text_hash": "1da52ffa35cf68e97e334f0622b803f366703a94b71690835affb433fc1fd169",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-10-0",
+      "group": "ART-10",
+      "date": "2024-02-11",
+      "text_hash": "1da52ffa35cf68e97e334f0622b803f366703a94b71690835affb433fc1fd169",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-10-1",
+      "group": "ART-10",
+      "date": "2024-02-11",
+      "text_hash": "8d593c82a7e8ccac774a767b1c2778d1b9389ffeb0e345ead459e01f026b0033",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento10",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento10",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento10",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento10",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento10",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-10-1",
+      "group": "ART-10",
+      "date": "2024-02-11",
+      "text_hash": "8d593c82a7e8ccac774a767b1c2778d1b9389ffeb0e345ead459e01f026b0033",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento10",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento10",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento10",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento10",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento10",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-10-1",
+      "group": "ART-10",
+      "date": "2024-02-11",
+      "text_hash": "8d593c82a7e8ccac774a767b1c2778d1b9389ffeb0e345ead459e01f026b0033",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento10",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento10",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento10",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento10",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-10-1",
+      "group": "ART-10",
+      "date": "2024-02-11",
+      "text_hash": "8d593c82a7e8ccac774a767b1c2778d1b9389ffeb0e345ead459e01f026b0033",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento10",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento10",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento10",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento10",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento10",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-11-0",
+      "group": "ART-11",
+      "date": "2024-02-12",
+      "text_hash": "564340ad3267026652e4f428473666e16964cefb03b14ce891f5af13dbfe9e9c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-11-0",
+      "group": "ART-11",
+      "date": "2024-02-12",
+      "text_hash": "564340ad3267026652e4f428473666e16964cefb03b14ce891f5af13dbfe9e9c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-11-0",
+      "group": "ART-11",
+      "date": "2024-02-12",
+      "text_hash": "564340ad3267026652e4f428473666e16964cefb03b14ce891f5af13dbfe9e9c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-11-0",
+      "group": "ART-11",
+      "date": "2024-02-12",
+      "text_hash": "564340ad3267026652e4f428473666e16964cefb03b14ce891f5af13dbfe9e9c",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-11-1",
+      "group": "ART-11",
+      "date": "2024-02-12",
+      "text_hash": "b35cc5cc235da9891f0349ba093a3c8ddd7992581a45acefe4591f50956bc891",
+      "stage": "validation",
+      "grades": [
+        "3",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento11",
+          "BTC",
+          "M",
+          "3"
+        ],
+        [
+          "actor1",
+          "evento11",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento11",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento11",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento11",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-11-1",
+      "group": "ART-11",
+      "date": "2024-02-12",
+      "text_hash": "b35cc5cc235da9891f0349ba093a3c8ddd7992581a45acefe4591f50956bc891",
+      "stage": "validation",
+      "grades": [
+        "3",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento11",
+          "BTC",
+          "M",
+          "3"
+        ],
+        [
+          "actor1",
+          "evento11",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento11",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento11",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento11",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-11-1",
+      "group": "ART-11",
+      "date": "2024-02-12",
+      "text_hash": "b35cc5cc235da9891f0349ba093a3c8ddd7992581a45acefe4591f50956bc891",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento11",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento11",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento11",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento11",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-11-1",
+      "group": "ART-11",
+      "date": "2024-02-12",
+      "text_hash": "b35cc5cc235da9891f0349ba093a3c8ddd7992581a45acefe4591f50956bc891",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-12-0",
+      "group": "ART-12",
+      "date": "2024-02-13",
+      "text_hash": "847f198739f22ee47dbdf1e617bc62ce431ccf85a4fd8a3f3aac5ba3fdaa8b87",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-12-0",
+      "group": "ART-12",
+      "date": "2024-02-13",
+      "text_hash": "847f198739f22ee47dbdf1e617bc62ce431ccf85a4fd8a3f3aac5ba3fdaa8b87",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-12-0",
+      "group": "ART-12",
+      "date": "2024-02-13",
+      "text_hash": "847f198739f22ee47dbdf1e617bc62ce431ccf85a4fd8a3f3aac5ba3fdaa8b87",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-12-0",
+      "group": "ART-12",
+      "date": "2024-02-13",
+      "text_hash": "847f198739f22ee47dbdf1e617bc62ce431ccf85a4fd8a3f3aac5ba3fdaa8b87",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-12-1",
+      "group": "ART-12",
+      "date": "2024-02-13",
+      "text_hash": "b6e059f6360e80aec3b769adc404a0f7863c8fcfb7e101b808030c316fc88b31",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento12",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento12",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento12",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento12",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento12",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-12-1",
+      "group": "ART-12",
+      "date": "2024-02-13",
+      "text_hash": "b6e059f6360e80aec3b769adc404a0f7863c8fcfb7e101b808030c316fc88b31",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento12",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento12",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento12",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento12",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento12",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "B": {
+      "id": "ART-12-1",
+      "group": "ART-12",
+      "date": "2024-02-13",
+      "text_hash": "b6e059f6360e80aec3b769adc404a0f7863c8fcfb7e101b808030c316fc88b31",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento12",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento12",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento12",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento12",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-12-1",
+      "group": "ART-12",
+      "date": "2024-02-13",
+      "text_hash": "b6e059f6360e80aec3b769adc404a0f7863c8fcfb7e101b808030c316fc88b31",
+      "stage": "validation",
+      "grades": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento12",
+          "BTC",
+          "M",
+          "0"
+        ],
+        [
+          "actor1",
+          "evento12",
+          "BTC",
+          "C",
+          "1"
+        ],
+        [
+          "actor2",
+          "evento12",
+          "BTC",
+          "L",
+          "2"
+        ],
+        [
+          "actor3",
+          "evento12",
+          "BTC",
+          "R",
+          "3"
+        ],
+        [
+          "actor4",
+          "evento12",
+          "BTC",
+          "U",
+          "0"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-13-0",
+      "group": "ART-13",
+      "date": "2024-02-14",
+      "text_hash": "ab613b19b75d0172774baa2e4259a10a97807e631bcb647a938f0c52fccede26",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-13-0",
+      "group": "ART-13",
+      "date": "2024-02-14",
+      "text_hash": "ab613b19b75d0172774baa2e4259a10a97807e631bcb647a938f0c52fccede26",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-13-0",
+      "group": "ART-13",
+      "date": "2024-02-14",
+      "text_hash": "ab613b19b75d0172774baa2e4259a10a97807e631bcb647a938f0c52fccede26",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-13-0",
+      "group": "ART-13",
+      "date": "2024-02-14",
+      "text_hash": "ab613b19b75d0172774baa2e4259a10a97807e631bcb647a938f0c52fccede26",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-13-1",
+      "group": "ART-13",
+      "date": "2024-02-14",
+      "text_hash": "d1a37c6a7923fb8d0757b9c5b7325a400606b7fc46c60e209329084b0a90fea6",
+      "stage": "validation",
+      "grades": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento13",
+          "BTC",
+          "M",
+          "1"
+        ],
+        [
+          "actor1",
+          "evento13",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento13",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento13",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento13",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-13-1",
+      "group": "ART-13",
+      "date": "2024-02-14",
+      "text_hash": "d1a37c6a7923fb8d0757b9c5b7325a400606b7fc46c60e209329084b0a90fea6",
+      "stage": "validation",
+      "grades": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento13",
+          "BTC",
+          "M",
+          "1"
+        ],
+        [
+          "actor1",
+          "evento13",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento13",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento13",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento13",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-13-1",
+      "group": "ART-13",
+      "date": "2024-02-14",
+      "text_hash": "d1a37c6a7923fb8d0757b9c5b7325a400606b7fc46c60e209329084b0a90fea6",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento13",
+          "BTC",
+          "C",
+          "2"
+        ],
+        [
+          "actor2",
+          "evento13",
+          "BTC",
+          "L",
+          "3"
+        ],
+        [
+          "actor3",
+          "evento13",
+          "BTC",
+          "R",
+          "0"
+        ],
+        [
+          "actor4",
+          "evento13",
+          "BTC",
+          "U",
+          "1"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-13-1",
+      "group": "ART-13",
+      "date": "2024-02-14",
+      "text_hash": "d1a37c6a7923fb8d0757b9c5b7325a400606b7fc46c60e209329084b0a90fea6",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-14-0",
+      "group": "ART-14",
+      "date": "2024-02-15",
+      "text_hash": "61f7bb615517c2bc31e214b2ea7feda84fcb42095162652072b20b1c5731114a",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-14-0",
+      "group": "ART-14",
+      "date": "2024-02-15",
+      "text_hash": "61f7bb615517c2bc31e214b2ea7feda84fcb42095162652072b20b1c5731114a",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-14-0",
+      "group": "ART-14",
+      "date": "2024-02-15",
+      "text_hash": "61f7bb615517c2bc31e214b2ea7feda84fcb42095162652072b20b1c5731114a",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-14-0",
+      "group": "ART-14",
+      "date": "2024-02-15",
+      "text_hash": "61f7bb615517c2bc31e214b2ea7feda84fcb42095162652072b20b1c5731114a",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-14-1",
+      "group": "ART-14",
+      "date": "2024-02-15",
+      "text_hash": "543ea49456d3a80e64f5a94e8ebb385cce3fecef9cc1078db16b8cfbba07eceb",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento14",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento14",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento14",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento14",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento14",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-14-1",
+      "group": "ART-14",
+      "date": "2024-02-15",
+      "text_hash": "543ea49456d3a80e64f5a94e8ebb385cce3fecef9cc1078db16b8cfbba07eceb",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento14",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento14",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento14",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento14",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento14",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-14-1",
+      "group": "ART-14",
+      "date": "2024-02-15",
+      "text_hash": "543ea49456d3a80e64f5a94e8ebb385cce3fecef9cc1078db16b8cfbba07eceb",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento14",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento14",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento14",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento14",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-14-1",
+      "group": "ART-14",
+      "date": "2024-02-15",
+      "text_hash": "543ea49456d3a80e64f5a94e8ebb385cce3fecef9cc1078db16b8cfbba07eceb",
+      "stage": "validation",
+      "grades": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento14",
+          "BTC",
+          "M",
+          "2"
+        ],
+        [
+          "actor1",
+          "evento14",
+          "BTC",
+          "C",
+          "3"
+        ],
+        [
+          "actor2",
+          "evento14",
+          "BTC",
+          "L",
+          "0"
+        ],
+        [
+          "actor3",
+          "evento14",
+          "BTC",
+          "R",
+          "1"
+        ],
+        [
+          "actor4",
+          "evento14",
+          "BTC",
+          "U",
+          "2"
+        ]
+      ],
+      "support": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-15-0",
+      "group": "ART-15",
+      "date": "2024-02-16",
+      "text_hash": "06f1f2bce9ea48f68f9f6614d636d539ff4e769faaecced8ee0b8df88ea2ae6a",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": []
+    },
+    "A": {
+      "id": "ART-15-0",
+      "group": "ART-15",
+      "date": "2024-02-16",
+      "text_hash": "06f1f2bce9ea48f68f9f6614d636d539ff4e769faaecced8ee0b8df88ea2ae6a",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "B": {
+      "id": "ART-15-0",
+      "group": "ART-15",
+      "date": "2024-02-16",
+      "text_hash": "06f1f2bce9ea48f68f9f6614d636d539ff4e769faaecced8ee0b8df88ea2ae6a",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "C": {
+      "id": "ART-15-0",
+      "group": "ART-15",
+      "date": "2024-02-16",
+      "text_hash": "06f1f2bce9ea48f68f9f6614d636d539ff4e769faaecced8ee0b8df88ea2ae6a",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "referencia": {
+      "id": "ART-15-1",
+      "group": "ART-15",
+      "date": "2024-02-16",
+      "text_hash": "429b071797518922a1980f3dafe51a781cf014af8279ac6974fba653fbab1665",
+      "stage": "validation",
+      "grades": [
+        "3",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento15",
+          "BTC",
+          "M",
+          "3"
+        ],
+        [
+          "actor1",
+          "evento15",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento15",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento15",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento15",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ]
+    },
+    "A": {
+      "id": "ART-15-1",
+      "group": "ART-15",
+      "date": "2024-02-16",
+      "text_hash": "429b071797518922a1980f3dafe51a781cf014af8279ac6974fba653fbab1665",
+      "stage": "validation",
+      "grades": [
+        "3",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor0",
+          "evento15",
+          "BTC",
+          "M",
+          "3"
+        ],
+        [
+          "actor1",
+          "evento15",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento15",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento15",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento15",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ],
+      "support": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "B": {
+      "id": "ART-15-1",
+      "group": "ART-15",
+      "date": "2024-02-16",
+      "text_hash": "429b071797518922a1980f3dafe51a781cf014af8279ac6974fba653fbab1665",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "events": [
+        [
+          "actor1",
+          "evento15",
+          "BTC",
+          "C",
+          "0"
+        ],
+        [
+          "actor2",
+          "evento15",
+          "BTC",
+          "L",
+          "1"
+        ],
+        [
+          "actor3",
+          "evento15",
+          "BTC",
+          "R",
+          "2"
+        ],
+        [
+          "actor4",
+          "evento15",
+          "BTC",
+          "U",
+          "3"
+        ]
+      ],
+      "support": [
+        null,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "C": {
+      "id": "ART-15-1",
+      "group": "ART-15",
+      "date": "2024-02-16",
+      "text_hash": "429b071797518922a1980f3dafe51a781cf014af8279ac6974fba653fbab1665",
+      "stage": "validation",
+      "grades": [
+        "NE",
+        "NE",
+        "NE",
+        "NE",
+        "NE"
+      ],
+      "events": [],
+      "support": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]

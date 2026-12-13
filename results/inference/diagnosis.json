@@ -1,0 +1,94 @@
+{
+  "observed": {
+    "documents": 17,
+    "requests": 29,
+    "control": 3,
+    "same_raw": 3,
+    "stories": 17,
+    "families": null,
+    "invalid_dimensions": 85,
+    "bad_windows": 29,
+    "at_limit": 19,
+    "eos": 10,
+    "affected_documents": 13,
+    "tokens_in": 72012,
+    "tokens_out": 26688,
+    "seconds": 3786.962,
+    "S": null,
+    "events_f1": null,
+    "semantic_support": null
+  },
+  "illustrative": [
+    {
+      "alpha": 0.05,
+      "sd": 0.15,
+      "delta": 0.01,
+      "power": 0.8,
+      "n": 1766,
+      "DMD100": 0.04202377827169452
+    },
+    {
+      "alpha": 0.05,
+      "sd": 0.15,
+      "delta": 0.02,
+      "power": 0.8,
+      "n": 442,
+      "DMD100": 0.04202377827169452
+    },
+    {
+      "alpha": 0.05,
+      "sd": 0.15,
+      "delta": 0.03,
+      "power": 0.8,
+      "n": 197,
+      "DMD100": 0.04202377827169452
+    },
+    {
+      "alpha": 0.05,
+      "sd": 0.15,
+      "delta": 0.05,
+      "power": 0.8,
+      "n": 71,
+      "DMD100": 0.04202377827169452
+    },
+    {
+      "alpha": 0.016666666666666666,
+      "sd": 0.15,
+      "delta": 0.01,
+      "power": 0.8,
+      "n": 2356,
+      "DMD100": 0.04853401550087137
+    },
+    {
+      "alpha": 0.016666666666666666,
+      "sd": 0.15,
+      "delta": 0.02,
+      "power": 0.8,
+      "n": 589,
+      "DMD100": 0.04853401550087137
+    },
+    {
+      "alpha": 0.016666666666666666,
+      "sd": 0.15,
+      "delta": 0.03,
+      "power": 0.8,
+      "n": 262,
+      "DMD100": 0.04853401550087137
+    },
+    {
+      "alpha": 0.016666666666666666,
+      "sd": 0.15,
+      "delta": 0.05,
+      "power": 0.8,
+      "n": 95,
+      "DMD100": 0.04853401550087137
+    }
+  ],
+  "wilcoxon": {
+    "5": 0.0625,
+    "6": 0.03125,
+    "7": 0.015625
+  },
+  "baseline": null,
+  "empirical_DMD": null
+}
