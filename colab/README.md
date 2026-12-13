@@ -47,3 +47,9 @@ Las dos reservas iniciales de B1 quedan archivadas con cero solicitudes. El prog
 Para proteger las unidades del plan, comprobar los dos secretos antes de activar la GPU. Un enlace directo de Colab puede requerir autorización adicional para repositorios privados. No habilitar acceso a todos los repositorios para resolverlo. El modo de prueba de Colab permite usar las celdas sin guardar cambios en el cuaderno original.
 
 En la comprobación posterior sobre CPU, Hugging Face validó la cuenta (HTTP 200). La configuración de Qwen resultó accesible (200). Llama y Gemma devolvieron 403. Se requiere confirmar los permisos con la misma cuenta. El acceso al repositorio desde Colab sigue devolviendo 401, independientemente del acceso disponible desde el conector del proyecto. No se iniciaron predicciones.
+
+## Verificación posterior con las credenciales actualizadas
+
+El 13 de diciembre de 2026 una sesión temporal en CPU verificó la lectura y escritura en este repositorio privado. La [comprobación de acceso](../results/colab/E1-COLAB-VALIDACION-01/access_cpu_20261213.json) confirmó las tres revisiones y la disponibilidad del tokenizador y del primer archivo de pesos mediante consulta de metadatos. La comprobación no ejecutó modelos.
+
+Se verificaron las huellas del paquete y del subconjunto privado de 17 versiones. El [presupuesto de entrada](../results/colab/E1-COLAB-VALIDACION-01/preflight_tokens.csv) incluye la plantilla nativa de cada versión y muestra el margen necesario para reservar 1.024 tokens. Ninguna de las 174 entradas de las seis condiciones excedió su ventana. Estos valores sustituyen las estimaciones previas para estas condiciones de validación. No corresponden a tokens ya generados.

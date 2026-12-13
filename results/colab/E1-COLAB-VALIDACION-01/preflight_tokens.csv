@@ -1,0 +1,7 @@
+model,condition,stage,documents,windows,input_total,input_peak,output_reserved_per_window,peak_with_output,context,overflows
+B1,original,validation,17,29,72012,3270,1024,4294,32768,0
+B1,compact,validation,17,29,75521,3391,1024,4415,32768,0
+B2,original,validation,17,29,68410,3094,1024,4118,131072,0
+B2,compact,validation,17,29,71919,3215,1024,4239,131072,0
+B3,original,validation,17,29,74012,3391,1024,4415,8192,0
+B3,compact,validation,17,29,77579,3514,1024,4538,8192,0
