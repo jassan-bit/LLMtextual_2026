@@ -1,0 +1,13 @@
+Categoría,Subcriterio,Máximo,Puntos,Evidencia,Archivo,Descuento,Acción
+EDA,Calidad y cobertura,10,8,100 versiones de desarrollo y control de cruces,results/route63/development.csv,Una fuente técnica y pocas señales adjudicadas,Delimitar cobertura y revisar una muestra por estrato
+EDA,Tokens y particiones,10,7,"Presupuestos, cortes y huellas",results/tables/token_summary.csv,Faltan dos plantillas nativas verificadas,Recontar las 29 ventanas con cada tokenizador autorizado
+EDA,Decisiones y controles,10,7,Reglas de duplicación y revisiones,protocol/route63/plan.json,Agrupación económica sin adjudicar,Revisar duplicados limítrofes y cruces de evento
+Literatura,Búsqueda trazable,10,8,34 consultas y 191 registros,protocol/review/queries.csv,Cinco textos no recuperados y cobertura incompleta,Completar bases y registrar las exclusiones
+Literatura,Matriz crítica,10,8,47 filas de nueve estudios,protocol/review/matrix.csv,Transferibilidad y transparencia variables,Segundo cribado y contraste por idioma y tarea
+Literatura,Selección fundamentada,10,3,Tres propuestas identificadas y auditadas,results/review/frequencies.csv,Ningún antecedente elegible para las tres versiones exactas en la matriz,Ampliar búsqueda y resolver elegibilidad antes de congelar
+Implementación,Comparación justa,8,4,Mismos casos y presupuesto previsto,protocol/pilot_e1.json,Falta comprobar comparabilidad en dos sistemas,Verificar contexto común y registrar diferencias
+Implementación,Piloto y configuración,6,3,29 ventanas más tres controles de B1,results/pilot/summary.json,Faltan originales y dos pilotos,Guardar originales privados con huella tras autorización
+Implementación,Código ejecutable,6,5,"Pruebas de emparejamiento, simulación y límites",tests/test_inference.py,No se puede reproducir la validación desde los originales,Probar recuperación del futuro respaldo con un custodio
+Comparación,Métricas y costos,6,2,Consumo y tiempos de B1,results/pilot/costs.csv,Faltan calidad comparada y costo monetario,Medir tres sistemas con tarifa y hardware fechados
+Comparación,Inferencia y potencia,8,4,Simulación conjunta y contrastes de control,results/inference/power.csv,Sin efectos empíricos y calibración temporal insuficiente,Repetir con piloto adjudicado y validar error bajo la nula
+Comparación,Interpretación y límites,6,5,Diagnóstico trazable y alcance de la inferencia,jbook/e1-61.md,No se dispone de errores semánticos revisados,Auditar episodios omitidos y consecuencias por dimensión

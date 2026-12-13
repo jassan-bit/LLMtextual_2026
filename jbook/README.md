@@ -2,7 +2,11 @@
 
 [Abrir la edición privada](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site) · [Descargar el ZIP](Jupyter_Book_Bitcoin.zip)
 
-Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 53 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, los dos tableros, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
+Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 61 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, los dos tableros, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
+
+## Entregable 1 · Inferencia y cierre preliminar
+
+Los capítulos [54](e1-54.md) a [61](e1-61.md) distinguen la información observada de la simulación. Se conservan 29 cuadernos ordinarios, numerados del 01 al 24 y del 26 al 30. El cuaderno 25 está fuera del directorio de ejecución. Ver la [guía estadística](../protocol/inference/reproduce.md). Las tablas completas ya están en el repositorio.
 
 ## Entregable 1 · Ruta 6.3
 
@@ -40,7 +44,7 @@ Las 14 secciones nuevas se pueden abrir desde [la introducción](e1-01.md). La e
 Usa Python 3.12 y un entorno virtual separado para Jupyter Book. Desde la raíz del repositorio, con el entorno activo, ejecuta
 
 ```bash
-python -m pip install -r requirements-route63.txt
+python -m pip install -r requirements-inference.txt
 python book_figures.py
 python -m src.visualization
 python -m src.review_flow
@@ -48,13 +52,14 @@ python -m src.pilot_replay
 python -m src.pilot_figures
 python -m src.route63_audit
 python -m src.route63_examples
+python -m src.inference_audit
 python run_notebooks.py
 python -m unittest discover -s replication -v
 python -m unittest discover -s tests -v
 python build_book.py
 ```
 
-Los cuadernos se ejecutan por separado con IPython sin servicios externos. En la raíz del ZIP extraído también funcionan la instalación desde `requirements-eda.txt`, la ejecución de `run_notebooks.py`, las 25 figuras del corpus con `python -m src.visualization`, las ocho del piloto con `python -m src.pilot_figures` y las pruebas de `tests`. Para compilar de nuevo el libro y ejecutar las pruebas de `replication` usa el repositorio completo. La copia alojada sirve material estático y ejercicios en el navegador.
+Los cuadernos se ejecutan por separado con IPython sin servicios externos. En la raíz del ZIP extraído también funcionan la instalación desde `requirements-inference.txt`, la ejecución de `run_notebooks.py`, las 25 figuras del corpus con `python -m src.visualization`, las ocho del piloto con `python -m src.pilot_figures` y las pruebas de `tests`. Para compilar de nuevo el libro y ejecutar las pruebas de `replication` usa el repositorio completo. La copia alojada sirve material estático y ejercicios en el navegador.
 
 La compilación de esta edición usó FontTools 4.69.1 para incrustar fuentes en los PDF. Con la versión 4.61.1 se observaron archivos PDF de distinto tamaño. Para comprobar la reproducción exacta, compara el ZIP generado con la copia de `jbook` antes de sustituirla.
 

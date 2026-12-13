@@ -1,0 +1,11 @@
+ID,Momento,Requisito,Evidencia,Archivo,Estado,Acción pendiente
+01,Antes,Referencia y unidad defendible,"Esquema y doble lectura prevista, familia económica sin verificar",protocol/annotation/README.md,Parcial,"Asignar lectores y adjudicar familias, valores y citas"
+02,Antes,"Métrica, margen, contrastes, inválidas y presupuesto","S, δ provisional, regla de fallo y límites por ventana",protocol/preregistration.json,Parcial,Ratificar δ por costo de error y congelar presupuesto común definitivo
+03,Antes,Tres versiones justificadas y ejemplos autorizados,Cero ejemplos en el piloto y cero estudios elegibles de estas revisiones,results/review/frequencies.csv,Parcial,Resolver evidencia y permisos B2 y B3
+04,Antes,"EDA, deriva, duplicados, anotación y huellas",Huellas por partición y diagnóstico de desarrollo,protocol/split_manifest.csv,Parcial,Verificar truncamiento común y familias antes de abrir prueba
+05,Antes,Variabilidad pertinente o explicación de su ausencia,Tres repeticiones técnicas sin tripletas evaluables,results/inference/diagnosis.json,Cumple,Estimar dispersión entre familias en piloto comparable
+06,Después,Mismos identificadores incluidos fallos y abstenciones,"17 filas conservadas, B2 y B3 sin ejecutar",results/inference/alignment.csv,Pendiente,Confirmar las tres secuencias completas por ID
+07,Después,Incertidumbre distinta de recursos y variación entre corridas,Tiempos y tokens de B1 separados de la simulación,results/pilot/costs.csv,Parcial,"Medir repeticiones pertinentes, tarifas e IC de calidad"
+08,Después,"Tres contrastes, remuestreo, DMD y margen",Procedimiento verificado con conteos ficticios,results/inference/contrasts_artificial.csv,Parcial,Calibrar la prueba y estimar con familias reales independientes
+09,Después,Error real y condiciones de cambio,"29 fallos de formato, diez incluso con fin de secuencia",results/pilot/requests.jsonl,Cumple,Contrastar el cambio de formato en validación tras permiso
+10,Después,Compilación y tablas reproducibles sin material privado,"Pruebas, ZIP y huellas de los derivados permitidos",protocol/inference/reproduce.md,Cumple,Repetir controles en cada entrega y mantener originales fuera del repositorio

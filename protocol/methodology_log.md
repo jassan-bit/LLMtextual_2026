@@ -40,3 +40,13 @@ Se partió de main en 99701a9bc929d28e401deeb035a8bf46db3c2e24. Se revisaron los
 La decisión de retener S precede al cálculo ilustrativo de F1 por ocurrencias. E1-6.3-occ-v1 documenta una extensión exploratoria posterior al piloto de B1. El uso de dict.fromkeys en merge y de conjuntos en one_to_one borra multiplicidades. Se conserva esa serie histórica. Se evalúan copias locales y solapamientos por separado. Las plantillas de lectura incluyen un anexo fuera del contrato v2. La comprobación léxica usó el CSV con la huella de input_hashes.sha256 y la lista admisible de 100 versiones de desarrollo. Las referencias humanas, los episodios negados y la independencia económica continúan pendientes. Las reservas permanecen cerradas.
 
 Se verificaron el [evaluador y los derivados](https://github.com/jassan-bit/LLMtextual_2026/commit/d884d038cb6a279f0ed67cf0a4d108d30d14661d) y los [cuadernos 21–25](https://github.com/jassan-bit/LLMtextual_2026/commit/a4940695653db3a4d264fca849ec67e0f941ff94). Se comprobó la ruta desactivada del cuaderno manual sin llamar a modelos, sin pesos y sin GPU. El plan de formato compacto, presupuesto y almacenamiento es una propuesta pendiente de autorización.
+
+## 13 de diciembre de 2026 · Parte 5 · E1 preliminar
+
+Revisión preparada para Jassan Alberto Arteta Chavarro. Sin atribuir aprobación al tutor. La rama main partía de ac5dd21fda75e63cc06ce912c3ca6f44938ee21f, correspondiente a la edición privada 5. Se conservan protocolo, candidatos de E2, artículo y planes de E3. La revisión 29e3b42576c1e0a6bbba5c4f94bf05369a3ec37b fija los cálculos de esta ampliación.
+
+- Se compararon los derivados de validación con sus huellas y los resultados de la ruta. El recuento no permite reconstruir respuestas brutas. Las 17 historias no acreditan familias económicas independientes.
+- Se mantuvieron S, micro-F1 diagnóstico, α familiar de 0,05, δ provisional de 0,02, 10.000 remuestras, semilla 1701 y Holm. La planificación normal, la enumeración de Wilcoxon y TOST son ejercicios. Se ha comprobado la existencia de las revisiones en los metadatos públicos, sin acceso nuevo a pesos.
+- Las simulaciones ficticias se añadieron después de observar el fallo técnico de B1. El segundo barrido de 1.000 a 3.000 familias responde a la potencia insuficiente del primero. El escenario temporal aconseja recalibrar el contraste antes de cerrar el diseño. No se altera la evaluación con base en resultados de reserva.
+- La matriz documental reconoce el trabajo disponible y deja abierta la selección. Se mantienen las dos reservas cerradas y la obligación de pedir autorización antes de cualquier inferencia. La posible comparación de dos condiciones de B1 solo estudiaría el formato.
+

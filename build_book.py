@@ -1,5 +1,6 @@
 """Build the Jupyter Book and its portable version from repository inputs."""
 import book_route63
+import book_inference
 from book_pilot import read_pilot, pilot_assets, portable_material
 from book_eda import extend, extra_files, offline_files
 from book_support import portable, verify, enrich
@@ -16,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 BOOK = ROOT / "jbook"
 RESULTS = ROOT / "replication" / "results"
 OUT = ROOT / "book-dist"
-PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,54)]
+PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,62)]
 
 
 def read(path):
@@ -60,11 +61,15 @@ def main():
     extend(ROOT,BOOK,data,read)
     pilot = read_pilot(ROOT,BOOK,read)
     book_route63.prepare(ROOT,BOOK,read)
+    extra = book_inference.prepare(ROOT,BOOK,read)
     entries = []
     for page in PAGES:
         md = (BOOK/(page+".md")).read_text(encoding="utf-8")
         title = md.splitlines()[0].lstrip('# ')
         content = re.sub(r"<[^>]*>|\]\([^)]*\)|[#|*\[]"," ",md)
+        if page in ("e1-59","e1-60","e1-61"):
+            for k in {"e1-59":["products"],"e1-60":["controls","rubric","pages"],"e1-61":["references"]}[page]:
+                content+=" "+" ".join(" ".join(v.values()) for v in extra[k])
         if page=="modelos":
             content += " " + " ".join(r["model_id"] for r in data["models"])
         if page=="senales":
@@ -85,8 +90,8 @@ def main():
     pdf=ROOT/"paper/llm_bitcoin.pdf"
     shutil.copy2(pdf,built/pdf.name)
     shutil.copy2(pdf,OUT/pdf.name)
-    files = [pdf.name] + extra_files(ROOT,OUT) + pilot_assets(ROOT,OUT) + book_route63.assets(ROOT,OUT)
-    for asset in ("reader.css","reader.js","study.js","entrega.js","eda.js","edadata.js","eda.css","pilotdata.js","pilot.js","pilot.css","route63data.js","route63.js","route63.css"):
+    files = [pdf.name] + extra_files(ROOT,OUT) + pilot_assets(ROOT,OUT) + book_route63.assets(ROOT,OUT) + book_inference.assets(ROOT,OUT)
+    for asset in ("reader.css","reader.js","study.js","entrega.js","eda.js","edadata.js","eda.css","pilotdata.js","pilot.js","pilot.css","route63data.js","route63.js","route63.css","inferencedata.js","inference.js","inference.css"):
         rel = "_static/"+asset
         shutil.copy2(built/rel,OUT/rel)
         files.append(rel)
@@ -124,7 +129,7 @@ def main():
                      "replication/extraction.py","jbook/requirements.txt","run_notebooks.py",
                      "notebooks/01_atencion.ipynb","notebooks/02_evidencia.ipynb"):
             add(ROOT/name,name)
-        for name in sorted(set(offline_files(ROOT)+portable_material(ROOT)+book_route63.materials())):
+        for name in sorted(set(offline_files(ROOT)+portable_material(ROOT)+book_route63.materials()+book_inference.materials())):
             add(ROOT/name,name)
     print("Verified",len(PAGES),"chapters. Open",OUT/"index.html")
 

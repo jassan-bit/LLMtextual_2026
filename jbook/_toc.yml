@@ -75,3 +75,13 @@ parts:
     - file: e1-51
     - file: e1-52
     - file: e1-53
+  - caption: Entregable 1 – Inferencia y cierre
+    chapters:
+    - file: e1-54
+    - file: e1-55
+    - file: e1-56
+    - file: e1-57
+    - file: e1-58
+    - file: e1-59
+    - file: e1-60
+    - file: e1-61

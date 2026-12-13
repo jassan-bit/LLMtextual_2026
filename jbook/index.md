@@ -2,6 +2,12 @@
 
 <div class="intro">El estudio comparará diez modelos de lenguaje para identificar cinco señales de riesgo y respaldar cada calificación con una cita del texto original.</div>
 
+<a class="newbook" href="e1-54.html"><span><small>ENTREGABLE 1 · QUINTA PARTE</small>¿Cuánta evidencia hace falta para comparar tres LLM?</span><span>Capítulos 54–61 →</span></a>
+
+<a class="quickeda" href="e1-56.html">Explorar potencia y tamaño de muestra →</a>
+
+[Estado de la entrega](e1-60.md) · [Conclusión preliminar](e1-61.md) · [Descarga y reproducción](e1-59.md)
+
 <a class="newbook" href="e1-46.html"><span><small>ENTREGABLE 1 · CUARTA PARTE</small>Extracción de hechos, relaciones y eventos</span><span>Capítulos 46–53 →</span></a>
 
 <a class="quickeda" href="e1-50.html">Probar el F1 con una compra de 20 BTC →</a>

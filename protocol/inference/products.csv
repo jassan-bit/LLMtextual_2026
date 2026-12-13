@@ -1,0 +1,7 @@
+Producto,Estado,Evidencia,Archivo,Falta
+Informe y guía,Cumple,Capítulos 54–61 y orden de ejecución,README.md,Actualizar cuando se cierre el protocolo
+Corpus y particiones,Parcial,"Procedencia, identificadores seudónimos y hashes",protocol/corpus_datasheet.md,Referencias de doble lectura y familias económicas
+Literatura,Parcial,"Exportaciones, flujo, matriz y selección provisional",protocol/review/README.md,Antecedentes de cada versión
+Configuración,Parcial,"Plan, semilla, revisiones, presupuesto y entorno",protocol/pilot_e1.json,"Verificar plantillas restringidas, permisos y congelación"
+Código y predicciones,Parcial,Bitácora derivada y pruebas sin servicios,src/inference_audit.py,Originales históricos no disponibles y B2/B3 pendientes
+Análisis estadístico,Parcial,"Simulación, DMD ilustrativa y contrastes pareados",src/inference_power.py,"Calibración con familias reales, intervalos empíricos y línea base"

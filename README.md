@@ -1,5 +1,15 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+**[Parte 5 · Inferencia y cierre preliminar](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-54.html)** · [Simulación](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-56.html) · [Rúbrica y controles](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-60.html) · [Libro descargable](jbook/Jupyter_Book_Bitcoin.zip)
+
+**13 de diciembre de 2026 · E1 preliminar.** Ocho páginas generales, 61 capítulos y 29 cuadernos ordinarios. En validación hubo 29 fallos de formato en 17 documentos de B1. La fidelidad, el referente ganador y la DMD empírica siguen sin estimar. Los 62 escenarios de CPU utilizan familias artificiales. El error temporal observado en la simulación requiere recalibración. No usar el tamaño ficticio como objetivo empírico.
+
+1. Instalar las [dependencias de CPU](requirements-inference.txt) con Python 3.12 en una copia limpia sin corpus privado.
+2. Seguir el [orden de reproducción](protocol/inference/reproduce.md) y el [manual de compilación](jbook/README.md). Los cuadernos ordinarios no incluyen el 25.
+3. Consultar la [matriz de páginas](protocol/inference/pages.csv), los [diez controles](protocol/inference/controls.csv), la [autoevaluación](protocol/inference/rubric.csv) y la [instantánea para E2](protocol/inference/snapshot.json). Las reservas permanecen cerradas. La inferencia futura requiere autorización expresa.
+
+### Edición de partida · 13 de diciembre de 2026
+
 **[Parte 4 · Ruta 6.3](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-46.html)** · [Laboratorio de F1](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-50.html) · [Matriz de las páginas 15–19](protocol/route63/cumplimiento.md) · [Cuaderno de Colab](colab/25_validacion_manual.ipynb)
 
 **13 de diciembre de 2026.** El libro reúne ocho páginas generales y 53 capítulos. En desarrollo, 100 versiones primarias conservan su separación por historia. Siete revisiones inglesas de seis historias cruzaron un límite temporal y siguen excluidas. La agrupación de hechos económicos sigue pendiente. Las 21 comprobaciones de ejemplo utilizan material artificial. El [nuevo evaluador](src/route63.py) conserva la multiplicidad de episodios. Los controles sintéticos muestran cómo una copia injustificada reduce F1 a 2/3. Ningún resultado de esta ampliación clasifica a los tres LLM.

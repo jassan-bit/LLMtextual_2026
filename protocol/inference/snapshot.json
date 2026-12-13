@@ -1,0 +1,40 @@
+{
+  "edicion": "E1-P5-preliminar",
+  "fecha": "2026-12-13",
+  "zona": "America/Bogota",
+  "rama": "main",
+  "base": "ac5dd21fda75e63cc06ce912c3ca6f44938ee21f",
+  "sitio_inicial": 5,
+  "calculos": "29e3b42576c1e0a6bbba5c4f94bf05369a3ec37b",
+  "cierre_confirmatorio": false,
+  "modelos": "protocol/tokenizers.csv",
+  "candidatos_E2": 10,
+  "plan": "protocol/route63/plan.json",
+  "propuesta_E3": "evaluación independiente pendiente",
+  "primaria": "S",
+  "diagnostico": "micro-F1 de tuplas por ocurrencia",
+  "margen_provisional": 0.02,
+  "alfa_familiar": 0.05,
+  "potencia": 0.8,
+  "baseline": null,
+  "DMD_empirica": null,
+  "familias_independientes": null,
+  "inferencia_autorizada": false,
+  "reservas_cerradas": [
+    "2025",
+    "2026-01 a 2026-08"
+  ],
+  "simulacion": {
+    "artificial": true,
+    "escenarios": 62,
+    "externas": 500,
+    "internas": 10000,
+    "semilla_interna": 1701,
+    "ampliacion": "exploratoria posterior a los 52 escenarios iniciales"
+  },
+  "acceso_catalogo_20261213": {
+    "B1": "público",
+    "B2": "revisión pública con aprobación de acceso a pesos pendiente de verificar",
+    "B3": "revisión pública con aprobación de acceso a pesos pendiente de verificar"
+  }
+}

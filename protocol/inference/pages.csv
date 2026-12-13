@@ -1,0 +1,7 @@
+Página,Requisito,Estado,Evidencia,Archivo,Pendiente
+20,"Alcance, DMD y potencia",Parcial,"Diagnóstico y simulación de familias, capítulos 54–56",results/inference/power.csv,Calibrar alternativa con piloto adjudicado
+21,"IC, Holm, rangos y equivalencia",Parcial,"Comprobaciones artificiales, capítulos 57–58",results/inference/contrasts_artificial.csv,"Prueba calibrada, parejas reales y juicios ciegos"
+22,Seis productos y doce subcriterios,Cumple,"Inventario y autoevaluación documental, capítulos 59–60",protocol/inference/rubric.csv,Cerrar carencias de cada producto
+23,Diez controles y conclusión,Parcial,"Estados y justificación, capítulos 60–61",protocol/inference/controls.csv,Completar validación y congelar línea base
+24,Referencias enlazadas,Cumple,"23 registros únicos y correspondencias, capítulo 61",protocol/inference/references.csv,Separar siempre lecturas y evidencia de selección
+25,Correspondencia metodológica y ponderaciones,Cumple,Revisión de los cuatro bloques y suma de 100 puntos,tests/test_inference.py,Mantener la nota docente fuera del libro
