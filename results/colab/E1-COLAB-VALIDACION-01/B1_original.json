@@ -1,0 +1,597 @@
+{
+  "plan": "E1-COLAB-VALIDACION-01",
+  "model": "B1",
+  "arm": "original",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "stage": "validation",
+  "grade_order": "MCLRU",
+  "windows": 29,
+  "valid": 0,
+  "documents": 17,
+  "valid_documents": 0,
+  "S": null,
+  "micro_F1": null,
+  "cost": null,
+  "rows": [
+    {
+      "version": "v_afafa61e632159f9d4d0e4",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3269,
+      "output_tokens": 577,
+      "elapsed_s": 20.45056,
+      "peak_bytes": 3419513856,
+      "output_sha256": "ef6e67ccbb0c747c738059329c342540d4d5e09bbb6cf394bbd9f2c1011292f1",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_afafa61e632159f9d4d0e4",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 2875,
+      "output_tokens": 1024,
+      "elapsed_s": 32.77959,
+      "peak_bytes": 3391081984,
+      "output_sha256": "f8ede32266acc5d7f46609f98a59aa9fbc97d6e54f75acbf4f9f0b5c80ae88ba",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_b84f782ee30b14feb74d24",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 1516,
+      "output_tokens": 273,
+      "elapsed_s": 8.76971,
+      "peak_bytes": 3241289728,
+      "output_sha256": "2a5d9cca248743fee4a9d6785b12daa2daf97e6d778333339342f78e5f81988d",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_586ce5740b6f24ae82df45",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3259,
+      "output_tokens": 1024,
+      "elapsed_s": 32.96107,
+      "peak_bytes": 3419537408,
+      "output_sha256": "47e35fd130c83c205246cbb3c15d95a6dd647b112ae31d872cc2e5d4e1e8323b",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_586ce5740b6f24ae82df45",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 867,
+      "output_tokens": 1024,
+      "elapsed_s": 32.57701,
+      "peak_bytes": 3179572224,
+      "output_sha256": "70c2ec8fdee818dee5f3d5edd9b576d7af29f807c8eec4082376aeaa707c7e3d",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_e15e8427a88aef063063a7",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3210,
+      "output_tokens": 1024,
+      "elapsed_s": 31.95644,
+      "peak_bytes": 3413572608,
+      "output_sha256": "a00b14aec4ce78d78c31ba6630e13011ab0e3bc0aedf72b206e69748fa08abb6",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_e15e8427a88aef063063a7",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 1807,
+      "output_tokens": 1006,
+      "elapsed_s": 32.18809,
+      "peak_bytes": 3269012992,
+      "output_sha256": "ab29ef5215dcff23d5d27298ca8207c477cae542df6c024c0723eaf0390b986c",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_c41b02d028e7c052a7b980",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3270,
+      "output_tokens": 1024,
+      "elapsed_s": 32.64655,
+      "peak_bytes": 3418633216,
+      "output_sha256": "34812d28ab6355b2755e863eb50418fdcc719f9d7b064da2e1000339b4003ed8",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_c41b02d028e7c052a7b980",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 1500,
+      "output_tokens": 969,
+      "elapsed_s": 30.91481,
+      "peak_bytes": 3239766016,
+      "output_sha256": "64fc50ad784553ef91c2aa5cd79dc0d986c11d9399ec9a9ac6e5bd66c9d32ea7",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_3e3345a72c5647aa207991",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3204,
+      "output_tokens": 1024,
+      "elapsed_s": 32.82047,
+      "peak_bytes": 3413191680,
+      "output_sha256": "3087ee9f2c8626c3181161b64961e267b118562a28d1273533b1f8fc6029f4d2",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_3e3345a72c5647aa207991",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3224,
+      "output_tokens": 596,
+      "elapsed_s": 18.94652,
+      "peak_bytes": 3417299968,
+      "output_sha256": "d31356059addd678d5dde8e01ec10f9d4a8d9de58295893cf0a67552e73525ac",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_3e3345a72c5647aa207991",
+      "window": 3,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 1330,
+      "output_tokens": 810,
+      "elapsed_s": 25.5922,
+      "peak_bytes": 3223570432,
+      "output_sha256": "e23ac874a782283a1deaf33666a608bab5dd1032d07df58c457408aef69009af",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_be9bfffbd24cb5e87674f9",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3236,
+      "output_tokens": 1024,
+      "elapsed_s": 32.66826,
+      "peak_bytes": 3417416704,
+      "output_sha256": "3af8103a03b249e18fc198d106cec360da3191fcd7201b5f2bdde1fe63551d83",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_be9bfffbd24cb5e87674f9",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 2784,
+      "output_tokens": 1024,
+      "elapsed_s": 32.67677,
+      "peak_bytes": 3384677376,
+      "output_sha256": "786647afd8ea40ca37c10a323ee412e086e4dae7bada092550b372d35400ecba",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_9de732f43f428192bf3683",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3204,
+      "output_tokens": 978,
+      "elapsed_s": 31.19782,
+      "peak_bytes": 3413191680,
+      "output_sha256": "fa9ac0655e0a04f44e2a00163f0f6f95720ed44fd6dee4b9cbd777d7e4d294c6",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_9de732f43f428192bf3683",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 1309,
+      "output_tokens": 951,
+      "elapsed_s": 30.13097,
+      "peak_bytes": 3221571072,
+      "output_sha256": "996a82521394b1c592dccb8270d719e3fa40ac4f4ff9ed517d3fe7d61215bc55",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_8dc78ef403afd2a076e6ba",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 2530,
+      "output_tokens": 1024,
+      "elapsed_s": 32.58965,
+      "peak_bytes": 3368108032,
+      "output_sha256": "5235a56b6bf7eaeb857b578e283c473cf447c4eec59e3d9aecd7f23c528b0f4d",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_7bb11717aae87ba486339d",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3187,
+      "output_tokens": 1024,
+      "elapsed_s": 32.53383,
+      "peak_bytes": 3412110848,
+      "output_sha256": "e67634a56507d33b4d161a321836b797f92cfed892fdbac0b54041b4c91f0f42",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_e5a1af64368c9184be99db",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 2603,
+      "output_tokens": 232,
+      "elapsed_s": 7.37297,
+      "peak_bytes": 3372969472,
+      "output_sha256": "0f02b7378d6b4d000b32d1f0b0b21cc7bd73f69d4c0e8c27e07bc7938785284d",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_ddbd6b39bdea5e39e286c9",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3203,
+      "output_tokens": 331,
+      "elapsed_s": 10.52588,
+      "peak_bytes": 3413128704,
+      "output_sha256": "3e0857f33eda504a370b0c6c4b6dcc3b00b14bd4325bf4e1238a56881698450d",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_ddbd6b39bdea5e39e286c9",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 1217,
+      "output_tokens": 1024,
+      "elapsed_s": 32.29271,
+      "peak_bytes": 3212807680,
+      "output_sha256": "de6ebf663120af29c08502dc22e4968495d2cc5cc4f558cd94aef8e38903a247",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_b5f978c501ae2bce60ec25",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3210,
+      "output_tokens": 1024,
+      "elapsed_s": 32.2822,
+      "peak_bytes": 3413572608,
+      "output_sha256": "033624fcadc3b005cd0a4a4fcc40c5aec40a68b08e8cc029f4d4fa0c7eac4cf8",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_b5f978c501ae2bce60ec25",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 1824,
+      "output_tokens": 1024,
+      "elapsed_s": 32.39843,
+      "peak_bytes": 3270631424,
+      "output_sha256": "d4ce6e0f23b4156cdda1568fcccd8cc43b5e5736650c8d0f5eb479a6a239ef4c",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_4405ab097ef9c4149df0a0",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 2785,
+      "output_tokens": 273,
+      "elapsed_s": 8.69715,
+      "peak_bytes": 3384741376,
+      "output_sha256": "2f385cd58654de0839138e67201b8cc3679e985a5c38a7412bfc844312e27db8",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_2b4ac32cec83f3bb169050",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3225,
+      "output_tokens": 1024,
+      "elapsed_s": 32.39661,
+      "peak_bytes": 3417310208,
+      "output_sha256": "4af8ae35bf5105f540fb32395e54ef951ea0aa22a0f42dd14f6b5da335e887fd",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_2b4ac32cec83f3bb169050",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 1273,
+      "output_tokens": 750,
+      "elapsed_s": 23.71881,
+      "peak_bytes": 3218140672,
+      "output_sha256": "a5ec48cf82d2c2b164ce5ce2a44a93c553d24544a46d54c358b90f7d971d66e4",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_dd01bfd45f0a35d2b000dd",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 3243,
+      "output_tokens": 1024,
+      "elapsed_s": 32.33402,
+      "peak_bytes": 3419578368,
+      "output_sha256": "951ed4d220afd621e7033323fd0db48b994de2de01664b0d47965baaee0af8ba",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    },
+    {
+      "version": "v_dd01bfd45f0a35d2b000dd",
+      "window": 2,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 915,
+      "output_tokens": 1000,
+      "elapsed_s": 31.83411,
+      "peak_bytes": 3184037376,
+      "output_sha256": "21528ab479372f3c7c99508ab8e9ab52db26a4077bb710f6233fb47926289595",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "EOS"
+    },
+    {
+      "version": "v_793afd9a67f348aadca908",
+      "window": 1,
+      "grades": [
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥",
+        "⊥"
+      ],
+      "input_tokens": 2933,
+      "output_tokens": 1024,
+      "elapsed_s": 32.39472,
+      "peak_bytes": 3395976704,
+      "output_sha256": "c7397cb29fe2be53fcde0004bc68b4365e6ead834923829a6a90b1f014f9ab21",
+      "json": false,
+      "schema": null,
+      "valid": false,
+      "stop": "limit"
+    }
+  ]
+}
