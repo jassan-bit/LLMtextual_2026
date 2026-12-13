@@ -31,3 +31,8 @@ __pycache__/
 /jbook/_static/pilotdata.js
 /reviewpdf/
 /build-check-pilot/
+
+# Activos y respuestas locales de la validación por ocurrencias
+*.partial
+**/local_packet_*.jsonl
+/colab/private/

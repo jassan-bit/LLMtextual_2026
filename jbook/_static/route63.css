@@ -1,0 +1,29 @@
+.r63{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:24px 0;background:var(--bg);font-variant-numeric:tabular-nums}
+.r63-top{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 22px;border-bottom:1px solid var(--line)}
+.r63-tag{font-size:.76rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.r63-top button{font-size:.9rem;color:var(--blue);font-weight:600}
+.r63-core{padding:20px 22px}
+.r63 strong{color:var(--blue)}
+.r63 label{font-size:.87rem;font-weight:650;display:flex;flex-direction:column;gap:6px}
+.r63 select,#evid-filter{appearance:auto;width:100%;padding:10px;background:var(--bg);font-weight:500}
+.r63-line{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.r63 #sentence{margin:10px 0 0;font:500 1.36rem/1.43 Georgia,serif;color:var(--ink)}
+.r63 mark{background:var(--tint);color:var(--teal);padding:1px 4px;border-radius:4px}
+.r63-path{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 6px}
+.r63-path b,.r63-path span{border-radius:6px;padding:4px 10px;background:var(--sky);color:var(--blue);font-size:.89rem}
+.r63-path span{background:var(--tint);color:var(--teal)}
+.r63-path span.miss{background:var(--peach);color:var(--warn)}
+.r63-score{padding:17px 20px 16px;background:var(--sky);display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.r63-score small,.r63-score b{display:block}
+.r63-score small{font-size:.78rem}
+.r63-score b{font-size:1.25rem;color:var(--blue)}
+.r63-score div:last-child b{color:var(--teal)}
+.r63-note{margin:0;padding:14px 22px 17px;font-size:.95rem}
+.r63 details{padding:12px 20px;border-bottom:1px solid var(--line)}
+.r63 details:last-child{border-bottom:0}
+.r63 summary{cursor:pointer;color:var(--blue);font-weight:650}
+.r63 details p{margin:5px 0;font-size:.93rem;overflow-wrap:anywhere}
+#rcheck .scroll td:nth-child(2),#rcheck .scroll td:nth-child(3){min-width:215px}
+.r63-fig img{max-width:960px}
+.r63-status{border-left:3px solid var(--teal);background:var(--tint);border-radius:0 10px 10px 0;padding:14px 18px;margin:18px 0}
+@media(max-width:700px){.r63-line{grid-template-columns:1fr;gap:10px}.r63-score{grid-template-columns:repeat(3,1fr)}.r63-core,.r63-top{padding:14px}.r63 #sentence{font-size:1.2rem}.r63-path{gap:5px}.r63-score small{font-size:.76rem}}

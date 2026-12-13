@@ -2,6 +2,10 @@
 
 <div class="intro">El estudio comparará diez modelos de lenguaje para identificar cinco señales de riesgo y respaldar cada calificación con una cita del texto original.</div>
 
+<a class="newbook" href="e1-46.html"><span><small>ENTREGABLE 1 · CUARTA PARTE</small>Extracción de hechos, relaciones y eventos</span><span>Capítulos 46–53 →</span></a>
+
+<a class="quickeda" href="e1-50.html">Probar el F1 con una compra de 20 BTC →</a>
+
 <a class="newbook" href="e1-34.html"><span><small>ENTREGABLE 1 · TERCERA PARTE</small>Selección de modelos y piloto de validación</span><span>Capítulos 34–45 →</span></a>
 
 <a class="quickeda" href="e1-43.html">Explorar el piloto de Qwen por documento y ventana →</a>

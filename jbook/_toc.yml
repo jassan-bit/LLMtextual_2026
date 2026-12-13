@@ -65,3 +65,13 @@ parts:
     - file: e1-43
     - file: e1-44
     - file: e1-45
+  - caption: Entregable 1 – Extracción de hechos
+    chapters:
+    - file: e1-46
+    - file: e1-47
+    - file: e1-48
+    - file: e1-49
+    - file: e1-50
+    - file: e1-51
+    - file: e1-52
+    - file: e1-53

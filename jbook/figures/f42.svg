@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 470" role="img" aria-labelledby="title desc">
+<title id="title">De la noticia al criterio de selección</title>
+<desc id="desc">Una versión de noticia se segmenta y valida. Las ocurrencias se emparejan para F1. Los grados y la revisión ciega permiten calcular S.</desc>
+<defs><marker id="tip" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3L0 6Z" fill="#53738a"/></marker></defs>
+<rect width="1020" height="470" fill="#fff"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#133f60">
+<text x="36" y="40" font-size="14" letter-spacing="2" font-weight="bold" fill="#007462">RUTA 6.3   /   DEL DOCUMENTO A LAS DOS MEDIDAS</text>
+<g stroke="#cddfe9" fill="#f0f6fb"><rect x="34" y="66" width="270" height="106" rx="12"/><rect x="367" y="66" width="282" height="106" rx="12"/><rect x="709" y="66" width="277" height="106" rx="12"/></g>
+<g font-size="20" font-weight="bold"><text x="54" y="100">01 · Versión</text><text x="386" y="100">02 · Extracción</text><text x="728" y="100">03 · Validación</text></g>
+<g font-size="17"><text x="54" y="129">Documento y hora UTC</text><text x="54" y="153">Oraciones numeradas</text><text x="386" y="129">Una salida por ventana</text><text x="386" y="153">Cinco objetos JSON</text><text x="728" y="129">Esquema y cita literal</text><text x="728" y="153">Unión por procedencia</text></g>
+<g fill="none" stroke="#53738a" stroke-width="2.4" marker-end="url(#tip)"><path d="M304 119H360"/><path d="M649 119H702"/><path d="M848 172V206H257V237"/><path d="M766 206V237"/></g>
+<rect x="34" y="244" width="447" height="158" rx="12" fill="#eaf3fc"/><rect x="540" y="244" width="446" height="158" rx="12" fill="#e5f5f0"/>
+<g font-size="14" font-weight="bold" letter-spacing="1.4"><text x="56" y="276">TODAS LAS OCURRENCIAS</text><text x="563" y="276" fill="#006d5f">CINCO DECISIONES</text></g>
+<g font-size="21" font-weight="bold"><text x="56" y="311">F1 de tuplas completas</text><text x="563" y="311" fill="#006d5f">S con evidencia verificada</text></g>
+<g font-size="17"><text x="56" y="347">Emparejar uno a uno por versión.</text><text x="56" y="375">Sumar aciertos, excedentes y omisiones.</text><text x="563" y="347">Revisar el grado y su respaldo a ciegas.</text><text x="563" y="375">Equilibrar NE y grados numéricos.</text></g>
+<text x="35" y="443" font-size="17" fill="#485e70">Ambas medidas requieren referencias independientes. Las familias completas se remuestrean juntas.</text></g></svg>

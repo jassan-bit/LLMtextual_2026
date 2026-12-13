@@ -30,3 +30,13 @@ Se parte de main df0ede4772dde911e6f28d263e9e6218b02493db. Se comprobaron las 18
 | Conservar la reserva conjunta | El piloto es de desarrollo y se conoce la respuesta de B1. Cualquier rediseño es exploratorio hasta su confirmación en material independiente. | Ninguna inferencia de esta etapa corresponde a 2025 ni a 2026. |
 
 El código del evaluador y los notebooks iniciales se conservaron en 53dc3f57efcba55ebee056014dea2d8ebf2adb5f. El registro no supone aprobación académica ni prerregistro externo. No se contratan API ni se difunden los textos o respuestas originales.
+
+## 13 de diciembre de 2026 · Ruta 6.3 y control de ocurrencias
+
+Responsabilidad del proyecto de Jassan Alberto Arteta Chavarro. Implementación y comprobaciones asistidas por IA. Sin atribución de aprobación académica, segunda lectura o autorización de cómputo.
+
+Se partió de main en 99701a9bc929d28e401deeb035a8bf46db3c2e24. Se revisaron los capítulos 12–13, 15–17, 27–30 y 34–45, el artículo, los instrumentos y los evaluadores. La sección 6 del artículo describe un marco anterior de 91 familias Optech y 19 DOJ. El plan documental actual distingue 76 de ajuste, 17 de validación y 7 de calibración. No se suman los marcos ni se transfiere una puntuación. No se editó el manuscrito.
+
+La decisión de retener S precede al cálculo ilustrativo de F1 por ocurrencias. E1-6.3-occ-v1 documenta una extensión exploratoria posterior al piloto de B1. El uso de dict.fromkeys en merge y de conjuntos en one_to_one borra multiplicidades. Se conserva esa serie histórica. Se evalúan copias locales y solapamientos por separado. Las plantillas de lectura incluyen un anexo fuera del contrato v2. La comprobación léxica usó el CSV con la huella de input_hashes.sha256 y la lista admisible de 100 versiones de desarrollo. Las referencias humanas, los episodios negados y la independencia económica continúan pendientes. Las reservas permanecen cerradas.
+
+Se verificaron el [evaluador y los derivados](https://github.com/jassan-bit/LLMtextual_2026/commit/d884d038cb6a279f0ed67cf0a4d108d30d14661d) y los [cuadernos 21–25](https://github.com/jassan-bit/LLMtextual_2026/commit/a4940695653db3a4d264fca849ec67e0f941ff94). Se comprobó la ruta desactivada del cuaderno manual sin llamar a modelos, sin pesos y sin GPU. El plan de formato compacto, presupuesto y almacenamiento es una propuesta pendiente de autorización.

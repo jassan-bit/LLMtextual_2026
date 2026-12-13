@@ -1,8 +1,16 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+**[Parte 4 · Ruta 6.3](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-46.html)** · [Laboratorio de F1](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-50.html) · [Matriz de las páginas 15–19](protocol/route63/cumplimiento.md) · [Cuaderno de Colab](colab/25_validacion_manual.ipynb)
+
+**13 de diciembre de 2026.** El libro reúne ocho páginas generales y 53 capítulos. En desarrollo, 100 versiones primarias conservan su separación por historia. Siete revisiones inglesas de seis historias cruzaron un límite temporal y siguen excluidas. La agrupación de hechos económicos sigue pendiente. Las 21 comprobaciones de ejemplo utilizan material artificial. El [nuevo evaluador](src/route63.py) conserva la multiplicidad de episodios. Los controles sintéticos muestran cómo una copia injustificada reduce F1 a 2/3. Ningún resultado de esta ampliación clasifica a los tres LLM.
+
+Para reproducir los 24 cuadernos ordinarios usa una copia limpia, sin la carpeta privada data, con Python 3.12 y `python -m pip install -r requirements-route63.txt`. Sigue el [manual de reproducción](jbook/README.md). El cuaderno 03 histórico presupone los ocho archivos si detecta el corpus completo. Para el análisis léxico aislado basta la opción `python -m src.route63_audit --private` con el CSV original. Los paquetes de lectores, los pesos y los textos de inferencia quedan fuera de Git. El [cuaderno 25](colab/25_validacion_manual.ipynb) está desactivado. Esperar confirmación de Jassan antes de usar Colab, pesos o GPU.
+
+### Edición anterior · 12 de diciembre de 2026
+
 **[Parte 3 · Selección y piloto](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-34.html)** · [Tablero de validación](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-43.html) · [Matriz de cumplimiento](protocol/cumplimiento_e1_parte3.md) · [Cómo reproducir el piloto](protocol/run_validation.md)
 
-El libro reúne ocho páginas generales y 45 capítulos de E1. La [búsqueda dirigida](protocol/review/README.md) documenta 191 registros, nueve estudios de extracción transferibles y una matriz de 47 combinaciones de estudio y modelo. Solo B1 se ejecutó en validación con acceso local. Ninguna de sus 29 respuestas cumplió el formato requerido. La comparación de calidad permanece abierta por falta de tres sistemas elegibles y referencias humanas adjudicadas.
+La tercera parte reunió ocho páginas generales y 45 capítulos de E1. La [búsqueda dirigida](protocol/review/README.md) documenta 191 registros, nueve estudios de extracción transferibles y una matriz de 47 combinaciones de estudio y modelo. Solo B1 se ejecutó en validación con acceso local. Ninguna de sus 29 respuestas cumplió el formato requerido. La comparación de calidad permanece abierta por falta de tres sistemas elegibles y referencias humanas adjudicadas.
 
 [Protocolo de validación](protocol/pilot_e1.json) · [Formularios de doble lectura](protocol/annotation) · [Resultados técnicos](results/pilot) · [Atlas del piloto](jbook/atlas_piloto.pdf) · [20 notebooks](notebooks)
 

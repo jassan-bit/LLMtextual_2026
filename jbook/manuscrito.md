@@ -6,6 +6,12 @@
 
 ## Registro de avances
 
+### 13 de diciembre de 2026 · hechos y relaciones
+
+- Se conservó la condición inicial y se añadió una [variante por ocurrencias](e1-50.md) que distingue copias locales de citas compartidas entre ventanas.
+- Se identificaron siete revisiones posteriores que atravesaron una frontera de desarrollo. Permanecen fuera de la evaluación primaria.
+- Las [pruebas artificiales](e1-51.md) se ejecutaron separadas del desempeño. El [cuaderno 25](e1-52.md) espera autorización. No se generaron respuestas adicionales.
+
 ### 12 de diciembre de 2026 · evaluación de referentes
 
 - Se incorporó la [revisión de estudios](e1-34.md) con 191 registros iniciales y nueve estudios de extracción transferibles.

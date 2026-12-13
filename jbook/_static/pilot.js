@@ -18,7 +18,7 @@ const chips=(s,cls='')=>'<span class="p-badge '+cls+'">'+text(s)+'</span>';
 const num=(x,d)=>Number.isFinite(Number(x))?fmt4(x,d):text(mark(x));
 const big=src=>'<div class="longtable p-long">'+src+'</div>';
 put('literature-stats',strips([[P.flow.total,'Registros'],[P.flow.assessed,'Informes leídos'],[P.flow.studies,'Estudios incluidos'],[P.flow.pairs,'Estudio y modelo']]));
-put('pilot-index','<div class="p-index">'+pages.search.slice(41).map(([key,name])=>'<a href="'+key+'.html"><b>'+key.slice(-2)+'</b>'+text(name)+'</a>').join('')+'</div>');
+put('pilot-index','<div class="p-index">'+pages.search.slice(41,53).map(([key,name])=>'<a href="'+key+'.html"><b>'+key.slice(-2)+'</b>'+text(name)+'</a>').join('')+'</div>');
 if(q('query-log')){
  put('query-log','<div class="efilters">'+sel('query-key','Consulta',P.queries.map(r=>[r.query_id,r.query_id+' · '+r.domain]))+'</div><div id="q-result" aria-live="polite"></div>');
  function query(){
