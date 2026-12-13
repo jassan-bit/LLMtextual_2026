@@ -1,0 +1,4 @@
+-r requirements-eda.txt
+# Preserve the embedding of the Type 42 fonts in the vector atlases.
+fonttools==4.69.1
+# This offline environment never needs torch or a model checkpoint.
