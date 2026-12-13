@@ -1,5 +1,15 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## [Piloto de tres modelos en A100](jbook/e1-62.md)
+
+**13 de diciembre de 2026. Campaña cerrada.** Se verificaron 174 intentos, 17 boletines y dos instrucciones por modelo. La condición compacta produjo 44 ventanas legibles como JSON de 87 y solo una con el esquema válido. Ningún modelo produjo un boletín completo con sus cinco señales. Quedan pendientes la lectura independiente y la adjudicación. No hay línea base ganadora por calidad.
+
+[Tabla de resultados](results/colab/E1-COLAB-VALIDACION-01/summary.csv) · [Errores de formato](results/colab/E1-COLAB-VALIDACION-01/format_errors.csv) · [Reproducción sin inferencia](colab/README.md) · [Procedimiento de lectura](protocol/annotation/README.md)
+
+![Formato por condición](jbook/figures/validacion_a100.svg)
+
+## Edición anterior del libro
+
 **[Parte 5 · Inferencia y cierre preliminar](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-54.html)** · [Simulación](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-56.html) · [Rúbrica y controles](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-60.html) · [Libro descargable](jbook/Jupyter_Book_Bitcoin.zip)
 
 **13 de diciembre de 2026 · E1 preliminar.** Ocho páginas generales, 61 capítulos y 29 cuadernos ordinarios. En validación hubo 29 fallos de formato en 17 documentos de B1. La fidelidad, el referente ganador y la DMD empírica siguen sin estimar. Los 62 escenarios de CPU utilizan familias artificiales. El error temporal observado en la simulación requiere recalibración. No usar el tamaño ficticio como objetivo empírico.

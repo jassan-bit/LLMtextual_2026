@@ -1,5 +1,7 @@
 # Riesgo de Bitcoin en noticias
 
+[Capítulo 62. Resultados de los tres modelos en A100](e1-62.md)
+
 <div class="intro">El estudio comparará diez modelos de lenguaje para identificar cinco señales de riesgo y respaldar cada calificación con una cita del texto original.</div>
 
 <a class="newbook" href="e1-54.html"><span><small>ENTREGABLE 1 · QUINTA PARTE</small>¿Cuánta evidencia hace falta para comparar tres LLM?</span><span>Capítulos 54–61 →</span></a>

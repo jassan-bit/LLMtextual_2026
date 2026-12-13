@@ -189,7 +189,7 @@ def launch(permit,private,cache,mids=SCOPE,token=None,execute=False,ledger=None)
                         torch.manual_seed(SEED)
                         model=AutoModelForCausalLM.from_pretrained(str(path),local_files_only=True,
                               trust_remote_code=False,use_safetensors=True,dtype=torch.bfloat16,
-                              attn_implementation='sdpa').to('cuda').eval()
+                              attn_implementation=('eager' if mid=='B3' else 'sdpa')).to('cuda').eval()
                         model.requires_grad_(False)
                         stop=model.generation_config.eos_token_id
                         stops=stop if isinstance(stop,list) else [stop]

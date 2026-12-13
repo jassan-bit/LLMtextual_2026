@@ -1,0 +1,13 @@
+model,arm,first_issue,windows
+B1,original,delimitadores,29
+B1,compact,delimitadores,29
+B2,original,sintaxis,29
+B2,compact,fin incompleto,10
+B2,compact,orden o dimensión,1
+B2,compact,raíz distinta de arreglo,15
+B2,compact,sintaxis,3
+B3,original,delimitadores,29
+B3,compact,delimitadores,1
+B3,compact,episodio o cita ausente,1
+B3,compact,orden o dimensión,26
+B3,compact,válida,1

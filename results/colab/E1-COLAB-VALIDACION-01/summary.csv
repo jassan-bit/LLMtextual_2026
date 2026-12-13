@@ -1,0 +1,7 @@
+model,identifier,arm,documents,windows,syntax,schema,valid_windows,valid_documents,invalid_dimensions,NE,numeric,event_count,cap,tokens_in,tokens_out,generation_s,window_p50_s,window_p95_s,doc_p50_s,doc_p95_s,peak_GiB,gpu_h_per_1000_docs,estimated_compute_units_per_1000_docs,cost_currency,S,micro_F1
+B1,Qwen/Qwen2.5-1.5B-Instruct,original,17,29,0,0,0,0,85,0,0,0,16,72012,25130,800.64793,32.2822,32.804118,56.11542,67.902302,3.1847305,13.082483,171.38052,,,
+B1,Qwen/Qwen2.5-1.5B-Instruct,compact,17,29,0,0,0,0,85,0,0,0,10,75521,16649,528.82503,10.47951,32.726758,20.29663,66.70615,3.1904621,8.6409319,113.19621,,,
+B2,meta-llama/Llama-3.2-1B-Instruct,original,17,29,0,0,0,0,85,0,0,0,8,68410,15940,288.10951,8.02443,18.593208,15.70939,28.775182,2.5960979,4.7076717,61.6705,,,
+B2,meta-llama/Llama-3.2-1B-Instruct,compact,17,29,16,0,0,0,85,0,0,0,3,71919,6677,121.59858,0.66618,18.522878,5.03359,19.9548,2.6094484,1.9869049,26.028454,,,
+B3,google/gemma-2-2b-it,original,17,29,0,0,0,0,85,0,0,0,1,74012,9899,466.88048,15.25641,20.857434,28.11965,46.929562,6.2023354,7.628766,99.936835,,,
+B3,google/gemma-2-2b-it,compact,17,29,28,1,1,0,85,0,0,0,0,77579,7726,369.95937,11.84166,14.289474,22.30818,33.767044,6.2848797,6.0450877,79.190649,,,

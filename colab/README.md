@@ -1,5 +1,19 @@
 # Validación de cinco señales de riesgo de Bitcoin
 
+## Campaña cerrada el 13 de diciembre de 2026
+
+Se verificaron las 174 solicitudes y se agotó el presupuesto autorizado. El cuaderno de la rama principal queda en CPU, sin llamadas de generación. Para consultar esta corrida no hace falta abrir Colab. Ver el [informe del piloto](../jbook/e1-62.md), la [tabla de desempeño y recursos](../results/colab/E1-COLAB-VALIDACION-01/summary.csv) y el [registro de auditoría](../results/colab/E1-COLAB-VALIDACION-01/audit_a100.json).
+
+~~~bash
+python -m src.colab_report
+python -m src.colab_figure
+python -m unittest discover -s tests -p 'test_*colab*.py' -v
+~~~
+
+La rama conserva en el motor la modificación de compatibilidad que funcionó para Gemma. La huella del motor de [la versión inicial](https://github.com/jassan-bit/LLMtextual_2026/tree/d8b7a3e6841b25f9ab7bf6bff2409221c5335a70) coincide con las condiciones B1 y B2. El archivo actual de src/colab_session.py reproduce el programa de B3, que se cargó como colab_gemma_eager.py en la misma sesión. Para reconstruir la comprobación desde los originales privados, el cierre ejecutó la función publish de src/colab_audit.py sobre el directorio efímero y el registro de esa sesión. Las tablas derivadas se regeneran sin tener los originales. El cotejo literal sí requiere las respuestas fuente.
+
+## Protocolo histórico antes del cierre
+
 [Abrir desde GitHub en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/LLMtextual.ipynb) · [Fuente limpia](LLMtextual.ipynb) · [Plan](../protocol/route63/plan.json)
 
 El 13 de diciembre de 2026 se autorizó hasta un máximo de 174 solicitudes en Colab Pro+, con los permisos vigentes, sin aceptar licencias ni adquirir unidades adicionales. El repositorio privado es el único destino de los resultados permitidos. La ejecución no monta ninguna unidad externa. El cuaderno solicita una A100 y se abre desde GitHub. La versión 25 permanece desactivada y fuera del lote de cuadernos.
@@ -16,7 +30,7 @@ Se estudia el cambio de formato en dos condiciones, original y compacta. La cond
 
 La evaluación es exploratoria. La versión del motor, el dispositivo y la composición del lote pueden diferir del piloto inicial en CPU. Se compara cada formato bajo la misma sesión por modelo. Se usa BF16, SDPA, generación voraz, 1.024 tokens máximos, una ventana por lote y semilla 1701. Primero se validan las plantillas nativas disponibles. Si falta acceso a un modelo, se documenta y se deja fuera de la ejecución sin sustituirlo. No se publica ninguna clasificación basada en una terna incompleta.
 
-## Reproducción
+## Preparación histórica de la sesión
 
 1. En la raíz de una copia limpia con las dependencias de E1, ejecutar las pruebas locales con el siguiente comando. Solo usan controles artificiales.
 
@@ -54,8 +68,8 @@ El 13 de diciembre de 2026 una sesión temporal en CPU verificó la lectura y es
 
 Se verificaron las huellas del paquete y del subconjunto privado de 17 versiones. El [presupuesto de entrada](../results/colab/E1-COLAB-VALIDACION-01/preflight_tokens.csv) incluye la plantilla nativa de cada versión y muestra el margen necesario para reservar 1.024 tokens. Ninguna de las 174 entradas de las seis condiciones excedió su ventana. Estos valores sustituyen las estimaciones previas para estas condiciones de validación. No corresponden a tokens ya generados.
 
-## Estado del acelerador
+## Estado anterior a la asignación de la A100
 
-Tras cerrar la sesión anterior, Colab no pudo asignar la A100 solicitada y ofreció una L4. Se liberó la L4 sin ejecutar modelos. El panel confirmó cero sesiones activas y consumo instantáneo cero. No se conoce el consumo facturado acumulado. Se mantienen hasta 174 solicitudes disponibles para el piloto.
+Tras cerrar la sesión anterior, Colab no pudo asignar la A100 solicitada y ofreció una L4. Se liberó la L4 sin ejecutar modelos. El panel confirmó cero sesiones activas y consumo instantáneo cero. No se conoce el consumo facturado acumulado. En ese momento quedaban las 174 solicitudes. El piloto posterior agotó el límite.
 
 El motor comprueba el nombre de la GPU antes de descargar los pesos, reservar intentos y generar. La comprobación de longitudes sigue disponible en CPU. El bloqueo de generación ante otra GPU no interrumpe por sí mismo la facturación del entorno asignado. Si Colab ofrece otra GPU, desconectar y eliminar únicamente la sesión temporal del piloto. El cuaderno no hace reintentos automáticos ni queda en cola.

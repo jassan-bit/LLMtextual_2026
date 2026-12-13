@@ -1,5 +1,7 @@
 # Jupyter Book de avances
 
+La versión fuente incorpora el [capítulo 62 sobre la corrida A100](e1-62.md). El sitio privado y el ZIP enlazados a continuación corresponden a la edición previa de 61 capítulos.
+
 [Abrir la edición privada](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site) · [Descargar el ZIP](Jupyter_Book_Bitcoin.zip)
 
 Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 61 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, los dos tableros, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.

@@ -49,7 +49,7 @@
   "raw_data": "temporary runtime only",
   "verified_cpu_package": "7ba88fffee3493a80a750ec975434b7f9fdb7533ba89fab3c0125d4c8a1f9a51",
   "accelerator_required_for_generation": "NVIDIA A100 BF16",
-  "after_access_check": {
+  "historical_preflight": {
     "github_write_commit": "746375b64b5c46cc75147cff4517b5cab18e5eb8",
     "preflight_inputs": 174,
     "overflows": 0,
@@ -60,5 +60,34 @@
     "model_requests": 0,
     "status": "waiting for A100, no scheduled reconnect",
     "total_compute_units_charged": null
-  }
+  },
+  "execution": {
+    "stage": "validation",
+    "confirmed": 174,
+    "retries": 0,
+    "verified_in_github": "e492479aff04484556b63131728b4e798199a915",
+    "audit_code": "a83c2a91d580b0e90c1728b3638b38ab770e7cba",
+    "hardware": "NVIDIA A100-SXM4-80GB",
+    "precision": "BF16",
+    "original_engine_commit": "d8b7a3e6841b25f9ab7bf6bff2409221c5335a70",
+    "original_program_sha256": "50c6c7729c3b80476013fa01347a93141f7fb27439bd916883764a8403a706c5",
+    "gemma_program_sha256": "c34025944b42e52e48a5d001641c9c8a5f37d5214a9cd217d0f5f4d79208134e",
+    "attention": {
+      "B1": "sdpa",
+      "B2": "sdpa",
+      "B3": "eager"
+    },
+    "incident": "Transformers rechazó SDPA antes de la primera llamada de B3. Se verificaron 116 intentos previos de B1 y B2 y cero de B3. Se conservó el mismo registro y se activó eager solo para B3.",
+    "input_tokens": 439453,
+    "output_tokens": 82021,
+    "all_condition_documents": 102,
+    "syntax_valid": 44,
+    "schema_valid": 1,
+    "complete_documents": 0,
+    "displayed_compute_units_per_hour": 13.1,
+    "total_billed": null,
+    "inference_authorizations_remaining": 0,
+    "reference_status": "pending independent annotations and adjudication"
+  },
+  "reproduction_package_sha256": "d092fbea7339b699ac76d6b5e5efd268d6d7686478d058d0467983ba0fc1866a"
 }
