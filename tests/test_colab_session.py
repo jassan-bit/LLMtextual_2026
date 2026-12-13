@@ -39,3 +39,21 @@ class ColabSession(unittest.TestCase):
         self.assertEqual(diagnose(chr(96)*3+raw,source)['reason'],'delimitadores')
         with self.assertRaises(ValueError):evaluate_windows(rows[1:]+[rows[1]])
 
+
+    def test_a100_only(self):
+        from src.colab_session import require_a100
+        from unittest.mock import Mock
+        gpu=Mock()
+        gpu.is_available.return_value=True
+        gpu.is_bf16_supported.return_value=True
+        for name in ['NVIDIA A100-SXM4-40GB','NVIDIA A100 80GB PCIe','A100']:
+            gpu.get_device_name.return_value=name
+            self.assertEqual(require_a100(gpu),name)
+        for name in ['NVIDIA L4','Tesla T4','A1000','H100']:
+            gpu.get_device_name.return_value=name
+            with self.assertRaises(RuntimeError):require_a100(gpu)
+        gpu.get_device_name.return_value='NVIDIA A100-SXM4-40GB'
+        gpu.is_bf16_supported.return_value=False
+        with self.assertRaises(RuntimeError):require_a100(gpu)
+        gpu.is_available.return_value=False
+        with self.assertRaises(RuntimeError):require_a100(gpu)

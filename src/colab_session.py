@@ -116,8 +116,22 @@ def evaluate_windows(windows):
     counts={k:(round(v,4) if isinstance(v,float) else v) for k,v in count.items()}
     return dict(windows=N,documents=17,**counts,reasons=dict(reasons),S=None,micro_F1=None,cost=None)
 
+def require_a100(cuda):
+    """Approved hardware for this run. Keep dry token counting available on CPU."""
+    if not cuda.is_available():
+        raise RuntimeError('Sin GPU activa. El piloto queda pendiente de una A100.')
+    name=cuda.get_device_name(0)
+    if not re.search(r'(?<![A-Z0-9])A100(?![A-Z0-9])',name.upper()):
+        raise RuntimeError('GPU distinta de A100: '+name+'. Sin generación. Liberar la sesión en Colab.')
+    if not cuda.is_bf16_supported():
+        raise RuntimeError('Se requiere BF16 para esta corrida.')
+    return name
+
 def launch(permit,private,cache,mids=SCOPE,token=None,execute=False,ledger=None):
     approved(permit)
+    if execute is True:
+        import torch
+        require_a100(torch.cuda)
     private=Path(private).resolve()
     cache=Path(cache).resolve()
     if cache.is_relative_to(private) or cache.is_relative_to(ROOT):raise ValueError('Separate ephemeral weight directory')

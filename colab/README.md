@@ -2,7 +2,7 @@
 
 [Abrir desde GitHub en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/LLMtextual.ipynb) · [Fuente limpia](LLMtextual.ipynb) · [Plan](../protocol/route63/plan.json)
 
-El 13 de diciembre de 2026 se autorizó hasta un máximo de 174 solicitudes en Colab Pro+, con los permisos vigentes, sin aceptar licencias ni adquirir unidades adicionales. El repositorio privado es el único destino de los resultados permitidos. La ejecución no monta ninguna unidad externa. El cuaderno actual tiene una configuración L4 y se abre desde GitHub. La versión 25 permanece desactivada y fuera del lote de cuadernos.
+El 13 de diciembre de 2026 se autorizó hasta un máximo de 174 solicitudes en Colab Pro+, con los permisos vigentes, sin aceptar licencias ni adquirir unidades adicionales. El repositorio privado es el único destino de los resultados permitidos. La ejecución no monta ninguna unidad externa. El cuaderno solicita una A100 y se abre desde GitHub. La versión 25 permanece desactivada y fuera del lote de cuadernos.
 
 ## Alcance
 
@@ -53,3 +53,9 @@ En la comprobación posterior sobre CPU, Hugging Face validó la cuenta (HTTP 20
 El 13 de diciembre de 2026 una sesión temporal en CPU verificó la lectura y escritura en este repositorio privado. La [comprobación de acceso](../results/colab/E1-COLAB-VALIDACION-01/access_cpu_20261213.json) confirmó las tres revisiones y la disponibilidad del tokenizador y del primer archivo de pesos mediante consulta de metadatos. La comprobación no ejecutó modelos.
 
 Se verificaron las huellas del paquete y del subconjunto privado de 17 versiones. El [presupuesto de entrada](../results/colab/E1-COLAB-VALIDACION-01/preflight_tokens.csv) incluye la plantilla nativa de cada versión y muestra el margen necesario para reservar 1.024 tokens. Ninguna de las 174 entradas de las seis condiciones excedió su ventana. Estos valores sustituyen las estimaciones previas para estas condiciones de validación. No corresponden a tokens ya generados.
+
+## Estado del acelerador
+
+Tras cerrar la sesión anterior, Colab no pudo asignar la A100 solicitada y ofreció una L4. Se liberó la L4 sin ejecutar modelos. El panel confirmó cero sesiones activas y consumo instantáneo cero. No se conoce el consumo facturado acumulado. Se mantienen hasta 174 solicitudes disponibles para el piloto.
+
+El motor comprueba el nombre de la GPU antes de descargar los pesos, reservar intentos y generar. La comprobación de longitudes sigue disponible en CPU. El bloqueo de generación ante otra GPU no interrumpe por sí mismo la facturación del entorno asignado. Si Colab ofrece otra GPU, desconectar y eliminar únicamente la sesión temporal del piloto. El cuaderno no hace reintentos automáticos ni queda en cola.

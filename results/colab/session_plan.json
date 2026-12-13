@@ -26,7 +26,7 @@
     "ram_gb": 12.67,
     "gpu": false
   },
-  "session_archive_sha256": "7ba88fffee3493a80a750ec975434b7f9fdb7533ba89fab3c0125d4c8a1f9a51",
+  "session_archive_sha256": "f518fd1ff23dca89e6e7d821a4c135d495aed1e756c3126af18ada569e5c4a8f",
   "validation_json_sha256": "2a0a757c53b95f2e0cb938ca4033655b786bfb03c31c3c4cb32748cc9ee42ff6",
   "forms": {
     "reader_A": 85,
@@ -46,5 +46,19 @@
     "generation_attempts": 0,
     "billable_units": null
   },
-  "raw_data": "temporary runtime only"
+  "raw_data": "temporary runtime only",
+  "verified_cpu_package": "7ba88fffee3493a80a750ec975434b7f9fdb7533ba89fab3c0125d4c8a1f9a51",
+  "accelerator_required_for_generation": "NVIDIA A100 BF16",
+  "after_access_check": {
+    "github_write_commit": "746375b64b5c46cc75147cff4517b5cab18e5eb8",
+    "preflight_inputs": 174,
+    "overflows": 0,
+    "assigned": "L4",
+    "released": true,
+    "active_sessions_after_release": 0,
+    "usage_rate_per_hour_after_release": 0,
+    "model_requests": 0,
+    "status": "waiting for A100, no scheduled reconnect",
+    "total_compute_units_charged": null
+  }
 }
