@@ -1,0 +1,39 @@
+{
+  "date_co": "2026-12-13",
+  "baseline_commit": "dd19eb4e322d095afe88263d267f456b5bbf6529",
+  "stage": "validation",
+  "trial": "E1-COLAB-VALIDACION-01",
+  "cohort": 17,
+  "windows": 29,
+  "arms": [
+    "original",
+    "compact"
+  ],
+  "proposed": [
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "max_attempts_total": 174,
+  "preflight_cpu": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cpu",
+    "transformers": "5.24.1",
+    "tokenizers": "0.23.3",
+    "jsonschema": "4.26.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "ram_gb": 12.67,
+    "gpu": false
+  },
+  "session_archive_sha256": "c459817519926d03153a9c976df0c69ef09fa5a59ab53ea88a187d7eff50ae89",
+  "validation_json_sha256": "2a0a757c53b95f2e0cb938ca4033655b786bfb03c31c3c4cb32748cc9ee42ff6",
+  "forms": {
+    "reader_A": 85,
+    "reader_B": 85,
+    "consensus": 85,
+    "assignment": "pending"
+  },
+  "gates": "Solo revisiones accesibles, sin aceptar licencias. Los intentos restringen la reanudación.",
+  "human_evaluation": null
+}

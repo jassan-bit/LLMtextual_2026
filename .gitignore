@@ -36,3 +36,12 @@ __pycache__/
 *.partial
 **/local_packet_*.jsonl
 /colab/private/
+
+# Validación privada de Colab
+**/LLM_BTC_privado/
+**/E1-COLAB-VALIDACION-01/
+**/validation_17.json
+**/lectura_validacion_*.zip
+**/consenso_validacion.csv
+*.attempt
+/colab/*.zip
