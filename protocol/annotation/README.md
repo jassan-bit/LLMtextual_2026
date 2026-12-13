@@ -4,6 +4,8 @@ La asignación es una propuesta de desarrollo preparada con semilla 1701, previa
 
 ## Trabajo por separado
 
+La alternativa al CSV es abrir el formulario `lectura.html` localmente. El lector selecciona su archivo local_packet_A.jsonl o local_packet_B.jsonl con 45 registros. Cada clic sobre un identificador añade una cita literal. El botón de validación comprueba los campos obligatorios y la procedencia, dejando la revisión semántica al lector. El avance JSON se puede reanudar con el mismo paquete. La página no usa servicios externos ni almacenamiento local automático. La descarga puede contener citas y debe permanecer en el entorno autorizado. No se deben enviar los juicios por GitHub.
+
 1. La persona responsable ejecuta `python -m src.pilot_kit --private` con la instantánea autorizada en data. Los paquetes locales incluyen textos numerados de Bitcoin Optech. El comando usa creación exclusiva. No redistribuir textos como parte de la publicación. El libro incluye solo campos vacíos e identificadores.
 2. Cada lector usa la [rúbrica v2](../rubrica_v2.md) y su CSV. Revisar primero las prácticas, resolver dudas y congelar las instrucciones. Asignar NE cuando falta evidencia y especificar el hecho ausente. Un 0 también necesita evidencia afirmativa. Registrar actor, obligación, evento, exposición a BTC y citas exactas en orden. Para varios episodios, anexar una fila por episodio y conservar una decisión por dimensión en la adjudicación.
 3. El responsable empareja por versión, dimensión e identificador del episodio. Conservar las dos lecturas originales. Calcular acuerdo previo a cualquier consenso por dimensión. Usar kappa de evaluabilidad y kappa ponderada lineal solo sobre pares mutuamente numéricos. Reportar el soporte y la similitud de Jaccard entre oraciones cuando la unión no esté vacía. Remuestrear familias completas. No interpretar indefiniciones como cero.
@@ -20,3 +22,13 @@ El custodio puede ejecutar `blind_responses` con las respuestas originales y su 
 | Evidencia | Cita inventada o irrelevante | Respaldo incompleto | Fragmentos literales suficientes |
 
 Estos puntos califican una respuesta. Los niveles 0–3 califican la severidad de un evento. Solo una decisión explícita de respaldo semántico, junto con la procedencia literal, habilita el indicador b. La plantilla no contiene resultados humanos.
+
+## Recalcular el acuerdo antes del consenso
+
+Con las dos descargas JSON del formulario local, el custodio puede ejecutar desde la raíz del repositorio
+
+```bash
+python -m src.pilot_agreement data/lectura_A.json data/lectura_B.json
+```
+
+La función exige la huella del paquete, usa únicamente el tramo de doble lectura y empareja casos por versión y señal. Separa pendientes y NE, comprueba las citas y produce por señal el número de pares, el acuerdo previo y las coincidencias de oraciones. Usa la agrupación documental provisional y reporta los intervalos que admite el soporte. Si la revisión de eventos cambia las agrupaciones, fijar el nuevo manifiesto antes de interpretar los intervalos. No se producen etiquetas de consenso de forma automática.

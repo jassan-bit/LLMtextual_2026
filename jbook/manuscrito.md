@@ -6,6 +6,12 @@
 
 ## Registro de avances
 
+### 12 de diciembre de 2026 · evaluación de referentes
+
+- Se incorporó la [revisión de estudios](e1-34.md) con 191 registros iniciales y nueve estudios de extracción transferibles.
+- Se realizó un [piloto técnico de B1](e1-41.md) en validación. El artículo conserva el diseño y la población previos. El libro distingue la muestra posterior de 17 primeras versiones y los 40 documentos para doble lectura.
+- Quedaron documentados el acceso restringido a dos referentes y la falta de adjudicación independiente. Las comparaciones de calidad siguen pendientes.
+
 ### 12 de diciembre de 2026
 
 - Se verificó la disponibilidad de textos en las 608 fechas de evaluación.

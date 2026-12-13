@@ -1,4 +1,5 @@
 """Build the Jupyter Book and its portable version from repository inputs."""
+from book_pilot import read_pilot, pilot_assets, portable_material
 from book_eda import extend, extra_files, offline_files
 from book_support import portable, verify, enrich
 import csv
@@ -14,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 BOOK = ROOT / "jbook"
 RESULTS = ROOT / "replication" / "results"
 OUT = ROOT / "book-dist"
-PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,34)]
+PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,46)]
 
 
 def read(path):
@@ -56,6 +57,7 @@ def main():
     data = bundle()
     enrich(ROOT, data)
     extend(ROOT,BOOK,data,read)
+    pilot = read_pilot(ROOT,BOOK,read)
     entries = []
     for page in PAGES:
         md = (BOOK/(page+".md")).read_text(encoding="utf-8")
@@ -68,6 +70,7 @@ def main():
         if page=="e1-14": content += " " + " ".join(" ".join(r.values()) for r in data["refs"])
         if page=="e1-08": content += " " + " ".join(" ".join(r.values()) for r in data["cases"])
         if page=="e1-33": content += " " + " ".join(" ".join(r.values()) for r in data["more"])
+        if page=="e1-45": content+=" "+" ".join(" ".join(r.values()) for r in pilot["studies"])
         entries.append([page,title," ".join(content.split())])
     data["search"] = entries
     (BOOK / "_static/study.js").write_text(
@@ -80,8 +83,8 @@ def main():
     pdf=ROOT/"paper/llm_bitcoin.pdf"
     shutil.copy2(pdf,built/pdf.name)
     shutil.copy2(pdf,OUT/pdf.name)
-    files = [pdf.name] + extra_files(ROOT,OUT)
-    for asset in ("reader.css","reader.js","study.js","entrega.js","eda.js","edadata.js","eda.css"):
+    files = [pdf.name] + extra_files(ROOT,OUT) + pilot_assets(ROOT,OUT)
+    for asset in ("reader.css","reader.js","study.js","entrega.js","eda.js","edadata.js","eda.css","pilotdata.js","pilot.js","pilot.css"):
         rel = "_static/"+asset
         shutil.copy2(built/rel,OUT/rel)
         files.append(rel)
@@ -119,7 +122,7 @@ def main():
                      "replication/extraction.py","jbook/requirements.txt","run_notebooks.py",
                      "notebooks/01_atencion.ipynb","notebooks/02_evidencia.ipynb"):
             add(ROOT/name,name)
-        for name in offline_files(ROOT):
+        for name in sorted(set(offline_files(ROOT)+portable_material(ROOT))):
             add(ROOT/name,name)
     print("Verified",len(PAGES),"chapters. Open",OUT/"index.html")
 

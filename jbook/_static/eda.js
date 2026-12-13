@@ -16,7 +16,7 @@ const bars=(pairs,title)=>{
   const max=Math.max(1,...pairs.map(a=>+a[1]));
   return '<div class="hbars"><b>'+text(title)+'</b>'+pairs.map(([k,n])=>'<div><span>'+text(k)+'</span><i><em style="width:'+100*n/max+'%"></em></i><strong>'+num(n)+'</strong></div>').join('')+'</div>';
 };
-if(el('eda-index'))put('eda-index',pages.search.slice(22).map(([k,name])=>'<a href="'+k+'.html"><span>'+k.slice(-2)+'</span>'+text(name)+'</a>').join(''));
+if(el('eda-index'))put('eda-index',pages.search.slice(22,41).map(([k,name])=>'<a href="'+k+'.html"><span>'+k.slice(-2)+'</span>'+text(name)+'</a>').join(''));
 if(el('dictionary')){
   put('dictionary','<div class="efilters">'+opt('dic-src','Tabla',groups(D.data_dictionary,'tabla'))+'<label>Buscar variable<input type="search" id="dic-term" placeholder="Ej. disponibilidad"></label></div><div id="dic-out"></div>');
   function draw(){

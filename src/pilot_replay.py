@@ -24,7 +24,10 @@ def share(mid='B1',partial=False):
             full[k]=r
             grouped.setdefault(v,[]).append((w,verdict))
         permitted={key:t for key,t in r.items() if key not in ['raw','review']}
+        key_count=sum(('"' + key + '"') in r['raw'] for key in ('dimension','grade','justification','missing_fact','episodes'))
         permitted.update(status=verdict['status'],grades=verdict['grades'],errors=verdict['errors'],
+                         field_names_present=key_count,
+                         fenced_close=r['raw'].rstrip().endswith(chr(96)*3),
                          literal=verdict['literal'],citations=verdict['citations'],fenced=r['raw'].lstrip().startswith('```'),
                          whitespace_only=not bool(r['raw'].strip()),support=None,episode_count=len(verdict['events']))
         if r['run']=='control':
@@ -77,6 +80,8 @@ def summarize(log,persist=True):
          valid_documents=int(out.valid.sum()),invalid_dimensions=int(out.n_invalid.sum()),tokens_in=int(df.input_tokens.sum()),
          tokens_out=int(df.output_tokens.sum()),eos=int(df.stop.eq('EOS').sum()),at_limit=int(df.stop.eq('límite').sum()),
          blank=int(df.whitespace_only.sum()),fenced=int(df.fenced.sum()),literal=int(df.literal.sum()),citations=int(df.citations.sum()),
+         closed=int((df.fenced & df.fenced_close).sum()),key_set=int(df.field_names_present.eq(5).sum()),
+         key_absent=int(df.field_names_present.eq(0).sum()),fenced_with_eos=int((df.fenced&df.stop.eq('EOS')).sum()),
          main_sec=float(batches.batch_sec.sum()),p50=float(out.service_s.median()),p95=float(out.service_s.quantile(.95)),
          average=float(out.service_s.mean()),sd=float(out.service_s.std()),cv=float(out.service_s.std()/out.service_s.mean()),
          peak_gib=float(df.rss_kib.max()/1048576),control=len(check),same_raw=int(check.same_raw.sum()),

@@ -2,7 +2,11 @@
 
 [Abrir la edición privada](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site) · [Descargar el ZIP](Jupyter_Book_Bitcoin.zip)
 
-Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 33 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, el tablero, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
+Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 45 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, los dos tableros, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
+
+## Entregable 1 · Selección de referentes y piloto
+
+Los capítulos 34 a 45 cubren desde el [registro de búsqueda](e1-34.md) hasta la [matriz de requisitos](../protocol/cumplimiento_e1_parte3.md). Los cuadernos 13 a 20 reproducen la revisión dirigida, el diagnóstico de B1 y las pruebas de evaluación. La [guía por niveles](../protocol/run_validation.md) separa la reproducción de la bitácora del uso de los originales y de una nueva generación. [Atlas del piloto](atlas_piloto.pdf).
 
 ## Entregable 1 · Definición del problema y análisis exploratorio
 
@@ -32,16 +36,21 @@ Las 14 secciones nuevas se pueden abrir desde [la introducción](e1-01.md). La e
 Usa Python 3.12 y un entorno virtual separado para Jupyter Book. Desde la raíz del repositorio, con el entorno activo, ejecuta
 
 ```bash
-python -m pip install -r requirements-eda.txt
+python -m pip install -r requirements-eda.txt fonttools==4.69.1
 python book_figures.py
 python -m src.visualization
+python -m src.review_flow
+python -m src.pilot_replay
+python -m src.pilot_figures
 python run_notebooks.py
 python -m unittest discover -s replication -v
 python -m unittest discover -s tests -v
 python build_book.py
 ```
 
-Los cuadernos se ejecutan por separado con IPython sin servicios externos. En la raíz del ZIP extraído también funcionan la instalación desde `requirements-eda.txt`, la ejecución de `run_notebooks.py`, la regeneración de las 25 figuras con `python -m src.visualization` y las pruebas de `tests`. Para compilar de nuevo el libro y ejecutar las pruebas de `replication` usa el repositorio completo. La copia alojada sirve material estático y ejercicios en el navegador.
+Los cuadernos se ejecutan por separado con IPython sin servicios externos. En la raíz del ZIP extraído también funcionan la instalación desde `requirements-eda.txt`, la ejecución de `run_notebooks.py`, las 25 figuras del corpus con `python -m src.visualization`, las ocho del piloto con `python -m src.pilot_figures` y las pruebas de `tests`. Para compilar de nuevo el libro y ejecutar las pruebas de `replication` usa el repositorio completo. La copia alojada sirve material estático y ejercicios en el navegador.
+
+La compilación de esta edición usó FontTools 4.69.1 para incrustar fuentes en los PDF. Con la versión 4.61.1 se observaron archivos PDF de distinto tamaño. Para comprobar la reproducción exacta, compara el ZIP generado con la copia de `jbook` antes de sustituirla.
 
 El programa compila el libro con Jupyter Book 1, lee los archivos CSV de la investigación, valida los enlaces locales y crea la versión navegable en `book-dist/index.html`. El HTML intermedio de Sphinx todavía no incluye la transformación a MathML, las fichas ni la copia de los recursos, por lo que se utiliza siempre la carpeta de salida final. El ZIP queda en `book-dist/Jupyter_Book_Bitcoin.zip`. Para actualizar la copia descargable del repositorio, sustituye el ZIP de esta carpeta por el nuevo archivo.
 

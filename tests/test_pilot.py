@@ -33,6 +33,14 @@ class Pilot(unittest.TestCase):
         self.assertEqual(a['literal'],a['citations'])
         for r in ['',self.raw[:20],'[]','{}','null','[0,0,0,0,0]',self.raw.replace('"dimension": "M"','"dimension":"M","dimension":"M"')]:
             self.assertEqual(audit_window(r,self.source)['grades'],[INVALID]*5)
+    def test_blind_pairing(self):
+        from src.pilot_agreement import pair
+        a={('x','C'):('2',{'S001','S002'},'one'),('y','C'):('NE',set(),'two')}
+        b={('x','C'):('1',{'S002','S003'},'one'),('z','C'):('0',{'S001'},'three')}
+        out=pair(a,b,B=10)[1]
+        self.assertEqual(out['paired'],1)
+        self.assertAlmostEqual(out['jaccard'],1/3)
+        self.assertEqual(out['unpaired_or_pending'],39)
     def test_abstention_and_zero(self):
         self.labels[0]['grade']='0'
         self.labels[0]['episodes'][0]['grade']='0'
@@ -98,6 +106,30 @@ class Pilot(unittest.TestCase):
         self.assertEqual((d['total'],d['sought'],d['assessed'],d['studies']),(191,29,24,9))
         m=read(RES/'review'/'frequencies.csv')
         self.assertTrue(m[m.code.isin(['B1','B2','B3'])].studies.eq(0).all())
+    def test_shared_pilot(self):
+        p=RES/'pilot'
+        rows=[json.loads(l) for l in (p/'requests.jsonl').read_text().splitlines()]
+        main=[r for r in rows if r['run']=='main']
+        control=[r for r in rows if r['run']=='control']
+        self.assertEqual((len(main),len(control)),(29,3))
+        self.assertEqual({r['version'] for r in rows},set(read(SPL/'validation.csv').id_version))
+        self.assertEqual({r['request_hash'] for r in control},{r['request_hash'] for r in main if r['batch']==1})
+        for r in rows:
+            self.assertFalse({'raw','response','source','ids','review','quotes'}&set(r))
+            self.assertEqual(r['stage'],'validation')
+            self.assertEqual(r['model'],'B1')
+            self.assertEqual(r['protocol_sha256'],digest(PRO/'pilot_e1.json'))
+            self.assertEqual(r['weights_sha256'],'dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee')
+            self.assertLessEqual(r['output_tokens'],1024)
+            self.assertIsNone(r['support'])
+        docs=summarize(rows,False)
+        self.assertEqual(len(docs),17)
+        totals=json.loads((p/'summary.json').read_text())
+        self.assertEqual(totals['tokens_in'],int(docs.input_tokens.sum()))
+        self.assertEqual(totals['tokens_out'],int(docs.output_tokens.sum()))
+        self.assertEqual(totals['bad_windows'],int(docs.bad_windows.sum()))
+        self.assertAlmostEqual(totals['main_sec'],docs.share_s.sum())
+        self.assertIsNone(totals['S'])
     def test_tie_and_cost(self):
         from src.pilot_compare import rank,costs,practical,paired_loss
         m={k:dict(S=.6) for k in self.p}

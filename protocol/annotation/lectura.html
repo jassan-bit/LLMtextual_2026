@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Lectura independiente de noticias · BTC</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui;color:#17344b;background:#f6f9fb;margin:0}
+main{max-width:1340px;margin:auto;padding:24px 4% 50px}h1{font:600 2.2rem Georgia;color:#133f64;line-height:1.2;margin:8px 0}
+h2{font-size:1.13rem;margin:0 0 12px}p{margin:8px 0 15px}strong,small{color:#076b62}
+small{font-weight:700;letter-spacing:.05rem}section{background:white;border:1px solid #d9e3eb;border-radius:10px;padding:20px;min-width:0}
+#work{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin-top:14px}#work[hidden]{display:none}
+.tools{display:flex;gap:14px;flex-wrap:wrap;align-items:end}
+input,textarea,button,select{font:inherit;color:inherit;border:1px solid #c6d5df;background:white;border-radius:6px;padding:7px 10px;max-width:100%}
+input,textarea,select{display:block;font-weight:400;width:100%}button{cursor:pointer}button.primary{background:#09675e;color:white;border:1px solid #09675e}
+button:disabled{opacity:.55;cursor:default}label{display:block;font-size:.9rem;font-weight:600;min-width:0}
+#passages{max-height:72vh;overflow:auto;padding-right:10px}#passages p{white-space:pre-wrap;overflow-wrap:anywhere;font:1.04rem/1.64 Georgia}
+#passages button{font-size:.75rem;background:#e2f4ee;font-weight:700;padding:3px 8px;color:#13544d}
+#form{display:grid;gap:10px}textarea{resize:vertical;min-height:65px}
+#msg,#progress{color:#00685e;font-weight:600}#msg[data-error="1"]{color:#93401b}
+details{margin:1rem 0}summary{cursor:pointer;font-weight:650}#grade-note{padding:10px;background:#eaf2f8;border-radius:6px}
+@media(max-width:860px){#work{grid-template-columns:1fr}#passages{max-height:46vh}main{padding:16px}h1{font-size:1.8rem}}
+</style></head>
+<body><main>
+<small>BITCOIN &nbsp; / &nbsp; RÚBRICA V2</small>
+<h1>Lectura independiente</h1>
+<p>Trabaja con el archivo de tu plaza. El contenido se procesa en esta pestaña sin enviarse por la red. Descarga tu avance antes de cerrar.</p>
+<section>
+<div class="tools">
+<label>Paquete de lectura (.jsonl)<input id="load" type="file" accept=".jsonl,.txt"></label>
+<label>Recuperar avance (.json)<input id="saved" type="file" accept=".json" disabled></label>
+<button id="download" class="primary" disabled>Descargar avance</button>
+</div>
+<p id="msg" role="status">El custodio genera cada paquete con el comando python -m src.pilot_kit --private.</p>
+<details><summary>Cómo registrar la evidencia</summary>
+<p>Elige el grado siguiendo la rúbrica v2. Conserva el actor, el hecho y su relación con Bitcoin. El cero exige evidencia afirmativa. Para NE, registra qué información hace falta. Un juicio pendiente queda vacío. Revisa las prácticas antes de la doble lectura.</p>
+<p>Pulsa el identificador de una oración para añadir su texto literal o copia el fragmento exacto con ese identificador. Una línea por evidencia en el formato S001 | fragmento. El control busca coincidencias literales. Juzga tú si la evidencia establece el hecho. Si hay varios episodios, conserva en el motivo la distinción entre actores y obligaciones y registra en el formulario el episodio que determina el grado.</p>
+</details>
+</section>
+<div id="work" hidden>
+<section>
+<div class="tools"><label>Caso<select id="case"></select></label><button id="prev">Anterior</button><button id="next">Siguiente</button></div>
+<p id="progress"></p><div id="passages"></div>
+</section>
+<section>
+<h2>Decisión por dimensión</h2>
+<div id="form">
+<label>Dimensión<select id="dim"><option value="M">M · Mercado</option><option value="C">C · Crédito o contraparte</option><option value="L">L · Liquidez</option><option value="R">R · Regulación y asuntos legales</option><option value="U">U · Incertidumbre</option></select></label>
+<div id="grade-note"></div>
+<label>Grado<select id="grade"><option value="">Pendiente</option><option>NE</option><option>0</option><option>1</option><option>2</option><option>3</option></select></label>
+<label>Actor<input id="actor"></label>
+<label>Hecho y obligación o mecanismo<input id="event"></label>
+<label>Exposición a BTC<input id="exposure"></label>
+<label id="missing-area">Información que falta para decidir<textarea id="missing"></textarea></label>
+<label>Oraciones y fragmentos literales<textarea id="citations" placeholder="S001 | fragmento literal"></textarea></label>
+<label>Motivo del juicio<textarea id="reason"></textarea></label>
+<button class="primary" id="advance">Validar y pasar a la siguiente dimensión</button>
+</div></section></div></main>
+<script>
+'use strict';
+const el=k=>document.getElementById(k);
+const codes='MCLRU', fields=['grade','actor','event','exposure','missing','citations','reason'];
+const questions={M:'¿Qué ocurrió con el precio de BTC o la valoración de una posición expuesta?',C:'¿Quién debía cumplir qué obligación y qué documenta el texto sobre su cumplimiento?',L:'¿Se pudieron ejecutar retiros, pagos u operaciones?',R:'¿Qué autoridad actuó, en qué fase y con qué alcance para Bitcoin?',U:'¿Qué desenlace económico sigue abierto o se resolvió?'};
+let items=[], answers={},dirty=false, key='', signature='';
+function message(s,bad=false){el('msg').textContent=s;el('msg').dataset.error=bad?'1':'0'}
+function progress(){el('progress').textContent=Object.values(answers).filter(x=>x.checked).length+' de '+items.length*5+' decisiones validadas en esta copia.'}
+function readFields(){
+ const v=Object.fromEntries(fields.map(k=>[k,el(k).value]));
+ answers[key]={...v,checked:false};dirty=true;el('missing-area').hidden=v.grade!=='NE';progress()
+}
+function render(change=true){
+ const index=Number(el('case').value),item=items[index],d=el('dim').value;
+ key=item.id+'-'+d;
+ const current=answers[key]||{};
+ fields.forEach(f=>el(f).value=current[f]||'');
+ el('grade-note').textContent=questions[d];el('missing-area').hidden=el('grade').value!=='NE';
+ el('prev').disabled=index===0;el('next').disabled=index===items.length-1;
+ if(change){
+  const area=el('passages');area.replaceChildren();
+  for(const [id,source] of Object.entries(item.document)){
+   const btn=document.createElement('button'),p=document.createElement('p');
+   btn.textContent=id;btn.title='Añadir como evidencia literal';p.textContent=source;
+   btn.onclick=()=>{const t=el('citations');t.value+=(t.value?'\n':'')+id+' | '+source;readFields()};
+   area.append(btn,p)
+  }
+  area.scrollTop=0;
+ }
+ progress()
+}
+el('load').onchange=async ev=>{
+ const f=ev.target.files[0];if(!f)return;
+ if(dirty&&!confirm('Hay trabajo sin descargar. ¿Deseas cambiar el paquete?'))return;
+ try{
+  const txt=await f.text(),rows=txt.trim().split(/\r?\n/).map(x=>JSON.parse(x));
+  if(new Set(rows.map(x=>x.id)).size!==rows.length||rows.some(x=>!/^(PR|DO)[AB]\d{3}$/.test(x.id)||x.id[2]!==rows[0].id[2]||!x.document||!Object.keys(x.document).length||Object.entries(x.document).some(([id,s])=>! /^(T000|S\d{3,})$/.test(id)||typeof s!=='string')))throw 1;
+  const sig=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt)))).map(x=>x.toString(16).padStart(2,'0')).join('');
+  items=rows;answers={};signature=sig;dirty=false;
+  el('case').replaceChildren(...items.map((v,i)=>new Option((v.id.startsWith('PR')?'Práctica ':'Lectura ')+v.id,i)));
+  el('case').value='0';el('dim').value='M';el('work').hidden=false;el('download').disabled=false;el('saved').disabled=false;
+  render();message('Paquete cargado. Se muestran únicamente los casos de tu plaza.');
+ }catch(e){message('No se pudo leer este paquete. Usa el JSONL preparado para una sola plaza.',true)}
+};
+el('saved').onchange=async ev=>{
+ const f=ev.target.files[0];if(!f)return;
+ try{
+  const a=JSON.parse(await f.text());
+  if(a.signature!==signature||!a.answers||typeof a.answers!=='object')throw 1;
+  if(dirty&&!confirm('¿Reemplazar esta copia con el avance descargado?'))return;
+  answers=a.answers;dirty=false;render();message('Se recuperó el avance para este paquete.');
+ }catch{message('El avance no corresponde a este paquete.',true)}
+};
+fields.forEach(k=>el(k).oninput=readFields);
+el('case').onchange=()=>render();el('dim').onchange=()=>render(false);
+function move(offset){el('case').selectedIndex+=offset;el('dim').value='M';render()}
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);
+el('advance').onclick=()=>{
+ const r=answers[key],item=items[+el('case').value];
+ if(!r||!r.grade||!r.reason.trim())return message('Selecciona un grado y escribe el motivo.',true);
+ if(r.grade==='NE'){
+  if(!r.missing.trim())return message('Indica qué información falta.',true)
+ }else{
+  if(!r.actor.trim()||!r.event.trim()||!r.exposure.trim())return message('Incluye actor, evento y vínculo con BTC.',true);
+  const lines=r.citations.split(/\r?\n(?=(?:S\d{3,}|T000) \| )/);
+  if(lines.some(x=>{const pos=x.indexOf(' | '),id=x.slice(0,pos),s=x.slice(pos+3);return pos<1||!Object.hasOwn(item.document,id)||!s.trim()||!item.document[id].includes(s)}))return message('Comprueba cada cita y su identificador. Usa S001 | fragmento literal.',true);
+  r.missing='';
+ }
+ r.checked=true;r.date_utc=new Date().toISOString();dirty=true;message('Juicio registrado en esta pestaña. Descarga el avance para conservarlo.');
+ if(el('dim').selectedIndex<4){el('dim').selectedIndex++;render(false)}else if(!el('next').disabled)move(1);else progress()
+};
+el('download').onclick=()=>{
+ const href=URL.createObjectURL(new Blob([JSON.stringify({signature,rubric:'v2',answers},null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=href;a.download='lectura_'+items[0].id[2]+'.json';a.click();
+ setTimeout(()=>URL.revokeObjectURL(href),5000);dirty=false;message('Guarda la descarga en un lugar privado. Contiene citas de los textos.');
+};
+window.addEventListener('beforeunload',ev=>{if(dirty){ev.preventDefault();ev.returnValue=''}});
+</script></body></html>

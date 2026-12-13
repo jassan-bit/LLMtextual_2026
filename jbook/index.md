@@ -2,6 +2,10 @@
 
 <div class="intro">El estudio comparará diez modelos de lenguaje para identificar cinco señales de riesgo y respaldar cada calificación con una cita del texto original.</div>
 
+<a class="newbook" href="e1-34.html"><span><small>ENTREGABLE 1 · TERCERA PARTE</small>Selección de modelos y piloto de validación</span><span>Capítulos 34–45 →</span></a>
+
+<a class="quickeda" href="e1-43.html">Explorar el piloto de Qwen por documento y ventana →</a>
+
 <a class="newbook" href="e1-15.html"><span><small>ENTREGABLE 1 · SEGUNDA PARTE</small>Problema y análisis exploratorio del corpus</span><span>Capítulos 15–33 →</span></a>
 
 <a class="quickeda" href="e1-31.html">Explorar el tablero interactivo del corpus →</a>

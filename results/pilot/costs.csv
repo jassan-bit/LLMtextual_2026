@@ -1,0 +1,4 @@
+model,revision,stage,input_tokens,output_tokens,p50_s,p95_s,RSS_GiB,cost_1000,format_failures,retries
+Qwen/Qwen2.5-1.5B-Instruct,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,validation,72012,26688,1400.243441,1926.7880125999995,5.5050811767578125,NEst,29,0
+meta-llama/Llama-3.2-1B-Instruct,9213176726f574b556790deb65791e0c5aa438b6,validation,Sin ejecutar,Sin ejecutar,NEst,NEst,NEst,NEst,NEst,NEst
+google/gemma-2-2b-it,299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8,validation,Sin ejecutar,Sin ejecutar,NEst,NEst,NEst,NEst,NEst,NEst

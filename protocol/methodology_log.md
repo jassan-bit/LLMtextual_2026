@@ -15,3 +15,18 @@ Preparado por el asistente para Jassan Alberto Arteta Chavarro. La validación d
 | Mantener 0,02 provisional y sensibilidad | No se conoce costo económico real | Recalibrar potencia con piloto separado antes de abrir prueba |
 
 El inventario y el diagnóstico de IA ya se habían inspeccionado antes del registro interno. Toda modificación futura requiere nueva entrada fechada, responsable, evidencia previa disponible, motivo, impacto y decisión de repetir o declarar exploratorio el análisis. No sobrescribir una decisión previa.
+
+## 12 de diciembre de 2026 · tercera parte
+
+Se parte de main df0ede4772dde911e6f28d263e9e6218b02493db. Se comprobaron las 189 rutas anteriores y los ocho insumos originales. El custodio de la investigación es Jassan Alberto Arteta Chavarro. La implementación y lectura de tablas tuvieron asistencia de IA. No se atribuye una revisión a personas que no la efectuaron.
+
+| Decisión | Motivo y alcance | Evidencia |
+|---|---|---|
+| Retener B1–B3 como propuestas | No se demostró elegibilidad bibliográfica de las tres versiones. La lectura anónima de B2 y B3 devolvió 401. | [Criterios](review/criteria.md), [matriz](review/matrix.csv) y [enmienda no activada](review/amendment.md) |
+| Ejecutar solo el diagnóstico de B1 en validación | Pesos públicos con huella verificada. No se activan sustituciones. | [Plan local](pilot_e1.json), definido antes de generar y registrado en Git durante la ejecución en 4d55b2226f7f86b1eb43e3fc4909ee45bd3dc366 |
+| Mantener 29 ventanas y repetir un lote de tres entradas | El plan del EDA permite evaluar el contrato sin introducir una ventana distinta después de observar salidas. | Reserva de 1.024 tokens. Se vuelven a comprobar las ventanas comunes cuando estén disponibles los tres tokenizadores. |
+| Proponer doble lectura de 23 casos de ajuste y 17 de validación, más cinco prácticas de ajuste | Medir el acuerdo y cubrir toda la validación. No representa prevalencia natural. | [Instrucciones para lectores](annotation/README.md). Comprobar episodios compartidos antes de distribuir. |
+| Añadir recuento exploratorio de delimitadores y nombres de campo | Tras observar el formato de las primeras respuestas se incorporó un diagnóstico textual sin reparar ni regenerar. | [Evaluador técnico](../src/pilot_replay.py). Las 29 ventanas principales incumplieron el formato. |
+| Conservar la reserva conjunta | El piloto es de desarrollo y se conoce la respuesta de B1. Cualquier rediseño es exploratorio hasta su confirmación en material independiente. | Ninguna inferencia de esta etapa corresponde a 2025 ni a 2026. |
+
+El código del evaluador y los notebooks iniciales se conservaron en 53dc3f57efcba55ebee056014dea2d8ebf2adb5f. El registro no supone aprobación académica ni prerregistro externo. No se contratan API ni se difunden los textos o respuestas originales.

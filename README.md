@@ -1,10 +1,16 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+**[Parte 3 · Selección y piloto](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-34.html)** · [Tablero de validación](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-43.html) · [Matriz de cumplimiento](protocol/cumplimiento_e1_parte3.md) · [Cómo reproducir el piloto](protocol/run_validation.md)
+
+El libro reúne ocho páginas generales y 45 capítulos de E1. La [búsqueda dirigida](protocol/review/README.md) documenta 191 registros, nueve estudios de extracción transferibles y una matriz de 47 combinaciones de estudio y modelo. Solo B1 se ejecutó en validación con acceso local. Ninguna de sus 29 respuestas cumplió el formato requerido. La comparación de calidad permanece abierta por falta de tres sistemas elegibles y referencias humanas adjudicadas.
+
+[Protocolo de validación](protocol/pilot_e1.json) · [Formularios de doble lectura](protocol/annotation) · [Resultados técnicos](results/pilot) · [Atlas del piloto](jbook/atlas_piloto.pdf) · [20 notebooks](notebooks)
+
 **[Abrir el Jupyter Book de avances](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site)** · [Descargar la copia sin conexión](jbook/Jupyter_Book_Bitcoin.zip) · [Fuentes y compilación](jbook/README.md)
 
 [Parte 1 · Fundamentos](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-01.html) · [Parte 2 · Problema y corpus](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-15.html) · [Tablero del EDA](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-31.html)
 
-[Prerregistro interno](protocol/preregistration.md) · [Matriz de cumplimiento y autoevaluación](protocol/cumplimiento_e1_parte2.md) · [64 referencias](protocol/literatura_ampliada.csv) · [Atlas de 25 figuras](jbook/figuras_eda.pdf) · [12 notebooks](notebooks) · [26 ejercicios sintéticos](protocol/casos_sinteticos.csv)
+[Prerregistro interno](protocol/preregistration.md) · [Matriz de la segunda parte](protocol/cumplimiento_e1_parte2.md) · [64 referencias](protocol/literatura_ampliada.csv) · [Atlas de 25 figuras](jbook/figuras_eda.pdf) · [12 cuadernos anteriores](notebooks) · [26 ejercicios sintéticos](protocol/casos_sinteticos.csv)
 
 El enlace de lectura es privado. El libro presenta el estado del estudio, la cobertura mensual, los diez candidatos, el diagnóstico histórico y una demostración del verificador.
 

@@ -51,3 +51,17 @@ parts:
     - file: e1-31
     - file: e1-32
     - file: e1-33
+  - caption: Entregable 1 – Selección y piloto
+    chapters:
+    - file: e1-34
+    - file: e1-35
+    - file: e1-36
+    - file: e1-37
+    - file: e1-38
+    - file: e1-39
+    - file: e1-40
+    - file: e1-41
+    - file: e1-42
+    - file: e1-43
+    - file: e1-44
+    - file: e1-45

@@ -1,0 +1,4 @@
+left,right,difference,CI95,p,p_holm,delta,versus_margin,decision
+B1,B2,NEst,NEst,NEst,NEst,0.02,NEst,Faltan modelos y referencia adjudicada
+B1,B3,NEst,NEst,NEst,NEst,0.02,NEst,Faltan modelos y referencia adjudicada
+B2,B3,NEst,NEst,NEst,NEst,0.02,NEst,Faltan modelos y referencia adjudicada

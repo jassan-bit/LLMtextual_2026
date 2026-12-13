@@ -1,0 +1,20 @@
+Página,Sección,Requisito,Implementación,Evidencia,Archivo o enlace,Estado,Pendiente,Capítulo
+8,3.1,Búsqueda y trazabilidad,34 consultas y 64 antecedentes,191 registros con huella de exportación,protocol/review/queries.csv,Ejecutado,Las consultas web no son acceso a Scopus o WoS. Cinco peticiones HTTP 429.,34
+8,3.1,Selección y exclusiones,"Desduplicación, razones y flujo","26 duplicados, 24 textos evaluados, 9 incluidos",protocol/review/screening.csv,Ejecutado,Segunda revisión independiente y cinco textos sin recuperar.,34
+9,3.2,Matriz de evidencia,Una fila por estudio y versión o alias,"47 celdas rastreables, 23 alias separados",protocol/review/matrix.csv,Ejecutado,Auditar más fuentes y publicaciones finales.,35
+9,3.2,Seleccionar tres elegibles,"Frecuencia por versión, licencias y recursos",Tres propuestas sin respaldo exacto en la matriz. Solo B1 ejecutado.,protocol/review/amendment.md,Pendiente,"Validar alternativas, acceso y nueva selección documentada.",36
+9,3.3,Ficha técnica,"Arquitectura, pesos, contexto y recursos",Tres diagramas con dimensiones y revisiones,protocol/tokenizers.csv,Parcial,"Tokenizadores, ejecución y mediciones propias de B2 y B3.",37
+9,3.4,Comparación crítica,"Diferenciar etiqueta, evidencia y evento","Brecha motivada por S1, S4, S7 y S8",jbook/e1-36.md,Documentado,Contraste sobre los mismos eventos adjudicados.,36
+10,4.1,Piloto y presupuesto,"Una configuración, sin ajuste ni demostraciones","17 documentos de validación, 29 ventanas en B1",protocol/pilot_e1.json,Parcial,Revalidar ventanas con las tres versiones seleccionadas.,38
+10,4.1,Variabilidad y tamaño,Control determinista y reglas de potencia,"Tres repeticiones de control al nivel de solicitud, una por cada uno de tres documentos",results/pilot/summary.json,Parcial,Calcular potencia con diferencias reales por familia.,41
+10,4.1,Cierre y reserva,Identificadores y trazabilidad de exposición,Registro abierto. Sin evaluación de 2025 o 2026.,protocol/methodology_log.md,Documentado,Cierre definitivo antes de prueba.,38
+11,4.2,Condiciones comunes,"Pesos congelados, plantilla nativa y tope común",Configuración de ejecución local de B1,src/pilot_run.py,Parcial,Habilitar tres sistemas en igualdad de condiciones.,39
+11,4.3,Registro por ventana,"JSONL, hashes, recursos y estados técnicos",29 solicitudes principales y 3 de control,results/pilot/requests.jsonl,Ejecutado,Conservar los originales bajo custodia.,39
+11,4.3,Recalcular sin inferencia,Reproducción a partir de salidas,Pruebas de emparejamiento y reconstrucción,src/pilot_replay.py,Ejecutado,Adjuntar adjudicaciones para calcular calidad.,39
+12,4.4,Métricas primarias y secundarias,"S, F1 de tuplas, clases y respaldo","Controles artificiales de 1, 0,5 y 0,7",src/pilot_metrics.py,Parcial,Faltan etiquetas humanas con ambos estratos.,40
+12,4.4,Revisión humana,Rúbrica 0–2 y doble lectura preparada,Cinco prácticas y 40 casos por plaza,protocol/annotation/README.md,Pendiente,"Dos lectores, acuerdo y adjudicación independiente.",40
+13,5.1,Tablas de calidad y costo,"Recursos medidos por ventana, lote y documento",Tiempos y tokens de B1. NEst en las magnitudes sin soporte.,results/pilot/costs.csv,Parcial,"Desempeño, otros dos modelos y tarifa verificable.",41
+13,5.2,Orden y costo de decisión,Reglas de desempate y filtros por estado,Sin orden experimental ni curva calidad–costo por falta de los dos ejes.,src/pilot_compare.py,Pendiente,Tres resultados comparables y costo.,43
+13,5.3,Línea base y margen,Calculadora de sensibilidad y margen provisional,"δ de 0,02 y cuatro escenarios",jbook/e1-42.md,Parcial,Estimar S del referente y justificar el margen.,42
+14,5.4,Contrastes pareados,"Remuestreo agrupado, IC y Holm para tres pares","Ensayo de aritmética con entradas ficticias, tabla empírica sin contrastes",results/pilot/contrasts.csv,Pendiente,"Familias independientes, soporte, tres predicciones por caso.",42
+14,5.5,Discusión y límites,Diagnóstico de parada y validez,Tablero por ventana. Generalización acotada a Optech.,jbook/e1-44.md,Parcial,"Análisis por clase, actor y nueva fuente en muestra independiente.",44
