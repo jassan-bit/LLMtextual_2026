@@ -1,0 +1,4 @@
+first,second,ordered,id_version,id_noticia,group_id,sha256_version_textual,canonical,economic_events
+train,validation,True,0,0,0,0,0,
+train,calibration,True,0,0,0,0,0,
+validation,calibration,True,0,0,0,0,0,

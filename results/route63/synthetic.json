@@ -1,0 +1,286 @@
+[
+ {
+  "id": "compra_plan",
+  "material": "ficticio",
+  "entrada": "The company is considering buying 20 BTC.",
+  "referencia": "plan",
+  "prediccion": "hecho",
+  "criterio": "Se evalúa el estado de la compra y se conserva la cantidad.",
+  "esperado": 0.0,
+  "obtenido": 0.0
+ },
+ {
+  "id": "compra_hecho",
+  "material": "ficticio",
+  "entrada": "The company confirmed it bought 20 BTC.",
+  "referencia": "hecho",
+  "prediccion": "hecho",
+  "criterio": "Se evalúa el estado de la compra y se conserva la cantidad.",
+  "esperado": 1.0,
+  "obtenido": 1.0
+ },
+ {
+  "id": "retiros",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals.",
+  "referencia": "L3 y C=NE",
+  "prediccion": "L3 y C=NE",
+  "criterio": "La suspensión total no prueba impago.",
+  "esperado": [
+   "NE",
+   "NE",
+   "3",
+   "NE",
+   "NE"
+  ],
+  "obtenido": [
+   "NE",
+   "NE",
+   "3",
+   "NE",
+   "NE"
+  ]
+ },
+ {
+  "id": "actor",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals. Boreal updated its website.",
+  "referencia": "Atlas",
+  "prediccion": "Boreal",
+  "criterio": "Cita literal y actor incorrecto según la clave ficticia.",
+  "esperado": [
+   true,
+   0.0,
+   null
+  ],
+  "obtenido": [
+   true,
+   0.0,
+   null
+  ]
+ },
+ {
+  "id": "dos_oraciones",
+  "material": "ficticio",
+  "entrada": "Delta owed Sol 2 BTC by Monday. On Tuesday the full balance remained overdue.",
+  "referencia": "C2",
+  "prediccion": "C2",
+  "criterio": "La segunda oración prueba mora de la misma obligación.",
+  "esperado": [
+   "2",
+   2
+  ],
+  "obtenido": [
+   "2",
+   2
+  ]
+ },
+ {
+  "id": "falta",
+  "material": "ficticio",
+  "entrada": "Atlas changed its logo.",
+  "referencia": "NE",
+  "prediccion": "NE",
+  "criterio": "Se exige evidencia positiva para 0. Se verifica la etiqueta y su acierto.",
+  "esperado": [
+   "NE",
+   true
+  ],
+  "obtenido": [
+   "NE",
+   true
+  ]
+ },
+ {
+  "id": "normal",
+  "material": "ficticio",
+  "entrada": "Atlas processed all BTC withdrawals on time.",
+  "referencia": "0",
+  "prediccion": "0",
+  "criterio": "Se exige evidencia positiva para 0. Se verifica la etiqueta y su acierto.",
+  "esperado": [
+   "0",
+   true
+  ],
+  "obtenido": [
+   "0",
+   true
+  ]
+ },
+ {
+  "id": "abstención",
+  "material": "ficticio",
+  "entrada": "Atlas processed all BTC withdrawals on time.",
+  "referencia": "0",
+  "prediccion": "NE",
+  "criterio": "Se exige evidencia positiva para 0. Se verifica la etiqueta y su acierto.",
+  "esperado": [
+   "NE",
+   false
+  ],
+  "obtenido": [
+   "NE",
+   false
+  ]
+ },
+ {
+  "id": "negación",
+  "material": "ficticio",
+  "entrada": "Atlas did not suspend BTC withdrawals.",
+  "referencia": "No hay suspensión acreditada",
+  "prediccion": "suspensión",
+  "criterio": "La negación impide afirmar el hecho.",
+  "esperado": 0.0,
+  "obtenido": 0.0
+ },
+ {
+  "id": "bloque",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals.",
+  "referencia": "arreglo v2",
+  "prediccion": "```json\n[{\"dimension\": \"M\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for M\", \"episodes\": []}, {\"dimension\": \"C\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for C\", \"episodes\": []}, {\"dimension\": \"L\", \"grade\": \"3\", \"justification\": \"The statement describes the episode.\", \"missing_fact\": null, \"episodes\": [{\"actor\": \"Atlas\", \"event\": \"suspension\", \"exposure\": \"BTC withdrawals\", \"grade\": \"3\", \"sentence_ids\": [\"S001\"], \"quotes\": [\"Atlas suspended all BTC withdrawals.\"]}]}, {\"dimension\": \"R\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for R\", \"episodes\": []}, {\"dimension\": \"U\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for U\", \"episodes\": []}]\n```",
+  "criterio": "Se conserva la salida sintética sin reparar.",
+  "esperado": "delimitadores",
+  "obtenido": "delimitadores"
+ },
+ {
+  "id": "corte",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals.",
+  "referencia": "arreglo v2",
+  "prediccion": "[{\"dimension\": \"M\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for M\", \"episodes\": []}, {\"dimension\": \"C\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for C\", \"episodes\": []}, {\"dimension\": \"L\", \"grade\": \"3\", \"justification\": \"The statement describes the episode.\", \"missing_fact\": null, \"episodes\": [{\"actor\": \"Atlas\", \"event\": \"suspension\", \"exposure\": \"BTC withdrawals\", \"grade\": \"3\", \"sentence_ids\": [\"S001\"], \"quotes\": [\"Atlas suspended all BTC withdrawals.\"]}]}, {\"dimension\": \"R\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for R\", \"episodes\": []}, {\"dimension\": \"U\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for U\", \"episodes\": []}",
+  "criterio": "Se conserva la salida sintética sin reparar.",
+  "esperado": "fin incompleto",
+  "obtenido": "fin incompleto"
+ },
+ {
+  "id": "clave ausente",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals.",
+  "referencia": "arreglo v2",
+  "prediccion": "[{\"dimension\": \"M\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for M\", \"episodes\": []}, {\"dimension\": \"C\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for C\", \"episodes\": []}, {\"dimension\": \"L\", \"grade\": \"3\", \"missing_fact\": null, \"episodes\": [{\"actor\": \"Atlas\", \"event\": \"suspension\", \"exposure\": \"BTC withdrawals\", \"grade\": \"3\", \"sentence_ids\": [\"S001\"], \"quotes\": [\"Atlas suspended all BTC withdrawals.\"]}]}, {\"dimension\": \"R\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for R\", \"episodes\": []}, {\"dimension\": \"U\", \"grade\": \"NE\", \"justification\": \"The required fact is absent.\", \"missing_fact\": \"No explicit evidence for U\", \"episodes\": []}]",
+  "criterio": "Se conserva la salida sintética sin reparar.",
+  "esperado": "esquema",
+  "obtenido": "esquema"
+ },
+ {
+  "id": "vacía",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals.",
+  "referencia": "arreglo v2",
+  "prediccion": "",
+  "criterio": "Se conserva la salida sintética sin reparar.",
+  "esperado": "vacía",
+  "obtenido": "vacía"
+ },
+ {
+  "id": "json",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals.",
+  "referencia": "arreglo v2",
+  "prediccion": "!",
+  "criterio": "Se conserva la salida sintética sin reparar.",
+  "esperado": "sintaxis",
+  "obtenido": "sintaxis"
+ },
+ {
+  "id": "duplicado",
+  "material": "ficticio",
+  "entrada": "[{\"S001\": \"Maintenance is planned.\", \"S002\": \"Atlas suspended all BTC withdrawals.\"}]",
+  "referencia": "[('Atlas', 'suspension', 'BTC withdrawals', 'L', '3')]",
+  "prediccion": "[('Atlas', 'suspension', 'BTC withdrawals', 'L', '3'), ('Atlas', 'suspension', 'BTC withdrawals', 'L', '3')]",
+  "criterio": "VP, FP, FN y F1 en la prueba de multiplicidad.",
+  "esperado": [
+   1,
+   1,
+   0,
+   0.6666666666666666
+  ],
+  "obtenido": [
+   1,
+   1,
+   0,
+   0.6666666666666666
+  ]
+ },
+ {
+  "id": "solapamiento",
+  "material": "ficticio",
+  "entrada": "[{\"S001\": \"Maintenance is planned.\", \"S002\": \"Atlas suspended all BTC withdrawals.\"}, {\"S002\": \"Atlas suspended all BTC withdrawals.\", \"S003\": \"After reopening, Atlas suspended all BTC withdrawals again on Friday.\"}]",
+  "referencia": "[('Atlas', 'suspension', 'BTC withdrawals', 'L', '3')]",
+  "prediccion": "[('Atlas', 'suspension', 'BTC withdrawals', 'L', '3')]",
+  "criterio": "VP, FP, FN y F1 en la prueba de multiplicidad.",
+  "esperado": [
+   1,
+   0,
+   0,
+   1.0
+  ],
+  "obtenido": [
+   1,
+   0,
+   0,
+   1.0
+  ]
+ },
+ {
+  "id": "dos_episodios",
+  "material": "ficticio",
+  "entrada": "[{\"S001\": \"Maintenance is planned.\", \"S002\": \"Atlas suspended all BTC withdrawals.\"}, {\"S002\": \"Atlas suspended all BTC withdrawals.\", \"S003\": \"After reopening, Atlas suspended all BTC withdrawals again on Friday.\"}]",
+  "referencia": "[('Atlas', 'suspension', 'BTC withdrawals', 'L', '3'), ('Atlas', 'suspension', 'BTC withdrawals', 'L', '3')]",
+  "prediccion": "[('Atlas', 'suspension', 'BTC withdrawals', 'L', '3'), ('Atlas', 'suspension', 'BTC withdrawals', 'L', '3')]",
+  "criterio": "VP, FP, FN y F1 en la prueba de multiplicidad.",
+  "esperado": [
+   2,
+   0,
+   0,
+   1.0
+  ],
+  "obtenido": [
+   2,
+   0,
+   0,
+   1.0
+  ]
+ },
+ {
+  "id": "entidad",
+  "material": "ficticio",
+  "entrada": "Banco del Norte",
+  "referencia": "[0,15) ORG",
+  "prediccion": "[10,15) ORG",
+  "criterio": "Subcadena con límite inicial incorrecto.",
+  "esperado": 0.0,
+  "obtenido": 0.0
+ },
+ {
+  "id": "qa_respuesta respaldada",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals.",
+  "referencia": "['Atlas']",
+  "prediccion": "Atlas",
+  "criterio": "¿Quién suspendió los retiros?",
+  "esperado": "respuesta respaldada",
+  "obtenido": "respuesta respaldada"
+ },
+ {
+  "id": "qa_rechazo indebido",
+  "material": "ficticio",
+  "entrada": "Atlas suspended all BTC withdrawals.",
+  "referencia": "['Atlas']",
+  "prediccion": "None",
+  "criterio": "¿Quién suspendió los retiros?",
+  "esperado": "rechazo indebido",
+  "obtenido": "rechazo indebido"
+ },
+ {
+  "id": "qa_abstención correcta",
+  "material": "ficticio",
+  "entrada": "No actor was named.",
+  "referencia": "[]",
+  "prediccion": "None",
+  "criterio": "¿Quién suspendió los retiros?",
+  "esperado": "abstención correcta",
+  "obtenido": "abstención correcta"
+ }
+]

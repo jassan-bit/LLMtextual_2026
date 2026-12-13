@@ -1,0 +1,35 @@
+{
+  "id": "E1-6.3-occ-v1",
+  "date_co": "2026-12-13",
+  "base": "99701a9bc929d28e401deeb035a8bf46db3c2e24",
+  "state": "Exploración posterior al diagnóstico de B1, anterior a los controles de multiplicidad. Sin aprobación confirmatoria.",
+  "contract": "v2",
+  "scope": "Desarrollo. Sin generación ni acceso a textos de prueba.",
+  "primary": "S",
+  "route": "6.3",
+  "metric": "micro-F1 de tuplas completas",
+  "keys": [
+    "actor",
+    "event",
+    "exposure",
+    "dimension",
+    "grade"
+  ],
+  "rule": "Igualdad exacta de cinco campos canónicos por versión. Sin equivalencias implícitas. Capacidad unitaria de cada referencia y predicción. Multiplicidad dentro de la ventana. Para ventanas distintas, colapsar solo evidencias idénticas localizadas en el solapamiento documentado y con texto coincidente. Conservar máximo de copias locales por firma. No confundir cita distinta con certeza de hecho distinto. Marcar colisiones para revisión.",
+  "invalid": "Fallo global elimina extracciones de la versión. Fallo local elimina las de esa dimensión. Conservar todas las referencias y el fallo. Ausencia de referencia o evidencia por juzgar impide la métrica afectada.",
+  "empty": "Cociente indefinido se publica como nulo. Dos listas vacías aportan 0,0,0 al corpus. Reportar cobertura y fallos por separado.",
+  "group": "familias adjudicadas completas, ordenadas por su primera fecha e ID",
+  "seed": 1701,
+  "replicas": 10000,
+  "block": [
+    1,
+    4,
+    2,
+    8
+  ],
+  "alpha": 0.05,
+  "adjustment": "Holm para S en B1-B2, B1-B3, B2-B3. IC marginales. F1 diagnóstico.",
+  "delta": 0.02,
+  "aliases": {},
+  "inference_enabled": false
+}

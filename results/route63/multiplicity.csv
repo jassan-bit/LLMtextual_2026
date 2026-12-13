@@ -1,0 +1,4 @@
+case,old_vp,old_f1,overlap,copies,tp,fp,fn,precision,recall,f1
+duplicado,1,1,0,1,1,1,0,0.5,1,0.66666667
+solapamiento,1,1,1,0,1,0,0,1,1,1
+dos_episodios,1,1,0,0,2,0,0,1,1,1

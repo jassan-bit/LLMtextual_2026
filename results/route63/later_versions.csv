@@ -1,0 +1,8 @@
+id_version,id_noticia,date,stage,owned,use
+v_9026396f80e0d8a7bf8216,btc_7fb93917f70d847844b92b,2024-07-02,validation,train,revision_audit
+v_f0606b2b83e955671e7668,btc_7fb93917f70d847844b92b,2024-07-03,validation,train,revision_audit
+v_589fc06c24392eae00edf2,btc_1654297f7316b95ad8bcf1,2024-07-16,validation,train,revision_audit
+v_180e4a97ce72a4ca61f0fb,btc_73eedb2829c96745f9e2c7,2024-08-05,validation,train,revision_audit
+v_231cd3129e46976eea996a,btc_31dfbd8c630c89f5286fbc,2024-08-05,validation,train,revision_audit
+v_dd405720e21fe4695a9e42,btc_f00c5f5d763ec321f368ac,2024-08-05,validation,train,revision_audit
+v_86350a4bcc91a770d37fc6,btc_12276c7aaff593ba1ce573,2024-12-21,calibration,validation,revision_audit

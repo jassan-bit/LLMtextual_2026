@@ -1,0 +1,32 @@
+{
+ "pilot": {
+  "documents": 17,
+  "requests": 29,
+  "control": 3,
+  "bad_windows": 29,
+  "valid_documents": 0,
+  "at_limit": 19,
+  "eos": 10,
+  "same_raw": 3,
+  "tokens_in": 72012,
+  "tokens_out": 26688,
+  "fenced": 29,
+  "key_absent": 28,
+  "invalid_dimensions": 85,
+  "affected_documents": 13,
+  "S": null,
+  "events_f1": null,
+  "semantic_support": null
+ },
+ "annotation": {
+  "practice": 5,
+  "double": 40,
+  "readers_assigned": null,
+  "adjudicated_in_forms": 0
+ },
+ "economic_families": null,
+ "measured_facts": null,
+ "missing_fact_fields": null,
+ "cross_sentence_episodes": null,
+ "confirmed_republications": null
+}

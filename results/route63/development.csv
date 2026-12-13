@@ -1,0 +1,5 @@
+stage,docs,sentences,with_neg,hits,neg_sentences,multi,stories_revised,revisions,crossing
+train,76,5130,75,774,663,0,75,168,5
+validation,17,1097,17,141,132,0,17,21,1
+calibration,7,759,7,74,70,0,7,8,0
+development,100,6986,99,989,865,0,99,197,6
