@@ -1,0 +1,14 @@
+{
+  "day": "2026-12-13",
+  "compute": "CPU",
+  "mode": "playground",
+  "repo": "jassan-bit/LLMtextual_2026",
+  "github_read": true,
+  "revisions": {
+    "B1": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "B2": "9213176726f574b556790deb65791e0c5aa438b6",
+    "B3": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8"
+  },
+  "check": "Pinned model metadata, tokenizer and first weight file via HEAD. No inference in this step.",
+  "generation_attempts_at_check": 0
+}
