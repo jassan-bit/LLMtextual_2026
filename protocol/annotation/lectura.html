@@ -92,7 +92,7 @@ el('load').onchange=async ev=>{
  if(dirty&&!confirm('Hay trabajo sin descargar. ¿Deseas cambiar el paquete?'))return;
  try{
   const txt=await f.text(),rows=txt.trim().split(/\r?\n/).map(x=>JSON.parse(x));
-  if(new Set(rows.map(x=>x.id)).size!==rows.length||rows.some(x=>!/^(PR|DO)[AB]\d{3}$/.test(x.id)||x.id[2]!==rows[0].id[2]||!x.document||!Object.keys(x.document).length||Object.entries(x.document).some(([id,s])=>! /^(T000|S\d{3,})$/.test(id)||typeof s!=='string')))throw 1;
+  if(new Set(rows.map(x=>x.id)).size!==rows.length||rows.some(x=>!/^(PR|DO)[AB]\d{2}$/.test(x.id)||x.id[2]!==rows[0].id[2]||!x.document||!Object.keys(x.document).length||Object.entries(x.document).some(([id,s])=>! /^(T000|S\d{3,})$/.test(id)||typeof s!=='string')))throw 1;
   const sig=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt)))).map(x=>x.toString(16).padStart(2,'0')).join('');
   items=rows;answers={};signature=sig;dirty=false;
   el('case').replaceChildren(...items.map((v,i)=>new Option((v.id.startsWith('PR')?'Práctica ':'Lectura ')+v.id,i)));

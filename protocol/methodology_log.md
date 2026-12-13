@@ -50,3 +50,9 @@ Revisión preparada para Jassan Alberto Arteta Chavarro. Sin atribuir aprobació
 - Las simulaciones ficticias se añadieron después de observar el fallo técnico de B1. El segundo barrido de 1.000 a 3.000 familias responde a la potencia insuficiente del primero. El escenario temporal aconseja recalibrar el contraste antes de cerrar el diseño. No se altera la evaluación con base en resultados de reserva.
 - La matriz documental reconoce el trabajo disponible y deja abierta la selección. Se mantienen las dos reservas cerradas y la obligación de pedir autorización antes de cualquier inferencia. La posible comparación de dos condiciones de B1 solo estudiaría el formato.
 
+
+## 13 de diciembre de 2026 · Piloto técnico de Colab
+
+Jassan autorizó una única campaña de validación de hasta 174 solicitudes, en la A100 de su plan, sin compras ni cambios de licencia. Una celda temporal de Colab invocó el paquete de la revisión d8b7a3e6841b25f9ab7bf6bff2409221c5335a70. El dispositivo observado fue NVIDIA A100-SXM4-80GB. Los tres accesos y las 174 longitudes se comprobaron antes de generar. El registro se crea directamente en el repositorio privado. La sesión de GPU conserva los textos y las salidas literales temporalmente. Las particiones reservadas se mantienen cerradas.
+
+La plantilla de lectura original exigía tres dígitos tras la plaza. Los códigos generados por la asignación usan dos. Se corrigió el control sin cambiar casos, lectores, rúbrica, orden ni grados. La nueva vista local reúne los 17 boletines de cada plaza con sus anclas de decisión. El análisis posterior de fallos usa categorías cerradas sin recuperar respuestas mal formadas ni hacer nuevas llamadas. La comparación de formato es exploratoria.

@@ -32,3 +32,17 @@ python -m src.pilot_agreement data/lectura_A.json data/lectura_B.json
 ```
 
 La función exige la huella del paquete, usa únicamente el tramo de doble lectura y empareja casos por versión y señal. Separa pendientes y NE, comprueba las citas y produce por señal el número de pares, el acuerdo previo y las coincidencias de oraciones. Usa la agrupación documental provisional y reporta los intervalos que admite el soporte. Si la revisión de eventos cambia las agrupaciones, fijar el nuevo manifiesto antes de interpretar los intervalos. No se producen etiquetas de consenso de forma automática.
+
+## Lectura de los 17 boletines de validación
+
+Una vez creado el subconjunto autorizado con `src.colab_validation`, ejecutar en una carpeta privada fuera del repositorio
+
+~~~bash
+python -m src.colab_forms ../validacion_privada
+~~~
+
+Se generan dos páginas HTML independientes, una por lector. Cada página contiene los 17 boletines en el orden de su paquete, la pregunta y los cinco niveles de la rúbrica de cada señal. Entregar solo la copia asignada. Abrir el archivo descargado en un navegador local, sin instalar nada. La plantilla de este repositorio está vacía por diseño.
+
+Cada persona valida 85 decisiones. Para NE detallar el dato ausente y razonar la decisión. En un grado de 0 a 3 registrar cada episodio con su actor, hecho, exposición y citas literales. Hacer clic en los identificadores de las oraciones en el orden de aparición. El grado de la dimensión coincide con el máximo de sus episodios. Las respuestas numéricas conservan los episodios en el campo `episodes` y el episodio principal en los campos del formulario. Mantener el anexo de ocurrencias para los demás campos de la ruta 6.3.
+
+Descargar el avance antes de cerrar. «Recuperar avance» exige la misma plaza y huella. El responsable recoge `lectura_A.json` y `lectura_B.json` por separado, comprueba el acuerdo previo y reserva el consenso para después. Los paquetes con contenido, las citas y los juicios se mantienen fuera de Git. La ronda de 17 no sustituye a los 40 casos de desarrollo.
