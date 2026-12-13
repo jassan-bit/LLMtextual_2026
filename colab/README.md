@@ -1,8 +1,8 @@
 # Validación de cinco señales de riesgo de Bitcoin
 
-[Cuaderno privado de trabajo](https://colab.research.google.com/drive/1u0dHBIVj3RzPWi3P-7LqGWL6rNniNmkv) · [Fuente limpia](LLMtextual.ipynb) · [Plan](../protocol/route63/plan.json)
+[Abrir desde GitHub en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/LLMtextual.ipynb) · [Fuente limpia](LLMtextual.ipynb) · [Plan](../protocol/route63/plan.json)
 
-El 13 de diciembre de 2026 se autorizó hasta un máximo de 174 solicitudes en Colab Pro+, con los permisos vigentes, sin aceptar licencias ni adquirir unidades adicionales. La copia de trabajo conserva el cuaderno original con el que hubo edición simultánea. La versión 25 permanece desactivada y fuera del lote de cuadernos.
+El 13 de diciembre de 2026 se autorizó hasta un máximo de 174 solicitudes en Colab Pro+, con los permisos vigentes, sin aceptar licencias ni adquirir unidades adicionales. El repositorio privado es el único destino de los resultados permitidos. La ejecución no monta ninguna unidad externa. El cuaderno actual tiene una configuración L4 y se abre desde GitHub. La versión 25 permanece desactivada y fuera del lote de cuadernos.
 
 ## Alcance
 
@@ -27,12 +27,13 @@ python -m unittest discover -s tests -p 'test_*colab*.py' -v
 2. Para regenerar el paquete de código, usar una ruta de salida nueva fuera del repositorio. La selección de textos requiere custodia autorizada. El segundo comando comprueba la huella del corpus y escribe solamente el subconjunto de validación y los paquetes para lectura privada.
 
 ~~~bash
-python colab/pack_session.py ../LLM_E1_v2.zip
+python colab/pack_session.py ../LLM_E1_GitHub.zip
 python -m src.colab_validation /ruta/privada/corpus_btc_v1.csv ../validacion_privada
 ~~~
 
-3. Conservar el ZIP de código y validation_17.json en la carpeta privada LLM_BTC_privado de Mi unidad. El cuaderno verifica ambas huellas. El código excluye datos de entrenamiento y reserva del paquete. Las respuestas originales permanecen en results/E1-COLAB-VALIDACION-01 dentro de esa carpeta privada. Los archivos .attempt reservan cada llamada antes de generar. Si hay un intento sin resultado, detener la ejecución y revisar la incidencia. No eliminar marcas para repetir errores. No ejecutar dos sesiones a la vez.
-4. La lectura de modelos restringidos usa el secreto de Colab HF_TOKEN con acceso de lectura y permisos del titular. Los pesos se verifican contra las revisiones del proveedor y permanecen en almacenamiento temporal. Nunca registrar credenciales, paquetes de lectura, predicciones originales ni citas en Git.
-5. La asignación ciega selecciona las 17 versiones de validación dentro del plan original. El custodio debe entregar por separado cada paquete al lector correspondiente tras confirmar su autorización. Registrar grado, cita y episodio por dimensión. Verificar vínculos entre historias, calcular acuerdo antes del consenso y adjudicar las diferencias. La lectura de validación no cubre los casos de práctica y entrenamiento. El modelo y las condiciones deben permanecer ocultos durante las revisiones de evidencia.
+3. Abrir el cuaderno desde GitHub y permitir la lectura del repositorio privado solo si la cuenta está autorizada. Usar el secreto GITHUB_TOKEN con permisos de contenido limitados a este repositorio. El programa verifica que el repositorio es privado y comprueba la huella del código antes de usarlo. Elegir el archivo validation_17.json en el selector de la sesión temporal. El corpus completo y el archivo de validación no se suben a GitHub.
+4. La lectura de los modelos restringidos usa HF_TOKEN con el acceso aprobado por cada titular. No se aceptan licencias automáticamente. Los pesos se verifican y permanecen en la sesión temporal. Los textos, respuestas originales y citas se pierden al liberar la sesión. Esta limitación afecta a una futura revisión humana de las salidas originales.
+5. Cada condición se reserva por creación exclusiva en results/colab/E1-COLAB-VALIDACION-01 antes de generar. El programa conserva temporalmente cada salida y el intento. Solo publica al completar una condición los conteos, grados, identificadores seudónimos de versión, huellas de salida, indicadores de formato, tiempos y consumo. Una reserva sin resultados requiere revisar el incidente. No se autoriza borrar la marca ni repetir los fallos. El límite es 174 solicitudes entre todas las sesiones.
+6. La asignación ciega selecciona las 17 versiones de validación dentro del plan original. El custodio debe entregar por separado cada paquete al lector correspondiente tras confirmar su autorización. Registrar grado, cita y episodio por dimensión. Verificar vínculos entre historias, calcular acuerdo antes del consenso y adjudicar las diferencias. La lectura de validación no cubre los casos de práctica y entrenamiento. El modelo y las condiciones deben permanecer ocultos durante las revisiones de evidencia.
 
 Los resultados de formato son diagnósticos técnicos. Hasta disponer de juicios humanos, las métricas S y micro-F1 comparadas quedan sin estimar. Los tiempos y tokens no se convierten a costo monetario sin una tarifa comprobada.

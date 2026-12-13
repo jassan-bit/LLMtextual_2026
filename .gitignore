@@ -45,3 +45,4 @@ __pycache__/
 **/consenso_validacion.csv
 *.attempt
 /colab/*.zip
+!/colab/LLM_E1_GitHub.zip

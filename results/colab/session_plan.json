@@ -26,7 +26,7 @@
     "ram_gb": 12.67,
     "gpu": false
   },
-  "session_archive_sha256": "c459817519926d03153a9c976df0c69ef09fa5a59ab53ea88a187d7eff50ae89",
+  "session_archive_sha256": "0e7685c37e3fb0610aade33a2b60bcc6983282e4c6cc012646146abd76326999",
   "validation_json_sha256": "2a0a757c53b95f2e0cb938ca4033655b786bfb03c31c3c4cb32748cc9ee42ff6",
   "forms": {
     "reader_A": 85,
@@ -35,5 +35,16 @@
     "assignment": "pending"
   },
   "gates": "Solo revisiones accesibles, sin aceptar licencias. Los intentos restringen la reanudación.",
-  "human_evaluation": null
+  "human_evaluation": null,
+  "persistence": "GitHub privado exclusivamente para derivados permitidos",
+  "gpu_probe": {
+    "requested": "A100",
+    "assigned": "L4",
+    "gpu_visible": true,
+    "ram_gb": 52.96,
+    "runtime_released": true,
+    "generation_attempts": 0,
+    "billable_units": null
+  },
+  "raw_data": "temporary runtime only"
 }

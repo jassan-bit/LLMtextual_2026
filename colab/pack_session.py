@@ -6,7 +6,7 @@ sys.path.insert(0,str(root))
 from src.colab_validation import pack
 
 NAMES=('src/__init__.py src/common.py src/route63.py src/pilot_metrics.py src/evaluation.py '
-       'src/route63_colab.py src/colab_session.py replication/extraction.py replication/verifier.py '
+       'src/route63_colab.py src/colab_session.py src/colab_ledger.py replication/extraction.py replication/verifier.py '
        'protocol/splits/validation.csv protocol/tokenizers.csv protocol/preregistration.json '
        'protocol/input_hashes.sha256 protocol/prompt_v2.txt protocol/extraction.schema.json '
        'protocol/route63/plan.json protocol/route63/format_en.txt').split()

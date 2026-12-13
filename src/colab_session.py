@@ -1,4 +1,4 @@
-"""E1 two-arm replication. Drive holds response records. Local GPU storage holds weights."""
+"""E1 two-arm replication. Use ephemeral Colab storage for restricted artifacts."""
 import json, re, time, os, hashlib, gc
 from collections import Counter,defaultdict
 from pathlib import Path
@@ -16,7 +16,7 @@ N=29
 
 def data(folder):
     folder=Path(folder).resolve()
-    if folder.is_relative_to(ROOT):raise ValueError('Use private Drive outside repo')
+    if folder.is_relative_to(ROOT):raise ValueError('Use an isolated folder outside the repository')
     f=folder/'validation_17.json'
     if file_hash(f)!=VALIDATION:raise ValueError('Wrong validation subset')
     known=json.loads((PRO/'preregistration.json').read_text())['sha256']
@@ -116,7 +116,7 @@ def evaluate_windows(windows):
     counts={k:(round(v,4) if isinstance(v,float) else v) for k,v in count.items()}
     return dict(windows=N,documents=17,**counts,reasons=dict(reasons),S=None,micro_F1=None,cost=None)
 
-def launch(permit,private,cache,mids=SCOPE,token=None,execute=False):
+def launch(permit,private,cache,mids=SCOPE,token=None,execute=False,ledger=None):
     approved(permit)
     private=Path(private).resolve()
     cache=Path(cache).resolve()
@@ -144,16 +144,20 @@ def launch(permit,private,cache,mids=SCOPE,token=None,execute=False):
         raise ValueError('Different cases')
     if execute is not True:return {str(k):len(v) for k,v in tasks.items()}
     if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported():raise ValueError('GPU BF16 required')
+    if ledger is None:raise ValueError('GitHub ledger required')
     props=torch.cuda.get_device_properties(0)
     out=private/'results'/PLAN
     out.mkdir(parents=True,exist_ok=True)
     summary={}
     for mid,files in info.items():
         spec=SPECS.loc[mid]
+        pending=[arm for arm in ARMS if ledger.pending(mid,arm)]
+        if not pending:continue
         path=snapshot(mid,files,token,cache,weights=True)
         tok=tokenizers[mid]
         model=None
-        for arm in ARMS:
+        for arm in pending:
+            ledger.reserve(mid,arm)
             loc=out/arm/mid
             loc.mkdir(parents=True,exist_ok=True)
             meta=dict(plan=PLAN,arm=arm,model=mid,model_id=spec.modelo,revision=spec.revision,
@@ -198,6 +202,7 @@ def launch(permit,private,cache,mids=SCOPE,token=None,execute=False):
             result.update(model=mid,revision=spec.revision,arm=arm,gpu=props.name,peak_bytes=max(t['peak_bytes'] for t in rows))
             name=mid+'_'+arm
             (out/(name+'.json')).write_text(json.dumps(result,ensure_ascii=False,indent=2))
+            ledger.finish(mid,arm,result,rows)
             summary[name]=result
             print(name,'válidas',result['valid'],'de 29',flush=True)
         del model

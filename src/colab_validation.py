@@ -1,7 +1,7 @@
 """Create the private validation slice from the registered corpus. No hub or inference calls."""
-import csv, io, json, hashlib, zipfile
+import json, hashlib, zipfile
 from pathlib import Path
-from .common import PRO, SPL, TAB, read, ROOT
+from .common import PRO, read, ROOT
 from .route63_colab import load_docs, file_hash
 
 def pack(path,members):
