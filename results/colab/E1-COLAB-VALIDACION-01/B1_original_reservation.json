@@ -1,0 +1,10 @@
+{
+  "plan": "E1-COLAB-VALIDACION-01",
+  "model": "B1",
+  "arm": "original",
+  "runner": "colab-playground-2026-12-13-B1",
+  "max_attempts": 29,
+  "stage": "validation",
+  "state": "reserved",
+  "note": "Reserva del conector de GitHub. No acredita ejecución."
+}
