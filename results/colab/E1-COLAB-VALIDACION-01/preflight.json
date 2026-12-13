@@ -21,5 +21,19 @@
   "remaining_max": 174,
   "human_consensus": null,
   "quality_S": null,
-  "micro_F1": null
+  "micro_F1": null,
+  "followup_cpu": {
+    "date_co": "2026-12-13",
+    "environment": "Colab playground, standard CPU",
+    "hf_auth_http": 200,
+    "revision_config_http": {
+      "B1": 200,
+      "B2": 403,
+      "B3": 403
+    },
+    "repository_from_colab_http": 401,
+    "repository_from_connector": "verified",
+    "model_requests": 0,
+    "billing_units": null
+  }
 }

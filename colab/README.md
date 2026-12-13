@@ -45,3 +45,5 @@ Los resultados de formato son diagnósticos técnicos. Hasta disponer de juicios
 Las dos reservas iniciales de B1 quedan archivadas con cero solicitudes. El programa comprueba el cierre específico de esa sesión antes de permitir una única reserva por formato. No se omiten reservas de otras sesiones.
 
 Para proteger las unidades del plan, comprobar los dos secretos antes de activar la GPU. Un enlace directo de Colab puede requerir autorización adicional para repositorios privados. No habilitar acceso a todos los repositorios para resolverlo. El modo de prueba de Colab permite usar las celdas sin guardar cambios en el cuaderno original.
+
+En la comprobación posterior sobre CPU, Hugging Face validó la cuenta (HTTP 200). La configuración de Qwen resultó accesible (200). Llama y Gemma devolvieron 403. Se requiere confirmar los permisos con la misma cuenta. El acceso al repositorio desde Colab sigue devolviendo 401, independientemente del acceso disponible desde el conector del proyecto. No se iniciaron predicciones.
