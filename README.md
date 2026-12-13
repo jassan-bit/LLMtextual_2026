@@ -6,6 +6,12 @@ El libro reúne ocho páginas generales y 45 capítulos de E1. La [búsqueda dir
 
 [Protocolo de validación](protocol/pilot_e1.json) · [Formularios de doble lectura](protocol/annotation) · [Resultados técnicos](results/pilot) · [Atlas del piloto](jbook/atlas_piloto.pdf) · [20 notebooks](notebooks)
 
+### Comprobación de la edición del 12 de diciembre de 2026
+
+La edición privada 4 conserva los resultados de validación de B1. Pasaron las 41 pruebas y las 72 celdas de código de los 20 cuadernos. Al reconstruir el libro desde las fuentes de [fdc7ceb](https://github.com/jassan-bit/LLMtextual_2026/commit/fdc7ceb08f9e4845ba48bd56b97174ce85b34363) en una carpeta limpia se obtuvo el mismo ZIP de 432 archivos. Su SHA-256 es `4ff10e6f4a22fb8973f4ff399fcb9e56db5ae813776ec9b47332dd1fbad2603d`.
+
+Antes de un reinicio del entorno temporal se verificaron las salidas originales con el analizador. Tras el reinicio se recuperaron la edición portátil y los derivados de GitHub. Se reconstruyeron los capítulos editables y el compilador a partir de esa edición y las fuentes previas. La [bitácora](results/pilot/requests.jsonl) conserva los identificadores, las huellas y los estados de las 29 solicitudes principales y los tres controles. Permite recalcular las tablas y figuras de la edición. Las respuestas íntegras de la corrida ya no están disponibles en la copia de trabajo. Para repetir la verificación literal del nivel 2 se necesita una copia autorizada de los originales. Una nueva generación del nivel 3 constituye una réplica separada y debe conservarse en almacenamiento privado persistente.
+
 **[Abrir el Jupyter Book de avances](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site)** · [Descargar la copia sin conexión](jbook/Jupyter_Book_Bitcoin.zip) · [Fuentes y compilación](jbook/README.md)
 
 [Parte 1 · Fundamentos](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-01.html) · [Parte 2 · Problema y corpus](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-15.html) · [Tablero del EDA](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-31.html)
