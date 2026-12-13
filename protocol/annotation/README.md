@@ -1,0 +1,22 @@
+# Paquetes para la doble lectura
+
+La asignación es una propuesta de desarrollo preparada con semilla 1701, previa a cualquier anotación. A y B son plazas vacías. El responsable entrega a cada persona su archivo de lectura y su formulario, sin la clave de correspondencia ni las predicciones. Cada plaza recibe los mismos 45 documentos en orden diferente. La elección combina cinco prácticas de ajuste y, para el piloto de acuerdo, 23 documentos seleccionados aleatoriamente del resto del ajuste con los 17 de validación. La muestra es dirigida y no estima la prevalencia natural. Verificar primero que dos historias distintas no pertenezcan a un evento compartido. Conservar un registro de las sustituciones por conflicto de evento antes de comenzar.
+
+## Trabajo por separado
+
+1. La persona responsable ejecuta `python -m src.pilot_kit --private` con la instantánea autorizada en data. Los paquetes locales incluyen textos numerados de Bitcoin Optech. El comando usa creación exclusiva. No redistribuir textos como parte de la publicación. El libro incluye solo campos vacíos e identificadores.
+2. Cada lector usa la [rúbrica v2](../rubrica_v2.md) y su CSV. Revisar primero las prácticas, resolver dudas y congelar las instrucciones. Asignar NE cuando falta evidencia y especificar el hecho ausente. Un 0 también necesita evidencia afirmativa. Registrar actor, obligación, evento, exposición a BTC y citas exactas en orden. Para varios episodios, anexar una fila por episodio y conservar una decisión por dimensión en la adjudicación.
+3. El responsable empareja por versión, dimensión e identificador del episodio. Conservar las dos lecturas originales. Calcular acuerdo previo a cualquier consenso por dimensión. Usar kappa de evaluabilidad y kappa ponderada lineal solo sobre pares mutuamente numéricos. Reportar el soporte y la similitud de Jaccard entre oraciones cuando la unión no esté vacía. Remuestrear familias completas. No interpretar indefiniciones como cero.
+4. Un adjudicador independiente resuelve divergencias con razón explícita en consensus.csv. Lo pendiente queda fuera de una evaluación completa. No usar las prácticas para medir el acuerdo final.
+
+## Evaluación ciega de respuestas
+
+El custodio puede ejecutar `blind_responses` con las respuestas originales y su fuente para separar en privado la clave de correspondencia. Aleatoriza el orden y omite la identidad de los modelos en el paquete de lectura. Cada evaluador registra en claims.csv afirmaciones atómicas, veredicto y oraciones de respaldo. No entregar el archivo de correspondencias hasta congelar las revisiones.
+
+| Dimensión | 0 puntos | 1 punto | 2 puntos |
+|---|---|---|---|
+| Exactitud | Hecho central incorrecto | Imprecisión secundaria | Hechos y atribución correctos |
+| Cobertura | Omite el objetivo | Resuelve una parte | Resuelve todas las dimensiones solicitadas |
+| Evidencia | Cita inventada o irrelevante | Respaldo incompleto | Fragmentos literales suficientes |
+
+Estos puntos califican una respuesta. Los niveles 0–3 califican la severidad de un evento. Solo una decisión explícita de respaldo semántico, junto con la procedencia literal, habilita el indicador b. La plantilla no contiene resultados humanos.

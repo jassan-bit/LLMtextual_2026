@@ -25,3 +25,9 @@ __pycache__/
 /eda-assets/
 /offline-test/
 /jbook/_static/edadata.js
+
+# Procesamiento local de la comparación E1
+/results/pilot_figures/
+/jbook/_static/pilotdata.js
+/reviewpdf/
+/build-check-pilot/
