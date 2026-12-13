@@ -5,6 +5,8 @@
   "runner": "colab-playground-2026-12-13-B1",
   "max_attempts": 29,
   "stage": "validation",
-  "state": "reserved",
-  "note": "Reserva del conector de GitHub. No acredita ejecución."
+  "state": "closed_before_inference",
+  "note": "Preparación interrumpida antes de cargar pesos. Sin llamadas de generación.",
+  "attempts": 0,
+  "evidence": "preflight.json"
 }

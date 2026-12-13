@@ -26,7 +26,7 @@
     "ram_gb": 12.67,
     "gpu": false
   },
-  "session_archive_sha256": "0e7685c37e3fb0610aade33a2b60bcc6983282e4c6cc012646146abd76326999",
+  "session_archive_sha256": "7ba88fffee3493a80a750ec975434b7f9fdb7533ba89fab3c0125d4c8a1f9a51",
   "validation_json_sha256": "2a0a757c53b95f2e0cb938ca4033655b786bfb03c31c3c4cb32748cc9ee42ff6",
   "forms": {
     "reader_A": 85,

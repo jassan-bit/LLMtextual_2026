@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-13",
+  "stage": "validation",
+  "revision": "93d4b074bcaaf33cd82853f1b2e96d9c1cf19a96",
+  "models": {
+    "B1": "config.json HTTP 200, weights not loaded",
+    "B2": "HF_TOKEN not available to the notebook",
+    "B3": "HF_TOKEN not available to the notebook"
+  },
+  "storage": "private GitHub only",
+  "probe": "Colab playground",
+  "github_colab_http": 401,
+  "github_connector": "verified",
+  "accelerator": "L4",
+  "gpu_released": true,
+  "transfer": "Interrupted. Temporary validation archive not found after runtime recovery.",
+  "estimated_wait_minutes": 27.5,
+  "billed_units": null,
+  "attempts": 0,
+  "completed": 0,
+  "remaining_max": 174,
+  "human_consensus": null,
+  "quality_S": null,
+  "micro_F1": null
+}

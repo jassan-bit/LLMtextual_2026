@@ -64,10 +64,25 @@ class Ledger:
         if r.status_code!=201 or r.json()['content']['sha']!=expect:raise RuntimeError('GitHub create '+str(r.status_code))
         print('GitHub',name,r.json()['commit']['sha'][:12],flush=True)
 
+    def reservation_key(self,mid,arm):
+        name=trial_id(mid,arm)
+        key=name+'_reservation'
+        if mid=='B1':
+            history=self.transfer(key)
+            if (history and history.get('runner')=='colab-playground-2026-12-13-B1'
+                    and history.get('state')=='closed_before_inference' and history.get('attempts')==0
+                    and history.get('model')==mid and history.get('arm')==arm
+                    and history.get('plan')==PLAN and history.get('evidence')=='preflight.json'):
+                audit=self.transfer('preflight')
+                if (audit and audit.get('revision')=='93d4b074bcaaf33cd82853f1b2e96d9c1cf19a96'
+                        and audit.get('attempts')==0 and audit.get('gpu_released') is True):
+                    return name+'_gpu_reservation'
+        return key
+
     def pending(self,mid,arm):
         name=trial_id(mid,arm)
         if self.transfer(name) is not None:return False
-        reservation=self.transfer(name+'_reservation')
+        reservation=self.transfer(self.reservation_key(mid,arm))
         if reservation is not None and reservation.get('runner')!=self.nonce:
             print(name,'reservada por otra sesión. Revisar antes de repetir.',flush=True)
             return False
@@ -76,7 +91,7 @@ class Ledger:
     def reserve(self,mid,arm):
         name=trial_id(mid,arm)
         if name in self.owned:return
-        self.transfer(name+'_reservation',dict(plan=PLAN,arm=arm,model=mid,runner=self.nonce,max_attempts=N))
+        self.transfer(self.reservation_key(mid,arm),dict(plan=PLAN,arm=arm,model=mid,runner=self.nonce,max_attempts=N))
         self.owned.add(name)
 
     def finish(self,mid,arm,result,rows):
