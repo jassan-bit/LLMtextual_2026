@@ -46,3 +46,23 @@ Se generan dos páginas HTML independientes, una por lector. Cada página contie
 Cada persona valida 85 decisiones. Para NE detallar el dato ausente y razonar la decisión. En un grado de 0 a 3 registrar cada episodio con su actor, hecho, exposición y citas literales. Hacer clic en los identificadores de las oraciones en el orden de aparición. El grado de la dimensión coincide con el máximo de sus episodios. Las respuestas numéricas conservan los episodios en el campo `episodes` y el episodio principal en los campos del formulario. Mantener el anexo de ocurrencias para los demás campos de la ruta 6.3.
 
 Descargar el avance antes de cerrar. «Recuperar avance» exige la misma plaza y huella. El responsable recoge `lectura_A.json` y `lectura_B.json` por separado, comprueba el acuerdo previo y reserva el consenso para después. Los paquetes con contenido, las citas y los juicios se mantienen fuera de Git. La ronda de 17 no sustituye a los 40 casos de desarrollo.
+
+## Acuerdo y evaluación de validación
+
+Usar la carpeta privada que contiene el archivo de validación. Para los formularios de 17 boletines, dejar en esa carpeta los JSON de ambos lectores con sus nombres originales. Este cálculo informa pendientes aun si se recibió una sola lectura.
+
+~~~bash
+python -m src.colab_readings ../validacion_privada
+~~~
+
+El programa verifica cada plaza, el orden del paquete, la huella y las citas. Informa acuerdo exacto, kappa de evaluabilidad y, con soporte suficiente, kappa lineal y alfa ordinal en las decisiones mutuamente numéricas. Un valor indefinido permanece nulo. El indicador Jaccard usa los identificadores citados por ambos lectores. Solo entran decisiones confirmadas. Si se recoge una decisión en una conversación con una síntesis en español, se marca como provisional hasta revisar la versión original completa. Se conserva el modo de lectura como limitación del diseño.
+
+Después de calcular el acuerdo, un adjudicador reúne 85 filas en `consenso_validacion.csv`. En `same_event_check` debe identificar la familia de evento adjudicada de la versión. La clave de la misma familia se repite en sus versiones. Deben constar ambas notas, la decisión explícita, el motivo, el código de adjudicador y la fecha ISO con zona. En `episodios_consenso.json`, cada ID de versión se asocia a un objeto con las cinco claves M, C, L, R, U. Cada clave contiene una lista de episodios con los campos del formulario local (actor, event, exposure, grade y citations). NE requiere una lista vacía. La representación canónica de los campos se fija sin mirar el modelo. No se resuelven sinónimos de manera automática.
+
+La revisión ciega del respaldo se recoge por separado. Una vez congelados los juicios, el custodio construye en privado `respaldo_ciego.json`, con claves modelo/formato/versión/dimensión y valores booleanos para los grados numéricos emitidos. Nunca exponer esa correspondencia a los lectores. El registro de intervalos está referido a caracteres Unicode, con inicio en cero y final excluido, dentro de cada oración. Si una cita se repite se registra la primera ubicación literal. La cita sola no permite afirmar que respalda la interpretación. Si las salidas originales ya no están disponibles y no es posible completar la revisión, mantener los juicios pendientes.
+
+~~~bash
+python -m src.colab_readings ../validacion_privada --adjudicated
+~~~
+
+El segundo comando necesita ambas lecturas completas y el consenso. Compara huellas de las cinco columnas por documento, conserva la multiplicidad y usa el remuestreo por familias del protocolo. El informe omite las proyecciones por campo, porque la huella solo representa la tupla completa. Las diferencias de S se ajustan por Holm dentro de cada formato. La sensibilidad a formato es exploratoria. Si faltan respaldos necesarios, un estrato queda vacío o no hay suficiente soporte para los intervalos, el procedimiento deja sin calcular las cantidades afectadas. Los archivos privados no forman parte de la publicación.
