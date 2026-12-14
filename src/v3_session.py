@@ -124,7 +124,20 @@ def preflight(private,cache,token=None,fetch=False):
         tok=AutoTokenizer.from_pretrained(str(folder),local_files_only=True,trust_remote_code=False,use_fast=True)
         out[mid]=cpu_check(mid,tok,private)
         print('CPU',json.dumps(out[mid],sort_keys=True),flush=True)
+    check_panel(out)
     return out
+
+
+def check_panel(checks):
+    require(set(checks)==set(SCOPE),'Panel changed')
+    for mid,item in checks.items():
+        expected=CONFIG['assets'][mid]
+        require(all(item[k]==expected[k] for k in ('revision','input_digest','input_tokens')),
+                'Prompt or tokenizer drift')
+        require(item['calls']==0 and item['windows']==29 and item['independent_windows']==145
+                and all(item[f'fits_{cap}']==item[f'demo_{cap}']==29 for cap in CAPS)
+                and [item[f'stress_{cap}'] for cap in CAPS]==[0,29,29]
+                and [item[f'extreme_{cap}'] for cap in CAPS]==[0,0,29], 'CPU controls changed')
 
 
 def write_once(path,obj):
@@ -189,6 +202,72 @@ class Ledger:
         write_once(dest,public)
 
 
+def runtime_lock():
+    from importlib.metadata import version
+    import platform
+    want=CONFIG['runtime']
+    actual={k:platform.python_version() if k=='python' else version(k) for k in want}
+    require(actual==want,'Environment differs from pinned Colab build')
+    return actual
+
+
+def snapshots(cache):
+    from .route63_colab import local_snapshot
+    folders={}
+    for m,asset in CONFIG['assets'].items():
+        require(file_hash(Path(cache)/m/'manifest.json')==asset['snapshot'],'Unpinned snapshot')
+        folders[m]=local_snapshot(Path(cache),m)
+    return folders
+
+
+def verify_release(private,cache):
+    """No model loading. Check every asset byte, template, token count and version."""
+    env=runtime_lock()
+    folders=snapshots(cache)
+    probes=preflight(private,cache)
+    return dict(runtime=env,snapshots={m:file_hash(p/'manifest.json') for m,p in folders.items()},
+                probes=probes,calls=0)
+
+
+def measure(guard,ids,source,error=None):
+    """Retain the actual generation, including a prefix when a decoder fails."""
+    from .route63 import diagnose, parse
+    eos=bool(ids and ids[-1] in guard.stops)
+    raw=guard.vocab.native(ids[:-1] if eos else ids)
+    try:
+        parse(raw)
+        syntax=True
+    except (ValueError,TypeError,RecursionError):
+        syntax=False
+    reason=None
+    try:
+        out=guard.result(ids)
+    except (ValueError,UnicodeError,RecursionError):
+        out=dict(raw=raw,token_ids=ids,output_tokens=len(ids),complete=False,records=None,
+                 flags=['decoder_failure'],automatic_pass=False,stop='EOS' if eos else 'limit',
+                 changed_argmax=guard.forced,budget_steps=len(guard.state.alarms))
+        reason='decoder_failure'
+    rec=out['records']
+    audit=diagnose(canonical(rec),source) if rec else {}
+    if error or not eos:
+        out['complete']=out['automatic_pass']=False
+        if error:
+            out['stop']='exception'
+            out['flags'].append('generation_exception')
+        elif 'unfinished' not in out['flags']:
+            out['flags'].append('no_eos')
+    episodes=[e for r in rec or [] for e in r['episodes']]
+    counts=Counter(guard.token_dims)
+    require(sum(counts.values())==len(ids),'Lost token attribution')
+    return dict(**out,syntax=syntax,schema=bool(audit.get('schema')),
+                reason=error or reason or audit.get('reason','unfinished'),output_sha256=sha(raw),
+                literal=audit.get('literal'),citations=sum(len(e['quotes']) for e in episodes),
+                duplicate_episodes=sum(len(a['episodes'])-len(set(map(canonical,a['episodes'])))
+                                       for a in rec or []),
+                semantic_support=None,token_counts={k:counts[k] for k in ORDER},
+                changed_positions=guard.interventions,pressure_positions=sorted(guard.state.alarms))
+
+
 def generate_one(model,vocab,t,limit):
     import torch
     from transformers import GenerationConfig
@@ -199,66 +278,90 @@ def generate_one(model,vocab,t,limit):
     cfg=GenerationConfig(do_sample=False,num_beams=1,max_new_tokens=limit,eos_token_id=stops,
                          pad_token_id=stops[0] if pad is None else pad,use_cache=True)
     x=torch.tensor([t['ids']],device='cuda')
+    torch.cuda.synchronize()
     torch.cuda.reset_peak_memory_stats()
     start=time.perf_counter()
-    with torch.inference_mode():
-        ids=model.generate(input_ids=x,attention_mask=torch.ones_like(x),
-                           generation_config=cfg,logits_processor=[guard])[0,len(t['ids']):].tolist()
-    elapsed=time.perf_counter()-start
+    error=None
     try:
-        output=guard.result(ids)
-    except (ValueError,UnicodeError):
-        output=dict(raw=vocab.native(ids[:-1] if ids and ids[-1] in stops else ids),
-                    token_ids=ids,output_tokens=len(ids),complete=False,automatic_pass=False,
-                    records=None,flags=['decoder_failure'])
+        with torch.inference_mode():
+            ids=model.generate(input_ids=x,attention_mask=torch.ones_like(x),
+                               generation_config=cfg,logits_processor=[guard])[0,len(t['ids']):].tolist()
+    except (Exception,KeyboardInterrupt) as exc:
+        # Last accepted tokens are a processor trace only on error.
+        ids=list(guard.selected)
+        error=type(exc).__name__
+    elapsed=time.perf_counter()-start
+    output=measure(guard,ids,t['source'],error)
     return dict(**output,seconds=elapsed,peak_bytes=torch.cuda.max_memory_allocated(),
-                stop_ids=stops,utc=datetime.now(timezone.utc).isoformat(),retries=0)
+                trace_only=bool(error),stop_ids=stops,utc=datetime.now(timezone.utc).isoformat(),retries=0)
 
 
-def run(private, cache, persistent, *, execute=False, permit=None):
-    """Future joint condition only. This release is locked even with a permit."""
-    if not execute: return preflight(private,cache)
-    if (execute is not True or CONFIG.get('approved') is not True or
-        permit!=f'AUTORIZO {PLAN} A100 87' or CONFIG.get('id')!=PLAN):
-        raise PermissionError('A new approval and locked release are required.')
+def release_gate(permit,release):
+    # The tracked baseline stays disabled. A separate post-consent release is
+    # required, with a digest of the single private registry and the pinned kit.
+    if (not isinstance(release,dict) or release.get('approved') is not True
+        or release.get('plan')!=PLAN or release.get('maximum')!=87
+        or permit!=f'AUTORIZO {PLAN} A100 HASTA 87'
+        or CONFIG['approved'] or CONFIG['automatic_generation']):
+        raise PermissionError('New explicit approval and private release required')
+    import re
+    for field in ('registry','kit','runner','settings'):
+        require(re.fullmatch('[0-9a-f]{64}',release[field]),'Invalid release binding')
+    require(file_hash(__file__)==release['runner'] and file_hash(SETTINGS)==release['settings'],
+            'Modified code or configuration')
+    require(CONFIG['id']==PLAN and CONFIG['models']==list(SCOPE) and
+            CONFIG['max_new_tokens']==2048 and CONFIG['max_requests']==87 and
+            CONFIG['retries']==0 and CONFIG['device']=='A100' and
+            CONFIG['precision']=='BF16' and CONFIG['seed']==1701,'Invalid scope')
+
+
+def run(private, cache, persistent, *, execute=False, permit=None, release=None):
+    """Use an authenticated owner-only store, never a local Colab directory."""
+    if execute is False: return preflight(private,cache)
+    if execute is not True: raise PermissionError('Explicit opt-in required')
+    release_gate(permit,release)
+    from .v3_custody import Journal, OwnerDrive
+    require(isinstance(persistent,OwnerDrive),'A private Drive registry is required')
+    journal=Journal(persistent,release['registry'])
     import torch
     from transformers import AutoModelForCausalLM,AutoTokenizer
-    from .route63_colab import local_snapshot
     from . import structured_v3
-    require_a100(torch.cuda)
+    hw=require_a100(torch.cuda)
     cap=CONFIG['max_new_tokens']
-    require(cap==2048 and CONFIG['max_requests']==87,'Unapproved budget')
-    checks=preflight(private,cache)
-    require(all(s['fits_2048']==29 for s in checks.values()),'Context overflow')
-    vocab,folders,tasks={},{},[]
-    for mid in SCOPE:
-        folder=local_snapshot(Path(cache),mid)
-        folders[mid]=folder
-        tok=AutoTokenizer.from_pretrained(str(folder),local_files_only=True,trust_remote_code=False)
-        vocab[mid]=Vocabulary(tok,mid)
-        tasks.extend(tasks_for(tok,mid,private))
-    spec=dict(code=file_hash(__file__),grammar=file_hash(structured_v3.__file__),
-              setup=file_hash(SETTINGS),validation=VALIDATION,
-              snapshots={k:file_hash(p/'manifest.json') for k,p in folders.items()})
-    keys=[dict(model=t['model'],doc=t['document'],window=t['window'],message=t['request_hash'],
-               protocol=sha(canonical(spec))) for t in tasks]
-    require(len(keys)==87 and len(set(map(canonical,keys)))==87,'Panel changed')
-    ledger=Ledger(persistent)
-    ledger.bind(dict(**spec,keys=keys))
+    verified=verify_release(private,cache)
+    vocab,tasks={},[]
+    for m in SCOPE:
+        tok=AutoTokenizer.from_pretrained(str(Path(cache)/m),local_files_only=True,
+                                          trust_remote_code=False,use_fast=True)
+        vocab[m]=Vocabulary(tok,m)
+        subset=list(tasks_for(tok,m,private))
+        require(sha(''.join(x['request_hash'] for x in subset))==CONFIG['assets'][m]['input_digest'],
+                'Input identity changed')
+        tasks.extend(subset)
+    spec=dict(plan=PLAN,code=file_hash(__file__),grammar=file_hash(structured_v3.__file__),
+              setup=file_hash(SETTINGS),validation=VALIDATION,release=release,hardware=hw,
+              runtime=verified['runtime'],snapshots=verified['snapshots'])
+    keys=[dict(model=t['model'],revision=CONFIG['assets'][t['model']]['revision'],
+               doc=t['document'],window=t['window'],span=t['span'],input_tokens=len(t['ids']),
+               text_hash=t['text_hash'],input_ids_sha256=sha(canonical(t['ids'])),
+               message=t['request_hash'],protocol=sha(canonical(spec))) for t in tasks]
+    require(len(keys)==87 and len({(k['model'],k['doc'],k['window']) for k in keys})==87,
+            'Panel changed')
+    journal.bind(dict(**spec,keys=keys))
     torch.manual_seed(1701)
     active=None
     model=None
     for i,t in enumerate(tasks):
-        def call():
-            nonlocal active, model
-            m=t['model']
-            if m!=active:
-                del model
-                model=AutoModelForCausalLM.from_pretrained(str(folders[m]),local_files_only=True,
-                           trust_remote_code=False,use_safetensors=True,dtype=torch.bfloat16,
-                           attn_implementation='eager' if m=='B3' else 'sdpa').to('cuda').eval()
-                active=m
-            return generate_one(model,vocab[m],t,cap)
-        ledger.once(i,keys[i],call)
-    return ledger
-
+        m=t['model']
+        from .v3_custody import names
+        if names(i)[1] not in journal.inventory and m!=active:
+            del model
+            torch.cuda.empty_cache()
+            model=AutoModelForCausalLM.from_pretrained(str(Path(cache)/m),local_files_only=True,
+                  trust_remote_code=False,use_safetensors=True,dtype=torch.bfloat16,
+                  attn_implementation=CONFIG['decoder']['attention'][m]).to('cuda').eval()
+            require(model.dtype==torch.bfloat16,'Precision changed')
+            active=m
+        result=journal.once(i,keys[i],lambda:generate_one(model,vocab[m],t,cap))
+        print('E1 V3',m,i+1,'/ 87',result['stop'],result['output_tokens'],flush=True)
+    return journal

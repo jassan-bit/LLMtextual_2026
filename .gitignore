@@ -50,3 +50,8 @@ __pycache__/
 **/E1-ESTRUCTURA-V3-01/
 **/lectura_A.json
 **/lectura_B*.json
+
+**/registry.v3.json
+**/binding.json
+**/*.attempt.json
+**/*.result.json

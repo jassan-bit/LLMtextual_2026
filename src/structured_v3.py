@@ -148,6 +148,10 @@ class Wire(State):
                    exposure=actor-8,level=1+assigned,assigned=assigned,
                    first=2+self.width+5+extra,id=self.width+5+extra,
                    after=5+extra,more=3+extra,end=1)
+        # A split token can commit to an episode below the document maximum
+        # before its closing quote. Keep a second episode feasible at that point.
+        if self.action=='assigned' and not self.grade.startswith(self.prefix):
+            table['assigned']+=extra
         if self.action=='string':
             tail=dict(explain=9 if self.grade==b'"NE"' else 7+actor,absent=5,
                       party=actor-4,fact=actor-8,link=1+assigned)
@@ -205,6 +209,19 @@ class Guard(GreedyGuard):
     def __init__(self,vocabulary,source,offset,stops,limit=2048,order=ORDER):
         super().__init__(vocabulary,source,offset,stops)
         self.state=Wire(source,limit,order)
+
+        self.token_dims=[]
+        self.interventions=[]
+
+    def choose(self,scores):
+        # Tokens that span two records count toward the one active at entry.
+        d=self.state.dim
+        prior=self.forced
+        token=super().choose(scores)
+        self.token_dims.append(self.state.order[min(d,len(self.state.order)-1)])
+        if self.forced>prior:
+            self.interventions.append(len(self.token_dims)-1)
+        return token
 
     def result(self,ids):
         raw,complete,eos=self.finish(ids)
