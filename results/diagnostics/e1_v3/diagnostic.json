@@ -1,0 +1,5560 @@
+{
+  "replay_sha256": "cf874f8b37f308223705ec0224016a07e894c57b9d97224b3be9c7428e57bd4e",
+  "draws": 10000,
+  "seed": 1701,
+  "labels": [
+    "NE",
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "extra_column": "⊥",
+  "adjudicated": false,
+  "models": {
+    "B1": {
+      "json_rate": 0.275862,
+      "schema_rate": 0.275862,
+      "window_rate": {
+        "value": 0.275862,
+        "undefined": 0,
+        "ci95": [
+          0.148148,
+          0.4
+        ]
+      },
+      "document_rate": {
+        "value": 0.058824,
+        "undefined": 0,
+        "ci95": [
+          0.0,
+          0.176471
+        ]
+      },
+      "tokens_in": 75521,
+      "tokens_out": {
+        "n": 29,
+        "mean": 960.66,
+        "p50": 1024.0,
+        "p95": 1024.0,
+        "maximum": 1024
+      },
+      "generation_s": 873.0533,
+      "seconds_per_window": {
+        "n": 29,
+        "mean": 30.11,
+        "p50": 31.9733,
+        "p95": 32.49,
+        "maximum": 33
+      },
+      "peak_GiB": 3.1907,
+      "gpu_hours": 0.242515,
+      "units_at_historical_rate": 3.1769,
+      "billed_units": null,
+      "changed_argmax_share": 0.025773,
+      "windows_with_repeated_16gram": 22,
+      "end_state": {
+        "1/quote_char": 9,
+        "complete": 8,
+        "5/first_id": 1,
+        "4/justified": 1,
+        "5/quote_char": 2,
+        "4/quote_char": 3,
+        "2/exposure_key": 1,
+        "2/episode_grade": 1,
+        "2/quote_char": 1,
+        "2/id": 1,
+        "1/id": 1
+      },
+      "lists_10plus_windows": {
+        "valid": 0,
+        "cut": 15
+      },
+      "lengths": {
+        "all": [
+          {
+            "dimension": "all",
+            "reached": 89,
+            "cut": 21,
+            "tokens": 27859,
+            "tokens_per_reached_record": {
+              "n": 89,
+              "mean": 313.02,
+              "p50": 200.0,
+              "p95": 1024.0,
+              "maximum": 1024
+            },
+            "justification_chars": {
+              "n": 88,
+              "mean": 164.88,
+              "p50": 173.5,
+              "p95": 262.95,
+              "maximum": 318
+            },
+            "ids_per_list": {
+              "n": 97,
+              "mean": 10.94,
+              "p50": 2.0,
+              "p95": 53.0,
+              "maximum": 62
+            },
+            "lists_10plus": 24,
+            "quotes_chars": {
+              "n": 752,
+              "mean": 63.71,
+              "p50": 6.0,
+              "p95": 243.9,
+              "maximum": 362
+            },
+            "quotes_200plus": 97,
+            "quote_char_share": 0.515012,
+            "repeated_exact_quotes": 291,
+            "episodes_started": 100,
+            "episodes_closed": 80,
+            "duplicate_exact_episodes": 1
+          },
+          {
+            "dimension": "M",
+            "reached": 29,
+            "cut": 10,
+            "tokens": 16147,
+            "tokens_per_reached_record": {
+              "n": 29,
+              "mean": 556.79,
+              "p50": 295.0,
+              "p95": 1024.0,
+              "maximum": 1024
+            },
+            "justification_chars": {
+              "n": 29,
+              "mean": 151.59,
+              "p50": 154.0,
+              "p95": 288.8,
+              "maximum": 307
+            },
+            "ids_per_list": {
+              "n": 39,
+              "mean": 21.03,
+              "p50": 8.0,
+              "p95": 56.6,
+              "maximum": 62
+            },
+            "lists_10plus": 19,
+            "quotes_chars": {
+              "n": 579,
+              "mean": 53.88,
+              "p50": 5.0,
+              "p95": 240.0,
+              "maximum": 362
+            },
+            "quotes_200plus": 60,
+            "quote_char_share": 0.626565,
+            "repeated_exact_quotes": 243,
+            "episodes_started": 39,
+            "episodes_closed": 29,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "C",
+            "reached": 19,
+            "cut": 4,
+            "tokens": 4420,
+            "tokens_per_reached_record": {
+              "n": 19,
+              "mean": 232.63,
+              "p50": 199.0,
+              "p95": 477.0,
+              "maximum": 765
+            },
+            "justification_chars": {
+              "n": 19,
+              "mean": 164.84,
+              "p50": 171.0,
+              "p95": 259.5,
+              "maximum": 264
+            },
+            "ids_per_list": {
+              "n": 18,
+              "mean": 6.83,
+              "p50": 2.0,
+              "p95": 31.5,
+              "maximum": 40
+            },
+            "lists_10plus": 3,
+            "quotes_chars": {
+              "n": 67,
+              "mean": 108.72,
+              "p50": 109.0,
+              "p95": 275.0,
+              "maximum": 315
+            },
+            "quotes_200plus": 15,
+            "quote_char_share": 0.453418,
+            "repeated_exact_quotes": 15,
+            "episodes_started": 20,
+            "episodes_closed": 16,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 15,
+            "cut": 0,
+            "tokens": 3224,
+            "tokens_per_reached_record": {
+              "n": 15,
+              "mean": 214.93,
+              "p50": 213.0,
+              "p95": 299.7,
+              "maximum": 327
+            },
+            "justification_chars": {
+              "n": 15,
+              "mean": 178.73,
+              "p50": 178.0,
+              "p95": 276.7,
+              "maximum": 318
+            },
+            "ids_per_list": {
+              "n": 16,
+              "mean": 3.44,
+              "p50": 2.0,
+              "p95": 9.0,
+              "maximum": 21
+            },
+            "lists_10plus": 1,
+            "quotes_chars": {
+              "n": 55,
+              "mean": 97.04,
+              "p50": 61.0,
+              "p95": 256.7,
+              "maximum": 302
+            },
+            "quotes_200plus": 13,
+            "quote_char_share": 0.424857,
+            "repeated_exact_quotes": 18,
+            "episodes_started": 16,
+            "episodes_closed": 16,
+            "duplicate_exact_episodes": 1
+          },
+          {
+            "dimension": "R",
+            "reached": 15,
+            "cut": 4,
+            "tokens": 2462,
+            "tokens_per_reached_record": {
+              "n": 15,
+              "mean": 164.13,
+              "p50": 179.0,
+              "p95": 229.7,
+              "maximum": 236
+            },
+            "justification_chars": {
+              "n": 14,
+              "mean": 160.79,
+              "p50": 163.0,
+              "p95": 259.7,
+              "maximum": 261
+            },
+            "ids_per_list": {
+              "n": 14,
+              "mean": 3.43,
+              "p50": 2.0,
+              "p95": 10.6,
+              "maximum": 21
+            },
+            "lists_10plus": 1,
+            "quotes_chars": {
+              "n": 39,
+              "mean": 69.44,
+              "p50": 7.0,
+              "p95": 225.1,
+              "maximum": 263
+            },
+            "quotes_200plus": 6,
+            "quote_char_share": 0.321914,
+            "repeated_exact_quotes": 15,
+            "episodes_started": 14,
+            "episodes_closed": 11,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 11,
+            "cut": 3,
+            "tokens": 1606,
+            "tokens_per_reached_record": {
+              "n": 11,
+              "mean": 146.0,
+              "p50": 153.0,
+              "p95": 196.0,
+              "maximum": 200
+            },
+            "justification_chars": {
+              "n": 11,
+              "mean": 186.27,
+              "p50": 203.0,
+              "p95": 251.5,
+              "maximum": 259
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 1.5,
+              "p50": 1.0,
+              "p95": 2.55,
+              "maximum": 3
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 12,
+              "mean": 115.42,
+              "p50": 110.5,
+              "p95": 217.4,
+              "maximum": 224
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.245331,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 11,
+            "episodes_closed": 8,
+            "duplicate_exact_episodes": 0
+          }
+        ],
+        "cut": [
+          {
+            "dimension": "all",
+            "reached": 49,
+            "cut": 21,
+            "tokens": 21504,
+            "tokens_per_reached_record": {
+              "n": 49,
+              "mean": 438.86,
+              "p50": 281.0,
+              "p95": 1024.0,
+              "maximum": 1024
+            },
+            "justification_chars": {
+              "n": 48,
+              "mean": 154.31,
+              "p50": 174.5,
+              "p95": 257.0,
+              "maximum": 318
+            },
+            "ids_per_list": {
+              "n": 55,
+              "mean": 18.15,
+              "p50": 5.0,
+              "p95": 54.6,
+              "maximum": 62
+            },
+            "lists_10plus": 24,
+            "quotes_chars": {
+              "n": 689,
+              "mean": 59.26,
+              "p50": 6.0,
+              "p95": 246.2,
+              "maximum": 362
+            },
+            "quotes_200plus": 80,
+            "quote_char_share": 0.59735,
+            "repeated_exact_quotes": 288,
+            "episodes_started": 58,
+            "episodes_closed": 38,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "M",
+            "reached": 21,
+            "cut": 10,
+            "tokens": 14851,
+            "tokens_per_reached_record": {
+              "n": 21,
+              "mean": 707.19,
+              "p50": 967.0,
+              "p95": 1024.0,
+              "maximum": 1024
+            },
+            "justification_chars": {
+              "n": 21,
+              "mean": 139.76,
+              "p50": 154.0,
+              "p95": 244.0,
+              "maximum": 272
+            },
+            "ids_per_list": {
+              "n": 30,
+              "mean": 26.87,
+              "p50": 21.5,
+              "p95": 59.3,
+              "maximum": 62
+            },
+            "lists_10plus": 19,
+            "quotes_chars": {
+              "n": 565,
+              "mean": 52.51,
+              "p50": 5.0,
+              "p95": 239.6,
+              "maximum": 362
+            },
+            "quotes_200plus": 56,
+            "quote_char_share": 0.663126,
+            "repeated_exact_quotes": 243,
+            "episodes_started": 30,
+            "episodes_closed": 20,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "C",
+            "reached": 11,
+            "cut": 4,
+            "tokens": 3115,
+            "tokens_per_reached_record": {
+              "n": 11,
+              "mean": 283.18,
+              "p50": 273.0,
+              "p95": 605.0,
+              "maximum": 765
+            },
+            "justification_chars": {
+              "n": 11,
+              "mean": 159.73,
+              "p50": 171.0,
+              "p95": 254.0,
+              "maximum": 264
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 11.2,
+              "p50": 4.0,
+              "p95": 35.5,
+              "maximum": 40
+            },
+            "lists_10plus": 3,
+            "quotes_chars": {
+              "n": 56,
+              "mean": 104.11,
+              "p50": 107.5,
+              "p95": 261.5,
+              "maximum": 302
+            },
+            "quotes_200plus": 11,
+            "quote_char_share": 0.530336,
+            "repeated_exact_quotes": 15,
+            "episodes_started": 12,
+            "episodes_closed": 8,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 7,
+            "cut": 0,
+            "tokens": 1862,
+            "tokens_per_reached_record": {
+              "n": 7,
+              "mean": 266.0,
+              "p50": 277.0,
+              "p95": 315.3,
+              "maximum": 327
+            },
+            "justification_chars": {
+              "n": 7,
+              "mean": 177.57,
+              "p50": 191.0,
+              "p95": 295.8,
+              "maximum": 318
+            },
+            "ids_per_list": {
+              "n": 7,
+              "mean": 5.57,
+              "p50": 3.0,
+              "p95": 16.2,
+              "maximum": 21
+            },
+            "lists_10plus": 1,
+            "quotes_chars": {
+              "n": 39,
+              "mean": 95.44,
+              "p50": 35.0,
+              "p95": 266.1,
+              "maximum": 302
+            },
+            "quotes_200plus": 10,
+            "quote_char_share": 0.522158,
+            "repeated_exact_quotes": 15,
+            "episodes_started": 7,
+            "episodes_closed": 7,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "R",
+            "reached": 7,
+            "cut": 4,
+            "tokens": 1258,
+            "tokens_per_reached_record": {
+              "n": 7,
+              "mean": 179.71,
+              "p50": 193.0,
+              "p95": 233.3,
+              "maximum": 236
+            },
+            "justification_chars": {
+              "n": 6,
+              "mean": 148.17,
+              "p50": 164.0,
+              "p95": 234.0,
+              "maximum": 244
+            },
+            "ids_per_list": {
+              "n": 6,
+              "mean": 6.17,
+              "p50": 3.5,
+              "p95": 17.0,
+              "maximum": 21
+            },
+            "lists_10plus": 1,
+            "quotes_chars": {
+              "n": 28,
+              "mean": 52.57,
+              "p50": 1.0,
+              "p95": 230.1,
+              "maximum": 263
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.379303,
+            "repeated_exact_quotes": 15,
+            "episodes_started": 6,
+            "episodes_closed": 3,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 3,
+            "cut": 3,
+            "tokens": 418,
+            "tokens_per_reached_record": {
+              "n": 3,
+              "mean": 139.33,
+              "p50": 168.0,
+              "p95": 168.9,
+              "maximum": 169
+            },
+            "justification_chars": {
+              "n": 3,
+              "mean": 194.33,
+              "p50": 233.0,
+              "p95": 242.9,
+              "maximum": 244
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 2.0,
+              "p50": 2.0,
+              "p95": 2.0,
+              "maximum": 2
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 1,
+              "mean": 140.0,
+              "p50": 140.0,
+              "p95": 140.0,
+              "maximum": 140
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": 0.1857,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 3,
+            "episodes_closed": 0,
+            "duplicate_exact_episodes": 0
+          }
+        ],
+        "valid": [
+          {
+            "dimension": "all",
+            "reached": 40,
+            "cut": 0,
+            "tokens": 6355,
+            "tokens_per_reached_record": {
+              "n": 40,
+              "mean": 158.88,
+              "p50": 174.0,
+              "p95": 223.65,
+              "maximum": 293
+            },
+            "justification_chars": {
+              "n": 40,
+              "mean": 177.55,
+              "p50": 172.0,
+              "p95": 262.95,
+              "maximum": 307
+            },
+            "ids_per_list": {
+              "n": 42,
+              "mean": 1.5,
+              "p50": 1.0,
+              "p95": 3.0,
+              "maximum": 3
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 63,
+              "mean": 112.43,
+              "p50": 100.0,
+              "p95": 224.0,
+              "maximum": 315
+            },
+            "quotes_200plus": 17,
+            "quote_char_share": 0.285452,
+            "repeated_exact_quotes": 3,
+            "episodes_started": 42,
+            "episodes_closed": 42,
+            "duplicate_exact_episodes": 1
+          },
+          {
+            "dimension": "M",
+            "reached": 8,
+            "cut": 0,
+            "tokens": 1296,
+            "tokens_per_reached_record": {
+              "n": 8,
+              "mean": 162.0,
+              "p50": 174.0,
+              "p95": 214.7,
+              "maximum": 221
+            },
+            "justification_chars": {
+              "n": 8,
+              "mean": 182.62,
+              "p50": 163.5,
+              "p95": 304.55,
+              "maximum": 307
+            },
+            "ids_per_list": {
+              "n": 9,
+              "mean": 1.56,
+              "p50": 1.0,
+              "p95": 3.0,
+              "maximum": 3
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 14,
+              "mean": 109.5,
+              "p50": 110.5,
+              "p95": 230.65,
+              "maximum": 243
+            },
+            "quotes_200plus": 4,
+            "quote_char_share": 0.301826,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 9,
+            "episodes_closed": 9,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "C",
+            "reached": 8,
+            "cut": 0,
+            "tokens": 1305,
+            "tokens_per_reached_record": {
+              "n": 8,
+              "mean": 163.12,
+              "p50": 151.0,
+              "p95": 260.1,
+              "maximum": 293
+            },
+            "justification_chars": {
+              "n": 8,
+              "mean": 171.88,
+              "p50": 170.0,
+              "p95": 257.25,
+              "maximum": 259
+            },
+            "ids_per_list": {
+              "n": 8,
+              "mean": 1.38,
+              "p50": 1.0,
+              "p95": 2.65,
+              "maximum": 3
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 11,
+              "mean": 132.18,
+              "p50": 121.0,
+              "p95": 269.5,
+              "maximum": 315
+            },
+            "quotes_200plus": 4,
+            "quote_char_share": 0.287629,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 8,
+            "episodes_closed": 8,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 8,
+            "cut": 0,
+            "tokens": 1362,
+            "tokens_per_reached_record": {
+              "n": 8,
+              "mean": 170.25,
+              "p50": 185.0,
+              "p95": 249.85,
+              "maximum": 274
+            },
+            "justification_chars": {
+              "n": 8,
+              "mean": 179.75,
+              "p50": 160.5,
+              "p95": 254.8,
+              "maximum": 259
+            },
+            "ids_per_list": {
+              "n": 9,
+              "mean": 1.78,
+              "p50": 1.0,
+              "p95": 3.0,
+              "maximum": 3
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 16,
+              "mean": 100.94,
+              "p50": 110.5,
+              "p95": 215.0,
+              "maximum": 224
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.30022,
+            "repeated_exact_quotes": 3,
+            "episodes_started": 9,
+            "episodes_closed": 9,
+            "duplicate_exact_episodes": 1
+          },
+          {
+            "dimension": "R",
+            "reached": 8,
+            "cut": 0,
+            "tokens": 1204,
+            "tokens_per_reached_record": {
+              "n": 8,
+              "mean": 150.5,
+              "p50": 154.5,
+              "p95": 195.6,
+              "maximum": 197
+            },
+            "justification_chars": {
+              "n": 8,
+              "mean": 170.25,
+              "p50": 148.5,
+              "p95": 260.3,
+              "maximum": 261
+            },
+            "ids_per_list": {
+              "n": 8,
+              "mean": 1.38,
+              "p50": 1.0,
+              "p95": 2.65,
+              "maximum": 3
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 11,
+              "mean": 112.36,
+              "p50": 100.0,
+              "p95": 218.0,
+              "maximum": 224
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.265732,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 8,
+            "episodes_closed": 8,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 8,
+            "cut": 0,
+            "tokens": 1188,
+            "tokens_per_reached_record": {
+              "n": 8,
+              "mean": 148.5,
+              "p50": 142.0,
+              "p95": 197.2,
+              "maximum": 200
+            },
+            "justification_chars": {
+              "n": 8,
+              "mean": 183.25,
+              "p50": 198.0,
+              "p95": 251.65,
+              "maximum": 259
+            },
+            "ids_per_list": {
+              "n": 8,
+              "mean": 1.38,
+              "p50": 1.0,
+              "p95": 2.65,
+              "maximum": 3
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 11,
+              "mean": 113.18,
+              "p50": 100.0,
+              "p95": 218.0,
+              "maximum": 224
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.267955,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 8,
+            "episodes_closed": 8,
+            "duplicate_exact_episodes": 0
+          }
+        ]
+      },
+      "flags": {
+        "valid_window_grades": 40,
+        "numeric": 40,
+        "zero": 10,
+        "zero_absence_language": 10,
+        "nonlexical_reason": 0,
+        "no_lexical_exposure": 0,
+        "title_only": 5,
+        "episodes": 42,
+        "empty_actor": 0,
+        "empty_event": 0,
+        "empty_exposure": 0,
+        "actor_text_absent_in_sentences": 23,
+        "short_citations": 12,
+        "citations": 63,
+        "literal": 63,
+        "literal_fidelity": 1.0,
+        "semantic_fidelity": null,
+        "hallucination_rate": null,
+        "adjudicated_S": null,
+        "episode_micro_F1": null
+      },
+      "comparisons": {
+        "A": {
+          "all": {
+            "matrix": [
+              [
+                0,
+                0,
+                5,
+                0,
+                0,
+                57
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                23
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 85,
+            "valid": 5,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                16
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "C": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                12
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "L": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "R": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                16
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "U": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                11
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "B": {
+          "all": {
+            "matrix": [
+              [
+                0,
+                0,
+                5,
+                0,
+                0,
+                58
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                22
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 85,
+            "valid": 5,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                16
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "C": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                13
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "L": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "R": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                16
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "U": {
+            "matrix": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                11
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 1,
+            "valid_accuracy": 0.0,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.058824,
+            "abstention": 0.0,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.0,
+            "f1_by_label": [
+              0.0,
+              null,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.0,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.0,
+              "undefined": 3626,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "B2": {
+      "json_rate": 0.068966,
+      "schema_rate": 0.068966,
+      "window_rate": {
+        "value": 0.068966,
+        "undefined": 0,
+        "ci95": [
+          0.0,
+          0.166667
+        ]
+      },
+      "document_rate": {
+        "value": 0.0,
+        "undefined": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "tokens_in": 71919,
+      "tokens_out": {
+        "n": 29,
+        "mean": 1001.38,
+        "p50": 1024.0,
+        "p95": 1024.0,
+        "maximum": 1024
+      },
+      "generation_s": 528.726,
+      "seconds_per_window": {
+        "n": 29,
+        "mean": 18.23,
+        "p50": 18.59331,
+        "p95": 18.85,
+        "maximum": 18
+      },
+      "peak_GiB": 2.6086,
+      "gpu_hours": 0.146868,
+      "units_at_historical_rate": 1.924,
+      "billed_units": null,
+      "changed_argmax_share": 0.051963,
+      "windows_with_repeated_16gram": 27,
+      "end_state": {
+        "1/quote_char": 12,
+        "2/quote_char": 1,
+        "3/id": 2,
+        "complete": 2,
+        "1/exposure_key": 1,
+        "1/episode_grade": 1,
+        "3/actor": 1,
+        "1/id": 5,
+        "1/actor": 1,
+        "2/id": 1,
+        "1/first_id": 1,
+        "1/after_id": 1
+      },
+      "lists_10plus_windows": {
+        "valid": 0,
+        "cut": 24
+      },
+      "lengths": {
+        "all": [
+          {
+            "dimension": "all",
+            "reached": 45,
+            "cut": 27,
+            "tokens": 29040,
+            "tokens_per_reached_record": {
+              "n": 45,
+              "mean": 645.33,
+              "p50": 899.0,
+              "p95": 1024.0,
+              "maximum": 1024
+            },
+            "justification_chars": {
+              "n": 45,
+              "mean": 60.13,
+              "p50": 57.0,
+              "p95": 107.0,
+              "maximum": 107
+            },
+            "ids_per_list": {
+              "n": 126,
+              "mean": 22.02,
+              "p50": 18.0,
+              "p95": 55.0,
+              "maximum": 59
+            },
+            "lists_10plus": 86,
+            "quotes_chars": {
+              "n": 2470,
+              "mean": 16.32,
+              "p50": 1.0,
+              "p95": 117.0,
+              "maximum": 695
+            },
+            "quotes_200plus": 56,
+            "quote_char_share": 0.523313,
+            "repeated_exact_quotes": 1915,
+            "episodes_started": 129,
+            "episodes_closed": 104,
+            "duplicate_exact_episodes": 16
+          },
+          {
+            "dimension": "M",
+            "reached": 29,
+            "cut": 22,
+            "tokens": 25454,
+            "tokens_per_reached_record": {
+              "n": 29,
+              "mean": 877.72,
+              "p50": 1024.0,
+              "p95": 1024.0,
+              "maximum": 1024
+            },
+            "justification_chars": {
+              "n": 29,
+              "mean": 58.62,
+              "p50": 31.0,
+              "p95": 107.0,
+              "maximum": 107
+            },
+            "ids_per_list": {
+              "n": 103,
+              "mean": 23.96,
+              "p50": 19.0,
+              "p95": 55.0,
+              "maximum": 59
+            },
+            "lists_10plus": 78,
+            "quotes_chars": {
+              "n": 2235,
+              "mean": 16.5,
+              "p50": 1.0,
+              "p95": 115.6,
+              "maximum": 695
+            },
+            "quotes_200plus": 51,
+            "quote_char_share": 0.546137,
+            "repeated_exact_quotes": 1765,
+            "episodes_started": 106,
+            "episodes_closed": 85,
+            "duplicate_exact_episodes": 16
+          },
+          {
+            "dimension": "C",
+            "reached": 7,
+            "cut": 2,
+            "tokens": 2340,
+            "tokens_per_reached_record": {
+              "n": 7,
+              "mean": 334.29,
+              "p50": 347.0,
+              "p95": 642.7,
+              "maximum": 724
+            },
+            "justification_chars": {
+              "n": 7,
+              "mean": 59.86,
+              "p50": 63.0,
+              "p95": 91.3,
+              "maximum": 94
+            },
+            "ids_per_list": {
+              "n": 12,
+              "mean": 20.25,
+              "p50": 11.5,
+              "p95": 49.95,
+              "maximum": 56
+            },
+            "lists_10plus": 6,
+            "quotes_chars": {
+              "n": 213,
+              "mean": 10.19,
+              "p50": 1.0,
+              "p95": 35.6,
+              "maximum": 263
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.405591,
+            "repeated_exact_quotes": 142,
+            "episodes_started": 12,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 5,
+            "cut": 3,
+            "tokens": 761,
+            "tokens_per_reached_record": {
+              "n": 5,
+              "mean": 152.2,
+              "p50": 143.0,
+              "p95": 256.0,
+              "maximum": 282
+            },
+            "justification_chars": {
+              "n": 5,
+              "mean": 64.4,
+              "p50": 73.0,
+              "p95": 81.0,
+              "maximum": 83
+            },
+            "ids_per_list": {
+              "n": 7,
+              "mean": 7.57,
+              "p50": 3.0,
+              "p95": 24.7,
+              "maximum": 31
+            },
+            "lists_10plus": 2,
+            "quotes_chars": {
+              "n": 12,
+              "mean": 55.0,
+              "p50": 4.5,
+              "p95": 200.3,
+              "maximum": 263
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.264963,
+            "repeated_exact_quotes": 4,
+            "episodes_started": 7,
+            "episodes_closed": 5,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "R",
+            "reached": 2,
+            "cut": 0,
+            "tokens": 222,
+            "tokens_per_reached_record": {
+              "n": 2,
+              "mean": 111.0,
+              "p50": 111.0,
+              "p95": 134.4,
+              "maximum": 137
+            },
+            "justification_chars": {
+              "n": 2,
+              "mean": 57.5,
+              "p50": 57.5,
+              "p95": 57.95,
+              "maximum": 58
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 2.5,
+              "p50": 2.5,
+              "p95": 3.85,
+              "maximum": 4
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 5,
+              "mean": 47.6,
+              "p50": 1.0,
+              "p95": 136.4,
+              "maximum": 149
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": 0.316151,
+            "repeated_exact_quotes": 2,
+            "episodes_started": 2,
+            "episodes_closed": 2,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 2,
+            "cut": 0,
+            "tokens": 263,
+            "tokens_per_reached_record": {
+              "n": 2,
+              "mean": 131.5,
+              "p50": 131.5,
+              "p95": 137.35,
+              "maximum": 138
+            },
+            "justification_chars": {
+              "n": 2,
+              "mean": 75.0,
+              "p50": 75.0,
+              "p95": 91.2,
+              "maximum": 93
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 2.5,
+              "p50": 2.5,
+              "p95": 3.85,
+              "maximum": 4
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 5,
+              "mean": 72.8,
+              "p50": 1.0,
+              "p95": 199.4,
+              "maximum": 212
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.390716,
+            "repeated_exact_quotes": 2,
+            "episodes_started": 2,
+            "episodes_closed": 2,
+            "duplicate_exact_episodes": 0
+          }
+        ],
+        "cut": [
+          {
+            "dimension": "all",
+            "reached": 35,
+            "cut": 27,
+            "tokens": 27648,
+            "tokens_per_reached_record": {
+              "n": 35,
+              "mean": 789.94,
+              "p50": 1024.0,
+              "p95": 1024.0,
+              "maximum": 1024
+            },
+            "justification_chars": {
+              "n": 35,
+              "mean": 57.31,
+              "p50": 31.0,
+              "p95": 107.0,
+              "maximum": 107
+            },
+            "ids_per_list": {
+              "n": 116,
+              "mean": 23.66,
+              "p50": 19.0,
+              "p95": 55.0,
+              "maximum": 59
+            },
+            "lists_10plus": 86,
+            "quotes_chars": {
+              "n": 2440,
+              "mean": 15.67,
+              "p50": 1.0,
+              "p95": 111.0,
+              "maximum": 695
+            },
+            "quotes_200plus": 53,
+            "quote_char_share": 0.529649,
+            "repeated_exact_quotes": 1905,
+            "episodes_started": 119,
+            "episodes_closed": 94,
+            "duplicate_exact_episodes": 16
+          },
+          {
+            "dimension": "M",
+            "reached": 27,
+            "cut": 22,
+            "tokens": 25096,
+            "tokens_per_reached_record": {
+              "n": 27,
+              "mean": 929.48,
+              "p50": 1024.0,
+              "p95": 1024.0,
+              "maximum": 1024
+            },
+            "justification_chars": {
+              "n": 27,
+              "mean": 55.93,
+              "p50": 29.0,
+              "p95": 107.0,
+              "maximum": 107
+            },
+            "ids_per_list": {
+              "n": 101,
+              "mean": 24.36,
+              "p50": 20.0,
+              "p95": 55.0,
+              "maximum": 59
+            },
+            "lists_10plus": 78,
+            "quotes_chars": {
+              "n": 2227,
+              "mean": 16.28,
+              "p50": 1.0,
+              "p95": 114.0,
+              "maximum": 695
+            },
+            "quotes_200plus": 50,
+            "quote_char_share": 0.547281,
+            "repeated_exact_quotes": 1763,
+            "episodes_started": 104,
+            "episodes_closed": 83,
+            "duplicate_exact_episodes": 16
+          },
+          {
+            "dimension": "C",
+            "reached": 5,
+            "cut": 2,
+            "tokens": 2021,
+            "tokens_per_reached_record": {
+              "n": 5,
+              "mean": 404.2,
+              "p50": 372.0,
+              "p95": 669.8,
+              "maximum": 724
+            },
+            "justification_chars": {
+              "n": 5,
+              "mean": 66.0,
+              "p50": 84.0,
+              "p95": 92.2,
+              "maximum": 94
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 23.6,
+              "p50": 24.0,
+              "p95": 51.05,
+              "maximum": 56
+            },
+            "lists_10plus": 6,
+            "quotes_chars": {
+              "n": 206,
+              "mean": 7.58,
+              "p50": 1.0,
+              "p95": 11.75,
+              "maximum": 263
+            },
+            "quotes_200plus": 2,
+            "quote_char_share": 0.380056,
+            "repeated_exact_quotes": 140,
+            "episodes_started": 10,
+            "episodes_closed": 8,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 3,
+            "cut": 3,
+            "tokens": 531,
+            "tokens_per_reached_record": {
+              "n": 3,
+              "mean": 177.0,
+              "p50": 152.0,
+              "p95": 269.0,
+              "maximum": 282
+            },
+            "justification_chars": {
+              "n": 3,
+              "mean": 55.33,
+              "p50": 62.0,
+              "p95": 71.9,
+              "maximum": 73
+            },
+            "ids_per_list": {
+              "n": 5,
+              "mean": 9.6,
+              "p50": 3.0,
+              "p95": 26.8,
+              "maximum": 31
+            },
+            "lists_10plus": 2,
+            "quotes_chars": {
+              "n": 7,
+              "mean": 60.29,
+              "p50": 8.0,
+              "p95": 225.2,
+              "maximum": 263
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.247555,
+            "repeated_exact_quotes": 2,
+            "episodes_started": 5,
+            "episodes_closed": 3,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "R",
+            "reached": 0,
+            "cut": 0,
+            "tokens": 0,
+            "tokens_per_reached_record": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "justification_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "ids_per_list": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": null,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 0,
+            "episodes_closed": 0,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 0,
+            "cut": 0,
+            "tokens": 0,
+            "tokens_per_reached_record": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "justification_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "ids_per_list": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": null,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 0,
+            "episodes_closed": 0,
+            "duplicate_exact_episodes": 0
+          }
+        ],
+        "valid": [
+          {
+            "dimension": "all",
+            "reached": 10,
+            "cut": 0,
+            "tokens": 1392,
+            "tokens_per_reached_record": {
+              "n": 10,
+              "mean": 139.2,
+              "p50": 137.5,
+              "p95": 200.95,
+              "maximum": 214
+            },
+            "justification_chars": {
+              "n": 10,
+              "mean": 70.0,
+              "p50": 68.0,
+              "p95": 100.7,
+              "maximum": 107
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 3.0,
+              "p50": 4.0,
+              "p95": 4.0,
+              "maximum": 4
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 30,
+              "mean": 69.6,
+              "p50": 15.5,
+              "p95": 212.0,
+              "maximum": 212
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.419091,
+            "repeated_exact_quotes": 10,
+            "episodes_started": 10,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "M",
+            "reached": 2,
+            "cut": 0,
+            "tokens": 358,
+            "tokens_per_reached_record": {
+              "n": 2,
+              "mean": 179.0,
+              "p50": 179.0,
+              "p95": 210.5,
+              "maximum": 214
+            },
+            "justification_chars": {
+              "n": 2,
+              "mean": 95.0,
+              "p50": 95.0,
+              "p95": 105.8,
+              "maximum": 107
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 4.0,
+              "p50": 4.0,
+              "p95": 4.0,
+              "maximum": 4
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 8,
+              "mean": 79.88,
+              "p50": 58.0,
+              "p95": 193.45,
+              "maximum": 212
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.480529,
+            "repeated_exact_quotes": 2,
+            "episodes_started": 2,
+            "episodes_closed": 2,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "C",
+            "reached": 2,
+            "cut": 0,
+            "tokens": 319,
+            "tokens_per_reached_record": {
+              "n": 2,
+              "mean": 159.5,
+              "p50": 159.5,
+              "p95": 182.45,
+              "maximum": 185
+            },
+            "justification_chars": {
+              "n": 2,
+              "mean": 44.5,
+              "p50": 44.5,
+              "p95": 61.15,
+              "maximum": 63
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 3.5,
+              "p50": 3.5,
+              "p95": 3.95,
+              "maximum": 4
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 7,
+              "mean": 87.0,
+              "p50": 86.0,
+              "p95": 196.1,
+              "maximum": 212
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.530218,
+            "repeated_exact_quotes": 2,
+            "episodes_started": 2,
+            "episodes_closed": 2,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 2,
+            "cut": 0,
+            "tokens": 230,
+            "tokens_per_reached_record": {
+              "n": 2,
+              "mean": 115.0,
+              "p50": 115.0,
+              "p95": 140.2,
+              "maximum": 143
+            },
+            "justification_chars": {
+              "n": 2,
+              "mean": 78.0,
+              "p50": 78.0,
+              "p95": 82.5,
+              "maximum": 83
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 2.5,
+              "p50": 2.5,
+              "p95": 3.85,
+              "maximum": 4
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 5,
+              "mean": 47.6,
+              "p50": 1.0,
+              "p95": 136.4,
+              "maximum": 149
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": 0.301969,
+            "repeated_exact_quotes": 2,
+            "episodes_started": 2,
+            "episodes_closed": 2,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "R",
+            "reached": 2,
+            "cut": 0,
+            "tokens": 222,
+            "tokens_per_reached_record": {
+              "n": 2,
+              "mean": 111.0,
+              "p50": 111.0,
+              "p95": 134.4,
+              "maximum": 137
+            },
+            "justification_chars": {
+              "n": 2,
+              "mean": 57.5,
+              "p50": 57.5,
+              "p95": 57.95,
+              "maximum": 58
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 2.5,
+              "p50": 2.5,
+              "p95": 3.85,
+              "maximum": 4
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 5,
+              "mean": 47.6,
+              "p50": 1.0,
+              "p95": 136.4,
+              "maximum": 149
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": 0.316151,
+            "repeated_exact_quotes": 2,
+            "episodes_started": 2,
+            "episodes_closed": 2,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 2,
+            "cut": 0,
+            "tokens": 263,
+            "tokens_per_reached_record": {
+              "n": 2,
+              "mean": 131.5,
+              "p50": 131.5,
+              "p95": 137.35,
+              "maximum": 138
+            },
+            "justification_chars": {
+              "n": 2,
+              "mean": 75.0,
+              "p50": 75.0,
+              "p95": 91.2,
+              "maximum": 93
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 2.5,
+              "p50": 2.5,
+              "p95": 3.85,
+              "maximum": 4
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 5,
+              "mean": 72.8,
+              "p50": 1.0,
+              "p95": 199.4,
+              "maximum": 212
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.390716,
+            "repeated_exact_quotes": 2,
+            "episodes_started": 2,
+            "episodes_closed": 2,
+            "duplicate_exact_episodes": 0
+          }
+        ]
+      },
+      "flags": {
+        "valid_window_grades": 10,
+        "numeric": 10,
+        "zero": 1,
+        "zero_absence_language": 0,
+        "nonlexical_reason": 0,
+        "no_lexical_exposure": 0,
+        "title_only": 0,
+        "episodes": 10,
+        "empty_actor": 0,
+        "empty_event": 0,
+        "empty_exposure": 0,
+        "actor_text_absent_in_sentences": 8,
+        "short_citations": 15,
+        "citations": 30,
+        "literal": 30,
+        "literal_fidelity": 1.0,
+        "semantic_fidelity": null,
+        "hallucination_rate": null,
+        "adjudicated_S": null,
+        "episode_micro_F1": null
+      },
+      "comparisons": {
+        "A": {
+          "all": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                62
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                23
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 85,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "C": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                13
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "L": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "R": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "U": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                11
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "B": {
+          "all": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                63
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                22
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 85,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "C": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                14
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "L": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "R": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                17
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "U": {
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                11
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 0,
+            "valid_accuracy": null,
+            "penalized_exact": 0.0,
+            "numeric_coverage": 0.0,
+            "abstention": 0.0,
+            "precision_numeric": null,
+            "recall_numeric": null,
+            "f1_numeric": null,
+            "micro_f1_label": null,
+            "f1_by_label": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": null,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": null,
+              "undefined": 10000,
+              "ci95": null
+            },
+            "penalized_bootstrap": {
+              "value": 0.0,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "B3": {
+      "json_rate": 0.965517,
+      "schema_rate": 0.965517,
+      "window_rate": {
+        "value": 0.965517,
+        "undefined": 0,
+        "ci95": [
+          0.892758,
+          1.0
+        ]
+      },
+      "document_rate": {
+        "value": 0.941176,
+        "undefined": 0,
+        "ci95": [
+          0.823529,
+          1.0
+        ]
+      },
+      "tokens_in": 77579,
+      "tokens_out": {
+        "n": 29,
+        "mean": 306.14,
+        "p50": 204.0,
+        "p95": 596.6,
+        "maximum": 1024
+      },
+      "generation_s": 415.5583,
+      "seconds_per_window": {
+        "n": 29,
+        "mean": 14.33,
+        "p50": 9.4358,
+        "p95": 27.73,
+        "maximum": 47
+      },
+      "peak_GiB": 6.2848,
+      "gpu_hours": 0.115433,
+      "units_at_historical_rate": 1.5122,
+      "billed_units": null,
+      "changed_argmax_share": 0.112075,
+      "windows_with_repeated_16gram": 29,
+      "end_state": {
+        "complete": 28,
+        "2/quote_char": 1
+      },
+      "lists_10plus_windows": {
+        "valid": 0,
+        "cut": 1
+      },
+      "lengths": {
+        "all": [
+          {
+            "dimension": "all",
+            "reached": 142,
+            "cut": 1,
+            "tokens": 8878,
+            "tokens_per_reached_record": {
+              "n": 142,
+              "mean": 62.52,
+              "p50": 42.0,
+              "p95": 123.95,
+              "maximum": 644
+            },
+            "justification_chars": {
+              "n": 142,
+              "mean": 42.37,
+              "p50": 32.0,
+              "p95": 138.5,
+              "maximum": 203
+            },
+            "ids_per_list": {
+              "n": 53,
+              "mean": 2.7,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 46
+            },
+            "lists_10plus": 2,
+            "quotes_chars": {
+              "n": 97,
+              "mean": 45.66,
+              "p50": 1.0,
+              "p95": 237.0,
+              "maximum": 315
+            },
+            "quotes_200plus": 9,
+            "quote_char_share": 0.184909,
+            "repeated_exact_quotes": 39,
+            "episodes_started": 53,
+            "episodes_closed": 52,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "M",
+            "reached": 29,
+            "cut": 0,
+            "tokens": 2368,
+            "tokens_per_reached_record": {
+              "n": 29,
+              "mean": 81.66,
+              "p50": 48.0,
+              "p95": 144.6,
+              "maximum": 644
+            },
+            "justification_chars": {
+              "n": 29,
+              "mean": 48.28,
+              "p50": 33.0,
+              "p95": 157.0,
+              "maximum": 181
+            },
+            "ids_per_list": {
+              "n": 12,
+              "mean": 4.75,
+              "p50": 1.0,
+              "p95": 21.25,
+              "maximum": 46
+            },
+            "lists_10plus": 1,
+            "quotes_chars": {
+              "n": 57,
+              "mean": 26.02,
+              "p50": 1.0,
+              "p95": 177.4,
+              "maximum": 237
+            },
+            "quotes_200plus": 2,
+            "quote_char_share": 0.239119,
+            "repeated_exact_quotes": 39,
+            "episodes_started": 12,
+            "episodes_closed": 12,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "C",
+            "reached": 29,
+            "cut": 1,
+            "tokens": 1915,
+            "tokens_per_reached_record": {
+              "n": 29,
+              "mean": 66.03,
+              "p50": 41.0,
+              "p95": 115.4,
+              "maximum": 380
+            },
+            "justification_chars": {
+              "n": 29,
+              "mean": 47.83,
+              "p50": 45.0,
+              "p95": 134.2,
+              "maximum": 203
+            },
+            "ids_per_list": {
+              "n": 11,
+              "mean": 5.09,
+              "p50": 1.0,
+              "p95": 23.5,
+              "maximum": 46
+            },
+            "lists_10plus": 1,
+            "quotes_chars": {
+              "n": 10,
+              "mean": 65.4,
+              "p50": 30.0,
+              "p95": 188.4,
+              "maximum": 237
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.152785,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 11,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 28,
+            "cut": 0,
+            "tokens": 1548,
+            "tokens_per_reached_record": {
+              "n": 28,
+              "mean": 55.29,
+              "p50": 39.5,
+              "p95": 120.6,
+              "maximum": 123
+            },
+            "justification_chars": {
+              "n": 28,
+              "mean": 38.07,
+              "p50": 32.0,
+              "p95": 123.75,
+              "maximum": 160
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 10,
+              "mean": 88.4,
+              "p50": 30.0,
+              "p95": 240.3,
+              "maximum": 243
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.190476,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 10,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "R",
+            "reached": 28,
+            "cut": 0,
+            "tokens": 1588,
+            "tokens_per_reached_record": {
+              "n": 28,
+              "mean": 56.71,
+              "p50": 39.0,
+              "p95": 114.55,
+              "maximum": 168
+            },
+            "justification_chars": {
+              "n": 28,
+              "mean": 41.21,
+              "p50": 42.0,
+              "p95": 130.25,
+              "maximum": 144
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 10,
+              "mean": 85.1,
+              "p50": 30.0,
+              "p95": 279.9,
+              "maximum": 315
+            },
+            "quotes_200plus": 2,
+            "quote_char_share": 0.182736,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 10,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 28,
+            "cut": 0,
+            "tokens": 1459,
+            "tokens_per_reached_record": {
+              "n": 28,
+              "mean": 52.11,
+              "p50": 37.0,
+              "p95": 94.95,
+              "maximum": 121
+            },
+            "justification_chars": {
+              "n": 28,
+              "mean": 36.07,
+              "p50": 27.0,
+              "p95": 123.75,
+              "maximum": 139
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 10,
+              "mean": 55.7,
+              "p50": 25.0,
+              "p95": 188.4,
+              "maximum": 237
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.139045,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 10,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          }
+        ],
+        "cut": [
+          {
+            "dimension": "all",
+            "reached": 2,
+            "cut": 1,
+            "tokens": 1024,
+            "tokens_per_reached_record": {
+              "n": 2,
+              "mean": 512.0,
+              "p50": 512.0,
+              "p95": 630.8,
+              "maximum": 644
+            },
+            "justification_chars": {
+              "n": 2,
+              "mean": 99.0,
+              "p50": 99.0,
+              "p95": 121.5,
+              "maximum": 124
+            },
+            "ids_per_list": {
+              "n": 2,
+              "mean": 46.0,
+              "p50": 46.0,
+              "p95": 46.0,
+              "maximum": 46
+            },
+            "lists_10plus": 2,
+            "quotes_chars": {
+              "n": 46,
+              "mean": 20.07,
+              "p50": 1.0,
+              "p95": 167.5,
+              "maximum": 235
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.510452,
+            "repeated_exact_quotes": 39,
+            "episodes_started": 2,
+            "episodes_closed": 1,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "M",
+            "reached": 1,
+            "cut": 0,
+            "tokens": 644,
+            "tokens_per_reached_record": {
+              "n": 1,
+              "mean": 644.0,
+              "p50": 644.0,
+              "p95": 644.0,
+              "maximum": 644
+            },
+            "justification_chars": {
+              "n": 1,
+              "mean": 74.0,
+              "p50": 74.0,
+              "p95": 74.0,
+              "maximum": 74
+            },
+            "ids_per_list": {
+              "n": 1,
+              "mean": 46.0,
+              "p50": 46.0,
+              "p95": 46.0,
+              "maximum": 46
+            },
+            "lists_10plus": 1,
+            "quotes_chars": {
+              "n": 46,
+              "mean": 20.07,
+              "p50": 1.0,
+              "p95": 167.5,
+              "maximum": 235
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.652593,
+            "repeated_exact_quotes": 39,
+            "episodes_started": 1,
+            "episodes_closed": 1,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "C",
+            "reached": 1,
+            "cut": 1,
+            "tokens": 380,
+            "tokens_per_reached_record": {
+              "n": 1,
+              "mean": 380.0,
+              "p50": 380.0,
+              "p95": 380.0,
+              "maximum": 380
+            },
+            "justification_chars": {
+              "n": 1,
+              "mean": 124.0,
+              "p50": 124.0,
+              "p95": 124.0,
+              "maximum": 124
+            },
+            "ids_per_list": {
+              "n": 1,
+              "mean": 46.0,
+              "p50": 46.0,
+              "p95": 46.0,
+              "maximum": 46
+            },
+            "lists_10plus": 1,
+            "quotes_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": 0.189373,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 1,
+            "episodes_closed": 0,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 0,
+            "cut": 0,
+            "tokens": 0,
+            "tokens_per_reached_record": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "justification_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "ids_per_list": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": null,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 0,
+            "episodes_closed": 0,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "R",
+            "reached": 0,
+            "cut": 0,
+            "tokens": 0,
+            "tokens_per_reached_record": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "justification_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "ids_per_list": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": null,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 0,
+            "episodes_closed": 0,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 0,
+            "cut": 0,
+            "tokens": 0,
+            "tokens_per_reached_record": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "justification_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "ids_per_list": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 0,
+              "mean": null,
+              "p50": null,
+              "p95": null,
+              "maximum": null
+            },
+            "quotes_200plus": 0,
+            "quote_char_share": null,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 0,
+            "episodes_closed": 0,
+            "duplicate_exact_episodes": 0
+          }
+        ],
+        "valid": [
+          {
+            "dimension": "all",
+            "reached": 140,
+            "cut": 0,
+            "tokens": 7854,
+            "tokens_per_reached_record": {
+              "n": 140,
+              "mean": 56.1,
+              "p50": 41.0,
+              "p95": 122.05,
+              "maximum": 168
+            },
+            "justification_chars": {
+              "n": 140,
+              "mean": 41.56,
+              "p50": 32.0,
+              "p95": 139.0,
+              "maximum": 203
+            },
+            "ids_per_list": {
+              "n": 51,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 51,
+              "mean": 68.75,
+              "p50": 30.0,
+              "p95": 237.0,
+              "maximum": 315
+            },
+            "quotes_200plus": 8,
+            "quote_char_share": 0.156058,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 51,
+            "episodes_closed": 51,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "M",
+            "reached": 28,
+            "cut": 0,
+            "tokens": 1724,
+            "tokens_per_reached_record": {
+              "n": 28,
+              "mean": 61.57,
+              "p50": 46.5,
+              "p95": 133.45,
+              "maximum": 149
+            },
+            "justification_chars": {
+              "n": 28,
+              "mean": 47.36,
+              "p50": 32.5,
+              "p95": 159.5,
+              "maximum": 181
+            },
+            "ids_per_list": {
+              "n": 11,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 11,
+              "mean": 50.91,
+              "p50": 30.0,
+              "p95": 183.0,
+              "maximum": 237
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.121571,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 11,
+            "episodes_closed": 11,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "C",
+            "reached": 28,
+            "cut": 0,
+            "tokens": 1535,
+            "tokens_per_reached_record": {
+              "n": 28,
+              "mean": 54.82,
+              "p50": 40.0,
+              "p95": 99.25,
+              "maximum": 125
+            },
+            "justification_chars": {
+              "n": 28,
+              "mean": 45.11,
+              "p50": 45.0,
+              "p95": 134.0,
+              "maximum": 203
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 10,
+              "mean": 65.4,
+              "p50": 30.0,
+              "p95": 188.4,
+              "maximum": 237
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.147768,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 10,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "L",
+            "reached": 28,
+            "cut": 0,
+            "tokens": 1548,
+            "tokens_per_reached_record": {
+              "n": 28,
+              "mean": 55.29,
+              "p50": 39.5,
+              "p95": 120.6,
+              "maximum": 123
+            },
+            "justification_chars": {
+              "n": 28,
+              "mean": 38.07,
+              "p50": 32.0,
+              "p95": 123.75,
+              "maximum": 160
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 10,
+              "mean": 88.4,
+              "p50": 30.0,
+              "p95": 240.3,
+              "maximum": 243
+            },
+            "quotes_200plus": 3,
+            "quote_char_share": 0.190476,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 10,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "R",
+            "reached": 28,
+            "cut": 0,
+            "tokens": 1588,
+            "tokens_per_reached_record": {
+              "n": 28,
+              "mean": 56.71,
+              "p50": 39.0,
+              "p95": 114.55,
+              "maximum": 168
+            },
+            "justification_chars": {
+              "n": 28,
+              "mean": 41.21,
+              "p50": 42.0,
+              "p95": 130.25,
+              "maximum": 144
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 10,
+              "mean": 85.1,
+              "p50": 30.0,
+              "p95": 279.9,
+              "maximum": 315
+            },
+            "quotes_200plus": 2,
+            "quote_char_share": 0.182736,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 10,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          },
+          {
+            "dimension": "U",
+            "reached": 28,
+            "cut": 0,
+            "tokens": 1459,
+            "tokens_per_reached_record": {
+              "n": 28,
+              "mean": 52.11,
+              "p50": 37.0,
+              "p95": 94.95,
+              "maximum": 121
+            },
+            "justification_chars": {
+              "n": 28,
+              "mean": 36.07,
+              "p50": 27.0,
+              "p95": 123.75,
+              "maximum": 139
+            },
+            "ids_per_list": {
+              "n": 10,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0,
+              "maximum": 1
+            },
+            "lists_10plus": 0,
+            "quotes_chars": {
+              "n": 10,
+              "mean": 55.7,
+              "p50": 25.0,
+              "p95": 188.4,
+              "maximum": 237
+            },
+            "quotes_200plus": 1,
+            "quote_char_share": 0.139045,
+            "repeated_exact_quotes": 0,
+            "episodes_started": 10,
+            "episodes_closed": 10,
+            "duplicate_exact_episodes": 0
+          }
+        ]
+      },
+      "flags": {
+        "valid_window_grades": 140,
+        "NE": 89,
+        "empty_missing_fact": 84,
+        "numeric": 51,
+        "zero": 50,
+        "zero_absence_language": 32,
+        "nonlexical_reason": 9,
+        "no_lexical_exposure": 51,
+        "title_only": 32,
+        "episodes": 51,
+        "empty_actor": 29,
+        "empty_event": 9,
+        "empty_exposure": 51,
+        "actor_text_absent_in_sentences": 19,
+        "short_citations": 20,
+        "citations": 51,
+        "literal": 51,
+        "literal_fidelity": 1.0,
+        "semantic_fidelity": null,
+        "hallucination_rate": null,
+        "adjudicated_S": null,
+        "episode_micro_F1": null
+      },
+      "comparisons": {
+        "A": {
+          "all": {
+            "matrix": [
+              [
+                19,
+                39,
+                1,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                10,
+                11,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 85,
+            "valid": 80,
+            "valid_accuracy": 0.2375,
+            "penalized_exact": 0.223529,
+            "numeric_coverage": 0.6,
+            "abstention": 0.341176,
+            "precision_numeric": 0.215686,
+            "recall_numeric": 0.52381,
+            "f1_numeric": 0.305556,
+            "micro_f1_label": 0.2375,
+            "f1_by_label": [
+              0.431818,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.143939,
+            "kappa_evaluable": -0.105583,
+            "kappa_nominal": -0.045416,
+            "mutually_numeric": 11,
+            "mae_ordinal": 1.0,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 11,
+            "agreement_bootstrap": {
+              "value": 0.2375,
+              "undefined": 0,
+              "ci95": [
+                0.0875,
+                0.411765
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.223529,
+              "undefined": 0,
+              "ci95": [
+                0.082353,
+                0.388235
+              ]
+            }
+          },
+          "M": {
+            "matrix": [
+              [
+                5,
+                10,
+                1,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.3125,
+            "penalized_exact": 0.294118,
+            "numeric_coverage": 0.647059,
+            "abstention": 0.294118,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.3125,
+            "f1_by_label": [
+              0.47619,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.15873,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.3125,
+              "undefined": 0,
+              "ci95": [
+                0.117647,
+                0.538462
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.294118,
+              "undefined": 0,
+              "ci95": [
+                0.117647,
+                0.529412
+              ]
+            }
+          },
+          "C": {
+            "matrix": [
+              [
+                3,
+                9,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.1875,
+            "penalized_exact": 0.176471,
+            "numeric_coverage": 0.588235,
+            "abstention": 0.352941,
+            "precision_numeric": 0.1,
+            "recall_numeric": 0.25,
+            "f1_numeric": 0.142857,
+            "micro_f1_label": 0.1875,
+            "f1_by_label": [
+              0.333333,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.111111,
+            "kappa_evaluable": -0.333333,
+            "kappa_nominal": -0.130435,
+            "mutually_numeric": 1,
+            "mae_ordinal": 1.0,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 1,
+            "agreement_bootstrap": {
+              "value": 0.1875,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.4
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.176471,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.352941
+              ]
+            }
+          },
+          "L": {
+            "matrix": [
+              [
+                4,
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                5,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.25,
+            "penalized_exact": 0.235294,
+            "numeric_coverage": 0.588235,
+            "abstention": 0.352941,
+            "precision_numeric": 0.5,
+            "recall_numeric": 0.714286,
+            "f1_numeric": 0.588235,
+            "micro_f1_label": 0.25,
+            "f1_by_label": [
+              0.533333,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.177778,
+            "kappa_evaluable": 0.151515,
+            "kappa_nominal": 0.049505,
+            "mutually_numeric": 5,
+            "mae_ordinal": 1.0,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 5,
+            "agreement_bootstrap": {
+              "value": 0.25,
+              "undefined": 0,
+              "ci95": [
+                0.058824,
+                0.470588
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.235294,
+              "undefined": 0,
+              "ci95": [
+                0.058824,
+                0.470588
+              ]
+            }
+          },
+          "R": {
+            "matrix": [
+              [
+                6,
+                10,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.375,
+            "penalized_exact": 0.352941,
+            "numeric_coverage": 0.588235,
+            "abstention": 0.352941,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.375,
+            "f1_by_label": [
+              0.545455,
+              0.0,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.272728,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.375,
+              "undefined": 0,
+              "ci95": [
+                0.133333,
+                0.625
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.352941,
+              "undefined": 0,
+              "ci95": [
+                0.117647,
+                0.588235
+              ]
+            }
+          },
+          "U": {
+            "matrix": [
+              [
+                1,
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.0625,
+            "penalized_exact": 0.058824,
+            "numeric_coverage": 0.588235,
+            "abstention": 0.352941,
+            "precision_numeric": 0.5,
+            "recall_numeric": 0.5,
+            "f1_numeric": 0.5,
+            "micro_f1_label": 0.0625,
+            "f1_by_label": [
+              0.166667,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.055556,
+            "kappa_evaluable": -0.333333,
+            "kappa_nominal": -0.090909,
+            "mutually_numeric": 5,
+            "mae_ordinal": 1.0,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 5,
+            "agreement_bootstrap": {
+              "value": 0.0625,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.2
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.058824,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.176471
+              ]
+            }
+          }
+        },
+        "B": {
+          "all": {
+            "matrix": [
+              [
+                20,
+                39,
+                1,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                11,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 85,
+            "valid": 80,
+            "valid_accuracy": 0.25,
+            "penalized_exact": 0.235294,
+            "numeric_coverage": 0.6,
+            "abstention": 0.341176,
+            "precision_numeric": 0.215686,
+            "recall_numeric": 0.55,
+            "f1_numeric": 0.309859,
+            "micro_f1_label": 0.25,
+            "f1_by_label": [
+              0.449438,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.149813,
+            "kappa_evaluable": -0.076923,
+            "kappa_nominal": -0.034483,
+            "mutually_numeric": 11,
+            "mae_ordinal": 1.0,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 11,
+            "agreement_bootstrap": {
+              "value": 0.25,
+              "undefined": 0,
+              "ci95": [
+                0.094118,
+                0.425
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.235294,
+              "undefined": 0,
+              "ci95": [
+                0.082353,
+                0.4
+              ]
+            }
+          },
+          "M": {
+            "matrix": [
+              [
+                5,
+                10,
+                1,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.3125,
+            "penalized_exact": 0.294118,
+            "numeric_coverage": 0.647059,
+            "abstention": 0.294118,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.3125,
+            "f1_by_label": [
+              0.47619,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.15873,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.3125,
+              "undefined": 0,
+              "ci95": [
+                0.117647,
+                0.538462
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.294118,
+              "undefined": 0,
+              "ci95": [
+                0.117647,
+                0.529412
+              ]
+            }
+          },
+          "C": {
+            "matrix": [
+              [
+                4,
+                9,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.25,
+            "penalized_exact": 0.235294,
+            "numeric_coverage": 0.588235,
+            "abstention": 0.352941,
+            "precision_numeric": 0.1,
+            "recall_numeric": 0.333333,
+            "f1_numeric": 0.153846,
+            "micro_f1_label": 0.25,
+            "f1_by_label": [
+              0.421053,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.140351,
+            "kappa_evaluable": -0.189189,
+            "kappa_nominal": -0.078652,
+            "mutually_numeric": 1,
+            "mae_ordinal": 1.0,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 1,
+            "agreement_bootstrap": {
+              "value": 0.25,
+              "undefined": 0,
+              "ci95": [
+                0.058824,
+                0.470588
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.235294,
+              "undefined": 0,
+              "ci95": [
+                0.058824,
+                0.470588
+              ]
+            }
+          },
+          "L": {
+            "matrix": [
+              [
+                4,
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                5,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.25,
+            "penalized_exact": 0.235294,
+            "numeric_coverage": 0.588235,
+            "abstention": 0.352941,
+            "precision_numeric": 0.5,
+            "recall_numeric": 0.714286,
+            "f1_numeric": 0.588235,
+            "micro_f1_label": 0.25,
+            "f1_by_label": [
+              0.533333,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.177778,
+            "kappa_evaluable": 0.151515,
+            "kappa_nominal": 0.049505,
+            "mutually_numeric": 5,
+            "mae_ordinal": 1.0,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 5,
+            "agreement_bootstrap": {
+              "value": 0.25,
+              "undefined": 0,
+              "ci95": [
+                0.058824,
+                0.470588
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.235294,
+              "undefined": 0,
+              "ci95": [
+                0.058824,
+                0.470588
+              ]
+            }
+          },
+          "R": {
+            "matrix": [
+              [
+                6,
+                10,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.375,
+            "penalized_exact": 0.352941,
+            "numeric_coverage": 0.588235,
+            "abstention": 0.352941,
+            "precision_numeric": 0.0,
+            "recall_numeric": null,
+            "f1_numeric": 0.0,
+            "micro_f1_label": 0.375,
+            "f1_by_label": [
+              0.545455,
+              0.0,
+              null,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.272728,
+            "kappa_evaluable": null,
+            "kappa_nominal": null,
+            "mutually_numeric": 0,
+            "mae_ordinal": null,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 0,
+            "agreement_bootstrap": {
+              "value": 0.375,
+              "undefined": 0,
+              "ci95": [
+                0.133333,
+                0.625
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.352941,
+              "undefined": 0,
+              "ci95": [
+                0.117647,
+                0.588235
+              ]
+            }
+          },
+          "U": {
+            "matrix": [
+              [
+                1,
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "n": 17,
+            "valid": 16,
+            "valid_accuracy": 0.0625,
+            "penalized_exact": 0.058824,
+            "numeric_coverage": 0.588235,
+            "abstention": 0.352941,
+            "precision_numeric": 0.5,
+            "recall_numeric": 0.5,
+            "f1_numeric": 0.5,
+            "micro_f1_label": 0.0625,
+            "f1_by_label": [
+              0.166667,
+              0.0,
+              0.0,
+              null,
+              null
+            ],
+            "macro_f1_all_five": null,
+            "macro_f1_union": 0.055556,
+            "kappa_evaluable": -0.333333,
+            "kappa_nominal": -0.090909,
+            "mutually_numeric": 5,
+            "mae_ordinal": 1.0,
+            "kappa_linear": null,
+            "over": 0,
+            "under": 5,
+            "agreement_bootstrap": {
+              "value": 0.0625,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.2
+              ]
+            },
+            "penalized_bootstrap": {
+              "value": 0.058824,
+              "undefined": 0,
+              "ci95": [
+                0.0,
+                0.176471
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_completion": {
+    "B3-B1": {
+      "value": 0.882353,
+      "undefined": 0,
+      "ci95": [
+        0.705882,
+        1.0
+      ]
+    },
+    "B3-B2": {
+      "value": 0.941176,
+      "undefined": 0,
+      "ci95": [
+        0.823529,
+        1.0
+      ]
+    },
+    "B1-B2": {
+      "value": 0.058824,
+      "undefined": 0,
+      "ci95": [
+        0.0,
+        0.176471
+      ]
+    }
+  },
+  "common_complete": 0
+}
