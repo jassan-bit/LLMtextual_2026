@@ -52,7 +52,7 @@ La generación acumuló 1.817,3 segundos. Esta medida excluye la preparación, l
 
 ## Custodia y reproducción
 
-El archivo [evidencia privada](evidencia_privada.zip) conserva los 87 registros JSON originales, incluidos los truncados, y 87 marcas de intento. Cada registro contiene la respuesta literal, los identificadores de los tokens generados, la causa de parada, los tiempos y las huellas de ejecución. La copia se autorizó expresamente para este repositorio privado. Debe permanecer separada de cualquier publicación del libro. El ZIP excluye credenciales, pesos, documentos fuente completos y formularios de lectura. En Colab se decodificaron las trazas de salida con los tres tokenizadores originales, omitiendo el token final de parada cuando correspondía. Las 87 coincidieron con las respuestas guardadas.
+El archivo de evidencia conserva los 87 registros JSON originales, incluidos los truncados, y 87 marcas de intento. Cada registro contiene la respuesta literal, los identificadores de los tokens generados, la causa de parada, los tiempos y las huellas de ejecución. La copia se guardó cuando el repositorio era privado. Después, el repositorio pasó a ser público. El nombre del ZIP no restringe el acceso. El archivo se mantiene separado del Jupyter Book. El ZIP excluye credenciales, pesos, documentos fuente completos y formularios de lectura. En Colab se decodificaron las trazas de salida con los tres tokenizadores originales, omitiendo el token final de parada cuando correspondía. Las 87 coincidieron con las respuestas guardadas.
 
 **SHA-256 del ZIP** `cf874f8b37f308223705ec0224016a07e894c57b9d97224b3be9c7428e57bd4e`
 
@@ -61,6 +61,12 @@ Desde la raíz del repositorio, con las dependencias de CPU instaladas, el prime
 ~~~bash
 python -m src.structured_audit
 python -m src.structured_audit --validation-dir /ruta/privada
+~~~
+
+Para repetir el [cotejo de trazas](../../../colab/check_traces.py), instala la versión de `tokenizers` indicada en los resúmenes y usa la caché local de la corrida. Cada subcarpeta B1, B2 y B3 debe contener su `tokenizer.json`. Si se conserva también `manifest.json`, el programa comprueba las huellas del manifiesto y del tokenizador. Con solo el tokenizador, el cotejo comprueba el texto sin acreditar la procedencia de la copia. El programa no accede a la red ni requiere pesos.
+
+~~~bash
+python colab/check_traces.py /ruta/a/la/cache
 ~~~
 
 El [empaquetador](../../../colab/pack_evidence.py) excluye campos ajenos al contrato y compara cada miembro con su original. El [verificador](../../../src/structured_audit.py) coteja las huellas de los registros y bloques con los resúmenes de Colab. En la auditoría, `end_states` identifica la posición de la dimensión y la transición del decodificador al detenerse. Las posiciones 1 a 5 corresponden a M, C, L, R y U.

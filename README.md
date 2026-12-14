@@ -4,7 +4,7 @@
 
 **14 de diciembre de 2026.** En la [corrida estructurada](results/colab/E1-ESTRUCTURA-V2-01/README.md), las ventanas válidas pasaron de 1 a **38 de 87** con los mismos mensajes compactos. Los tres modelos completaron **17 de 51** combinaciones de modelo y boletín. Las 49 salidas truncadas conservan el texto generado. La calidad semántica sigue pendiente de adjudicación.
 
-[Comparación de las nueve condiciones](results/colab/E1-ESTRUCTURA-V2-01/comparison.csv) · [Auditoría de los 87 registros](results/colab/E1-ESTRUCTURA-V2-01/audit.json) · [Respaldo de acceso privado](results/colab/E1-ESTRUCTURA-V2-01/evidencia_privada.zip) · [Resultados en el artículo, página 10](paper/llm_bitcoin.pdf)
+[Comparación de las nueve condiciones](results/colab/E1-ESTRUCTURA-V2-01/comparison.csv) · [Auditoría de los 87 registros](results/colab/E1-ESTRUCTURA-V2-01/audit.json) · [Comprobación de las trazas](colab/check_traces.py) · [Resultados en el artículo, página 10](paper/llm_bitcoin.pdf)
 
 [Cuaderno de comprobación en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v2.ipynb) · [Código](src/structured_v2.py) · [Verificación en CPU](results/diagnostics/structured_v2_cpu.json)
 
