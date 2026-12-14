@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## [Generación estructurada de los tres modelos](protocol/route63/structured_v2.md)
+
+El filtro restringe la salida durante la generación y verifica las citas contra la ventana original. Las pruebas de CPU usan controles artificiales. La inferencia sobre los tres modelos entrenados sigue desactivada. Los 174 intentos previos se conservan en su campaña original.
+
+[Cuaderno de comprobación en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v2.ipynb) · [Código](src/structured_v2.py) · [Verificación en CPU](results/diagnostics/structured_v2_cpu.json)
+
 ## [Concordancia de las lecturas y evaluación de los tres modelos](jbook/e1-63.md)
 
 **14 de diciembre de 2026.** A y B coincidieron en 84 de 85 decisiones sobre 17 boletines de validación. El κ conjunto de evaluabilidad fue 0,970. B fue una lectura humano–IA y el cegamiento no está acreditado. Hay una diferencia de crédito con un dictamen técnico provisional. La adjudicación independiente sigue pendiente.

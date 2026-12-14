@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "plan": "E1-ESTRUCTURA-V2-01",
+  "scope": "synthetic_controls_only",
+  "pretrained_requests": 0,
+  "versions": {
+    "python": "3.12",
+    "transformers": "4.57.3",
+    "torch": "2.8.0+cpu",
+    "tokenizers": "0.22.2"
+  },
+  "passed": {
+    "structured": 15,
+    "legacy_colab": 27
+  },
+  "tiny_random_architectures": [
+    "Qwen2ForCausalLM",
+    "LlamaForCausalLM",
+    "Gemma2ForCausalLM"
+  ],
+  "authentic_tokenizer_checks": {
+    "B1": {
+      "model": "B1",
+      "windows": 29,
+      "matches_previous_inputs": true,
+      "input_tokens": 75521,
+      "demo_tokens": 252,
+      "max_probe_tokens": 280,
+      "synthetic_roundtrips": 30,
+      "calls": 0,
+      "rejected_first_choices": 7395,
+      "adversarial_windows": 29
+    },
+    "B2": null,
+    "B3": null
+  },
+  "pending": [
+    "B2_authenticated_preflight",
+    "B3_authenticated_preflight",
+    "new_authorization_before_pretrained_inference"
+  ],
+  "sha256": {
+    "colab/E1_estructura_v2.zip": "2be0b0903cbd3f157c11a95fccbf898210c18524507447bb2cb68ccacfc49e4b",
+    "src/structured_session.py": "c7e06c146b140374b5a56d2395b0fba76c7649dcf63f9942c793fb30c7040e44",
+    "src/structured_v2.py": "c100a21537c141498c4dfd0ef6a97fe88f165aca090b067cff186a97636c0588",
+    "protocol/route63/structured_v2.json": "b63edacd24448cfb59d07dbe25b7de867bbfb21e1d4293ed1c3758c8ee14454f"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "E1-ESTRUCTURA-V2-01",
+  "date": "2026-12-14",
+  "baseline": "E1-COLAB-VALIDACION-01",
+  "commit": "3b7ab741a3002901b9e13f2926699155b5b876f6",
+  "arm": "structured",
+  "prompt": "compact",
+  "purpose": "exploratory_development",
+  "automatic_generation": false,
+  "model_order": [
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "documents": 17,
+  "windows_per_model": 29,
+  "max_requests": 87,
+  "max_new_tokens": 1024,
+  "seed": 1701,
+  "examples": 0,
+  "device": "A100",
+  "precision": "BF16",
+  "greedy": true,
+  "original_inputs": {
+    "B1": {
+      "template": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "requests": "683c714c5fa4d50a735d48a234cafade9bb463104c2e3e74e6b28317a60fb03e",
+      "readable": 0,
+      "valid": 0
+    },
+    "B2": {
+      "template": "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4",
+      "requests": "7e98dfbb61c53be621533d05d4ca180a96121eb07ea318a40eff5493e162d16c",
+      "readable": 16,
+      "valid": 0
+    },
+    "B3": {
+      "template": "ecd6ae513fe103f0eb62e8ab5bfa8d0fe45c1074fa398b089c93a7e70c15cfd6",
+      "requests": "04e1ffdbf7bf5725436697bc64ca2a2969141b223e83367dd247358785e2cfc1",
+      "readable": 28,
+      "valid": 1
+    }
+  }
+}

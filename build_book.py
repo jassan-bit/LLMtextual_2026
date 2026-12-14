@@ -136,7 +136,7 @@ def main():
                     'summary.csv', 'format_errors.csv', 'windows.csv', 'documents.csv',
                     'document_pairs.csv', 'preflight.json']
         release = ['protocol/annotation/assignment.csv', 'protocol/annotation/README.md',
-                   'colab/README.md'] + [campaign+name for name in outputs]
+                   'colab/README.md', 'protocol/route63/structured_v2.json'] + [campaign+name for name in outputs]
         for name in sorted(set(offline_files(ROOT)+portable_material(ROOT)+book_route63.materials()+book_inference.materials()+release)):
             add(ROOT/name,name)
     print("Verified",len(PAGES),"chapters. Open",OUT/"index.html")

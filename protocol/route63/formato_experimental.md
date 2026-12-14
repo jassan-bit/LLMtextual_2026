@@ -1,5 +1,7 @@
 # Control de estructura para un experimento posterior
 
+**Actualización del 14 de diciembre.** El [motor de generación estructurada](structured_v2.md) añade la integración con Transformers en un experimento separado. El texto siguiente documenta el prototipo original.
+
 El requisito de salida de E1 es un arreglo JSON de cinco objetos en el orden M, C, L, R y U. La generación libre permite que un modelo añada texto, repita campos o termine antes de cerrar el arreglo. Indicar el formato en la instrucción puede resultar insuficiente.
 
 El [prototipo](../../src/format_guard.py) aplica la restricción antes de emitir cada fragmento. Mantiene los prefijos compatibles con una forma compacta del esquema v2 y acepta el fin de secuencia únicamente después de cerrar el arreglo completo. Fija el orden de las claves. El modelo conserva la decisión del grado y el texto de cada justificación. Para NE exige explicar el dato faltante y una lista vacía de episodios. Para los demás grados exige al menos un episodio, identificadores y citas. Ningún valor de riesgo se completa por defecto.
