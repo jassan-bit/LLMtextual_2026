@@ -65,7 +65,7 @@
 \address{Maestría en Matemáticas, Universidad del Norte, Barranquilla, Colombia}
 \begin{abstract}
 \linespread{1.09}\selectfont
-A Bitcoin lender can report a default while continuing to process withdrawals. Extractors must distinguish these events and identify the evidence for each claim. We define five signals for market, counterparty, liquidity, regulatory and uncertainty risk. Numeric grades range from zero to three, with a separate code for insufficient evidence. An audit of 135,940 document versions finds admissible text on 276 of 608 evaluation dates. In a historical diagnostic, always returning insufficient evidence matches 65 of 85 provisional judgments but misses all 20 gradable cases. In a separate pilot on 17 newsletters from 2024, two readings agree on 84 of 85 decisions. One reading involved AI assistance and blinding cannot be established. Across three reference models, a compact instruction yields one valid response in 87 windows. Constrained decoding on identical inputs raises that count to 38. Of 51 model--newsletter pairs, 17 pass all checks. These counts measure structural validity. The proposed comparison of ten candidates and an ordinal evidence verifier requires independent adjudication and broader grade coverage.
+A Bitcoin lender can report a default while continuing to process withdrawals. Extractors must distinguish these events and identify the evidence for each claim. We define five signals for market, counterparty, liquidity, regulatory and uncertainty risk. Numeric grades range from zero to three, with a separate code for insufficient evidence. An audit of 135,940 document versions finds admissible text on 276 of 608 evaluation dates. In a historical diagnostic, always returning insufficient evidence matches 65 of 85 provisional judgments but misses all 20 gradable cases. In a separate pilot on 17 newsletters from 2024, two readings agree on 84 of 85 decisions. One reading involved AI assistance and blinding cannot be established. Across three reference models, a compact instruction yields one valid response in 87 windows. Constrained decoding on identical inputs raises that count to 38. Of 51 model--newsletter pairs, 17 pass structural checks. Gemma completes 16 newsletters but agrees with the two readings on just 19 and 20 of 80 decisions. In 39 cases, it assigns zero where both readings find insufficient evidence. A CPU replay evaluates a shorter output format without generating new predictions. The proposed comparison of ten candidates and an ordinal evidence verifier requires independent adjudication and broader grade coverage.
 \end{abstract}
 \begin{keyword}
 Bitcoin \sep large language models \sep financial risk \sep ordinal classification \sep evidence extraction
@@ -249,9 +249,9 @@ T & Constant & Always issue NE & Trivial\\
 \end{minipage}
 
 \subsection{Identical evidence and a recorded budget}
-All LLMs receive the same version, sentence numbering and English rubric. The controls use the same document windows. Remove source scores, reactions, subsequent versions, returns and human judgments. For long items, split at sentence boundaries using the longest shared prefix that fits every tokenizer after reserving 1,024 output tokens per request. Retain a one-sentence overlap. Log overlong individual sentences and preserve their original offsets when subdividing them. Use the same windows and deterministic merger for all direct LLM outputs.
+All systems receive identical numbered text and rubric anchors. Exclude source scores, reactions, later versions, returns and human judgments. Select the longest shared sentence window that fits every tokenizer after reserving the registered output budget. Overlap by one sentence, retain offsets for overlong sentences and fix one merger for all models.
 
-Each model uses its native chat wrapper, greedy decoding and one initial call per window. Permit one retry only for infrastructure failure. Keep malformed answers and exhausted requests in the denominator. Record model revision, precision, hardware, prompt hash, token counts, latency and cost per 1,000 documents. A model with unresolved access conditions remains unranked. Report any substitution before opening the evaluation sample.
+Use native chat templates and one greedy call per window. Stop on uncertain attempts. Count invalid answers and log revisions, prompt hashes, hardware, precision, tokens, latency and cost per 1,000 documents. Resolve access before ranking and disclose substitutions before evaluation.
 
 \subsection{Training the classical control}
 For C, compare word and character TF--IDF models on development folds only. Search inverse penalties $\{0.1,1,10\}$ with both direct and two-stage predictions. Select the supporting sentence with the largest decrease in the predicted class score when removed. This gives the classical model a testable citation under the same evidence review.
@@ -275,7 +275,7 @@ S&=\frac{1}{5}\sum_{d\in\{M,C,L,R,U\}} S_d .\label{eq:macro}
 The two strata receive equal weight. A valid all-NE policy scores 0.5, while perfect evidence-backed classification scores 1. If either stratum is missing for any dimension, the full primary score is undefined. Report the support counts and expand the sample prospectively. Secondary measures include evaluability $F_1$, grade error on mutually numeric pairs, numeric coverage, unsupported claims and exact five-signal agreement.
 
 \subsection{Selecting the base model}
-Rank M1--M10 by mean validation $S$ over the prespecified runs. Break exact ties by lower cost per document, then lower 95th-percentile latency and finally the model ID. Let $m^\star$ denote this selection. Keep B1--B3, C and T visible in the same table. Lock the configuration before evaluating the proposed model on new families. No candidate has yet received a validation score.
+Rank M1--M10 by mean validation $S$ over the prespecified runs. Break exact ties by lower cost per document, then lower 95th-percentile latency and finally the model ID. Let $m^\star$ denote this selection. Keep B1--B3, C and T visible in the same table. Lock the configuration before evaluating the proposed model on new families. Eligibility also requires an audit of citation support, paired robustness checks and complete resource logs. Selection uses fresh validation families. No candidate has received a validation score.
 
 \secpage
 \section{Proposed model with an ordinal evidence verifier}
@@ -380,6 +380,109 @@ B3 \quad Gemma-2-2B & 0 / 28 / 28 & 0 / 1 / 28 & 0 / 0 / 16\\
 Only constrained decoding yielded complete documents. Of 87 windows, 38 passed and 49 were truncated, 32 during the market assessment. Literal matches do not establish economic relevance. Micro-$F_1$ awaits adjudication. Neither reading assigned market or regulatory grades, precluding estimation of $S$.
 
 \secpage
+\section{Why completion and evidence quality diverge}
+\subsection{Where the output budget went}
+A replay of all 87 constrained responses reproduced the saved checksums and terminal states. Thirty-two of 49 truncated outputs stopped in the first dimension. The token for the next dimension key starts a new interval. The initial prefix belongs to market risk and the terminal position to the last dimension reached. All intervals together recover the logged output length.
+
+\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[anchor=east,font=\sffamily\small\bfseries,text=ink] at (-.12,2.05) {Qwen};
+\fill[ink] (0.0000,1.780) rectangle (8.0274,2.320);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (4.0137,2.05) {M 58.0\%};
+\fill[sea] (8.0274,1.780) rectangle (10.2248,2.320);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (9.1261,2.05) {C 15.9\%};
+\fill[bluegrey] (10.2248,1.780) rectangle (11.8276,2.320);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (11.0262,2.05) {L 11.6\%};
+\fill[amber] (11.8276,1.780) rectangle (13.0516,2.320);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (12.4396,2.05) {R};
+\fill[mist] (13.0516,1.780) rectangle (13.8500,2.320);
+\node[text=ink,font=\sffamily\scriptsize\bfseries] at (13.4508,2.05) {U};
+\node[anchor=east,font=\sffamily\small\bfseries,text=ink] at (-.12,1.2499999999999998) {Llama};
+\fill[ink] (0.0000,0.980) rectangle (12.1397,1.520);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (6.0699,1.2499999999999998) {M 87.7\%};
+\fill[sea] (12.1397,0.980) rectangle (13.2557,1.520);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (12.6977,1.2499999999999998) {C};
+\fill[bluegrey] (13.2557,0.980) rectangle (13.6187,1.520);
+\fill[amber] (13.6187,0.980) rectangle (13.7246,1.520);
+\fill[mist] (13.7246,0.980) rectangle (13.8500,1.520);
+\node[anchor=east,font=\sffamily\small\bfseries,text=ink] at (-.12,0.44999999999999973) {Gemma};
+\fill[ink] (0.0000,0.180) rectangle (3.6942,0.720);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (1.8471,0.44999999999999973) {M 26.7\%};
+\fill[sea] (3.6942,0.180) rectangle (6.6816,0.720);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (5.1879,0.44999999999999973) {C 21.6\%};
+\fill[bluegrey] (6.6816,0.180) rectangle (9.0966,0.720);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (7.8891,0.44999999999999973) {L 17.4\%};
+\fill[amber] (9.0966,0.180) rectangle (11.5739,0.720);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (10.3352,0.44999999999999973) {R 17.9\%};
+\fill[mist] (11.5739,0.180) rectangle (13.8500,0.720);
+\node[text=ink,font=\sffamily\scriptsize\bfseries] at (12.7120,0.44999999999999973) {U 16.4\%};
+\end{tikzpicture}
+\captionof{figure}{Share of generated tokens by dimension, in M, C, L, R, U order. Totals are 27,859 for Qwen, 29,040 for Llama and 8,878 for Gemma. In Llama, R and U together account for 485 tokens.}\label{fig:budget}
+\end{minipage}
+
+Forty truncated responses contained a list with at least ten sentence identifiers. None of the 38 complete responses did. Twenty-nine stops occurred within a quotation. These groups overlap. Among the truncated responses, Llama repeated 16 closed episodes exactly within a dimension. Across all responses, the median completed justification was 173.5 characters for Qwen, 57 for Llama and 32 for Gemma. Short justifications alone cannot control the number of evidence items. These post hoc counts do not identify a causal effect of the tokenizer.
+
+\subsection{A zero requires affirmative support}
+Gemma completed 16 newsletters. Its 80 available decisions comprised 29 \NE, 50 zeros and one grade 1. In the valid windows, all 51 numeric exposure fields contained punctuation or a placeholder. Thirty-two of the 50 zero rationales matched an exploratory list of absence phrases. The sole grade 1 concerned market risk, yet the cited sentence documented a software fix. Neither reading identified a market event.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Gemma against each provisional reading. Rows are reference labels. Invalid outputs remain separate. Neither the references nor Gemma used grades 2 or 3.}\label{tab:gemmacross}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule Reading & Label & Predicted \NE & Predicted 0 & Predicted 1 & Invalid & Total\\
+\midrule
+A & \NE &19&39&1&3&62\\
+A & 1 &10&11&0&2&23\\
+B & \NE &20&39&1&3&63\\
+B & 1 &9&11&0&2&22\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+Among valid decisions, exact agreement was 23.75\% with A and 25.00\% with B. The corresponding 95\% percentile intervals were 8.75--41.18\% and 9.41--42.50\%, respectively, using 10,000 shared draws of whole provisional families. Evaluability $\kappa$ was $-0.106$ and $-0.077$. Absolute grade error averaged one on the 11 mutually numeric pairs in each comparison. The references were constant within those pairs, leaving weighted $\kappa$ undefined. No newsletter passed for all three models.
+
+\secpage
+\section{An identifier-based extraction protocol}
+\subsection{Separating selection from transcription}
+The third version asks for five ordered records. Each numeric record specifies a party, event, Bitcoin exposure, grade and ordered sentence identifiers for each episode. The decoder checks the maximum within the dimension. For \NE, the model must state a missing fact. Empty fields and punctuation-only placeholders fail the lexical check. An external projection returns each selected sentence in full, preserving negation and attribution for review. A reviewer must still establish whether that sentence supports the claim.
+
+\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=4.05cm] (x) at (2.23,0) {\textbf{Select}\\Grades and sentence IDs};
+\node[box,fill=aqua,text width=4.05cm] (y) at (8,0) {\textbf{Retrieve}\\Full source sentences};
+\node[box,fill=sand,text width=4.05cm] (z) at (13.77,0) {\textbf{Review}\\Economic support};
+\draw[arr] (x)--(y);\draw[arr] (y)--(z);
+\end{tikzpicture}
+\captionof{figure}{The raw selection and the retrieved evidence remain distinct. Only a completed selection can be projected back to the source.}\label{fig:idselection}
+\end{minipage}
+
+Let $B$ denote the output cap, $D$ the number of dimensions and $r(s)$ a conservative estimate of the tokens needed to close the current record in grammar state $s$. With one position reserved for termination, a candidate at cumulative position $t$ must satisfy
+\begin{equation}
+ t+r(s)\ \leq\ \left\lfloor d(B-1)/D\right\rfloor,\qquad d=1,\ldots,D .
+\end{equation}
+Unused capacity carries forward. A budget intervention, a repeated episode or a title-only citation triggers review. The filter can influence later choices. Flagged records remain in the denominator. A reduced output may still omit essential evidence.
+
+\subsection{CPU measurements without inference}
+The original tokenizers encoded three representations of each completed V2 output. The calculation holds the model-selected fields fixed and excludes the 49 incomplete prefixes. No prediction was repaired. The measured reduction of 47.8\% applies only to those 38 records.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Retokenized output lengths, excluding stop tokens. The last column gives measured V2 generation time over all 29 attempts per model.}\label{tab:wire}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule Reference & Complete & Full JSON & IDs only & Compact arrays & V2 seconds\\
+\midrule
+Qwen & 8 & 6,320 & 4,567 & 3,659 & 873.1\\
+Llama & 2 & 1,325 & 776 & 554 & 528.7\\
+Gemma & 28 & 6,955 & 5,879 & 3,411 & 415.6\\
+\midrule
+Total & 38 & 14,600 & 11,222 & 7,624 & 1,817.3\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+Joint prompts used 210,316 input tokens across 87 windows. Separate prompts required 1,050,855 tokens across 435 inputs. A scripted example fit all three caps. Repeating a control word 260 times in each rationale required the 2,048 or 4,096 setting, while 480 repetitions required 4,096. A separate 1,024-token ablation would distinguish the proposed 2,048-token budget from the format change. No trained model has produced a V3 response.
+
+\secpage
 \section{Discussion}
 \subsection{The cost of treating silence as safety}
 A model that assigns a zero to every omitted risk would turn a technical newsletter into evidence of safe custody, sufficient liquidity and regulatory compliance. The inverse mistake also matters. Returning NE throughout the historical check produces 76.47\% agreement while discarding every numeric signal. A balanced score directly exposes the second error. Requiring an attributable passage for each zero also makes the first error visible to reviewers.
@@ -396,15 +499,15 @@ X_{td}=\max_{f\in\mathcal F_t:\ e_{fd}=1}\widehat y_{fd}.
 Leave $X_{td}$ missing when $n_{td}=0$. Keeping the masks separates a day with no text, a day with text but no evidence for $d$, and an observed zero. The maximum preserves ordinal meaning, although more stories create more opportunities for a high score. A downstream study should compare against publication counts alone and examine sensitivity to first appearances and later revisions.
 
 \subsection{Limitations}
-The historical labels are provisional, and the chosen windows can omit context available to the original annotator. Investigators have already inspected their outcomes. The English bodies with timed access come from a technical newsletter in this snapshot. This limits claims about market journalism. Rare grades also limit the precision of any estimate for severe events. Finally, a verifier can reject an unsupported episode but cannot recover evidence that the base model never proposed. Record retrieval recall separately from verification accuracy.
+The 17 newsletters now form a development set. The two readings are provisional and prior exposure limits their independence. A window may omit context available to a reader. Investigators have already inspected their outcomes. The English bodies with timed access come from a technical newsletter in this snapshot. This limits claims about market journalism. Rare grades also limit the precision of any estimate for severe events. Finally, a verifier can reject an unsupported episode but cannot recover evidence that the base model never proposed. Record retrieval recall separately from verification accuracy.
 
 \section{Conclusion}
-English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. On the 2024 newsletters, constrained decoding raised the valid window count from one to 38 out of 87. Truncation limited coverage at the document level. For Gemma, 50 of 80 decisions in complete newsletters were grade zero. Neither reading used that grade. Each such prediction warrants review because silence cannot establish normality. The proposed verifier requires independent judgments and adequate coverage of each dimension. Model selection and the effect on financial forecasting remain open questions.
+English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. On the 2024 newsletters, constrained decoding raised the valid window count from one to 38 out of 87. Truncation limited coverage at the document level. Gemma assigned zero 50 times. In 39 of these cases both readings found insufficient evidence. The proposed ID-based format reduces serialization length, but its effect on coverage and evidence quality remains untested with trained models. The proposed verifier requires independent judgments and adequate coverage of each dimension. Model selection and the effect on financial forecasting remain open questions.
 
 \secpage
 \linespread{1.015}\selectfont
 \section*{Data, code and review status}
-\noindent The \href{https://github.com/jassan-bit/LLMtextual_2026}{project repository} contains the model register, the annotation manual, aggregate results and analysis code. Generated responses and token traces from the constrained run are held privately. The original data are subject to source-specific access conditions. A replication using the complete archive must match the input hashes. The data audit uses only timing and inventory fields from the later corpus. No independent reference labels for the candidate comparison are reported.
+\noindent The \href{https://github.com/jassan-bit/LLMtextual_2026}{project repository} contains the model register, the annotation manual, aggregate results and analysis code. The constrained outputs and traces were archived before the repository became public. Access now follows repository visibility. Reader forms and full source documents remain excluded. The original data are subject to source-specific access conditions. A replication using the complete archive must match the input hashes. The data audit uses only timing and inventory fields from the later corpus. No independent reference labels for the candidate comparison are reported.
 
 \noindent\term{Use of AI.} AI assisted with historical labels, reading B, citation alignment, provisional discrepancy review, drafting, code and numerical checks. The proposed rubric, author list and conclusions require human review before submission.
 
