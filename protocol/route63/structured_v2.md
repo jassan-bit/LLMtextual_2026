@@ -6,6 +6,19 @@
 
 La intervención cambia la selección de tokens durante la decodificación. Su efecto sobre los tres modelos entrenados sigue pendiente de medición. La campaña inicial conserva sus 174 intentos, incluidas las respuestas inválidas. La autorización de esa campaña se agotó.
 
+## Comprobación en Colab del 14 de diciembre
+
+La [salida de CPU comunicada por el responsable](../../results/diagnostics/structured_v2_colab_cpu.json) confirmó el acceso a los tres tokenizadores oficiales y la coincidencia de los mensajes con la instrucción compacta. Se cotejaron los prefijos de revisión y los totales de entrada con el [registro anterior](../../results/colab/E1-COLAB-VALIDACION-01/preflight_tokens.csv). Las 29 ventanas proceden de 17 boletines y se reutilizan en los tres modelos.
+
+| Tokenizador | Mensajes coincidentes | Tokens de entrada | Pruebas de ida y vuelta | Primeras opciones inválidas rechazadas |
+|---|---:|---:|---:|---:|
+| Qwen2.5-1.5B-Instruct | 29/29 | 75.521 | 30 | 7.395 |
+| Llama-3.2-1B-Instruct | 29/29 | 71.919 | 30 | 7.267 |
+| Gemma-2-2B-IT | 29/29 | 77.579 | 30 | 7.897 |
+| **Total** | **87/87** | **225.019** | **90** | **22.559** |
+
+Cada tokenizador procesó un ejemplo de demostración y 29 secuencias artificiales de control. En cada paso de las 29 secuencias se asignó la puntuación máxima a una opción inválida. Los recuentos dependen de la longitud de la secuencia tokenizada y no indican errores cometidos por los modelos. Llama reprodujo los mensajes con la fecha del 13 de diciembre. La comprobación finalizó con cero solicitudes de inferencia. Medir la calidad y el porcentaje de documentos completos requiere una corrida separada.
+
 ## Revisión 2.2 · Repetir la comprobación en Colab
 
 La primera celda puede repetirse en una sesión que ya tenga módulos del estudio en memoria. Cada etapa abre un proceso aislado de Python y comprueba la ruta de los módulos cargados. Las variables del intérprete de Colab quedan disponibles. La carpeta de validación y la caché de los tokenizadores se reutilizan si siguen presentes y pasan sus comprobaciones de integridad.
@@ -44,7 +57,7 @@ El [procesador de logits](../../src/structured_v2.py) se conecta a la llamada de
 
 ## Cómo se probó
 
-Las pruebas se hicieron en CPU con Transformers 4.57.3, Tokenizers 0.22.2 y PyTorch 2.8.0+cpu. El piloto histórico usó otras versiones. El cuaderno registra las efectivamente instaladas y exige coincidencia de plantillas y mensajes antes de permitir una comparación.
+Las pruebas locales se hicieron en CPU con Transformers 4.57.3, Tokenizers 0.22.2 y PyTorch 2.8.0+cpu. El piloto histórico usó otras versiones. El cuaderno registra las efectivamente instaladas y exige coincidencia de plantillas y mensajes antes de permitir una comparación.
 
 - Las pruebas unitarias cubren sintaxis, fin de secuencia, límites, ramas NE y numéricas, máximos, orden, duplicados, citas, UTF-8 y aislamiento del registro de GitHub.
 - Las tres clases de Transformers se ejercitaron con redes diminutas de una capa y pesos aleatorios. Una primera prueba impone un límite de ocho tokens. Otra da la primera posición a una opción ilegal y la segunda a la continuación de una respuesta artificial. Se verifica el rechazo del fin prematuro y del texto sobrante. Los vocabularios de estas pruebas son artificiales.

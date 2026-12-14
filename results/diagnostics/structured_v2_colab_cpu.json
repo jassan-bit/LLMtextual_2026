@@ -1,0 +1,63 @@
+{
+  "date_reported": "2026-12-14",
+  "plan": "E1-ESTRUCTURA-V2-01",
+  "source": "user_reported_colab_cpu_stdout",
+  "scope": "tokenizer_preflight_and_synthetic_checks",
+  "documents": 17,
+  "distinct_windows": 29,
+  "baseline": "E1-COLAB-VALIDACION-01",
+  "condition": "compact",
+  "cross_check": "revision_prefix_and_historical_window_and_input_totals",
+  "tokenizer_checks": [
+    {
+      "model": "B1",
+      "revision_prefix": "989aa7980e4c",
+      "windows": 29,
+      "matches_previous_inputs": true,
+      "input_tokens": 75521,
+      "demo_tokens": 252,
+      "max_probe_tokens": 280,
+      "synthetic_roundtrips": 30,
+      "calls": 0,
+      "rejected_first_choices": 7395,
+      "adversarial_windows": 29
+    },
+    {
+      "model": "B2",
+      "revision_prefix": "9213176726f5",
+      "windows": 29,
+      "matches_previous_inputs": true,
+      "input_tokens": 71919,
+      "demo_tokens": 248,
+      "max_probe_tokens": 268,
+      "synthetic_roundtrips": 30,
+      "calls": 0,
+      "rejected_first_choices": 7267,
+      "adversarial_windows": 29,
+      "template_date": "13 Dec 2026"
+    },
+    {
+      "model": "B3",
+      "revision_prefix": "299a8560bedf",
+      "windows": 29,
+      "matches_previous_inputs": true,
+      "input_tokens": 77579,
+      "demo_tokens": 266,
+      "max_probe_tokens": 296,
+      "synthetic_roundtrips": 30,
+      "calls": 0,
+      "rejected_first_choices": 7897,
+      "adversarial_windows": 29
+    }
+  ],
+  "totals": {
+    "windows": 87,
+    "input_tokens": 225019,
+    "synthetic_roundtrips": 90,
+    "calls": 0,
+    "rejected_first_choices": 22559,
+    "adversarial_windows": 87
+  },
+  "pretrained_inference": false,
+  "model_quality_evaluated": false
+}
