@@ -1,95 +1,189 @@
-"""Owner-only Drive journal. File IDs, credentials and registry stay off GitHub."""
+"""GitHub-only, create-once archive. The branch is public. Only seal() outputs can be sent."""
+import base64
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
+import re
+import secrets
+import zlib
 
-PLAN = 'E1-ESTRUCTURA-V3-01'
-SLOTS = 87
-INDEX = 'registry.v3.json'
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+PLAN='E1-ESTRUCTURA-V3-01'
+REPO='jassan-bit/LLMtextual_2026'
+BRANCH='v31-archivo'
+API='https://api.github.com/repos/'+REPO
+FOLDER='results/sealed/'+PLAN
+SLOTS=87
+INDEX='registry.v3.json'
+MAGIC=b'E1G1'
+TEST_PATH='tests/fixtures/v31-synthetic.enc'
 
 
 def dump(x):
-    return json.dumps(x, ensure_ascii=False, sort_keys=True, separators=(',', ':'),
-                      allow_nan=False).encode('utf8')
+    return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'),allow_nan=False).encode('utf8')
 
 
 def digest(x):
     return hashlib.sha256(dump(x)).hexdigest()
 
 
-def check(condition, error):
-    if not condition:
-        raise ValueError(error)
+def check(condition,error):
+    if not condition: raise ValueError(error)
 
 
 def stamp():
     return datetime.now(timezone.utc).isoformat()
 
 
-class OwnerDrive:
-    """The caller authenticates interactively in Colab. Never persist credentials."""
-    fields = 'id,name,mimeType,ownedByMe,shared,trashed,parents,permissions(type,role)'
+def blob_id(b):
+    return hashlib.sha1(b'blob %d\0'%len(b)+b).hexdigest()
 
-    def __init__(self, service, folder):
-        self.api = service.files()
-        self.folder = folder
-        self.verify()
 
-    @staticmethod
-    def private(info):
-        check(info.get('ownedByMe') is True and info.get('shared') is False
-              and info.get('trashed') is False and
-              [(p.get('type'), p.get('role')) for p in info.get('permissions', [])]
-              == [('user','owner')], 'Expected an unshared owner-only file')
+def aad(path):
+    return dump([REPO,BRANCH,PLAN,path,'AES-256-GCM','1'])
 
-    def verify(self):
-        obj = self.api.get(fileId=self.folder, fields=self.fields).execute(num_retries=0)
-        self.private(obj)
-        check(obj['name']==PLAN and obj['mimeType']=='application/vnd.google-apps.folder',
-              'Wrong folder')
 
-    def inventory(self):
-        self.verify()
-        result = {}
-        token = None
-        while True:
-            page = self.api.list(q=f"'{self.folder}' in parents and trashed=false",
-                        spaces='drive',fields='nextPageToken,incompleteSearch,files('+self.fields+')',
-                        pageToken=token,pageSize=500).execute(num_retries=0)
-            check(not page.get('incompleteSearch'), 'Incomplete Drive inventory')
-            for f in page.get('files', []):
-                self.private(f)
-                check(f['name'] not in result and f['parents']==[self.folder], 'Duplicate name or location')
-                result[f['name']] = f['id']
-            token=page.get('nextPageToken')
-            if not token:
-                return result
+def seal(key,path,value):
+    check(len(key)==32,'Expected 256 bits')
+    payload=zlib.compress(dump(value),level=6)
+    # Hide exact lengths and allow a bounded, canonical GitHub contents read.
+    size=4096*((len(payload)+4+4095)//4096)
+    check(size<=768*1024,'Oversize record. Freeze the slot for manual review.')
+    plain=len(payload).to_bytes(4,'big')+payload+bytes(size-4-len(payload))
+    nonce=secrets.token_bytes(12)
+    return MAGIC+nonce+AESGCM(key).encrypt(nonce,plain,aad(path))
 
-    def allocate(self, n):
-        return self.api.generateIds(count=n, space='drive', type='files').execute(num_retries=0)['ids']
 
-    def get(self, name, fid):
-        f=self.api.get(fileId=fid,fields=self.fields).execute(num_retries=0)
-        self.private(f)
-        check(f['parents']==[self.folder] and f['id']==fid and f['name']==name, 'Changed location')
-        data=self.api.get_media(fileId=fid).execute(num_retries=0)
-        obj=json.loads(data)
-        check(data==dump(obj),'Non-canonical record')
-        return obj
-
-    def create(self, name, fid, value):
-        from googleapiclient.http import MediaInMemoryUpload
-        self.verify()
-        info=dict(id=fid,name=name,parents=[self.folder],mimeType='application/json')
-        media=MediaInMemoryUpload(dump(value),mimetype='application/json',resumable=False)
-        # A racing writer receives a conflict for the same pre-generated file ID.
-        saved=self.api.create(body=info,media_body=media,fields='id').execute(num_retries=0)
-        check(saved['id']==fid and self.get(name,fid)==value,'Remote verification failed')
+def unseal(key,path,body):
+    check(len(key)==32 and body.startswith(MAGIC) and 32<len(body)<=768*1024+32,
+          'Invalid envelope')
+    plain=AESGCM(key).decrypt(body[4:16],body[16:],aad(path))
+    n=int.from_bytes(plain[:4],'big')
+    check(0<n<=len(plain)-4 and not any(plain[4+n:]),'Invalid payload size')
+    raw=zlib.decompress(plain[4:4+n])
+    value=json.loads(raw)
+    check(dump(value)==raw,'Invalid canonical payload')
+    return value
 
 
 def names(i):
-    return (f'{i:02d}.attempt.json', f'{i:02d}.result.json')
+    return (f'{i:02d}.attempt.json',f'{i:02d}.result.json')
+
+
+MEMBERS=(INDEX,'binding.json')+tuple(k for i in range(SLOTS) for k in names(i))
+
+
+def slot_id(name):
+    check(name in MEMBERS,'Out of scope')
+    return digest([REPO,BRANCH,FOLDER,name])
+
+
+def synthetic_key():
+    # Deliberately public fixture material. It is rejected for the live namespace.
+    return hashlib.sha256(b'V31 public test only 2026-12-14').digest()
+
+
+def example():
+    return dict(test='CPU only',records=0,attempts=0,synthetic=True,control='á β ☃')
+
+
+def parse_key(key):
+    check(isinstance(key,str) and re.fullmatch(r'[0-9a-fA-F]{64}',key),'A separate 64-hex Colab secret is required')
+    b=bytes.fromhex(key)
+    check(len(set(b))>=16 and b!=synthetic_key(),'Use an independent random key')
+    return b
+
+
+class GitHubVault:
+    """Fixed repository and branch. No DELETE, PATCH or update of existing objects."""
+    folder=FOLDER
+    def __init__(self,token,key,*,transport=None):
+        self._key=parse_key(key)
+        check(token and token.strip() and token.strip()!=key,'Separate GitHub credential required')
+        if transport is None:
+            import requests
+            transport=requests.Session()
+            transport.trust_env=False
+        self._http=transport
+        self._token=token.strip()
+        self._known={}
+        meta=self._call('GET','').json()
+        check(meta['full_name']==REPO and meta['permissions']['push'] is True,'Repository identity or write permission')
+        self._head()
+
+    def _call(self,method,route,*,params=None,data=None,missing=False):
+        check(method in ('GET','PUT') and (not route or route.startswith('/')),'Unexpected operation')
+        try:
+            resp=self._http.request(method,API+route,headers={
+                'Accept':'application/vnd.github+json','Authorization':'Bearer '+self._token},
+                params=params,json=data,allow_redirects=False,timeout=(10,45))
+        except Exception:
+            raise RuntimeError('GitHub transport failed. Inspect the reservation before resuming.') from None
+        if missing and resp.status_code==404:return None
+        if resp.status_code!=(201 if method=='PUT' else 200):
+            raise RuntimeError('GitHub status '+str(resp.status_code)+'. No automatic retry.')
+        return resp
+
+    def _head(self):
+        ref=self._call('GET','/git/ref/heads/'+BRANCH).json()
+        check(ref['ref']=='refs/heads/'+BRANCH and ref['object']['type']=='commit','Wrong branch')
+        return ref['object']['sha']
+
+    def _history(self,path):
+        return self._call('GET','/commits',params={'sha':BRANCH,'path':path,'per_page':1}).json()
+
+    def inventory(self):
+        response=self._call('GET','/contents/'+self.folder,params={'ref':self._head()},missing=True)
+        if response is None:
+            check(not self._history(self.folder),'Archive disappeared. Do not initialize again.')
+            return {}
+        info=response.json()
+        check(isinstance(info,list) and 0<len(info)<=len(MEMBERS),'Unexpected inventory')
+        listing={}
+        for f in info:
+            name=f['name'].removesuffix('.enc')
+            check(f['type']=='file' and f['path']==self.folder+'/'+name+'.enc'
+                  and name not in listing,'Unexpected file')
+            listing[name]=slot_id(name)
+            self._known[name]=f['sha']
+        check(INDEX in listing,'Missing registry')
+        return listing
+
+    def allocate(self,n):
+        check(n==len(MEMBERS),'Unexpected reservation count')
+        return [slot_id(name) for name in MEMBERS]
+
+    def _read(self,name,ref,expected):
+        path=self.folder+'/'+name+'.enc'
+        f=self._call('GET','/contents/'+path,params={'ref':ref}).json()
+        check(f['path']==path and f['type']=='file' and f['encoding']=='base64','Unexpected object')
+        body=base64.b64decode(''.join(f['content'].split()),validate=True)
+        check(blob_id(body)==expected==f['sha'],'Git blob mismatch')
+        return unseal(self._key,path,body)
+
+    def get(self,name,fid):
+        check(fid==slot_id(name) and name in self._known,'Unknown slot')
+        return self._read(name,BRANCH,self._known[name])
+
+    def create(self,name,fid,value):
+        check(fid==slot_id(name) and name not in self._known,'Existing or invalid slot')
+        path=self.folder+'/'+name+'.enc'
+        check(not self._history(path),'Previously used path. Never repeat an attempt.')
+        body=seal(self._key,path,value)
+        check(unseal(self._key,path,body)==value,'Local envelope check failed')
+        # Omit sha deliberately. GitHub rejects an update to an existing file.
+        response=self._call('PUT','/contents/'+path,data={
+            'message':'E1 V3.1 · registro cifrado','branch':BRANCH,
+            'content':base64.b64encode(body).decode('ascii')}).json()
+        expected=blob_id(body)
+        check(response['content']['sha']==expected,'GitHub write mismatch')
+        check(self._read(name,response['commit']['sha'],expected)==value,'Read-back mismatch')
+        self._known[name]=expected
+
+
 
 
 def initialize(store):

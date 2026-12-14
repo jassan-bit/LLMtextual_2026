@@ -316,12 +316,13 @@ def release_gate(permit,release):
 
 
 def run(private, cache, persistent, *, execute=False, permit=None, release=None):
-    """Use an authenticated owner-only store, never a local Colab directory."""
+    """Only an encrypted GitHub journal is eligible."""
     if execute is False: return preflight(private,cache)
     if execute is not True: raise PermissionError('Explicit opt-in required')
     release_gate(permit,release)
-    from .v3_custody import Journal, OwnerDrive
-    require(isinstance(persistent,OwnerDrive),'A private Drive registry is required')
+    from .v3_custody import Journal, GitHubVault
+    require(isinstance(persistent,GitHubVault) and CONFIG['custody']=='github_aes256gcm_v1',
+            'Encrypted GitHub archive required')
     journal=Journal(persistent,release['registry'])
     import torch
     from transformers import AutoModelForCausalLM,AutoTokenizer

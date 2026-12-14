@@ -71,7 +71,7 @@
       "B3": "eager"
     }
   },
-  "custody": "single_owner_drive_fixed_ids",
+  "custody": "github_aes256gcm_v1",
   "evaluation": {
     "labels": [
       "NE",

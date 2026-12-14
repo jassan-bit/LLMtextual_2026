@@ -1,8 +1,8 @@
-"""CPU release regression tests. No Hub, Drive or credential access."""
+"""CPU release regression tests. No Hub, remote storage or credential access."""
 import copy,json,unittest
 from types import SimpleNamespace
 from unittest.mock import Mock
-from src.v3_custody import Journal,OwnerDrive,initialize,names
+from src.v3_custody import Journal,initialize,names,parse_key,synthetic_key
 from src.structured_v3 import Wire,Guard
 from src.v3_session import measure,release_gate,fixture,check_panel,CONFIG
 from src.structured_v2 import Vocabulary
@@ -60,11 +60,9 @@ class Custody(unittest.TestCase):
         self.bound().once(0,0,lambda:{'raw':'test'})
         self.store.data[names(0)[1]][1]['payload']['raw']='edited'
         with self.assertRaises(ValueError): self.bound().once(0,0,None)
-    def test_owner(self):
-        a=dict(ownedByMe=True,shared=False,trashed=False,permissions=[dict(type='user',role='owner')])
-        OwnerDrive.private(a)
-        for edit in [dict(shared=True),dict(ownedByMe=False),dict(trashed=True),dict(permissions=[])]:
-            with self.assertRaises(ValueError):OwnerDrive.private({**a,**edit})
+    def test_production_key(self):
+        for bad in ('', '0'*64, 'z'*64, synthetic_key().hex()):
+            with self.assertRaises(ValueError): parse_key(bad)
     def test_exception_frozen(self):
         with self.assertRaises(RuntimeError): self.bound().once(0,0,lambda:{'stop':'exception'})
         with self.assertRaises(RuntimeError): self.bound().once(0,0,None)

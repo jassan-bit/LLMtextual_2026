@@ -55,3 +55,9 @@ __pycache__/
 **/binding.json
 **/*.attempt.json
 **/*.result.json
+
+# Claves privadas de archivo y recuperaciones fuera de Git
+**/E1_ARCHIVE_KEY*
+*.key
+**/v31_recovered*/
+**/vault.v3.*
