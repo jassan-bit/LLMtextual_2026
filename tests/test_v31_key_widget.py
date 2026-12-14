@@ -1,4 +1,4 @@
-"""La única salida del generador es una acción local de copia. Datos sintéticos."""
+"""La única salida del generador es una transferencia local. Datos sintéticos."""
 import shutil
 import subprocess
 import unittest
@@ -37,42 +37,43 @@ class Setup(unittest.TestCase):
         self.api.get.side_effect = Absent()
         self.assertEqual(preparar(self.api, **self.args),_WIDGET)
         self.api.get.assert_called_once_with(KEY_NAME)
-        for s in ('fetch(', 'XMLHttpRequest', 'sendBeacon', 'readText(', 'console.',
+        for s in ('fetch(', 'XMLHttpRequest', 'sendBeacon', 'clipboard', 'execCommand', 'console.',
                   'localStorage', 'sessionStorage', 'postMessage', 'eval(', 'innerHTML'):
             self.assertNotIn(s,_WIDGET)
 
     @unittest.skipUnless(shutil.which('node'), 'Node.js is optional')
-    def test_synthetic_copy(self):
+    def test_synthetic_drag(self):
         script = _WIDGET.split('<script>')[1].split('</script>')[0]
         fixture = r"""
 const assert = require('node:assert/strict')
 const window = {isSecureContext:true}
-let saved, reads=0, onCopy
-const crypto={getRandomValues(b) {reads++;for(let i=0;i<b.length;i++) b[i]=i}}
+let saved, reads=0, buffer
+const crypto={getRandomValues(b) {reads++;buffer=b;for(let i=0;i<b.length;i++) b[i]=i}}
 const buttons={}
-const root={querySelector(id){return buttons[id] ||= {addEventListener(k,cb){this.cb=cb}}}}
-const document={getElementById(){return root},
- addEventListener(k,fn){onCopy=fn},removeEventListener(){onCopy=null},
- execCommand(cmd){assert.equal(cmd,'copy');onCopy({isTrusted:true,preventDefault(){},
- clipboardData:{setData(type,v){saved=v}}});return true}}
-const hit=async (k,ok=true)=>buttons['#'+k].cb({isTrusted:ok})
+const root={querySelector(id){return buttons[id] ||= {addEventListener(k,cb){this[k]=cb}}}}
+const document={getElementById(){return root}}
+const hit=(ok=true)=>{
+  let cancelled=false
+  buttons['#create'].dragstart({isTrusted:ok,preventDefault(){cancelled=true},
+    dataTransfer:{setData(k,x){assert.equal(k,'text/plain');saved=x}}})
+  return cancelled
+}
 """
         checks = r"""
-;(async()=>{
-  await hit('create',false)
-  await hit('probe')
-  assert.equal(reads,0)
-  assert.equal(saved,'E1-PRUEBA-SIN-CLAVE')
-  await hit('create')
-  assert.equal(reads,1)
-  assert.equal(saved.length,64)
-  assert.equal(saved,Buffer.from(Array.from({length:32},(_,i)=>i)).toString('hex'))
-  assert(!JSON.stringify(buttons).includes(saved))
-  assert.equal(onCopy,null)
-  await hit('create')
-  assert.equal(reads,1)
-  await hit('clear')
-  assert.equal(saved,'E1')
-})().catch(()=>process.exitCode=1)
+assert(hit(false))
+window.isSecureContext=false
+assert(hit())
+assert.equal(reads,0)
+window.isSecureContext=true
+assert(!hit())
+assert.equal(reads,1)
+assert.equal(saved.length,64)
+assert.equal(saved,Buffer.from(Array.from({length:32},(_,i)=>i)).toString('hex'))
+assert(!JSON.stringify(buttons).includes(saved))
+assert(buffer.every(x=>x===0))
+buttons['#create'].dragend()
+assert(buttons['#create'].disabled)
+assert(hit())
+assert.equal(reads,1)
 """
         subprocess.run(['node','-e',fixture+script+checks],check=True,timeout=12)

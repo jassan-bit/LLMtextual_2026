@@ -11,70 +11,43 @@ _WIDGET = r"""
 <section id="e1init" style="padding:14px;border:1px solid #8b9aab;border-radius:12px;font:15px/1.45 system-ui">
   <b>V3.1 · Primera configuración de E1_ARCHIVE_KEY</b>
   <p>Usa este control solo si todavía no hay un índice. Si ya existe, recupera la clave original.</p>
-  <button id="probe" type="button">Probar copia</button>
-  <button id="create" type="button" style="background:#164d83;color:white;border:0;border-radius:6px;padding:9px 14px">Crear y copiar clave</button>
-  <button id="clear" type="button">Reemplazar copia con texto neutro</button>
+  <button id="create" type="button" draggable="true" style="user-select:none;cursor:grab;background:#164d83;color:white;border:0;border-radius:6px;padding:12px 14px">Arrastrar clave a Value</button>
   <p role="status" id="notice">Preparando el control local…</p>
-  <small>La copia pasa por el portapapeles. Guárdala en Secretos y en tu gestor privado. Evita el historial compartido.</small>
+  <small>Arrastra solo al campo Value de E1_ARCHIVE_KEY. Activa su acceso y conserva una copia en tu gestor privado.</small>
 </section>
 <script>
 ;(() => {
   const root = document.getElementById("e1init")
-  const by = id => root.querySelector("#" + id)
-  const status = message => { by("notice").textContent = message }
-  async function copy(value) {
-    let handled = false
-    const transfer = event => {
-      if (!event.isTrusted || !event.clipboardData) return
-      event.preventDefault()
-      event.clipboardData.setData("text/plain", value)
-      handled = true
+  const button = root.querySelector("#create")
+  const status = message => { root.querySelector("#notice").textContent = message }
+  let used = false
+  button.addEventListener("dragstart", e => {
+    if (!e.isTrusted || !window.isSecureContext || !e.dataTransfer || used) {
+      e.preventDefault()
+      return
     }
-    document.addEventListener("copy", transfer, {capture:true, once:true})
+    const b = new Uint8Array(32)
     try {
-      if (document.execCommand("copy") && handled) return
+      crypto.getRandomValues(b)
+      if (new Set(b).size < 16) throw new Error()
+      e.dataTransfer.effectAllowed = "copy"
+      e.dataTransfer.setData("text/plain", Array.from(b, x => x.toString(16).padStart(2,"0")).join(""))
+      used = true
+      status("Suelta solo en el campo privado. Comprueba el guardado antes de continuar.")
     } catch (_) {
-      // El navegador puede exigir la interfaz asíncrona.
+      e.preventDefault()
+      status("Transferencia cancelada. Verifica la fila de Secretos.")
     } finally {
-      document.removeEventListener("copy", transfer, true)
+      b.fill(0)
     }
-    await navigator.clipboard.writeText(value)
-  }
-  let made = false, busy = false
-  async function act(id, event) {
-    if (!event.isTrusted || busy || (made && id !== "clear")) return
-    busy = true
-    try {
-      if (id === "create") {
-        if (!window.isSecureContext) throw new Error()
-        const b = new Uint8Array(32)
-        try {
-          crypto.getRandomValues(b)
-          if (new Set(b).size < 16) throw new Error()
-          await copy(Array.from(b, x => x.toString(16).padStart(2,"0")).join(""))
-        } finally {
-          b.fill(0)
-        }
-        made = true
-        by("create").disabled = by("probe").disabled = true
-        status("Copia lista. Pega en Value de E1_ARCHIVE_KEY y activa el acceso. Conserva una copia privada.")
-      } else if (id === "probe") {
-        await copy("E1-PRUEBA-SIN-CLAVE")
-        status("Copia de prueba completada. Aún no se creó ninguna clave.")
-      } else {
-        await copy("E1")
-        status("Se reemplazó la copia actual. Revisa el historial del portapapeles si está activo.")
-      }
-    } catch (_) {
-      status("No se pudo confirmar la copia. No pegues nada.")
-    } finally {
-      busy = false
+  })
+  button.addEventListener("dragend", () => {
+    if (used) {
+      button.disabled = true
+      status("Confirma que Colab guardó el secreto y que su acceso está activo.")
     }
-  }
-  for (const id of ["probe","create","clear"]) {
-    by(id).addEventListener("click", e => act(id, e))
-  }
-  status("Listo para crear la clave una sola vez en este control.")
+  })
+  status("Listo. El arrastre genera una sola clave en el navegador.")
 })()
 </script>
 """
