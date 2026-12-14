@@ -1,5 +1,7 @@
 # Jupyter Book de avances
 
+El [capítulo 68](e1-68.md) documenta el diseño de V3.1 y el control en CPU. La versión portátil descrita a continuación corresponde al corte previo.
+
 La edición del 14 de diciembre añade el [diagnóstico de los cortes de V2](e1-64.md), el [ensayo de V3 en CPU](e1-65.md), la [revisión semántica de Gemma](e1-66.md) y el [protocolo de selección](e1-67.md). El ZIP contiene el artículo y los agregados de la auditoría. El sitio privado conserva una edición anterior.
 
 [Abrir la edición privada](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site) · [Descargar el ZIP](Jupyter_Book_Bitcoin.zip)

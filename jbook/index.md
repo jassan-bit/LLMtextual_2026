@@ -1,5 +1,7 @@
 # Riesgo de Bitcoin en noticias
 
+[68. Cómo medir el cambio de V2 a V3.1 sobre los mismos boletines](e1-68.md)
+
 <a class="newbook" href="e1-64.html"><span><small>14 DE DICIEMBRE DE 2026 · GENERACIÓN ESTRUCTURADA</small>¿Por qué una respuesta completa puede confundir el silencio con la ausencia de riesgo?</span><span>Capítulos 64–67 →</span></a>
 
 [Explorar el presupuesto de V3](e1-65.md) · [Examinar los ceros de Gemma](e1-66.md) · [Seleccionar entre diez candidatos](e1-67.md)

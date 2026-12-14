@@ -95,3 +95,6 @@ parts:
     - file: e1-65
     - file: e1-66
     - file: e1-67
+  - caption: Entregable 1 – Comparación de V3.1
+    chapters:
+    - file: e1-68

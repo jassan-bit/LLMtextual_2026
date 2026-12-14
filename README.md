@@ -6,7 +6,7 @@ El [cuaderno de Colab](https://colab.research.google.com/github/jassan-bit/LLMte
 
 [Manifiesto](protocol/route63/release_v31.json) · [Pruebas de recuperación](tests/test_v3_github.py) · [Control remoto sintético](https://github.com/jassan-bit/LLMtextual_2026/blob/46ba62025567f563cce011a55a4d9772b5826a44/tests/fixtures/v31-synthetic.enc) · [Panel de diez candidatos](protocol/route63/panel_preflight.md)
 
-Las dos campañas anteriores suman 261 intentos. El control de almacenamiento no añade inferencias.
+Las dos campañas anteriores suman 261 intentos. El [control en CPU](protocol/route63/control_cpu_v31.md) verificó la recuperación del índice de producción en dos procesos, con 87 posiciones disponibles y cero reservas iniciales. [Diseño experimental de V3.1](jbook/e1-68.md) · [Contrastes preespecificados](protocol/route63/contrastes_v31.md).
 
 ## [Diagnóstico de V2 y diseño de V3](results/diagnostics/e1_v3/README.md)
 

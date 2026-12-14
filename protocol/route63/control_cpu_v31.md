@@ -49,8 +49,15 @@ Las 87 combinaciones corresponden a 29 ventanas compartidas por tres tokenizador
 
 Los [agregados de esta sesión](../../results/diagnostics/e1_v3/preflight_v31.json) coinciden en los nueve campos por modelo con el [registro anterior](../../results/diagnostics/e1_v3/cpu.json). Se calculó en Colab la huella SHA-256 del objeto `models` serializado en UTF-8 con claves ordenadas y sin espacios. Se cotejó esa misma huella localmente. La [prueba de integración](../../tests/test_v31_preflight.py) permite repetir la comparación sin acceso a datos privados. Pasaron las ocho pruebas previas del verificador y esta novena prueba de integración, además de las nueve del transporte simulado.
 
-## Pendiente antes de generar
 
-El segundo control cubre los tres tokenizadores. Quedan por verificar la escritura y relectura del índice cifrado de producción en dos procesos separados. La comprobación de la rama y el permiso de escritura declarado por la API tienen un alcance limitado. Solo una escritura cifrada y su recuperación confirman el funcionamiento del archivo.
+## Comprobación del índice de producción
 
-Una vez autorizado el uso de A100, el entorno nuevo deberá validar otra vez las entradas, las revisiones, las plantillas, las versiones y los pesos antes de la primera solicitud. Se conserva el máximo de 87 intentos y la prohibición de reintentos automáticos. No hay predicciones V3.1 para comparar con las lecturas.
+El 14 de diciembre de 2026, con `PREPARAR_CUSTODIA = True` y `GENERAR = False`, Colab creó el [índice de producción](https://github.com/jassan-bit/LLMtextual_2026/commit/82b4194e6fd20ce5d125fa967241bd2719052ce9) en `v31-archivo`. El único cambio fue un archivo cifrado de 8.224 bytes. Su SHA-256 es `716e85cdf31ac9cac90ebd4eef7484e14ac6028f9c5eed4312b2396dfc118968`. Una segunda descarga del archivo cifrado confirmó el tamaño, la cabecera y las huellas de Git y SHA-256.
+
+El primer proceso verificó la lectura en la revisión de escritura y la estabilidad de la inicialización. Un segundo proceso abrió el mismo índice con autenticación AES-256-GCM y comprobó su identidad, el inventario y 176 identificadores distintos. Corresponden a un índice, una vinculación, 87 reservas y 87 resultados. En ese momento solo existía el índice. Las 87 posiciones seguían disponibles. Los controles de interrupción y concurrencia usaron un transporte simulado, sin ocupar posiciones de producción.
+
+Una primera transferencia mediante portapapeles se descartó antes de usarla. El [control de primera configuración](../../colab/clave_v31.md) transfirió la clave definitiva por arrastre interno a Secretos de Colab. En la comprobación inicial se confundió el número de huellas del manifiesto completo (17) con las revisiones adicionales cargadas por el cuaderno (6). Se corrigió esa aserción auxiliar antes de la escritura y se verificaron por separado los dos conjuntos y el identificador del paquete. El manifiesto histórico y los archivos congelados permanecen intactos.
+
+Para repetir el control antes de la primera reserva, el [verificador de solo lectura](../../colab/verificar_indice_v31.py) ofrece `verificar_inicio(globals())` en el entorno del cuaderno después de la comprobación de custodia. Verifica además el identificador Git del índice y las rutas individuales. Si ya hay una vinculación o intentos, corresponde usar el diario de recuperación definido en el [acta](release_v31.md). La presencia de una reserva sin resultado obliga a auditarla y prohíbe repetir la solicitud.
+
+Pasaron 36 pruebas locales con los patrones `test_v31*.py` y `test_v3_github.py`. Los controles se solapan con los de Colab. Se mantiene la separación entre esta verificación en CPU y la posterior revisión de entorno, pesos y entradas en A100.
