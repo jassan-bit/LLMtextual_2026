@@ -46,3 +46,7 @@ __pycache__/
 *.attempt
 /colab/*.zip
 !/colab/LLM_E1_GitHub.zip
+!/colab/E1_estructura_v3.zip
+**/E1-ESTRUCTURA-V3-01/
+**/lectura_A.json
+**/lectura_B*.json

@@ -1,0 +1,19 @@
+{
+  "id": "E1-ESTRUCTURA-V3-01",
+  "baseline": "E1-ESTRUCTURA-V2-01",
+  "scope": "exploratory_development",
+  "approved": false,
+  "automatic_generation": false,
+  "documents": 17,
+  "windows_per_model": 29,
+  "models": ["B1","B2","B3"],
+  "max_requests": 87,
+  "max_new_tokens": 2048,
+  "cpu_probes": [1024,2048,4096],
+  "condition": "joint_compact_ids",
+  "alternative_separate_requests": 435,
+  "seed": 1701,
+  "precision": "BF16",
+  "device": "A100",
+  "retries": 0
+}
