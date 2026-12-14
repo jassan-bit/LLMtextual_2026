@@ -1,0 +1,71 @@
+{
+  "campaign": "E1-ESTRUCTURA-V3-01",
+  "stage": "exploratory_development",
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "precision": "BF16",
+  "decoding": "greedy",
+  "batch": 1,
+  "seed": 1701,
+  "max_new_tokens": 2048,
+  "models": 3,
+  "windows_per_model": 29,
+  "newsletters": 17,
+  "attempts": 87,
+  "claims": 87,
+  "results": 87,
+  "confirmed_EOS": 87,
+  "retries": 0,
+  "exceptions": 0,
+  "prior_attempts": 261,
+  "archive": {
+    "commit": "526a221fbd174d577b9e523018fcf6f67488de62",
+    "pre_execution": "82b4194e6fd20ce5d125fa967241bd2719052ce9",
+    "members": 176,
+    "authenticated": true,
+    "first": "284cb68b9e09fb74679893c0177627da79969ece",
+    "n": 175,
+    "rows": [
+      {
+        "model": "B1",
+        "n": 29,
+        "start": "2026-12-14T22:34:50Z",
+        "end": "2026-12-14T23:01:20Z",
+        "elapsed": 1590
+      },
+      {
+        "model": "B2",
+        "n": 29,
+        "start": "2026-12-14T23:01:22Z",
+        "end": "2026-12-14T23:19:32Z",
+        "elapsed": 1090
+      },
+      {
+        "model": "B3",
+        "n": 29,
+        "start": "2026-12-14T23:19:36Z",
+        "end": "2026-12-14T23:52:29Z",
+        "elapsed": 1973
+      }
+    ],
+    "timing_definition": "UTC dates of each first claim and last result commit. Includes generation and custody. Precision 1 s."
+  },
+  "aggregate_sha256": "b75bbeb13c9757d3c8c1cb5e3e68d4bafcf54855e13d760f037c9113aaff6647",
+  "kit_id": "cf12e47cc5fb38f5c55441237de1a022dfc788c33cfe7326275b882d24f942b0",
+  "recovery": "GET only, separate Colab CPU",
+  "cpu_preparation": "runtime and sealed snapshots verified before reservation",
+  "precheck_failure": "CUDA paths missing in initial isolated subprocess. No claim or inference. Rechecked empty journal after restoring paths.",
+  "launcher_commit": "d1ba45a1248a43c7f1790028b0dfdf6baae50fb4",
+  "launch_utc_approx": "2026-12-14T22:33:26Z",
+  "wall_seconds": 4746.17,
+  "model_seconds": 4357.123023842001,
+  "residual_seconds": 389.046976157999,
+  "visible_units_at_launch": 514.45,
+  "visible_units_at_close": 496.84,
+  "delta_visible_units": 17.61,
+  "combined_rate_approx_units_h": 13.18,
+  "combined_estimate_units": 17.37626,
+  "reference_rate_units_h": 13.1,
+  "reference_generation_units": 15.85509,
+  "no_per_model_billing": true,
+  "scope": "Two concurrent runtimes. Balance is periodically refreshed. Excludes spending after closure. No session purchase, additional models or V4."
+}

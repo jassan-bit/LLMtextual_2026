@@ -1,0 +1,4 @@
+model,budget_pressure,decoder_failure,generation_exception,long_id_list,no_eos,repeated_episode,title_only,unfinished,zero_without_affirmation
+B1,22,0,0,6,0,9,3,0,0
+B2,26,0,0,19,0,9,0,0,0
+B3,9,0,0,14,0,0,0,0,0

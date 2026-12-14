@@ -50,6 +50,11 @@ def normalize_html(data,files,key,prev):
         tag.append(BeautifulSoup(formula,'html.parser'))
     for node in page.select('[href],[src]'):
         attr='href' if node.has_attr('href') else 'src'
+        site='https://github.com/jassan-bit/LLMtextual_2026/blob/main/'
+        if node[attr]==site+'jbook/e1-69.md':
+            node[attr]='e1-69.html'
+        if node[attr].startswith(site+'results/diagnostics/v31/') and node[attr].endswith('.csv'):
+            node[attr]='v31/'+node[attr].rsplit('/',1)[1]
         p=urlsplit(node[attr])
         if p.scheme or not p.path:continue
         name=unquote(p.path)

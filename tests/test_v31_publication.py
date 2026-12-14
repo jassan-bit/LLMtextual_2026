@@ -94,3 +94,28 @@ class ClosureTests(unittest.TestCase):
                     rows=list(csv.DictReader(f))
                     self.assertTrue(rows)
                     self.assertFalse({'doc','actor','request','sentence_ids','justification'} & rows[0].keys())
+
+
+class NEControl(unittest.TestCase):
+    def test_all_abstention_patterns_at_byte_level(self):
+        """Post-hoc diagnostic of admissibility, no weights, logits or tokenizer."""
+        from itertools import product
+        import json
+        from src.common import PRO
+        from src.structured_v3 import Wire, expand
+        fixture=json.loads((PRO/'demo.document.json').read_text())
+        sid=next(k for k in fixture if k!='T000')
+        for grades in product(('NE','0'),repeat=5):
+            rows=[]
+            for d,grade in zip(t.DIMS,grades):
+                if grade=='NE':
+                    rows.append([d,grade,'Not stated','Need data',[]])
+                else:
+                    rows.append([d,grade,'Control case',None,[['A','event','BTC',grade,[sid]]]])
+            raw=json.dumps(rows,separators=(',',':'))
+            state=Wire(fixture,2048)
+            for b in raw.encode():
+                state=state.feed(bytes([b]))
+                self.assertIsNotNone(state)
+            self.assertEqual(state.action,'complete')
+            self.assertEqual(tuple(x['grade'] for x in expand(raw,fixture)[0]),grades)
