@@ -6,6 +6,12 @@
 
 La intervención cambia la selección de tokens durante la decodificación. Su efecto sobre los tres modelos entrenados sigue pendiente de medición. La campaña inicial conserva sus 174 intentos, incluidas las respuestas inválidas. La autorización de esa campaña se agotó.
 
+## Revisión 2.2 · Repetir la comprobación en Colab
+
+La primera celda puede repetirse en una sesión que ya tenga módulos del estudio en memoria. Cada etapa abre un proceso aislado de Python y comprueba la ruta de los módulos cargados. Las variables del intérprete de Colab quedan disponibles. La carpeta de validación y la caché de los tokenizadores se reutilizan si siguen presentes y pasan sus comprobaciones de integridad.
+
+El cuaderno lee el paquete y los tres archivos de la [revisión verificada](https://github.com/jassan-bit/LLMtextual_2026/tree/405accb62e45c2bdd3b75b25fb685636c4408643). Los argumentos de acceso se pasan por la entrada estándar del proceso. La comprobación en CPU mantiene desactivada la inferencia. Una prueba del registro histórico se omite dentro del paquete reducido y se ejecuta en el repositorio completo.
+
 ## Revisión 2.1 · Fecha reproducible de Llama
 
 El piloto de referencia se ejecutó el 13 de diciembre de 2026. La plantilla de Llama incorpora la fecha de la sesión en el mensaje de sistema. Con la misma plantilla y el mismo boletín, cambiar el día modifica el texto que recibe el modelo. La comprobación del día siguiente se detuvo antes de generar respuestas.
@@ -14,7 +20,7 @@ El motor pasa `date_string="13 Dec 2026"` exclusivamente a la plantilla de B2. C
 
 En la prueba local se reconstruyó el formato de un turno y se comparó cada mensaje con su huella de la campaña cerrada. B2 coincidió en 29 de 29 entradas con la fecha original y en 0 de 29 con el 14 de diciembre. B3 coincidió en 29 de 29 sin fijar una fecha. Este cotejo comprueba los mensajes. La comprobación de los vocabularios oficiales de B2 y B3 se realiza con los permisos de la cuenta de Colab.
 
-Para actualizar una sesión abierta, reinicia el intérprete y abre el cuaderno de esta revisión. La sección 3 reutiliza el archivo temporal `validation_17.json` si aún está disponible y coincide con la huella prevista. La generación sigue desactivada.
+Abre el cuaderno actualizado desde GitHub y ejecuta las secciones 1 a 3. La sección 3 reutiliza el archivo temporal `validation_17.json` si aún está disponible y coincide con la huella prevista. La generación sigue desactivada.
 
 ## Qué falló en el primer piloto
 
