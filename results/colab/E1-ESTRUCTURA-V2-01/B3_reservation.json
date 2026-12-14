@@ -1,0 +1,10 @@
+{
+  "plan": "E1-ESTRUCTURA-V2-01",
+  "model": "B3",
+  "max_requests": 29,
+  "validation": "2a0a757c53b95f2e0cb938ca4033655b786bfb03c31c3c4cb32748cc9ee42ff6",
+  "config": "5dd79242377ba14daf80458757b646ac8c8985c7df970a75c8b2e3c51d86786c",
+  "decoder": "c100a21537c141498c4dfd0ef6a97fe88f165aca090b067cff186a97636c0588",
+  "runner": "9885dc8ca6d12cb06dea02321d9cc362b82336343e59a02f5057d2d56560761f",
+  "utc": "2026-12-14T15:12:01.788371+00:00"
+}
