@@ -61,7 +61,7 @@ tbl('drift-table',['Distancia','Valor observado','P95 de referencia','Revisión'
 if(!el('eda-dashboard'))return;
 const docIndex=Object.fromEntries(D.documents.map(r=>[r.version,r]));
 const dev=D.documents.map(r=>({...r,kind:r.source==='OP'?'Boletín':'Comunicado'}));
-const archive=D.archive.flatMap(r=>Object.keys(dims).map(d=>({...r,date:r.fecha_publicacion,signal:d,grade:r[d],source:r.medio_original,stage:r.particion})));
+const archive=D.archive_counts || D.archive.flatMap(r=>Object.keys(dims).map(d=>({...r,date:r.fecha_publicacion,signal:d,grade:r[d],source:r.medio_original,stage:r.particion})));
 const tokens=D.token_counts.map(r=>({...r,date:docIndex[r.version].date,stage:r.particion}));
 put('eda-dashboard','<div class="dhead"><strong>Explorar datos</strong><a href="e1-17.html">Prerregistro en revisión ↗</a></div><div id="dscope" class="seg wrap"></div><div id="dfilters" class="efilters"></div><div id="dresults" aria-live="polite"></div><div class="auditline">5 listas documentales verificadas · 0 cruces de ID · revisión de eventos pendiente</div>');
 choose(el('dscope'),['Inventario','Desarrollo','Etiquetas históricas','Tokens'],i=>{
@@ -84,8 +84,8 @@ choose(el('dscope'),['Inventario','Desarrollo','Etiquetas históricas','Tokens']
     }
     el('inv-k').onchange=pick;pick();return;
   }
-  data=data.map(r=>({...r,year:r.date.slice(0,4),month:r.date.slice(5,7)}));
-  const fields=i===1?['stage','year','month','source','lang','kind']:i===2?['signal','grade','year','month','source','stage']:['id','stage','year','month'];
+  if(i!==2)data=data.map(r=>({...r,year:r.date.slice(0,4),month:r.date.slice(5,7)}));
+  const fields=i===1?['stage','year','month','source','lang','kind']:i===2?['signal','grade','stage']:['id','stage','year','month'];
   const names={stage:'Partición',year:'Año',month:'Mes',source:'Fuente',lang:'Idioma',kind:'Tipo documental',signal:'Señal',grade:'Grado',id:'Modelo'};
   const labels={...mapStage,...dims,en:'Inglés',fr:'Francés',OP:'Bitcoin Optech',DOJ:'DOJ'};
   put('dfilters',fields.map(k=>opt('d-'+k,names[k],k==='id'?D.token_summary.map(v=>v.id):groups(data,k),labels,k!=='id')).join('')+'<button id="d-clear">Restablecer</button>');
@@ -100,11 +100,12 @@ choose(el('dscope'),['Inventario','Desarrollo','Etiquetas históricas','Tokens']
       hint='Fechas distintas · '+distinct(a,'date')+' &nbsp; / &nbsp; Cuerpos sin texto · 0 &nbsp; / &nbsp; Los grupos en francés pueden compartir historia.';
       detail=table(['Fecha','Partición','Fuente','Idioma','Palabras'],a.map(r=>[r.date,mapStage[r.stage],r.source,r.lang,num(r.words)]));
     }else if(i===2){
-      const ne=a.filter(r=>r.grade==='NE').length;
-      stats=[['Juicios',num(a.length)],['Familias',num(distinct(a,'id_familia'))],['NE',pct(ne,a.length)],['Graduados',num(a.length-ne)]];
-      chart=bars(['NE','0','1','2','3'].map(k=>[k,a.filter(r=>r.grade===k).length]),'Decisiones por etiqueta');
-      hint='Etiquetas históricas provisionales de IA · 2013–2022 · Sin extrapolación al corpus completo.';
-      detail=table(['Familia','Fecha','Medio','Dimensión','Grado'],a.map(r=>[text(r.id_familia),r.date,text(r.source),dims[r.signal],r.grade]));
+      const count=rows=>rows.reduce((acc,item)=>acc+(item.n ?? 1),0);
+      const total=count(a),ne=count(a.filter(r=>r.grade==='NE'));
+      stats=[['Juicios',num(total)],['Dimensiones',num(distinct(a,'signal'))],['NE',pct(ne,total)],['Graduados',num(total-ne)]];
+      chart=bars(['NE','0','1','2','3'].map(k=>[k,count(a.filter(r=>r.grade===k))]),'Decisiones por etiqueta');
+      hint='Etiquetas históricas provisionales de IA · 2013–2022 · Solo totales por estrato.';
+      detail=table(['Partición','Dimensión','Grado','Frecuencia'],a.map(r=>[text(mapStage[r.stage]),dims[r.signal],r.grade,num(r.n ?? 1)]));
     }else{
       const m=D.token_summary.find(r=>r.id===a[0].id), n=a.filter(r=>+r.exceso>0).length;
       stats=[['Solicitudes',num(a.length)],['Media de tokens',avg(a,'tokens')],['Entrada útil',num(m.ventana-1024)],['Exceden',pct(n,a.length)]];

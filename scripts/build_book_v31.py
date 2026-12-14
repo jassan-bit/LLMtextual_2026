@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from collections import Counter
 import re
 import subprocess
 import sys
@@ -72,6 +73,9 @@ def verify(data,n):
     for k,page in pages.items():
         check(len(page.select('a[aria-current="page"]'))==1,'Navigation '+k)
         check(len(page.select('nav a[href$=".html"]'))>=n,'Chapter links '+k)
+        if k.startswith('e1-') and 69<=int(k[3:5])<=77:
+            check(page.select_one('article math') and page.select_one('article table')
+                  and page.select_one('article figure img'), 'Chapter assets '+k)
         for node in page.select('[href],[src]'):
             url=node.get('href',node.get('src',''))
             p=urlsplit(url)
@@ -120,9 +124,17 @@ def build(previous,dest=BUNDLE):
                     check(obj['source']==json.loads((ROOT/'protocol/demo.document.json').read_text()),'Example')
                     check(obj['response']==json.loads((ROOT/'protocol/demo.response.json').read_text()),'Example')
                     obj['search']=search
+                if f.endswith('edadata.js'):
+                    tally=Counter((row['particion'],d,row[d]) for row in obj.pop('archive') for d in 'MCLRU')
+                    check(sum(tally.values())==180,'Auxiliary decisions')
+                    obj['archive_counts']=[dict(stage=s,signal=d,grade=g,n=n)
+                                           for (s,d,g),n in sorted(tally.items())]
                 if f.endswith('pilotdata.js'):
-                    allowed='version group stage window span model model_id input_tokens output_tokens stop batch batch_sec status fenced run utc elapsed_cost'.split()
+                    obj['docs']=[{k:x[k] for k in ('version','date','words')} for x in obj['docs']]
+                    allowed='version group stage window span model model_id input_tokens output_tokens stop batch batch_sec status fenced run utc elapsed_cost request_hash output_hash'.split()
                     obj['logs']=[{k:x[k] for k in allowed} for x in obj['logs']]
+                    check(all(re.fullmatch('[a-f0-9]{64}',x[k]) for x in obj['logs']
+                          for k in ('request_hash','output_hash')),'Historical digest')
                 result[f]=(prefix+'='+json.dumps(obj,ensure_ascii=False,separators=(',',':'))+';').encode()
             elif (BOOK/f).is_file() and (BOOK/f).resolve()!=dest.resolve() and f!=BUNDLE.name:
                 result[f]=(BOOK/f).read_bytes()
