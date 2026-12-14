@@ -1,6 +1,8 @@
 """Prospective arm only. Private Colab inputs, explicit new authorization and create-only ledger."""
 from collections import Counter
 from datetime import datetime, timezone
+from functools import partial
+from types import SimpleNamespace
 from pathlib import Path
 import base64
 import gc
@@ -30,15 +32,31 @@ def check_setup():
         raise ValueError('Unexpected campaign')
 
 
+def compact_inputs(mid, tok, refs, docs):
+    """Replay the pilot date without changing the clock, tokenizer or historical runner."""
+    spec = SETUP['original_inputs'][mid]
+    if not tok.chat_template or sha(tok.chat_template) != spec['template']:
+        raise ValueError(f'{mid}: cambió la plantilla de chat. Sin generación.')
+    renderer = tok
+    if mid == 'B2':
+        # Llama 3.2 defaults Today Date to the runtime's wall clock. Bind the
+        # historical value only for rendering, never for audit timestamps.
+        renderer = SimpleNamespace(
+            apply_chat_template=partial(tok.apply_chat_template, date_string=spec['date_string']),
+            encode=tok.encode, model_max_length=tok.model_max_length)
+    tasks = requests_for(renderer, mid, refs, docs, 'compact')
+    actual = sha(''.join(t['request_hash'] for t in tasks))
+    if actual != spec['requests']:
+        raise ValueError(f"{mid}: los mensajes difieren del piloto. "
+                         f"Huella esperada {spec['requests'][:12]}, obtenida {actual[:12]}. "
+                         "Sin generación.")
+    return tasks
+
+
 def preflight(mid, tok, refs, docs):
     """Check exact old compact inputs, then replay canonical artificial answers without weights."""
     check_setup()
-    spec = SETUP['original_inputs'][mid]
-    if not tok.chat_template or sha(tok.chat_template) != spec['template']:
-        raise ValueError('Changed chat template')
-    tasks = requests_for(tok, mid, refs, docs, 'compact')
-    if sha(''.join(t['request_hash'] for t in tasks)) != spec['requests']:
-        raise ValueError('The compact prompts changed')
+    tasks = compact_inputs(mid, tok, refs, docs)
     vocab = Vocabulary(tok, mid)
     example = json.loads((PRO/'demo.response.json').read_text())
     source = json.loads((PRO/'demo.document.json').read_text())
@@ -63,6 +81,8 @@ def preflight(mid, tok, refs, docs):
                    input_tokens=sum(t['input_tokens'] for t in tasks), demo_tokens=baseline,
                    max_probe_tokens=max(lengths), synthetic_roundtrips=len(lengths)+1,
                    calls=0, rejected_first_choices=blocked, adversarial_windows=len(tasks))
+    if mid == 'B2':
+        summary['template_date'] = SETUP['original_inputs'][mid]['date_string']
     return tasks, vocab, summary
 
 

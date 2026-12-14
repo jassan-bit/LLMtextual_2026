@@ -32,7 +32,8 @@
       "template": "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4",
       "requests": "7e98dfbb61c53be621533d05d4ca180a96121eb07ea318a40eff5493e162d16c",
       "readable": 16,
-      "valid": 0
+      "valid": 0,
+      "date_string": "13 Dec 2026"
     },
     "B3": {
       "template": "ecd6ae513fe103f0eb62e8ab5bfa8d0fe45c1074fa398b089c93a7e70c15cfd6",

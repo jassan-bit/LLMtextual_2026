@@ -10,7 +10,7 @@
     "tokenizers": "0.22.2"
   },
   "passed": {
-    "structured": 15,
+    "structured": 17,
     "legacy_colab": 27
   },
   "tiny_random_architectures": [
@@ -41,8 +41,25 @@
   ],
   "sha256": {
     "colab/E1_estructura_v2.zip": "2be0b0903cbd3f157c11a95fccbf898210c18524507447bb2cb68ccacfc49e4b",
-    "src/structured_session.py": "c7e06c146b140374b5a56d2395b0fba76c7649dcf63f9942c793fb30c7040e44",
+    "src/structured_session.py": "9885dc8ca6d12cb06dea02321d9cc362b82336343e59a02f5057d2d56560761f",
     "src/structured_v2.py": "c100a21537c141498c4dfd0ef6a97fe88f165aca090b067cff186a97636c0588",
-    "protocol/route63/structured_v2.json": "b63edacd24448cfb59d07dbe25b7de867bbfb21e1d4293ed1c3758c8ee14454f"
+    "protocol/route63/structured_v2.json": "5dd79242377ba14daf80458757b646ac8c8985c7df970a75c8b2e3c51d86786c",
+    "tests/test_structured_session.py": "9be2ed064082d0263452f5011e1cd32c1cce16babcfc37d32db7dd0eb78d3d9d"
+  },
+  "prompt_date_regression": {
+    "source": "reconstructed_single_user_text_against_archived_request_hashes",
+    "B2": {
+      "date_string": "13 Dec 2026",
+      "matched": 29,
+      "compared": 29,
+      "negative_control": "14 Dec 2026",
+      "matched_negative_control": 0
+    },
+    "B3": {
+      "matched": 29,
+      "compared": 29
+    },
+    "authenticated_native_B2_B3_checked_locally": false,
+    "model_calls": 0
   }
 }

@@ -6,6 +6,16 @@
 
 La intervención cambia la selección de tokens durante la decodificación. Su efecto sobre los tres modelos entrenados sigue pendiente de medición. La campaña inicial conserva sus 174 intentos, incluidas las respuestas inválidas. La autorización de esa campaña se agotó.
 
+## Revisión 2.1 · Fecha reproducible de Llama
+
+El piloto de referencia se ejecutó el 13 de diciembre de 2026. La plantilla de Llama incorpora la fecha de la sesión en el mensaje de sistema. Con la misma plantilla y el mismo boletín, cambiar el día modifica el texto que recibe el modelo. La comprobación del día siguiente se detuvo antes de generar respuestas.
+
+El motor pasa `date_string="13 Dec 2026"` exclusivamente a la plantilla de B2. Conserva el reloj real para las marcas de auditoría, los textos de los boletines, las huellas de la plantilla y los mensajes de referencia. Si una huella difiere, la ejecución se detiene e identifica el modelo. B1 y B3 mantienen sus parámetros originales.
+
+En la prueba local se reconstruyó el formato de un turno y se comparó cada mensaje con su huella de la campaña cerrada. B2 coincidió en 29 de 29 entradas con la fecha original y en 0 de 29 con el 14 de diciembre. B3 coincidió en 29 de 29 sin fijar una fecha. Este cotejo comprueba los mensajes. La comprobación de los vocabularios oficiales de B2 y B3 se realiza con los permisos de la cuenta de Colab.
+
+Para actualizar una sesión abierta, reinicia el intérprete y abre el cuaderno de esta revisión. La sección 3 reutiliza el archivo temporal `validation_17.json` si aún está disponible y coincide con la huella prevista. La generación sigue desactivada.
+
 ## Qué falló en el primer piloto
 
 Los [errores por ventana](../../results/colab/E1-COLAB-VALIDACION-01/format_errors.csv) describen el primer problema detectable de cada respuesta. Una misma respuesta podría contener más de un problema.
@@ -43,7 +53,7 @@ python -m unittest discover -s tests -p 'test_*colab*.py' -v
 python colab/pack_structured.py /tmp/paquete_estructurado_nuevo.zip
 ~~~
 
-El empaquetador requiere un destino nuevo. El cuaderno compara el SHA-256 del paquete con el registrado antes de extraerlo. Si se modifica el código hay que reconstruir el ZIP y actualizar esa huella.
+El empaquetador genera una copia local para pruebas y requiere un destino nuevo. En Colab, la revisión 2.1 mantiene el ZIP base de la edición anterior. Comprueba su SHA-256 y el de tres archivos actualizados por separado. El motor, la configuración y la prueba de sesión se cargan en la carpeta temporal antes de importar el código. Cualquier diferencia de huella detiene la carga. Los datos de validación se aportan solo en la sesión privada.
 
 ## Comparación que queda pendiente
 

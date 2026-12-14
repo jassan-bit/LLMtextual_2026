@@ -33,6 +33,41 @@ class SessionTests(unittest.TestCase):
             self.assertEqual(before['valid'],sum(w['valid'] for w in rows))
             self.assertEqual(before['readable'],sum(w['json'] for w in rows))
 
+    def test_llama_wall_clock_is_not_part_of_the_replay(self):
+        # Same tokenizer instance, two dates. Do not override the system clock.
+        tok = Mock(chat_template='synthetic', model_max_length=8192)
+        def render(messages, **kwargs):
+            return kwargs.get('date_string', tok.today)
+        tok.apply_chat_template.side_effect = render
+        def requests(renderer, mid, refs, docs, arm):
+            self.assertEqual(arm,'compact')
+            msg = renderer.apply_chat_template([],tokenize=False,add_generation_prompt=True)
+            return [{'request_hash':s.sha(msg)} for _ in range(s.N)]
+        self.assertEqual(s.SETUP['original_inputs']['B2']['date_string'],'13 Dec 2026')
+        expected = s.sha(s.sha('13 Dec 2026') * s.N)
+        with patch.object(s,'requests_for',side_effect=requests), patch.dict(
+                s.SETUP['original_inputs']['B2'], template=s.sha('synthetic'), requests=expected):
+            for today in ('14 Dec 2026','01 Jan 2027'):
+                tok.today = today
+                self.assertEqual(len(s.compact_inputs('B2',tok,None,None)),29)
+                self.assertEqual(tok.apply_chat_template([]),today)
+            tok.apply_chat_template.side_effect = lambda *a,**kw: 'different input'
+            with self.assertRaisesRegex(ValueError,'B2.*huella|B2.*Huella'):
+                s.compact_inputs('B2',tok,None,None)
+            tok.chat_template = 'changed'
+            with self.assertRaisesRegex(ValueError,'B2.*plantilla'):
+                s.compact_inputs('B2',tok,None,None)
+
+    def test_only_llama_gets_date_string(self):
+        for mid in ('B1','B3'):
+            tok = Mock(chat_template='synthetic')
+            task = {'request_hash':s.sha('native')}
+            with patch.object(s,'requests_for',return_value=[task]*s.N) as call, patch.dict(
+                    s.SETUP['original_inputs'][mid], template=s.sha('synthetic'),
+                    requests=s.sha(task['request_hash']*s.N)):
+                s.compact_inputs(mid,tok,None,None)
+                call.assert_called_once_with(tok,mid,None,None,'compact')
+
     def test_ledger_create_only(self):
         ledger=object.__new__(s.StructuredLedger)
         ledger.http=Mock()
