@@ -14,7 +14,7 @@ with zipfile.ZipFile(archive) as z:
     assert len(set(names))==len(names)
     assert len([f for f in names if f.startswith('notebooks/') and f.endswith('.ipynb')])==29
     pages=[f for f in names if '/' not in f and f.endswith('.html')]
-    assert len(pages)==69
+    assert len(pages)==71
     for path in names:
         b=z.read(path)
         assert not path.startswith(('data/','upload/','tokcache/','reviewpdf/','/')) and '..' not in Path(path).parts
@@ -25,10 +25,15 @@ with zipfile.ZipFile(archive) as z:
         if path.endswith('.ipynb'):nbformat.validate(nbformat.reads(b.decode(),as_version=4))
     for p in dist.rglob('*'):
         if p.is_file() and p!=archive:assert z.read(p.relative_to(dist).as_posix())==p.read_bytes()
+    result=json.loads(z.read('results/colab/E1-COLAB-VALIDACION-01/agreement_v2.json'))
+    assert result['pooled']['matches']==84 and result['pooled']['pairs']==85
+    assert all(not Path(n).name.startswith(('lectura_A.json','lectura_B','validation_17.json',
+                                            'consenso_validacion','episodios_consenso')) for n in names)
+    assert 'e1-63.html' in pages and 'e1-62.html' in pages
     dl=0
     for name in pages:
         s=BeautifulSoup(z.read(name).decode(),'html.parser')
-        assert len(s.select('nav a[href^="e1-"]'))==61,name
+        assert len(s.select('nav a[href^="e1-"]'))==63,name
         for a in s.select('a[download]'):
             ref=a.get('href','')
             if not ref or ref.startswith('https://'):continue
@@ -36,7 +41,7 @@ with zipfile.ZipFile(archive) as z:
             dl+=1
     assert 'GENERAR=False' in z.read('colab/25_validacion_manual.ipynb').decode()
     def bundle(k):return json.loads(z.read('_static/'+k+'.js').decode().strip().split('=',1)[1][:-1])
-    assert len(bundle('study')['search'])==69
+    assert len(bundle('study')['search'])==71
     v=bundle('inferencedata')
     assert [len(v[k]) for k in ('power','references','rubric','controls','products','pages')]==[62,23,12,10,6,6]
     for r in v['references']:

@@ -1,8 +1,12 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
-## [Piloto de tres modelos en A100](jbook/e1-62.md)
+## [Concordancia de las lecturas y evaluación de los tres modelos](jbook/e1-63.md)
 
-**13 de diciembre de 2026. Campaña cerrada.** Se verificaron 174 intentos, 17 boletines y dos instrucciones por modelo. La condición compacta produjo 44 ventanas legibles como JSON de 87 y solo una con el esquema válido. Ningún modelo produjo un boletín completo con sus cinco señales. Quedan pendientes la lectura independiente y la adjudicación. No hay línea base ganadora por calidad.
+**14 de diciembre de 2026.** A y B coincidieron en 84 de 85 decisiones sobre 17 boletines de validación. El κ conjunto de evaluabilidad fue 0,970. B fue una lectura humano–IA y el cegamiento no está acreditado. Hay una diferencia de crédito con un dictamen técnico provisional. La adjudicación independiente sigue pendiente.
+
+La [corrida A100](jbook/e1-62.md) terminó con 174 intentos. La instrucción compacta produjo 44 JSON legibles de 87 y una ventana válida. Ningún modelo completó un boletín. Los fallos se mantienen separados de NE. Con este resultado no se puede elegir un ganador por calidad semántica.
+
+[Informe académico · página 10](paper/llm_bitcoin.pdf) · [Libro sin conexión · 63 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Agregados A–B](results/colab/E1-COLAB-VALIDACION-01/agreement_v2.json) · [Programa de comparación](src/colab_agreement.py) · [Guía de reproducción](jbook/README.md)
 
 [Tabla de resultados](results/colab/E1-COLAB-VALIDACION-01/summary.csv) · [Errores de formato](results/colab/E1-COLAB-VALIDACION-01/format_errors.csv) · [Reproducción sin inferencia](colab/README.md) · [Procedimiento de lectura](protocol/annotation/README.md)
 
@@ -10,7 +14,7 @@
 
 ## Edición anterior del libro
 
-**[Parte 5 · Inferencia y cierre preliminar](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-54.html)** · [Simulación](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-56.html) · [Rúbrica y controles](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-60.html) · [Libro descargable](jbook/Jupyter_Book_Bitcoin.zip)
+**[Parte 5 · Inferencia y cierre preliminar](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-54.html)** · [Simulación](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-56.html) · [Rúbrica y controles](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site/e1-60.html)
 
 **13 de diciembre de 2026 · E1 preliminar.** Ocho páginas generales, 61 capítulos y 29 cuadernos ordinarios. En validación hubo 29 fallos de formato en 17 documentos de B1. La fidelidad, el referente ganador y la DMD empírica siguen sin estimar. Los 62 escenarios de CPU utilizan familias artificiales. El error temporal observado en la simulación requiere recalibración. No usar el tamaño ficticio como objetivo empírico.
 

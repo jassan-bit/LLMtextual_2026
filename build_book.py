@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 BOOK = ROOT / "jbook"
 RESULTS = ROOT / "replication" / "results"
 OUT = ROOT / "book-dist"
-PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,62)]
+PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,64)]
 
 
 def read(path):
@@ -118,7 +118,7 @@ def main():
     verify(OUT,PAGES,files)
     with zipfile.ZipFile(OUT/"Jupyter_Book_Bitcoin.zip","w",zipfile.ZIP_DEFLATED) as z:
         def add(path,name):
-            info = zipfile.ZipInfo(name, date_time=(2026,12,12,0,0,0))
+            info = zipfile.ZipInfo(name, date_time=(2026,12,14,0,0,0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             z.writestr(info, path.read_bytes())
@@ -129,7 +129,15 @@ def main():
                      "replication/extraction.py","jbook/requirements.txt","run_notebooks.py",
                      "notebooks/01_atencion.ipynb","notebooks/02_evidencia.ipynb"):
             add(ROOT/name,name)
-        for name in sorted(set(offline_files(ROOT)+portable_material(ROOT)+book_route63.materials()+book_inference.materials())):
+        # Only the verification inputs and aggregates, never local forms or response text.
+        campaign = 'results/colab/E1-COLAB-VALIDACION-01/'
+        outputs = [m+'_'+a+'.json' for m in ('B1','B2','B3') for a in ('compact','original')]
+        outputs += ['agreement_v2.json', 'preflight_tokens.csv', 'audit_a100.json',
+                    'summary.csv', 'format_errors.csv', 'windows.csv', 'documents.csv',
+                    'document_pairs.csv', 'preflight.json']
+        release = ['protocol/annotation/assignment.csv', 'protocol/annotation/README.md',
+                   'colab/README.md'] + [campaign+name for name in outputs]
+        for name in sorted(set(offline_files(ROOT)+portable_material(ROOT)+book_route63.materials()+book_inference.materials()+release)):
             add(ROOT/name,name)
     print("Verified",len(PAGES),"chapters. Open",OUT/"index.html")
 

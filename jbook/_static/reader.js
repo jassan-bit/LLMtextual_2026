@@ -145,7 +145,7 @@ if($('#simulation')){
   compute();
 }
 if($('#paper')){
- $('#paper').innerHTML=`<div class="cover"><div class="mini">MANUSCRITO EN INGLÉS &nbsp; · &nbsp; 11 PÁGINAS</div>
+ $('#paper').innerHTML=`<div class="cover"><div class="mini">MANUSCRITO EN INGLÉS &nbsp; · &nbsp; 12 PÁGINAS</div>
  <h2>Extracting five Bitcoin risk signals from financial news with ten large language models</h2>
  <p>A comparative study protocol and an ordinal evidence verifier</p>
  <div class="files"><a href="llm_bitcoin.pdf" target="_blank" rel="noopener">Leer el PDF</a><a href="https://github.com/jassan-bit/LLMtextual_2026/blob/main/paper/llm_bitcoin.tex">Fuente LaTeX</a><a href="Jupyter_Book_Bitcoin.zip" download id="offline">Descargar libro ZIP</a></div></div>`;

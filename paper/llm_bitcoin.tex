@@ -50,7 +50,7 @@
 \fancypagestyle{llm}{\fancyhf{}
 \fancyhead[L]{\footnotesize\sffamily\color{sea}\textbf{BITCOIN RISK EXTRACTION}}
 \fancyhead[R]{\footnotesize\sffamily\color{bluegrey}J. A. Arteta\quad / \quad Research protocol}
-\fancyfoot[L]{\footnotesize\color{bluegrey}\textit{Manuscript for discussion}\quad $\cdot$\quad 12 December 2026}
+\fancyfoot[L]{\footnotesize\color{bluegrey}\textit{Manuscript for discussion}\quad $\cdot$\quad 14 December 2026}
 \fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage\enspace / \enspace\pageref*{LastPage}}
 \renewcommand{\headrulewidth}{.35pt}\renewcommand{\footrulewidth}{.35pt}}
 \makeatletter\let\ps@pprintTitle\ps@llm\makeatother
@@ -65,7 +65,7 @@
 \address{Maestría en Matemáticas, Universidad del Norte, Barranquilla, Colombia}
 \begin{abstract}
 \linespread{1.09}\selectfont
-A Bitcoin lender can report a borrower's default while continuing to process withdrawals. An extraction system must identify whose obligation failed, which service remained available and what the report leaves unresolved. This study defines five document-level signals for market, counterparty, liquidity, regulatory and uncertainty risk. Each signal takes an ordinal grade from zero to three when the evidence permits a judgment. A separate code records insufficient evidence. An audit of 135,940 document versions identifies 276 of 608 evaluation dates with admissible text, of which 168 have an English full-text version. A retrospective diagnostic uses 36 event families with provisional machine-assigned labels. On the 17 families from 2022, always returning insufficient evidence matches 65 of 85 decisions but misses all 20 gradable cases. This failure motivates a comparison of ten instruction-tuned language models on their ability to assign the correct grade and cite its supporting passage. The proposed model adds an ordinal verifier to the candidate selected on development data. It requires a single episode to support a severity claim. Independent adjudication and paired evaluation remain necessary to establish a winner.
+A Bitcoin lender can report a default while continuing to process withdrawals. Extractors must distinguish these events and identify the evidence for each claim. We define five signals for market, counterparty, liquidity, regulatory and uncertainty risk. Numeric grades range from zero to three, with a separate code for insufficient evidence. An audit of 135,940 document versions finds admissible text on 276 of 608 evaluation dates. In a historical diagnostic, always returning insufficient evidence matches 65 of 85 provisional judgments but misses all 20 gradable cases. In a separate pilot on 17 newsletters from 2024, two readings agree on 84 of 85 decisions. One reading involved AI assistance and blinding cannot be established. A compact instruction improves JSON readability from 0 to 44 of 87 responses across three reference models. Only one window passes validation and no complete document survives. This failure precludes ranking the models by extraction quality. The proposed comparison of ten candidates and an ordinal evidence verifier requires independent adjudication and broader grade coverage.
 \end{abstract}
 \begin{keyword}
 Bitcoin \sep large language models \sep financial risk \sep ordinal classification \sep evidence extraction
@@ -334,6 +334,52 @@ Compare the direct base, the base with literal checks only, a flat classifier on
 A broader claim requires three additional, independently assembled corpora with compatible labels. For each rival, require a higher mean on at least two and no significant loss on any. Different slices of the same stories cannot demonstrate transfer. Until those corpora and reliability tolerances are fixed and evaluated, conclusions remain specific to the tested material.
 
 \secpage
+\section{Validation pilot with three reference models}\label{sec:pilot}
+\subsection{Agreement before adjudication}
+Seventeen English Bitcoin Optech newsletters from July to October 2024 supplied 85 paired judgments under rubric v2. The two forms used different orders. Matching used the frozen version hash and dimension. Reading B involved human review with AI assistance in a conversation containing earlier A decisions. Prior exposure could inflate agreement. These results describe this pairing and cannot establish independent human reliability.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Agreement on the 2024 validation set. Cohen's $\kappa$ contrasts numeric grades with \NE. Mean Jaccard overlap compares cited sentence sets within mutually numeric pairs. Dashes mark undefined quantities.}\label{tab:pairing}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Dimension & Exact & Both \NE & Both numeric & $\kappa$ & Jaccard\\
+\midrule
+Market & 17/17 & 17 & 0 & --- & ---\\
+Counterparty & 16/17 & 13 & 3 & 0.821 & 0.889\\
+Liquidity & 17/17 & 9 & 8 & 1.000 & 0.760\\
+Regulatory & 17/17 & 17 & 0 & --- & ---\\
+Uncertainty & 17/17 & 6 & 11 & 1.000 & 0.750\\
+\midrule
+\textbf{Pooled} & \textbf{84/85} & \textbf{62} & \textbf{22} & \textbf{0.970} & \textbf{0.773}\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+All five labels matched for 16 newsletters. Resampling the 17 provisional families together with their five dimensions gave 95\% percentile intervals of 96.47--100\% for exact agreement and 0.907--1.000 for pooled $\kappa$ (10,000 draws, seed 1701). Grade 1 was the only numeric grade, leaving ordinal reliability undefined. Of 22 jointly graded pairs, 12 cited identical sentence sets, nine overlapped partially and one had no overlap. Removing three pairs where AI located the citations for B raised mean Jaccard overlap from 0.773 to 0.789.
+
+The sole disagreement concerned whether a warning of operational loss established a counterparty obligation. The original records remain fixed. Independent review must address that case and 25 other flagged pairs where agreement on the grade leaves the supporting interpretation open.
+
+\subsection{Where the extraction process failed}
+Each reference model received 29 windows twice on an A100. The compact instruction clarified the same output contract. All 174 attempts used greedy decoding, BF16 and a limit of 1,024 output tokens. A document required all of its windows to pass.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Observed counts for B1--B3. Each cell gives original / compact counts. The ten candidates M1--M10 remain outside this pilot.}\label{tab:validation}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Reference & Readable JSON (29) & Valid windows (29) & Valid documents (17)\\
+\midrule
+B1 \quad Qwen2.5-1.5B & 0 / 0 & 0 / 0 & 0 / 0\\
+B2 \quad Llama-3.2-1B & 0 / 16 & 0 / 0 & 0 / 0\\
+B3 \quad Gemma-2-2B & 0 / 28 & 0 / 1 & 0 / 0\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+Gemma's one valid window belonged to a document with another invalid window. All 510 dimension outputs therefore remained invalid. No episode survived consolidation. Against A or B alone, each condition would miss all 23 or 22 reference episodes, respectively, yielding a conditional micro-$F_1$ of zero. This measures failure of the complete pipeline. Adjudicated micro-$F_1$ remains pending, and the lack of numeric market and regulatory cases in both forms also prevents estimation of $S$.
+
+\secpage
 \section{Discussion}
 \subsection{The cost of treating silence as safety}
 A model that assigns a zero to every omitted risk would turn a technical newsletter into evidence of safe custody, sufficient liquidity and regulatory compliance. The inverse mistake also matters. Returning NE throughout the historical check produces 76.47\% agreement while discarding every numeric signal. A balanced score directly exposes the second error. Requiring an attributable passage for each zero also makes the first error visible to reviewers.
@@ -353,14 +399,14 @@ Leave $X_{td}$ missing when $n_{td}=0$. Keeping the masks separates a day with n
 The historical labels are provisional, and the chosen windows can omit context available to the original annotator. Investigators have already inspected their outcomes. The English bodies with timed access come from a technical newsletter in this snapshot. This limits claims about market journalism. Rare grades also limit the precision of any estimate for severe events. Finally, a verifier can reject an unsupported episode but cannot recover evidence that the base model never proposed. Record retrieval recall separately from verification accuracy.
 
 \section{Conclusion}
-The audit identifies two measurable obstacles to extracting Bitcoin risk signals. English full documents cover 168 of 608 evaluation dates, and a classifier can obtain substantial apparent agreement without recovering any graded case. The proposed study addresses these obstacles by fixing the eligible text and requiring evidence for numeric decisions. It will select a base model from ten candidates and test whether an episode-level verifier improves on that base and the other rivals. The current results justify this experiment. They establish neither an LLM winner nor an improvement in financial forecasting.
+English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. The 2024 pilot reveals another obstacle. Although the compact instruction improved JSON readability for two reference models, none produced a complete document. An evaluation of the proposed verifier first needs structurally valid extractions, independent judgments and support for both strata in all five dimensions. Model selection and the effect on financial forecasting remain open questions.
 
 \secpage
 \linespread{1.015}\selectfont
 \section*{Data, code and review status}
-\noindent The \href{https://github.com/jassan-bit/LLMtextual_2026}{project repository} contains derived inputs, code for the historical diagnostics, the model register and the proposed annotation manual. The original data are subject to source-specific access conditions. A replication using the complete archive must match the input hashes. The data audit uses only timing and inventory fields from the later corpus. No independent reference labels for the candidate comparison are reported.
+\noindent The \href{https://github.com/jassan-bit/LLMtextual_2026}{project repository} contains derived inputs, the model register, annotation manual, pilot aggregates and analysis code. The original data are subject to source-specific access conditions. A replication using the complete archive must match the input hashes. The data audit uses only timing and inventory fields from the later corpus. No independent reference labels for the candidate comparison are reported.
 
-\noindent\term{Use of AI.} AI assistance contributed to the historical provisional labels, manuscript preparation, analysis code and numerical checks. The proposed rubric, author list and conclusions require human review before submission.
+\noindent\term{Use of AI.} AI assisted with historical labels, reading B, citation alignment, provisional discrepancy review, drafting, code and numerical checks. The proposed rubric, author list and conclusions require human review before submission.
 
 \begingroup
 \small

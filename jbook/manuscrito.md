@@ -6,6 +6,10 @@
 
 ## Registro de avances
 
+### 14 de diciembre de 2026 · validación y concordancia
+
+Las dos lecturas de la rúbrica v2 coincidieron en 84 de 85 decisiones. B incorporó asistencia de IA y la adjudicación independiente sigue abierta. El [capítulo 63](e1-63.md) presenta los resultados por dimensión y las limitaciones del acuerdo. La [campaña A100](e1-62.md) dejó 174 intentos y ningún documento completo. La página 10 del manuscrito distingue el piloto de los tres modelos de referencia de la comparación prevista entre diez candidatos.
+
 ### 13 de diciembre de 2026 · hechos y relaciones
 
 - Se conservó la condición inicial y se añadió una [variante por ocurrencias](e1-50.md) que distingue copias locales de citas compartidas entre ventanas.

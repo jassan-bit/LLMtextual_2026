@@ -1,10 +1,14 @@
 # Jupyter Book de avances
 
-La versión fuente incorpora el [capítulo 62 sobre la corrida A100](e1-62.md). El sitio privado y el ZIP enlazados a continuación corresponden a la edición previa de 61 capítulos.
+La edición del 14 de diciembre incluye el [capítulo 62 sobre la corrida A100](e1-62.md) y el [capítulo 63 sobre las lecturas A–B y la comparación de modelos](e1-63.md). El ZIP contiene la edición actual. El sitio privado conserva los 61 capítulos de la edición anterior.
 
 [Abrir la edición privada](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site) · [Descargar el ZIP](Jupyter_Book_Bitcoin.zip)
 
-Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 61 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, los dos tableros, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
+Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 63 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, los dos tableros, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
+
+## Validación en Colab y lecturas
+
+La ejecución de `python -m src.colab_report` verifica los seis registros de la campaña sin generar respuestas. La salida de `python -m src.colab_agreement ../validacion_privada` se contrasta con el [resumen de concordancia](../results/colab/E1-COLAB-VALIDACION-01/agreement_v2.json). Se necesitan archivos privados externos para esta última comprobación. Los comandos y las limitaciones se detallan en el [capítulo 63](e1-63.md). El [manuscrito de 12 páginas](../paper/llm_bitcoin.pdf) resume esta validación en la página 10.
 
 ## Entregable 1 · Inferencia y cierre preliminar
 
@@ -59,6 +63,7 @@ python run_notebooks.py
 python -m unittest discover -s replication -v
 python -m unittest discover -s tests -v
 python build_book.py
+python verify_inference_book.py
 ```
 
 Los cuadernos se ejecutan por separado con IPython sin servicios externos. En la raíz del ZIP extraído también funcionan la instalación desde `requirements-inference.txt`, la ejecución de `run_notebooks.py`, las 25 figuras del corpus con `python -m src.visualization`, las ocho del piloto con `python -m src.pilot_figures` y las pruebas de `tests`. Para compilar de nuevo el libro y ejecutar las pruebas de `replication` usa el repositorio completo. La copia alojada sirve material estático y ejercicios en el navegador.

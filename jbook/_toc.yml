@@ -88,3 +88,4 @@ parts:
   - caption: Entregable 1 – Validación en Colab
     chapters:
     - file: e1-62
+    - file: e1-63
