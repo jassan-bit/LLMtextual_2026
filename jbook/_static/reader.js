@@ -145,9 +145,25 @@ if($('#simulation')){
   compute();
 }
 if($('#paper')){
- $('#paper').innerHTML=`<div class="cover"><div class="mini">MANUSCRITO EN INGLÉS &nbsp; · &nbsp; 12 PÁGINAS</div>
+ $('#paper').innerHTML=`<div class="cover"><div class="mini">MANUSCRITO EN INGLÉS &nbsp; · &nbsp; 14 PÁGINAS</div>
  <h2>Extracting five Bitcoin risk signals from financial news with ten large language models</h2>
  <p>A comparative study protocol and an ordinal evidence verifier</p>
  <div class="files"><a href="llm_bitcoin.pdf" target="_blank" rel="noopener">Leer el PDF</a><a href="https://github.com/jassan-bit/LLMtextual_2026/blob/main/paper/llm_bitcoin.tex">Fuente LaTeX</a><a href="Jupyter_Book_Bitcoin.zip" download id="offline">Descargar libro ZIP</a></div></div>`;
  if(location.protocol==='file:') $('#offline').remove();
+}
+
+if($('#v3budget')){
+  const sc=pages.v3_budget;
+  $('#v3budget').innerHTML='<div class="mini">Proyección por límite de salida · A100 BF16</div>'+
+    '<div class="seg" id="v3limit" role="group" aria-label="Tokens máximos de salida"></div>'+
+    '<div class="stats" aria-live="polite" id="v3cost"></div><p id="v3limits"></p>';
+  choose($('#v3limit'),sc.map(row=>fmt(row.max_new_tokens)),i=>{
+    const row=sc[i], cap=Number(row.max_new_tokens);
+    $('#v3cost').innerHTML=stat(row.joint_requests,'solicitudes conjuntas')+
+      stat(decimal(row.full_length_minutes,2),'minutos de generación')+
+      stat(decimal(row.full_length_units,2),'unidades estimadas')+
+      stat(fmt(Math.floor((cap-1)/5)),'techo inicial de Mercado');
+    $('#v3limits').textContent='Techos acumulados en tokens · '+
+      Object.keys(dims).map((d,k)=>d+' '+fmt(Math.floor((k+1)*(cap-1)/5))).join(' · ')+'.';
+  },1);
 }

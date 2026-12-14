@@ -1,14 +1,14 @@
 # Jupyter Book de avances
 
-La edición del 14 de diciembre incluye el [capítulo 62 sobre la corrida A100](e1-62.md) y el [capítulo 63 sobre las lecturas A–B y la comparación de modelos](e1-63.md). El ZIP contiene la edición actual. El sitio privado conserva los 61 capítulos de la edición anterior.
+La edición del 14 de diciembre añade el [diagnóstico de los cortes de V2](e1-64.md), el [ensayo de V3 en CPU](e1-65.md), la [revisión semántica de Gemma](e1-66.md) y el [protocolo de selección](e1-67.md). El ZIP contiene el artículo y los agregados de la auditoría. El sitio privado conserva una edición anterior.
 
 [Abrir la edición privada](https://btc-llm-jassan-2026.info-fapinco.chatgpt.site) · [Descargar el ZIP](Jupyter_Book_Bitcoin.zip)
 
-Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 63 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, los dos tableros, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
+Para leer el libro sin conexión, extrae el ZIP y abre `index.html` en tu navegador. Incluye ocho páginas generales y los 67 capítulos del Entregable 1. Funcionan las tablas, la búsqueda, los dos tableros, el artículo y las figuras. Los enlaces a GitHub y a las fichas externas requieren conexión.
 
 ## Validación en Colab y lecturas
 
-La ejecución de `python -m src.colab_report` verifica los seis registros de la campaña sin generar respuestas. La salida de `python -m src.colab_agreement ../validacion_privada` se contrasta con el [resumen de concordancia](../results/colab/E1-COLAB-VALIDACION-01/agreement_v2.json). Se necesitan archivos privados externos para esta última comprobación. Los comandos y las limitaciones se detallan en el [capítulo 63](e1-63.md). El [manuscrito de 12 páginas](../paper/llm_bitcoin.pdf) resume esta validación en la página 10.
+La ejecución de `python -m src.colab_report` verifica los seis registros de la campaña sin generar respuestas. La salida de `python -m src.colab_agreement ../validacion_privada` se contrasta con el [resumen de concordancia](../results/colab/E1-COLAB-VALIDACION-01/agreement_v2.json). Se necesitan archivos privados externos para esta última comprobación. Los comandos y las limitaciones se detallan en el [capítulo 63](e1-63.md). El [manuscrito de 14 páginas](../paper/llm_bitcoin.pdf) resume esta validación en la página 10.
 
 ## Entregable 1 · Inferencia y cierre preliminar
 

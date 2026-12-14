@@ -1,5 +1,15 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## [Diagnóstico de V2 y diseño de V3](results/diagnostics/e1_v3/README.md)
+
+**14 de diciembre de 2026 · Desarrollo exploratorio.** La auditoría cubre las 87 respuestas estructuradas, incluidas las 49 truncadas. En 39 de los 50 ceros de Gemma, ambas lecturas indicaron evidencia insuficiente. La selección entre diez candidatos queda pendiente de nuevas referencias y de la revisión independiente.
+
+V3 selecciona identificadores y recupera las oraciones completas. La representación compacta redujo un 47,8 % los tokens de las 38 respuestas cerradas al volver a codificarlas. El efecto sobre las predicciones sigue abierto. **Cero inferencias V3.** Las 261 solicitudes históricas quedan cerradas.
+
+[Artículo de 14 páginas](paper/llm_bitcoin.pdf) · [Libro portátil](jbook/Jupyter_Book_Bitcoin.zip) · [Capítulos nuevos](jbook/e1-64.md) · [Protocolo y custodia](protocol/route63/structured_v3.md) · [Cuaderno V3](colab/E1_estructura_v3.ipynb) · [Comparación de diez candidatos](protocol/route63/selection_v3.md)
+
+El repositorio es público y el historial contiene las respuestas y trazas que se archivaron cuando era privado. Reservar los originales y salidas futuras para almacenamiento restringido. El libro portátil excluye el archivo de respuestas de V2.
+
 ## [Generación estructurada de los tres modelos](protocol/route63/structured_v2.md)
 
 **14 de diciembre de 2026.** En la [corrida estructurada](results/colab/E1-ESTRUCTURA-V2-01/README.md), las ventanas válidas pasaron de 1 a **38 de 87** con los mismos mensajes compactos. Los tres modelos completaron **17 de 51** combinaciones de modelo y boletín. Las 49 salidas truncadas conservan el texto generado. La calidad semántica sigue pendiente de adjudicación.
@@ -14,7 +24,7 @@
 
 La [primera corrida A100](jbook/e1-62.md) terminó con 174 intentos. La instrucción compacta produjo 44 JSON legibles de 87 y una ventana válida. Ningún modelo completó un boletín. Los fallos se mantienen separados de NE. Con este resultado no se puede elegir un ganador por calidad semántica.
 
-[Informe académico · página 10](paper/llm_bitcoin.pdf) · [Libro sin conexión · 63 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Agregados A–B](results/colab/E1-COLAB-VALIDACION-01/agreement_v2.json) · [Programa de comparación](src/colab_agreement.py) · [Guía de reproducción](jbook/README.md)
+[Informe académico · página 10](paper/llm_bitcoin.pdf) · [Libro sin conexión · 67 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Agregados A–B](results/colab/E1-COLAB-VALIDACION-01/agreement_v2.json) · [Programa de comparación](src/colab_agreement.py) · [Guía de reproducción](jbook/README.md)
 
 [Tabla de resultados](results/colab/E1-COLAB-VALIDACION-01/summary.csv) · [Errores de formato](results/colab/E1-COLAB-VALIDACION-01/format_errors.csv) · [Reproducción sin inferencia](colab/README.md) · [Procedimiento de lectura](protocol/annotation/README.md)
 

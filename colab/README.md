@@ -1,5 +1,11 @@
 # Validación de cinco señales de riesgo de Bitcoin
 
+## [V3 en CPU](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v3.ipynb)
+
+La [versión de comprobación](E1_estructura_v3.ipynb) trabaja con el paquete fijado en el cuaderno. Ejecutar las celdas iniciales en CPU. Para las entradas reales usar el archivo de validación autorizado y los secretos de Colab, sin imprimirlos ni guardarlos en el cuaderno. La generación está desactivada. El control de intentos requiere un registro privado persistente para una futura campaña autorizada.
+
+[Mediciones y limitaciones](../results/diagnostics/e1_v3/README.md) · [Protocolo con presupuesto y custodia](../protocol/route63/structured_v3.md)
+
 ## Generación estructurada del 14 de diciembre de 2026
 
 [Abrir el cuaderno de comprobación en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v2.ipynb) · [Fuente](E1_estructura_v2.ipynb) · [Protocolo y controles](../protocol/route63/structured_v2.md)

@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 BOOK = ROOT / "jbook"
 RESULTS = ROOT / "replication" / "results"
 OUT = ROOT / "book-dist"
-PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,64)]
+PAGES = "index senales corpus modelos piloto verificador validacion manuscrito".split() + [f"e1-{i:02}" for i in range(1,68)]
 
 
 def read(path):
@@ -80,6 +80,10 @@ def main():
         if page=="e1-45": content+=" "+" ".join(" ".join(r.values()) for r in pilot["studies"])
         entries.append([page,title," ".join(content.split())])
     data["search"] = entries
+    scenarios = read(ROOT / 'results/diagnostics/e1_v3/scenarios.csv')
+    assert [int(r['max_new_tokens']) for r in scenarios] == [1024,2048,4096]
+    assert all(not r['billed'] and int(r['joint_requests'])==87 for r in scenarios)
+    data["v3_budget"] = scenarios
     (BOOK / "_static/study.js").write_text(
         "window.study="+json.dumps(data,ensure_ascii=False,separators=(',',':'))+";\n",encoding="utf-8")
     cli = Path(sys.executable).parent / ("jupyter-book.exe" if sys.platform=="win32" else "jupyter-book")
@@ -137,6 +141,10 @@ def main():
                     'document_pairs.csv', 'preflight.json']
         release = ['protocol/annotation/assignment.csv', 'protocol/annotation/README.md',
                    'colab/README.md', 'protocol/route63/structured_v2.json'] + [campaign+name for name in outputs]
+        release += ['protocol/route63/'+name for name in
+                    ('structured_v3.md','structured_v3.json','selection_v3.md')]
+        release += ['results/diagnostics/e1_v3/'+name for name in
+                    ('agreement.csv','by_dimension.csv','confusion.csv','scenarios.csv','diagnostic.json','cpu.json')]
         for name in sorted(set(offline_files(ROOT)+portable_material(ROOT)+book_route63.materials()+book_inference.materials()+release)):
             add(ROOT/name,name)
     print("Verified",len(PAGES),"chapters. Open",OUT/"index.html")

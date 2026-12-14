@@ -89,3 +89,9 @@ parts:
     chapters:
     - file: e1-62
     - file: e1-63
+  - caption: Entregable 1 – Evidencia y generación estructurada
+    chapters:
+    - file: e1-64
+    - file: e1-65
+    - file: e1-66
+    - file: e1-67

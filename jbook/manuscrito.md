@@ -6,6 +6,10 @@
 
 ## Registro de avances
 
+### 14 de diciembre de 2026 · generación estructurada y calidad de evidencia
+
+V2 completó 38 de 87 ventanas. El [capítulo 64](e1-64.md) localiza los 49 cortes. El [capítulo 65](e1-65.md) mide el costo de guardar identificadores y permite comparar tres límites de salida sin inferencia. El [capítulo 66](e1-66.md) examina los 50 ceros de Gemma y el [capítulo 67](e1-67.md) define las condiciones para seleccionar entre diez candidatos. Las páginas 11 y 12 del artículo presentan estos resultados y el diseño de V3.
+
 ### 14 de diciembre de 2026 · validación y concordancia
 
 Las dos lecturas de la rúbrica v2 coincidieron en 84 de 85 decisiones. B incorporó asistencia de IA y la adjudicación independiente sigue abierta. El [capítulo 63](e1-63.md) presenta los resultados por dimensión y las limitaciones del acuerdo. La [campaña A100](e1-62.md) dejó 174 intentos y ningún documento completo. La página 10 del manuscrito distingue el piloto de los tres modelos de referencia de la comparación prevista entre diez candidatos.
