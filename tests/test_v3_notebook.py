@@ -34,11 +34,19 @@ class CPU(unittest.TestCase):
                     self.assertFalse(cell['outputs'])
                     exec(''.join(cell['source']),ctx)
             self.assertFalse(ctx['GENERAR'])
-            self.assertEqual(ctx['pruebas'],dict(pruebas=21,inferencia=0))
+            self.assertEqual(ctx['pruebas'],dict(pruebas=30,inferencia=0))
             module.userdata.get.assert_not_called()
             module.files.upload.assert_not_called()
             response.content=b'altered'
             with self.assertRaises(ValueError):ctx['cargar']()
+
+    def test_notebook_storage(self):
+        raw=(BASE/'colab/E1_estructura_v3.ipynb').read_text()
+        for forbidden in ('google.auth','authenticate_user','drive.mount','OwnerDrive','googleapiclient'):
+            self.assertNotIn(forbidden,raw)
+        for required in ('E1_ARCHIVE_KEY','GITHUB_TOKEN','PREPARAR_CUSTODIA=False','GENERAR = False','GitHubVault'):
+            self.assertIn(required,raw)
+        self.assertNotIn("input('Token",raw)
 
     def test_no_predictions(self):
         data=json.loads((OUT/'cpu.json').read_text())

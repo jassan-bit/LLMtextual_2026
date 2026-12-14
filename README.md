@@ -1,5 +1,13 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## [V3.1 · Custodia en GitHub](protocol/route63/release_v31.md)
+
+El [cuaderno de Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v3.ipynb) funciona sin Drive. Los controles iniciales se ejecutan en CPU y no publican datos. El archivo de la campaña usa [otra rama del mismo repositorio](https://github.com/jassan-bit/LLMtextual_2026/tree/v31-archivo) con cifrado previo. La rama es pública. La clave de recuperación debe mantenerse fuera del repositorio.
+
+[Manifiesto](protocol/route63/release_v31.json) · [Pruebas de recuperación](tests/test_v3_github.py) · [Control remoto sintético](https://github.com/jassan-bit/LLMtextual_2026/blob/46ba62025567f563cce011a55a4d9772b5826a44/tests/fixtures/v31-synthetic.enc) · [Panel de diez candidatos](protocol/route63/panel_preflight.md)
+
+Las dos campañas anteriores suman 261 intentos. El control de almacenamiento no añade inferencias.
+
 ## [Diagnóstico de V2 y diseño de V3](results/diagnostics/e1_v3/README.md)
 
 **14 de diciembre de 2026 · Desarrollo exploratorio.** La auditoría cubre las 87 respuestas estructuradas, incluidas las 49 truncadas. En 39 de los 50 ceros de Gemma, ambas lecturas indicaron evidencia insuficiente. La selección entre diez candidatos queda pendiente de nuevas referencias y de la revisión independiente.

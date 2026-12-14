@@ -63,7 +63,7 @@ El escenario usa 29 veces el límite por modelo multiplicado por los segundos de
 
 ## Ejecución y custodia
 
-La configuración inicial mantiene desactivada la generación. La versión 3.1 exige autorización nueva, control del entorno y una liberación privada vinculada al registro único de Drive. No se utilizará el disco temporal para custodiar los intentos. El registro local con enlaces físicos sigue disponible para pruebas. El cuaderno verifica el paquete histórico y aplica cinco archivos cotejados por SHA-256 dentro de una carpeta temporal nueva. No se requiere un segundo ZIP público.
+La [versión operativa de V3.1](release_v31.md) usa exclusivamente GitHub. El cuaderno comienza con generación y escritura desactivadas. Los archivos individuales se cifran localmente con la clave privada del responsable. La autorización de la campaña es independiente del ensayo sintético. El cuaderno verifica la base y seis componentes antes de ejecutar la comprobación en CPU.
 
 **Exposición existente.** El repositorio fue convertido en público después del respaldo V2. Su historial contiene respuestas, citas e identificadores de tokens. Separar un árbol público limpio de un archivo privado con control de acceso es la opción recomendada. Mantener los manifiestos, las pruebas, la documentación y los agregados en la copia pública. Conservar los originales, anotaciones, referencias y trazas bajo acceso restringido. Una eliminación ordinaria del árbol actual dejaría las revisiones anteriores. Cambiar visibilidad o sanear el historial requiere autorización aparte. El ZIP del libro no incluye el respaldo literal.
 

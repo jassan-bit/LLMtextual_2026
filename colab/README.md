@@ -2,7 +2,7 @@
 
 ## [V3.1 en CPU](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v3.ipynb)
 
-Consulta el [acta de la versión 3.1](../protocol/route63/release_v31.md) antes de preparar la custodia privada. La [versión de comprobación](E1_estructura_v3.ipynb) trabaja con el paquete fijado en el cuaderno. Ejecutar las celdas iniciales en CPU. Para las entradas reales usar el archivo de validación autorizado y los secretos de Colab, sin imprimirlos ni guardarlos en el cuaderno. La generación está desactivada. El control de intentos requiere un registro privado persistente para una futura campaña autorizada.
+El [cuaderno de V3.1](E1_estructura_v3.ipynb) verifica el código y ejecuta controles sintéticos sin guardar nada en Drive. Consulta el [procedimiento de archivo y recuperación](../protocol/route63/release_v31.md) antes de habilitar la escritura. Las ramas main y v31-archivo del mismo repositorio son públicas. El contenido de cada registro se cifra en Colab antes de enviarse con GITHUB_TOKEN. Se necesita un secreto E1_ARCHIVE_KEY de 64 dígitos hexadecimales aleatorios, diferente de los tokens y con copia de seguridad personal. Las 87 solicitudes siguen desactivadas y requieren autorización aparte.
 
 [Mediciones y limitaciones](../results/diagnostics/e1_v3/README.md) · [Protocolo con presupuesto y custodia](../protocol/route63/structured_v3.md)
 

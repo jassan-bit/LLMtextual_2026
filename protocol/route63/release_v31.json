@@ -6,33 +6,48 @@
   "prior_attempts": 261,
   "new_attempts": 0,
   "base": "8f70ad4751fc97872fb6d0404ab98b3d4309b3dd",
-  "code": "87b5eb744c79d2c37f7b77ee45a4526d0b6ab29e",
-  "kit_id": "5a1a06fd0fdaeea6faa002a003a1656f6a04b641fbb502b814ab5b1bb2ee92a9",
+  "code": "d5d623db7e050e396e2eb1f21e2856a531d93066",
+  "kit_id": "cf12e47cc5fb38f5c55441237de1a022dfc788c33cfe7326275b882d24f942b0",
   "sha256": {
-    "colab/E1_estructura_v3.ipynb": "03a8427229e2c0cd3880dd20209b6d656b5786c722ef9da0d5eede99fe2d5b60",
+    "colab/E1_estructura_v3.ipynb": "37cdeeb0aa905464b864d3b07ea5cff29ee3dd0214577e1bc6cc71d968f6b77c",
     "colab/E1_estructura_v3.zip": "107218892bd0c9d843deb42c87cf92d52e6d69b0c2b782da4ccb0068c76af764",
-    "protocol/route63/structured_v3.json": "2f432894ee041ad9a6ee0e35b286c2d7cdadbdc51c86a6ebc1f79e4780fcfbdf",
+    "protocol/route63/structured_v3.json": "263a3b55197c4c985ca1a4cd6646846616b22144d7f7258ead1aedcdedbca036",
     "protocol/route63/structured_v2.json": "5dd79242377ba14daf80458757b646ac8c8985c7df970a75c8b2e3c51d86786c",
     "protocol/prompt_v2.txt": "7de46d2c00222d2d9749422382a2238d30fa0f9bee454c2c45b941d7c259ac34",
     "protocol/tokenizers.csv": "f58e8cc5b6b76e6e0daac7550603a7fcf1f4ff91f1b061344eb6abb1bd8aa5f1",
     "protocol/route63/selection_v3.md": "edae9d1894cca4be48e6ff303d57ee636bb422bf3d57bfcaf28e54be083ed4b7",
-    "protocol/route63/release_v31.md": "36f08a8378ffef1400d2b3a16abd553e3bb237970573a3dc7f3ce8169ad57aa4",
+    "protocol/route63/release_v31.md": "c52cd1e35db1b192e2214ba732c93797f9303d21e79d689d8558a81bd6d31737",
     "protocol/route63/plan.json": "907483db2392bd97f84e237b6f7c0b5bd7afb2cb89447fe6fe2704bd2175ffd3",
     "protocol/rubrica_v2.md": "b6b32fd34ecba052e075971fd75d16129511f370169a1ae64909a753e1bce13e",
     "src/structured_v3.py": "915329f53637627f03bc00fdc6064dd5ee4ee2e350ab829ceb22a1b25068cf86",
-    "src/v3_session.py": "227eadc964b10984350b12a6698efd9833e37446e0d23320e1a269667fdeeb85",
-    "src/v3_custody.py": "aa71c8c7ed5f827c689cd25e5451f8417e6e7f3c929b6664eac628db1ac65d21",
-    "tests/test_v3_release.py": "4d26c38fd511b2d8b92e2bc208329c709bdf21a5d715cf93500a44309f0de606",
-    "src/v3_diagnostic.py": "e270086bd408d017c4709df09200e99f407f636fb9d8d9b9ad544231cbf1c085"
+    "src/v3_session.py": "d2afd42ce6e1f779bfd2eaf9ff8e9a2843528c61333673a014f6d047509e0065",
+    "src/v3_custody.py": "f0104624678ab0661e3c11dd2f968739b12a9e52ac5451aef9c1546b290bd220",
+    "tests/test_v3_release.py": "9f6891eaec8bf7c806c32a39c97d766df84721c4b5dc639f9bae44a109f8845e",
+    "src/v3_diagnostic.py": "e270086bd408d017c4709df09200e99f407f636fb9d8d9b9ad544231cbf1c085",
+    "tests/test_v3_github.py": "bf70b92ababd095a3d5f63e1d3785b678b841a08e0788e9079421aa49cba69cd",
+    "tests/test_v3_notebook.py": "9b8dcbb2373f1ae89606c3767623ed677c3e25208d2979aa9513ce36bd2d25f8"
   },
   "checks": {
-    "local_suite": 135,
-    "colab_cpu": 21,
-    "verified_snapshots": 3,
-    "windows": 87,
+    "local_suite": 145,
+    "isolated_cpu_controls": 30,
+    "prior_colab_cpu": 21,
+    "previously_verified_snapshots": 3,
+    "previously_verified_windows": 87,
     "trained_inference": 0,
-    "simulated_storage": true
+    "remote_synthetic_roundtrip": true,
+    "simulated_slot_recovery": 87
   },
   "output_cap": 2048,
-  "requests_ceiling": 87
+  "requests_ceiling": 87,
+  "parent": "2ba0ee7d6f8974dba926ee40d2c392d54cb3cb88",
+  "custody": {
+    "provider": "github",
+    "repo": "jassan-bit/LLMtextual_2026",
+    "branch": "v31-archivo",
+    "visibility": "public",
+    "encryption": "AES-256-GCM",
+    "fixture_commit": "46ba62025567f563cce011a55a4d9772b5826a44",
+    "fixture_sha256": "253f8e57975c67905aa1ee01332387a1151b240747ce775195e23828507b989d",
+    "production_index_verified": false
+  }
 }
