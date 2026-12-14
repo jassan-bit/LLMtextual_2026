@@ -12,7 +12,7 @@ Este control documenta la preparación de la campaña. Se mantienen los 261 inte
 | Panel original | 17 textos normalizados, 17 familias provisionales, 1.097 oraciones, 29 ventanas | Comprobado localmente y en la sesión temporal de Colab. El subconjunto de validación de la tabla completa coincide con las 17 filas del paquete |
 | Lecturas | Dos firmas de entrada válidas y 84 coincidencias en 85 decisiones | Cotejo local por versión y dimensión. La firma identifica el texto presentado, sin autenticar al evaluador. B recibió asistencia de IA con exposición a A. Sigue pendiente la adjudicación independiente |
 | Archivo cifrado de prueba | 4.128 bytes recuperados del [control público](https://github.com/jassan-bit/LLMtextual_2026/blob/46ba62025567f563cce011a55a4d9772b5826a44/tests/fixtures/v31-synthetic.enc) y descifrados con la clave sintética | Coincidieron el SHA-256 del archivo y los bytes canónicos del contenido. La clave sintética está excluida de producción |
-| Pruebas | 30 controles del paquete en Colab, 9 pruebas locales del transporte simulado y 8 del verificador de entrada | Las 9 de transporte forman parte de las 30 del paquete. La simulación incluye recuperación de 87 posiciones y rechazo de duplicados, corrupción, clave errónea y escrituras fallidas |
+| Pruebas | 30 controles del paquete en Colab, 9 pruebas locales del transporte simulado y 8 iniciales del verificador de entrada | Las 9 de transporte forman parte de las 30 del paquete. La simulación incluye recuperación de 87 posiciones y rechazo de duplicados, corrupción, clave errónea y escrituras fallidas |
 | Entorno | 13 de 14 versiones coinciden exactamente. PyTorch en CPU es 2.14.1+cpu | El control de generación exige 2.14.1+cu130 y todas las versiones congeladas en la nueva sesión |
 | B1 en CPU | 70.620 tokens de entrada, máximo 3.222. Las 29 ventanas admiten 2.048 tokens de salida. Los dos controles de ejemplo y estrés pasaron en 29 de 29 | Revisión, plantilla, mensajes históricos compactos y huella del conjunto V3 comprobados con el tokenizador de Qwen. Cero llamadas al modelo |
 
@@ -34,6 +34,23 @@ python -m src.v31_preflight --private "$PANEL_TEMPORAL" --readings --fixture "$M
 
 El argumento opcional `--readings` coteja las dos asignaciones, la firma de los textos, el estado de revisión y los grados. La [auditoría de lecturas](../../src/colab_agreement.py) conserva las comprobaciones detalladas de las citas. Las lecturas se mantienen fuera del flujo de inferencia.
 
+## Segundo control en Colab con los tres tokenizadores
+
+Se ejecutó la celda de validación del [cuaderno](../../colab/E1_estructura_v3.ipynb) en CPU con las 17 versiones originales y sin cargar pesos. Se habilitaron únicamente la validación del panel y la descarga de tokenizadores. El [control de entradas](../../src/v3_session.py) cotejó las revisiones, las plantillas y las huellas de los mensajes de cada modelo. La plantilla de Llama conservó la fecha histórica del 13 de diciembre de 2026. La segunda comprobación de B1 se incluye una sola vez en el total.
+
+| Referente | Tokens de entrada | Máximo por ventana | Caben 2.048 adicionales | Ejemplo breve | Estrés de 260 repeticiones |
+|---|---:|---:|---:|---:|---:|
+| Qwen 2.5 1.5B | 70.620 | 3.222 | 29/29 | 29/29 | 29/29 |
+| Llama 3.2 1B | 67.134 | 3.050 | 29/29 | 29/29 | 29/29 |
+| Gemma 2 2B | 72.562 | 3.341 | 29/29 | 29/29 | 29/29 |
+| Total | 210.316 | 3.341 | 87/87 | 87/87 | 87/87 |
+
+Las 87 combinaciones corresponden a 29 ventanas compartidas por tres tokenizadores. En el control extremo de 480 repeticiones por justificación, la gramática aceptó 0 de 87 cadenas a 2.048 tokens y 87 de 87 a 4.096. Estos ensayos miden si caben respuestas artificiales prefijadas. No estiman la tasa de truncamiento de un modelo entrenado.
+
+Los [agregados de esta sesión](../../results/diagnostics/e1_v3/preflight_v31.json) coinciden en los nueve campos por modelo con el [registro anterior](../../results/diagnostics/e1_v3/cpu.json). Se calculó en Colab la huella SHA-256 del objeto `models` serializado en UTF-8 con claves ordenadas y sin espacios. Se cotejó esa misma huella localmente. La [prueba de integración](../../tests/test_v31_preflight.py) permite repetir la comparación sin acceso a datos privados. Pasaron las ocho pruebas previas del verificador y esta novena prueba de integración, además de las nueve del transporte simulado.
+
 ## Pendiente antes de generar
 
-Quedan por comprobar el índice de producción con su relectura en otro proceso y los tokenizadores B2 y B3 en la sesión actual. En un entorno nuevo se deben volver a validar los datos, las revisiones, las plantillas, las versiones y los pesos. La aprobación del uso de A100 para un máximo de 87 solicitudes sigue separada de estas pruebas. Los controles de CPU carecen de resultados semánticos de V3.1 y de efectos medidos sobre la completitud.
+El segundo control cubre los tres tokenizadores. Quedan por verificar la escritura y relectura del índice cifrado de producción en dos procesos separados. La comprobación de la rama y el permiso de escritura declarado por la API tienen un alcance limitado. Solo una escritura cifrada y su recuperación confirman el funcionamiento del archivo.
+
+Una vez autorizado el uso de A100, el entorno nuevo deberá validar otra vez las entradas, las revisiones, las plantillas, las versiones y los pesos antes de la primera solicitud. Se conserva el máximo de 87 intentos y la prohibición de reintentos automáticos. No hay predicciones V3.1 para comparar con las lecturas.

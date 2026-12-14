@@ -1,0 +1,48 @@
+{
+  "plan": "E1-ESTRUCTURA-V3-01",
+  "stage": "tokenizer_preflight",
+  "date_co": "2026-12-14",
+  "device": "CPU",
+  "kit_id": "cf12e47cc5fb38f5c55441237de1a022dfc788c33cfe7326275b882d24f942b0",
+  "source_commit": "7bf51adb6d055a8c8f79fb567ab93b8acba8abf2",
+  "trained_inference_calls": 0,
+  "weights_loaded": false,
+  "document_count": 17,
+  "windows_per_model": 29,
+  "models": {
+    "B1": {
+      "calls": 0,
+      "demo_2048": 29,
+      "extreme_2048": 0,
+      "extreme_4096": 29,
+      "fits_2048": 29,
+      "input_tokens": 70620,
+      "max_input": 3222,
+      "stress_2048": 29,
+      "windows": 29
+    },
+    "B2": {
+      "calls": 0,
+      "demo_2048": 29,
+      "extreme_2048": 0,
+      "extreme_4096": 29,
+      "fits_2048": 29,
+      "input_tokens": 67134,
+      "max_input": 3050,
+      "stress_2048": 29,
+      "windows": 29
+    },
+    "B3": {
+      "calls": 0,
+      "demo_2048": 29,
+      "extreme_2048": 0,
+      "extreme_4096": 29,
+      "fits_2048": 29,
+      "input_tokens": 72562,
+      "max_input": 3341,
+      "stress_2048": 29,
+      "windows": 29
+    }
+  },
+  "models_sha256": "8b009929c80ca3b17277498915c412ba93cd723cd6f7f5021b0da001d78683bd"
+}
