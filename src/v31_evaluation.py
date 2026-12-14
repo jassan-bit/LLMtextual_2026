@@ -19,11 +19,11 @@ from .route63_colab import sha
 from .structured_audit import audit, ARCHIVE, RUN, schedule
 from .structured_v3 import expand
 from .v3_custody import INDEX, MEMBERS, PLAN, SLOTS, digest, names, slot_id
-from .v3_diagnostic import BAD, metric, profile, read_windows
+from .v3_diagnostic import BAD, metric, profile, read_windows, semantic
 from .v3_session import CONFIG, VALIDATION, canonical
 from .v31_contrasts import MODELS, compare_documents, paired_ratio, family_weights
 from .v31_preflight import release, require
-from .v31_reference import historical, semantic_counts, costs
+from .v31_reference import historical, semantic_counts, costs, ratio
 
 
 def read_closed(store, pinned, refs):
@@ -101,7 +101,17 @@ def validate_response(x,source):
 
 def semantic_summary(y,p):
     s=metric(y,p)
-    return dict(**s,details=semantic_counts(s['matrix']))
+    mat=np.asarray(s['matrix'])[:, :5]
+    tn=int(mat[0,0])
+    fp=int(mat[0,1:].sum())
+    more=semantic_counts(s['matrix'])
+    # Classwise summaries use valid outputs. NE is a class, never an ordinal grade.
+    more['specificity']=[]
+    for i in range(5):
+        neg=int(mat.sum()-mat[i].sum())
+        false_pos=int(mat[:,i].sum()-mat[i,i])
+        more['specificity'].append(ratio(neg-false_pos,neg))
+    return dict(**s,specificity_numeric=ratio(tn,tn+fp),details=more)
 
 
 def comparison(ids, grades2, grades3, ref, draws):
@@ -161,6 +171,16 @@ def structure(ids, rows2, rows3, draws):
     return result
 
 
+def window_aggregates(rows):
+    times=[w['seconds'] for w in rows]
+    return dict(p95_s=float(np.quantile(times,.95)),mean_s=float(np.mean(times)),
+        started={d:sum(w['token_counts'].get(d,0)>0 for w in rows) for d in DIM},
+        token_counts={d:sum(w['token_counts'].get(d,0) for w in rows) for d in DIM},
+        grammar_share=ratio(sum(w['changed_argmax'] for w in rows),sum(w['output_tokens'] for w in rows)),
+        valid_per_dimension={d:sum(w['complete'] for w in rows) for d in DIM},
+        lexical_checks=semantic(rows))
+
+
 def analyze(store,pinned,folder):
     """No raw outputs, credentials, identifiers or document-level arrays are returned."""
     baseline=historical()
@@ -190,7 +210,22 @@ def analyze(store,pinned,folder):
         n=sum(new[m].values())
         total=lambda field:sum(x[field] for x in rows3)
         predicted=[(g3[i][j],a[i,d]['grade'],b[i,d]['grade']) for i in ids for j,d in enumerate(DIM)]
+        require(n==sum(all(r['complete'] for r in rows3 if r['id']==v) for v in ids),
+                'Document coverage does not match the window product')
         out['models'][m]=dict(documents=n,windows=total('complete'),syntax=total('syntax'),
+            v2_aggregates=window_aggregates(rows2),v31_aggregates=window_aggregates(rows3),
+            pressure_steps=total('budget_steps'),limit_hits=sum(x['output_tokens']==2048 for x in rows3),
+            alerts={flag:sum(flag in r['flags'] for r in rows3) for flag in (
+                'budget_pressure','unfinished','repeated_episode','title_only','long_id_list',
+                'zero_without_affirmation','decoder_failure','generation_exception','no_eos')},
+            v1_diagnostics={arm:dict(p95_s=float(np.quantile(
+                [r['elapsed_s'] for r in legacy[m,arm][0]],.95)),valid_per_dimension={
+                    d:sum(r['grades'][j]!=BAD for r in legacy[m,arm][0]) for j,d in enumerate(DIM)},
+                by_reference={role:{d:semantic_summary(
+                    [read[v,d]['grade'] for v in ids],
+                    [legacy[m,arm][1][v]['grades'][j] for v in ids])
+                    for j,d in enumerate(DIM)} for role,read in [('A',a),('B',b)]})
+                for arm in ('original','compact')},
             schema=total('schema'),truncated=sum(x['stop']=='limit' for x in rows3),
             exceptions=sum(x['stop']=='exception' for x in rows3),no_flags=total('automatic_pass'),
             pressure_windows=sum(bool(x['budget_steps']) for x in rows3),citations=total('citations'),
@@ -206,4 +241,12 @@ def analyze(store,pinned,folder):
                 [g for v in ids for g in legacy[m,arm][1][v]['grades']]) for role,read in [('A',a),('B',b)]}
                 for arm in ('original','compact')})
     out['completion']=compare_documents(keys,old,new)
+    for m,s in out['models'].items():
+        for role in 'AB':
+            observed=s['readings'][role]['all']['v2']
+            baseline_row=next(x for x in baseline['comparisons'] if x['model']==m and x['version']=='V2')
+            require(all(observed['details'][k]==v for k,v in baseline_row['readings'][role].items()),
+                    'Historical result differs')
+        require(s['operating']['output_tokens']==sum(s['v31_aggregates']['token_counts'].values()),
+                'Token totals differ')
     return out
