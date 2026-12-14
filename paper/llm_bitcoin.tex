@@ -65,7 +65,7 @@
 \address{Maestría en Matemáticas, Universidad del Norte, Barranquilla, Colombia}
 \begin{abstract}
 \linespread{1.09}\selectfont
-A Bitcoin lender can report a default while continuing to process withdrawals. Extractors must distinguish these events and identify the evidence for each claim. We define five signals for market, counterparty, liquidity, regulatory and uncertainty risk. Numeric grades range from zero to three, with a separate code for insufficient evidence. An audit of 135,940 document versions finds admissible text on 276 of 608 evaluation dates. In a historical diagnostic, always returning insufficient evidence matches 65 of 85 provisional judgments but misses all 20 gradable cases. In a separate pilot on 17 newsletters from 2024, two readings agree on 84 of 85 decisions. One reading involved AI assistance and blinding cannot be established. A compact instruction improves JSON readability from 0 to 44 of 87 responses across three reference models. Only one window passes validation and no complete document survives. This failure precludes ranking the models by extraction quality. The proposed comparison of ten candidates and an ordinal evidence verifier requires independent adjudication and broader grade coverage.
+A Bitcoin lender can report a default while continuing to process withdrawals. Extractors must distinguish these events and identify the evidence for each claim. We define five signals for market, counterparty, liquidity, regulatory and uncertainty risk. Numeric grades range from zero to three, with a separate code for insufficient evidence. An audit of 135,940 document versions finds admissible text on 276 of 608 evaluation dates. In a historical diagnostic, always returning insufficient evidence matches 65 of 85 provisional judgments but misses all 20 gradable cases. In a separate pilot on 17 newsletters from 2024, two readings agree on 84 of 85 decisions. One reading involved AI assistance and blinding cannot be established. Across three reference models, a compact instruction yields one valid response in 87 windows. Constrained decoding on identical inputs raises that count to 38. Of 51 model--newsletter pairs, 17 pass all checks. These counts measure structural validity. The proposed comparison of ten candidates and an ordinal evidence verifier requires independent adjudication and broader grade coverage.
 \end{abstract}
 \begin{keyword}
 Bitcoin \sep large language models \sep financial risk \sep ordinal classification \sep evidence extraction
@@ -360,24 +360,24 @@ All five labels matched for 16 newsletters. Resampling the 17 provisional famili
 
 The sole disagreement concerned whether a warning of operational loss established a counterparty obligation. The original records remain fixed. Independent review must address that case and 25 other flagged pairs where agreement on the grade leaves the supporting interpretation open.
 
-\subsection{Where the extraction process failed}
-Each reference model received 29 windows twice on an A100. The compact instruction clarified the same output contract. All 174 attempts used greedy decoding, BF16 and a limit of 1,024 output tokens. A document required all of its windows to pass.
+\subsection{Structural validity under three decoding conditions}
+After the initial 174 trials, constrained decoding allowed only valid continuations on the same 87 compact inputs. All trials used greedy BF16 decoding on an A100 with a 1,024-token limit. Every window had to pass schema, consistency and literal citation checks.
 
 \noindent\begin{minipage}{\linewidth}
-\captionof{table}{Observed counts for B1--B3. Each cell gives original / compact counts. The ten candidates M1--M10 remain outside this pilot.}\label{tab:validation}
+\captionof{table}{Counts for the original, compact and constrained conditions, in that order. Each model received the same 29 windows from 17 newsletters.}\label{tab:validation}
 \small\setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
 \toprule
 Reference & Readable JSON (29) & Valid windows (29) & Valid documents (17)\\
 \midrule
-B1 \quad Qwen2.5-1.5B & 0 / 0 & 0 / 0 & 0 / 0\\
-B2 \quad Llama-3.2-1B & 0 / 16 & 0 / 0 & 0 / 0\\
-B3 \quad Gemma-2-2B & 0 / 28 & 0 / 1 & 0 / 0\\
+B1 \quad Qwen2.5-1.5B & 0 / 0 / 8 & 0 / 0 / 8 & 0 / 0 / 1\\
+B2 \quad Llama-3.2-1B & 0 / 16 / 2 & 0 / 0 / 2 & 0 / 0 / 0\\
+B3 \quad Gemma-2-2B & 0 / 28 / 28 & 0 / 1 / 28 & 0 / 0 / 16\\
 \bottomrule
 \end{tabular*}
 \end{minipage}
 
-Gemma's one valid window belonged to a document with another invalid window. All 510 dimension outputs therefore remained invalid. No episode survived consolidation. Against A or B alone, each condition would miss all 23 or 22 reference episodes, respectively, yielding a conditional micro-$F_1$ of zero. This measures failure of the complete pipeline. Adjudicated micro-$F_1$ remains pending, and the lack of numeric market and regulatory cases in both forms also prevents estimation of $S$.
+Only constrained decoding yielded complete documents. Of 87 windows, 38 passed and 49 were truncated, 32 during the market assessment. Literal matches do not establish economic relevance. Micro-$F_1$ awaits adjudication. Neither reading assigned market or regulatory grades, precluding estimation of $S$.
 
 \secpage
 \section{Discussion}
@@ -399,12 +399,12 @@ Leave $X_{td}$ missing when $n_{td}=0$. Keeping the masks separates a day with n
 The historical labels are provisional, and the chosen windows can omit context available to the original annotator. Investigators have already inspected their outcomes. The English bodies with timed access come from a technical newsletter in this snapshot. This limits claims about market journalism. Rare grades also limit the precision of any estimate for severe events. Finally, a verifier can reject an unsupported episode but cannot recover evidence that the base model never proposed. Record retrieval recall separately from verification accuracy.
 
 \section{Conclusion}
-English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. The 2024 pilot reveals another obstacle. Although the compact instruction improved JSON readability for two reference models, none produced a complete document. An evaluation of the proposed verifier first needs structurally valid extractions, independent judgments and support for both strata in all five dimensions. Model selection and the effect on financial forecasting remain open questions.
+English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. On the 2024 newsletters, constrained decoding raised the valid window count from one to 38 out of 87. Truncation limited coverage at the document level. For Gemma, 50 of 80 decisions in complete newsletters were grade zero. Neither reading used that grade. Each such prediction warrants review because silence cannot establish normality. The proposed verifier requires independent judgments and adequate coverage of each dimension. Model selection and the effect on financial forecasting remain open questions.
 
 \secpage
 \linespread{1.015}\selectfont
 \section*{Data, code and review status}
-\noindent The \href{https://github.com/jassan-bit/LLMtextual_2026}{project repository} contains derived inputs, the model register, annotation manual, pilot aggregates and analysis code. The original data are subject to source-specific access conditions. A replication using the complete archive must match the input hashes. The data audit uses only timing and inventory fields from the later corpus. No independent reference labels for the candidate comparison are reported.
+\noindent The \href{https://github.com/jassan-bit/LLMtextual_2026}{project repository} contains the model register, the annotation manual, aggregate results and analysis code. Generated responses and token traces from the constrained run are held privately. The original data are subject to source-specific access conditions. A replication using the complete archive must match the input hashes. The data audit uses only timing and inventory fields from the later corpus. No independent reference labels for the candidate comparison are reported.
 
 \noindent\term{Use of AI.} AI assisted with historical labels, reading B, citation alignment, provisional discrepancy review, drafting, code and numerical checks. The proposed rubric, author list and conclusions require human review before submission.
 

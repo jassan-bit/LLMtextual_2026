@@ -4,7 +4,7 @@
 
 [Cuaderno de Colab](../../colab/E1_estructura_v2.ipynb) · [Configuración](structured_v2.json) · [Controles de CPU](../../results/diagnostics/structured_v2_cpu.json) · [Resultados históricos](../../results/colab/E1-COLAB-VALIDACION-01/summary.csv)
 
-La intervención cambia la selección de tokens durante la decodificación. Su efecto sobre los tres modelos entrenados sigue pendiente de medición. La campaña inicial conserva sus 174 intentos, incluidas las respuestas inválidas. La autorización de esa campaña se agotó.
+La intervención cambia la selección de tokens durante la decodificación. La [corrida en A100](../../results/colab/E1-ESTRUCTURA-V2-01/README.md) elevó el número de ventanas válidas de 1 a 38 entre 87 respuestas con los mismos mensajes compactos. Se completaron 17 de 51 combinaciones de modelo y boletín. La campaña inicial conserva sus 174 intentos, incluidas las respuestas inválidas. La autorización de esa campaña se agotó.
 
 ## Comprobación en Colab del 14 de diciembre
 
@@ -17,7 +17,7 @@ La [salida de CPU comunicada por el responsable](../../results/diagnostics/struc
 | Gemma-2-2B-IT | 29/29 | 77.579 | 30 | 7.897 |
 | **Total** | **87/87** | **225.019** | **90** | **22.559** |
 
-Cada tokenizador procesó un ejemplo de demostración y 29 secuencias artificiales de control. En cada paso de las 29 secuencias se asignó la puntuación máxima a una opción inválida. Los recuentos dependen de la longitud de la secuencia tokenizada y no indican errores cometidos por los modelos. Llama reprodujo los mensajes con la fecha del 13 de diciembre. La comprobación finalizó con cero solicitudes de inferencia. Medir la calidad y el porcentaje de documentos completos requiere una corrida separada.
+Cada tokenizador procesó un ejemplo de demostración y 29 secuencias artificiales de control. En cada paso de las 29 secuencias se asignó la puntuación máxima a una opción inválida. Los recuentos dependen de la longitud de la secuencia tokenizada y no indican errores cometidos por los modelos. Llama reprodujo los mensajes con la fecha del 13 de diciembre. La comprobación finalizó con cero solicitudes de inferencia. La corrida posterior se contabiliza por separado.
 
 ## Revisión 2.2 · Repetir la comprobación en Colab
 
@@ -74,12 +74,12 @@ python colab/pack_structured.py /tmp/paquete_estructurado_nuevo.zip
 
 El empaquetador genera una copia local para pruebas y requiere un destino nuevo. En Colab, la revisión 2.1 mantiene el ZIP base de la edición anterior. Comprueba su SHA-256 y el de tres archivos actualizados por separado. El motor, la configuración y la prueba de sesión se cargan en la carpeta temporal antes de importar el código. Cualquier diferencia de huella detiene la carga. Los datos de validación se aportan solo en la sesión privada.
 
-## Comparación que queda pendiente
+## Ejecución y custodia de la evidencia
 
 El nuevo procedimiento conserva el texto de la instrucción compacta, las revisiones, el orden, los 17 documentos de validación, sus 29 ventanas por modelo y el máximo de 1.024 tokens por salida. Cualquier diferencia en la plantilla o en la secuencia de mensajes detiene el procedimiento. Comprobar también las versiones del entorno al interpretar las diferencias.
 
-El [motor](../../src/structured_session.py) arranca en modo de comprobación. Una corrida nueva requiere autorización expresa para hasta 87 solicitudes adicionales, una A100 compatible con BF16 y un registro separado. Cada modelo se reserva por creación exclusiva antes de su primera solicitud. Un bloque interrumpido queda pendiente de revisión. El programa no reintenta ni sobrescribe archivos anteriores. El límite es de 29 solicitudes por modelo.
+El [motor](../../src/structured_session.py) arranca en modo de comprobación. La segunda campaña agotó las 87 solicitudes autorizadas en una A100 compatible con BF16 y quedó cerrada en un registro separado. Cada modelo se reserva por creación exclusiva antes de su primera solicitud. Un bloque interrumpido queda pendiente de revisión. El programa no reintenta ni sobrescribe archivos anteriores. El límite es de 29 solicitudes por modelo.
 
-Los únicos archivos previstos en GitHub para el nuevo piloto son reservas y agregados técnicos en `results/colab/E1-ESTRUCTURA-V2-01/`. Las respuestas literales y sus tokens se conservan en la sesión privada temporal. Deben quedar bajo custodia autorizada antes de liberarla si se necesita revisión posterior. No se publican textos, citas, credenciales, formularios ni predicciones individuales.
+El programa de inferencia creó únicamente reservas y resúmenes en GitHub. El responsable autorizó por separado conservar en el mismo repositorio privado las 87 respuestas originales con sus trazas, incluidas las salidas incompletas. La [auditoría posterior](../../results/colab/E1-ESTRUCTURA-V2-01/audit.json) cotejó las huellas y reprodujo los resultados con los 17 boletines autorizados. Se excluyen documentos fuente completos, pesos, formularios y credenciales. La custodia privada no autoriza redistribuir el archivo.
 
 La comparación prioriza los boletines completos por modelo sobre 17. La salida técnica también recoge JSON legible, ventanas válidas y truncadas, número de intervenciones, NE y grados numéricos por ventana, tiempo y memoria. El incremento de validez podría coexistir con más abstenciones o peor respaldo semántico. Para evaluar fidelidad y micro-F1 se mantienen los requisitos de adjudicación. El conjunto ya expuesto es de desarrollo y la confirmación requiere una evaluación independiente.

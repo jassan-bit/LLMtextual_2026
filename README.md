@@ -2,7 +2,9 @@
 
 ## [Generación estructurada de los tres modelos](protocol/route63/structured_v2.md)
 
-El filtro restringe la salida durante la generación y verifica las citas contra la ventana original. Las pruebas de CPU usan controles artificiales. La inferencia sobre los tres modelos entrenados sigue desactivada. Los 174 intentos previos se conservan en su campaña original.
+**14 de diciembre de 2026.** En la [corrida estructurada](results/colab/E1-ESTRUCTURA-V2-01/README.md), las ventanas válidas pasaron de 1 a **38 de 87** con los mismos mensajes compactos. Los tres modelos completaron **17 de 51** combinaciones de modelo y boletín. Las 49 salidas truncadas conservan el texto generado. La calidad semántica sigue pendiente de adjudicación.
+
+[Comparación de las nueve condiciones](results/colab/E1-ESTRUCTURA-V2-01/comparison.csv) · [Auditoría de los 87 registros](results/colab/E1-ESTRUCTURA-V2-01/audit.json) · [Respaldo de acceso privado](results/colab/E1-ESTRUCTURA-V2-01/evidencia_privada.zip) · [Resultados en el artículo, página 10](paper/llm_bitcoin.pdf)
 
 [Cuaderno de comprobación en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v2.ipynb) · [Código](src/structured_v2.py) · [Verificación en CPU](results/diagnostics/structured_v2_cpu.json)
 
@@ -10,7 +12,7 @@ El filtro restringe la salida durante la generación y verifica las citas contra
 
 **14 de diciembre de 2026.** A y B coincidieron en 84 de 85 decisiones sobre 17 boletines de validación. El κ conjunto de evaluabilidad fue 0,970. B fue una lectura humano–IA y el cegamiento no está acreditado. Hay una diferencia de crédito con un dictamen técnico provisional. La adjudicación independiente sigue pendiente.
 
-La [corrida A100](jbook/e1-62.md) terminó con 174 intentos. La instrucción compacta produjo 44 JSON legibles de 87 y una ventana válida. Ningún modelo completó un boletín. Los fallos se mantienen separados de NE. Con este resultado no se puede elegir un ganador por calidad semántica.
+La [primera corrida A100](jbook/e1-62.md) terminó con 174 intentos. La instrucción compacta produjo 44 JSON legibles de 87 y una ventana válida. Ningún modelo completó un boletín. Los fallos se mantienen separados de NE. Con este resultado no se puede elegir un ganador por calidad semántica.
 
 [Informe académico · página 10](paper/llm_bitcoin.pdf) · [Libro sin conexión · 63 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Agregados A–B](results/colab/E1-COLAB-VALIDACION-01/agreement_v2.json) · [Programa de comparación](src/colab_agreement.py) · [Guía de reproducción](jbook/README.md)
 

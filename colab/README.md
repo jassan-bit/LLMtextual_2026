@@ -1,10 +1,10 @@
 # Validación de cinco señales de riesgo de Bitcoin
 
-## Nueva comprobación de generación estructurada
+## Generación estructurada del 14 de diciembre de 2026
 
 [Abrir el cuaderno de comprobación en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v2.ipynb) · [Fuente](E1_estructura_v2.ipynb) · [Protocolo y controles](../protocol/route63/structured_v2.md)
 
-Usar una sesión de CPU y el archivo privado `validation_17.json`. El cuaderno verifica los tres tokenizadores y los mensajes antes de cualquier inferencia. La generación queda desactivada. El nuevo piloto necesitaría autorización independiente para un máximo de 87 solicitudes. Las reservas y los archivos anteriores permanecen intactos.
+Usar una sesión de CPU y el archivo privado `validation_17.json`. El cuaderno verifica los tres tokenizadores y los mensajes antes de cualquier inferencia. La generación queda desactivada. La [campaña estructurada](../results/colab/E1-ESTRUCTURA-V2-01/README.md) se cerró tras 87 solicitudes adicionales autorizadas y se verificó sin repetir inferencia. El [archivo privado](../results/colab/E1-ESTRUCTURA-V2-01/evidencia_privada.zip) conserva las respuestas y sus trazas por autorización expresa. Las reservas y los archivos anteriores permanecen intactos.
 
 ## Campaña cerrada el 13 de diciembre de 2026
 
