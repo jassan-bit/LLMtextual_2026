@@ -22,15 +22,19 @@ class CPU(unittest.TestCase):
         module.files=Mock()
         response=Mock()
         response.content=(BASE/'colab/E1_estructura_v3.zip').read_bytes()
+        def serve(url,**kw):
+            if url.endswith('.zip'): return response
+            f=url.split('/',6)[-1]
+            return Mock(content=(BASE/f).read_bytes())
         ctx={}
-        with patch.dict(sys.modules,{'google.colab':module}),patch('requests.get',return_value=response), \
+        with patch.dict(sys.modules,{'google.colab':module}),patch('requests.get',side_effect=serve), \
                 patch('requests.put',side_effect=AssertionError),patch('subprocess.check_call',side_effect=AssertionError):
             for cell in nb['cells']:
                 if cell['cell_type']=='code':
                     self.assertFalse(cell['outputs'])
                     exec(''.join(cell['source']),ctx)
             self.assertFalse(ctx['GENERAR'])
-            self.assertEqual(ctx['pruebas'],dict(pruebas=10,inferencia=0))
+            self.assertEqual(ctx['pruebas'],dict(pruebas=21,inferencia=0))
             module.userdata.get.assert_not_called()
             module.files.upload.assert_not_called()
             response.content=b'altered'

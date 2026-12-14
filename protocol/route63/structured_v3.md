@@ -6,6 +6,10 @@
 
 Las dos campañas anteriores consumieron 174 y 87 solicitudes. V3 registró **cero llamadas a modelos entrenados**. Los 17 boletines de julio a octubre de 2024 y sus 29 ventanas quedan en desarrollo. La comparación siguiente es descriptiva.
 
+## Estado de la versión 3.1
+
+Antes de iniciar una sesión, consultar el [acta de liberación y custodia](release_v31.md). La comprobación de CPU y el permiso de generación son independientes.
+
 ## Diagnóstico antes de intervenir
 
 Se cotejaron las marcas de los 87 intentos, los mensajes originales, el hardware, las versiones, los tokens y las huellas de salida. El reanálisis con las oraciones originales reprodujo el resumen de V2. El filtro exigía JSON, orden, consistencia de máximos y citas contiguas del texto. Una lista de identificadores podía abarcar toda la ventana. El cierre de la lista no reservaba espacio para escribir las citas correspondientes ni las dimensiones pendientes.
@@ -59,7 +63,7 @@ El escenario usa 29 veces el límite por modelo multiplicado por los segundos de
 
 ## Ejecución y custodia
 
-La versión actual exige una nueva liberación explícita de la configuración además del permiso de campaña. No hay autorización disponible. Los chequeos usan procesos aislados y los secretos de Colab bajo demanda. El programa no sube predicciones. El registro futuro requiere una única carpeta persistente privada, ajena al repositorio, con la marca PRIVATE_PERSISTENT y soporte de enlaces físicos. El responsable debe preservar esa misma carpeta entre sesiones. Cambiar de carpeta podría duplicar intentos. El motor verifica identidad de entradas, manifiesto y huellas. Las reservas se crean en modo exclusivo. Un intento interrumpido debe auditarse manualmente antes de cualquier continuación. El módulo exporta solo conteos de 87 registros completos.
+La configuración inicial mantiene desactivada la generación. La versión 3.1 exige autorización nueva, control del entorno y una liberación privada vinculada al registro único de Drive. No se utilizará el disco temporal para custodiar los intentos. El registro local con enlaces físicos sigue disponible para pruebas. El cuaderno verifica el paquete histórico y aplica cinco archivos cotejados por SHA-256 dentro de una carpeta temporal nueva. No se requiere un segundo ZIP público.
 
 **Exposición existente.** El repositorio fue convertido en público después del respaldo V2. Su historial contiene respuestas, citas e identificadores de tokens. Separar un árbol público limpio de un archivo privado con control de acceso es la opción recomendada. Mantener los manifiestos, las pruebas, la documentación y los agregados en la copia pública. Conservar los originales, anotaciones, referencias y trazas bajo acceso restringido. Una eliminación ordinaria del árbol actual dejaría las revisiones anteriores. Cambiar visibilidad o sanear el historial requiere autorización aparte. El ZIP del libro no incluye el respaldo literal.
 

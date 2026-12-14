@@ -1,0 +1,38 @@
+{
+  "plan": "E1-ESTRUCTURA-V3-01",
+  "as_of": "2026-12-14",
+  "status": "pre-inference",
+  "approved": false,
+  "prior_attempts": 261,
+  "new_attempts": 0,
+  "base": "8f70ad4751fc97872fb6d0404ab98b3d4309b3dd",
+  "code": "87b5eb744c79d2c37f7b77ee45a4526d0b6ab29e",
+  "kit_id": "5a1a06fd0fdaeea6faa002a003a1656f6a04b641fbb502b814ab5b1bb2ee92a9",
+  "sha256": {
+    "colab/E1_estructura_v3.ipynb": "03a8427229e2c0cd3880dd20209b6d656b5786c722ef9da0d5eede99fe2d5b60",
+    "colab/E1_estructura_v3.zip": "107218892bd0c9d843deb42c87cf92d52e6d69b0c2b782da4ccb0068c76af764",
+    "protocol/route63/structured_v3.json": "2f432894ee041ad9a6ee0e35b286c2d7cdadbdc51c86a6ebc1f79e4780fcfbdf",
+    "protocol/route63/structured_v2.json": "5dd79242377ba14daf80458757b646ac8c8985c7df970a75c8b2e3c51d86786c",
+    "protocol/prompt_v2.txt": "7de46d2c00222d2d9749422382a2238d30fa0f9bee454c2c45b941d7c259ac34",
+    "protocol/tokenizers.csv": "f58e8cc5b6b76e6e0daac7550603a7fcf1f4ff91f1b061344eb6abb1bd8aa5f1",
+    "protocol/route63/selection_v3.md": "edae9d1894cca4be48e6ff303d57ee636bb422bf3d57bfcaf28e54be083ed4b7",
+    "protocol/route63/release_v31.md": "36f08a8378ffef1400d2b3a16abd553e3bb237970573a3dc7f3ce8169ad57aa4",
+    "protocol/route63/plan.json": "907483db2392bd97f84e237b6f7c0b5bd7afb2cb89447fe6fe2704bd2175ffd3",
+    "protocol/rubrica_v2.md": "b6b32fd34ecba052e075971fd75d16129511f370169a1ae64909a753e1bce13e",
+    "src/structured_v3.py": "915329f53637627f03bc00fdc6064dd5ee4ee2e350ab829ceb22a1b25068cf86",
+    "src/v3_session.py": "227eadc964b10984350b12a6698efd9833e37446e0d23320e1a269667fdeeb85",
+    "src/v3_custody.py": "aa71c8c7ed5f827c689cd25e5451f8417e6e7f3c929b6664eac628db1ac65d21",
+    "tests/test_v3_release.py": "4d26c38fd511b2d8b92e2bc208329c709bdf21a5d715cf93500a44309f0de606",
+    "src/v3_diagnostic.py": "e270086bd408d017c4709df09200e99f407f636fb9d8d9b9ad544231cbf1c085"
+  },
+  "checks": {
+    "local_suite": 135,
+    "colab_cpu": 21,
+    "verified_snapshots": 3,
+    "windows": 87,
+    "trained_inference": 0,
+    "simulated_storage": true
+  },
+  "output_cap": 2048,
+  "requests_ceiling": 87
+}
