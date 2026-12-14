@@ -1,0 +1,4 @@
+max_new_tokens,joint_requests,separate_requests,full_length_minutes,historical_rate_per_hour,full_length_units,billed
+1024,87,435,47.69,13.1,10.41,
+2048,87,435,95.38,13.1,20.82,
+4096,87,435,190.75,13.1,41.65,
