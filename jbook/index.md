@@ -1,5 +1,10 @@
 # Riesgo de Bitcoin en noticias
 
+**15 de diciembre de 2026** · [Resultados de V3.1](e1-69.md) · [Escala V4-B](e1-79.md) · [Diseño de la campaña](e1-80.md) · [Límites de la muestra](e1-81.md)
+
+V3.1 completó 87 ventanas. Las dos variantes V4-B están pendientes de ejecución. Las entradas anteriores conservan su contexto histórico.
+
+
 [68. Cómo medir el cambio de V2 a V3.1 sobre los mismos boletines](e1-68.md)
 
 <a class="newbook" href="e1-64.html"><span><small>14 DE DICIEMBRE DE 2026 · GENERACIÓN ESTRUCTURADA</small>¿Por qué una respuesta completa puede confundir el silencio con la ausencia de riesgo?</span><span>Capítulos 64–67 →</span></a>

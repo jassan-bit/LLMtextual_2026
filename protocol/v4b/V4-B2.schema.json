@@ -1,0 +1,558 @@
+{
+ "type": "array",
+ "prefixItems": [
+  {
+   "oneOf": [
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "M"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        -1
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "const": []
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    },
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "M"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        1
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "array",
+        "prefixItems": [
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "integer",
+          "enum": [
+           0,
+           1,
+           2,
+           3
+          ]
+         },
+         {
+          "type": "array",
+          "items": {
+           "type": "string",
+           "pattern": "^(T000|S[0-9]{3,})$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+         }
+        ],
+        "minItems": 5,
+        "items": false
+       },
+       "minItems": 1
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    }
+   ]
+  },
+  {
+   "oneOf": [
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "C"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        -1
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "const": []
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    },
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "C"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        1
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "array",
+        "prefixItems": [
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "integer",
+          "enum": [
+           0,
+           1,
+           2,
+           3
+          ]
+         },
+         {
+          "type": "array",
+          "items": {
+           "type": "string",
+           "pattern": "^(T000|S[0-9]{3,})$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+         }
+        ],
+        "minItems": 5,
+        "items": false
+       },
+       "minItems": 1
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    }
+   ]
+  },
+  {
+   "oneOf": [
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "L"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        -1
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "const": []
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    },
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "L"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        1
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "array",
+        "prefixItems": [
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "integer",
+          "enum": [
+           0,
+           1,
+           2,
+           3
+          ]
+         },
+         {
+          "type": "array",
+          "items": {
+           "type": "string",
+           "pattern": "^(T000|S[0-9]{3,})$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+         }
+        ],
+        "minItems": 5,
+        "items": false
+       },
+       "minItems": 1
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    }
+   ]
+  },
+  {
+   "oneOf": [
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "R"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        -1
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "const": []
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    },
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "R"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        1
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "array",
+        "prefixItems": [
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "integer",
+          "enum": [
+           0,
+           1,
+           2,
+           3
+          ]
+         },
+         {
+          "type": "array",
+          "items": {
+           "type": "string",
+           "pattern": "^(T000|S[0-9]{3,})$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+         }
+        ],
+        "minItems": 5,
+        "items": false
+       },
+       "minItems": 1
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    }
+   ]
+  },
+  {
+   "oneOf": [
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "U"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        -1
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "const": []
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    },
+    {
+     "type": "array",
+     "prefixItems": [
+      {
+       "const": "U"
+      },
+      {
+       "type": "integer",
+       "enum": [
+        1
+       ]
+      },
+      {
+       "type": "integer",
+       "enum": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "type": "string",
+       "minLength": 1
+      },
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "array",
+        "prefixItems": [
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "string",
+          "minLength": 1
+         },
+         {
+          "type": "integer",
+          "enum": [
+           0,
+           1,
+           2,
+           3
+          ]
+         },
+         {
+          "type": "array",
+          "items": {
+           "type": "string",
+           "pattern": "^(T000|S[0-9]{3,})$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+         }
+        ],
+        "minItems": 5,
+        "items": false
+       },
+       "minItems": 1
+      }
+     ],
+     "minItems": 6,
+     "items": false
+    }
+   ]
+  }
+ ],
+ "minItems": 5,
+ "items": false,
+ "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

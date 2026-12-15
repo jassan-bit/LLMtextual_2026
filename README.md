@@ -1,5 +1,21 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## 15 de diciembre de 2026 · V3.1 cerrada y V4-B en preparación
+
+**348 intentos históricos.** En V3.1 se completaron 87 ventanas y 51 pares de modelo y boletín. Ningún modelo identificó las referencias de evidencia insuficiente. Las dos lecturas solo contienen NE y grado 1. V4-B pregunta si cambia este resultado al usar enteros y, en una segunda condición, una decisión explícita de evidencia. **0 de 174 solicitudes V4-B ejecutadas.**
+
+- [Artículo actualizado de 26 páginas](paper/llm_bitcoin.pdf) · [LaTeX](paper/llm_bitcoin.tex) · [Reconstrucción V3.1 de 22 páginas](paper/v31/llm_bitcoin_v31.pdf)
+- [Jupyter Book, índice de fuentes](jbook/_toc.yml) · [Resultados](jbook/e1-69.md) · [Escala](jbook/e1-79.md) · [Diseño](jbook/e1-80.md) · [Límites](jbook/e1-81.md)
+- [Libro portátil de resultados y protocolo, capítulos 69 a 81](jbook/Resultados_V31_V4B.zip) · [Fuentes para Overleaf](paper/Overleaf_V4B.zip)
+- [Protocolo V4-B](protocol/v4b/README.md) · [Rúbrica](protocol/v4b/rubrica_v4b.md) · [Manifiesto](protocol/v4b/manifest.json) · [Métricas históricas](results/diagnostics/v4b/historical.csv)
+- [Abrir cuaderno CPU en Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_V4B.ipynb) · [Código](src/v4b_session.py) · [Pruebas](tests/test_v4b.py)
+- [Control y limitaciones](results/diagnostics/v4b/audit.md) · [Respaldo anterior](https://github.com/jassan-bit/LLMtextual_2026/tree/backup/pre-v4b-20261215)
+
+Las fuentes del libro incluyen 81 capítulos numerados. El ZIP histórico Jupyter_Book_Bitcoin.zip de este repositorio conserva la edición anterior. El paquete completo actualizado se reserva para uso privado. Los enlaces y recuentos siguientes pertenecen a las fases que documentan.
+
+## Historial del proyecto
+
+
 ## [V3.1 · Custodia en GitHub](protocol/route63/release_v31.md)
 
 El [cuaderno de Colab](https://colab.research.google.com/github/jassan-bit/LLMtextual_2026/blob/main/colab/E1_estructura_v3.ipynb) funciona sin Drive. Los controles iniciales se ejecutan en CPU y no publican datos. El archivo de la campaña usa [otra rama del mismo repositorio](https://github.com/jassan-bit/LLMtextual_2026/tree/v31-archivo) con cifrado previo. La rama es pública. La clave de recuperación debe mantenerse fuera del repositorio.

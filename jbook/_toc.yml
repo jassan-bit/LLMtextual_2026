@@ -98,3 +98,18 @@ parts:
   - caption: Entregable 1 – Comparación de V3.1
     chapters:
     - file: e1-68
+    - file: e1-69
+    - file: e1-70
+    - file: e1-71
+    - file: e1-72
+    - file: e1-73
+    - file: e1-74
+    - file: e1-75
+    - file: e1-76
+    - file: e1-77
+    - file: e1-78
+  - caption: V4-B · Protocolo prospectivo
+    chapters:
+    - file: e1-79
+    - file: e1-80
+    - file: e1-81
