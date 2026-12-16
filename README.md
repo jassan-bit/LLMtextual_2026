@@ -1,5 +1,10 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## 16 de diciembre · Validación CPU completada
+
+Los tres tokenizadores oficiales pasaron la verificación de las 174 entradas. [Capítulo 82](jbook/e1-82.md) · [Lanzamiento controlado](protocol/v4b/launch.json) · [Cuaderno](colab/E1_V4B.ipynb). Los recuentos de las secciones fechadas corresponden a cada etapa.
+
+
 ## 15 de diciembre de 2026 · V3.1 cerrada y V4-B en preparación
 
 **348 intentos históricos.** En V3.1 se completaron 87 ventanas y 51 pares de modelo y boletín. Ningún modelo identificó las referencias de evidencia insuficiente. Las dos lecturas solo contienen NE y grado 1. V4-B pregunta si cambia este resultado al usar enteros y, en una segunda condición, una decisión explícita de evidencia. **0 de 174 solicitudes V4-B ejecutadas.**

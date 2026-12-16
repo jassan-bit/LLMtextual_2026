@@ -1,0 +1,4 @@
+model,revision,windows,v31_input_tokens,v4b1_input_tokens,v4b2_input_tokens,cpu_inferences
+Qwen,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,29,70620,71316,73462,0
+Llama,9213176726f574b556790deb65791e0c5aa438b6,29,67134,67830,69976,0
+Gemma,299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8,29,72562,73258,75404,0
