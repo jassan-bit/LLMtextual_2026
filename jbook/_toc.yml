@@ -177,3 +177,9 @@ parts:
     - file: e1-135
     - file: e1-136
     - file: e1-137
+  - caption: Tercer bloque de calibración
+    chapters:
+    - file: e1-138
+    - file: e1-139
+    - file: e1-140
+    - file: e1-141

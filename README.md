@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Calibración retrospectiva · 16 de diciembre de 2026
+
+[Libro actualizado, 141 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Auditoría y reproducción](protocol/c3/README.md) · [Ficha de fuentes](protocol/c3/sources.csv)
+
+La lectura A tiene 20 documentos completos de 50. El tercer bloque está fijado y pendiente de lectura. Las versiones anteriores y sus recuentos corresponden a los hitos indicados.
+
 ## 16 de diciembre · Validación CPU completada
 
 Los tres tokenizadores oficiales pasaron la verificación de las 174 entradas. [Capítulo 82](jbook/e1-82.md) · [Lanzamiento controlado](protocol/v4b/launch.json) · [Cuaderno](colab/E1_V4B.ipynb). Los recuentos de las secciones fechadas corresponden a cada etapa.

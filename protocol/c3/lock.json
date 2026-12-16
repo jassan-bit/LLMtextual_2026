@@ -1,0 +1,14 @@
+{
+  "seed": 1701,
+  "corpus": "5a2e4200ac4548329693d65cdfa608e9d8ff57b22b17a21d013c5e77d6298b9b",
+  "frame": "29632647b9bc7c6578562a0071a85ecf9fbadcbd7ce7671451fae83ae43bdeed",
+  "selection": "0c5dd6015de1c7c1b1e143f7ea31759cdf407bd81cb9b4f6292552d0eac93e64",
+  "manifest": "e597e760562bb5ca5066d5d78692e983edca0be648b79695ffd15c0a4f03546f",
+  "archive": "da7e3264b9086b308a919f10d6dc6146cae3219f861b901f531ed9780bd46f19",
+  "sources": "33bb3a71c30a528ec4ae206f14b4a8fa4b664281beccd475878dc818ce3053ee",
+  "decisions_before": 100,
+  "readings_before": 20,
+  "documents": 30,
+  "segments": 611,
+  "pages": 76
+}

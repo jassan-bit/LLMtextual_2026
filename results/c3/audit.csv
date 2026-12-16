@@ -1,0 +1,9 @@
+source,period,n
+CFTC,True,20
+DOJ,False,5
+DOJ,True,9
+EIA,True,1
+FTC,True,14
+SEC,False,1
+SEC,True,24
+Treasury,True,1
