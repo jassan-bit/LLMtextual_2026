@@ -674,6 +674,28 @@ H4 failed its joint requirements throughout. On the 13 common ordinal pairs for 
 \subsection{Computational cost and interpretation}
 The A100 session used 40 GB hardware. Generation took 940 and 1,410 seconds for Qwen, 1,009 and 1,092 for Llama, and 1,716 and 2,114 for Gemma in B1 and B2 respectively. Throughput ranged from 21.0 to 54.5 output tokens per second. The archive interval including storage was 9,029 seconds. The account balance declined by 35.88 compute units including previous attempts. The provider did not itemize those attempts.
 
+\section{Expanding the reference panel}
+\subsection{Eligibility and sampling frame}
+The audit recovered 125,897 story identifiers from 135,940 versions. Only 815 records contained usable full text. Retaining one English body per story left 189 Bitcoin Optech newsletters and 35 Department of Justice releases. The latter lack verified historical capture. Three newsletters fall outside the original calendar. Of the remaining 186, the historical design assigns 76 to fitting, 17 to development validation, seven to calibration and 86 to later evaluation. The seven calibration texts form the first reading exercise. No new grades have been collected.
+
+Character TF--IDF cosine similarity of at least 0.85 joined the 224 English texts into 219 connected components. Textual proximity cannot establish event independence. Before sampling, reviewers must link entities, dates, transactions and legal proceedings, quarantining events that cross periods. A lexical screen flagged 145 texts for review. These counts do not measure economic exposure.
+
+\subsection{Planning precision and power}
+The proposed representative sample draws one index document per family within time, source and genre strata. Sampling $n_h$ of $N_h$ families without replacement gives weight $N_h/n_h$. A separate challenge sample would target uncommon events without changing population estimates. At maximum variance, a 95\% margin of five percentage points requires 385 independent families before finite-population correction. Five decisions within a newsletter share exposure.
+
+\begin{center}
+\captionof{table}{Simulated power for one binary outcome per family. Each of 20,000 trials per scenario draws $m\sim\mathrm{Bin}(n,0.40)$ discordances and $W\mid m\sim\mathrm{Bin}(m,0.625)$ wins. The two-sided exact test uses 0.05 or $0.05/45$ for ten candidates.}
+\small
+\begin{tabular}{lrrrrrrr}\toprule
+Families &100&150&200&250&300&400&500\\\midrule
+One test &.301&.449&.574&.682&.759&.875&.939\\
+45 comparisons &.032&.075&.132&.202&.279&.437&.597\\\bottomrule
+\end{tabular}
+\end{center}
+For a ten-point gain, 700 families attained 81.1\% power under the conservative correction. A subsequent single comparison reached 87.5\% at 400. These illustrative targets exceed the current frame and require reassessment for the selection score, prevalence and clustering. Selection and confirmation sets remain unfilled.
+
+Two independent readers would record sentence IDs and grades before adjudication. Nominal agreement would use all decisions. Linear weighted kappa and ordinal Krippendorff alpha would use jointly gradable pairs. Percentile intervals would resample whole families 10,000 times. A separate adjudicator would preserve both original readings. The second reader has yet to be appointed.
+
 \section{Discussion}
 Qwen's 34.12\% agreement (paired-family bootstrap interval 17.65--50.59\% for each reading) comes entirely from abstentions. Constant abstention achieves 72.94\% and 74.12\% with zero graded coverage. Constant grade one yields 27.06\% and 25.88\%. Constant grades zero, two and three never match. The gate recovered some silence but gave little discrimination beyond chance on the binary task.
 \subsection{The cost of treating silence as safety}

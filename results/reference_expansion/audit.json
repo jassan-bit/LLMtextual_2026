@@ -1,0 +1,29 @@
+{
+ "versions": 135940,
+ "stories": 125897,
+ "hashes": 135858,
+ "body": 815,
+ "dated": 20967,
+ "timed": 11926,
+ "headline_only": 135125,
+ "fragment_field": 2884,
+ "mixed_field": 99657,
+ "btc": 135174,
+ "other": 19751,
+ "english_unique": 224,
+ "normalized": 224,
+ "clusters": 219,
+ "timed_unique": 189,
+ "stages": {
+  "train": 76,
+  "test2025": 51,
+  "archive": 35,
+  "test2026": 35,
+  "validation": 17,
+  "calibration": 7,
+  "gap": 3
+ },
+ "hits": 145,
+ "both": 19527,
+ "median_words": 1269.0
+}

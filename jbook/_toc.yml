@@ -141,3 +141,20 @@ parts:
     - file: e1-103
     - file: e1-104
     - file: e1-105
+  - caption: Referencia ampliada
+    chapters:
+    - file: e1-106
+    - file: e1-107
+    - file: e1-108
+    - file: e1-109
+    - file: e1-110
+    - file: e1-111
+    - file: e1-112
+    - file: e1-113
+    - file: e1-114
+    - file: e1-115
+    - file: e1-116
+    - file: e1-117
+    - file: e1-118
+    - file: e1-119
+    - file: e1-120
