@@ -4,11 +4,12 @@ from datetime import datetime,timezone
 import time,json
 from .v3_session import (tasks_for,sha,require,require_a100,canonical,file_hash,
                          verify_release,Vocabulary,VALIDATION)
+from .v4b_budget import Budget
 from .v4b import DIR,ARMS,Guard,prompt,tokenizer_check
 from .v4b_custody import Journal,GitHubVault,names,PLAN,SLOTS
 from .structured_audit import schedule
 
-CFG=json.loads((DIR/'manifest.json').read_text())
+CFG=json.loads((DIR/'launch.json').read_text())
 
 def plan(mid,tok,folder):
     source=list(tasks_for(tok,mid,folder))
@@ -77,16 +78,17 @@ def generate_one(model,vocab,t,limit):
     return out
 
 def fingerprint():
-    files=[DIR/'manifest.json',*DIR.glob('*.txt'),*DIR.glob('*.schema.json'),*DIR.glob('*.md'),
+    files=[DIR/'launch.json',*DIR.glob('*.txt'),*DIR.glob('*.schema.json'),*DIR.glob('*.md'),
            *Path(__file__).parent.glob('v4b*.py')]
     return sha(canonical({p.name:file_hash(p) for p in files}))
 
-def run(folder,cache,store,registry,*,execute=False,permit=None):
-    if execute is not True or CFG.get('approved') is not True or CFG['authorized_requests']!=SLOTS:
-        raise PermissionError('CPU preparation only. A separate V4-B release is required.')
+def run(folder,cache,store,registry,*,execute=False,permit=None,budget=None):
+    if type(budget) is not Budget or execute is not True or CFG.get('approved') is not True or CFG['authorized_requests']!=SLOTS:
+        raise PermissionError('V4-B requires measured budget and explicit launch.')
     require(permit==fingerprint() and type(store) is GitHubVault and CFG['id']==PLAN,'Release mismatch')
     import torch
     from transformers import AutoModelForCausalLM
+    budget.check()
     hw=require_a100(torch.cuda)
     tasks,vocabs,checked=prepare(folder,cache)
     journal=Journal(store,registry)
@@ -99,7 +101,9 @@ def run(folder,cache,store,registry,*,execute=False,permit=None):
     active=model=None
     for i,t in enumerate(tasks):
         m=t['model']
-        if names(i)[1] not in journal.inventory and m!=active:
+        pending=names(i)[1] not in journal.inventory
+        if pending: budget.check()
+        if pending and m!=active:
             del model
             torch.cuda.empty_cache()
             model=AutoModelForCausalLM.from_pretrained(str(Path(cache)/m),local_files_only=True,
@@ -107,7 +111,8 @@ def run(folder,cache,store,registry,*,execute=False,permit=None):
                 attn_implementation=CFG['decoder']['attention'][m]).to('cuda').eval()
             require(model.dtype==torch.bfloat16,'Precision changed')
             active=m
-        out=journal.once(i,keys[i],lambda:generate_one(model,vocabs[m],t,2048))
+        if pending: budget.check()
+        out=journal.once(i,keys[i],lambda:budget.record(generate_one(model,vocabs[m],t,2048)))
         require(out['stop']!='exception','Review interrupted attempt')
         print(m,t['arm'],i+1,SLOTS,out['stop'])
     return journal

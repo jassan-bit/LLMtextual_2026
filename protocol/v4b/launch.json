@@ -1,0 +1,111 @@
+{
+  "id": "E1-V4B-01",
+  "baseline": "E1-ESTRUCTURA-V3-01",
+  "scope": "exploratory_development",
+  "approved": true,
+  "automatic_generation": false,
+  "documents": 17,
+  "windows_per_model": 29,
+  "models": [
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "max_requests": 174,
+  "max_new_tokens": 2048,
+  "cpu_probes": [
+    1024,
+    2048,
+    4096
+  ],
+  "condition": [
+    "V4-B1",
+    "V4-B2"
+  ],
+  "seed": 1701,
+  "precision": "BF16",
+  "device": "A100",
+  "retries": 0,
+  "version": "4B",
+  "runtime": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "numpy": "2.4.6",
+    "tokenizers": "0.23.3",
+    "pandas": "2.2.3",
+    "accelerate": "1.16.0",
+    "scikit-learn": "1.6.1",
+    "jsonschema": "4.26.0",
+    "krippendorff": "0.9.0",
+    "scipy": "1.16.3",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "1.33.0",
+    "Jinja2": "3.1.6"
+  },
+  "assets": {
+    "B1": {
+      "snapshot": "d6a655ee9003817bee20fb395035ff68f8dc524c44fc5868fd04262850f62d79",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "v31_input_digest": "c3a317df1bc80d3bc370687a02bde764825bcd654cb4f31012d950c21de5322a",
+      "v31_input_tokens": 70620
+    },
+    "B2": {
+      "snapshot": "3b60d8f72127b55fcc9a2df170c6370e2b14ee53527308c23a23806768e230bc",
+      "revision": "9213176726f574b556790deb65791e0c5aa438b6",
+      "model_id": "meta-llama/Llama-3.2-1B-Instruct",
+      "v31_input_digest": "fed8fd06fbc4af4a5de2ae483e61d06a0c4ed9ae5d4e84b38f06124b4b92ed6a",
+      "v31_input_tokens": 67134
+    },
+    "B3": {
+      "snapshot": "d1a143cae74883937e5100bbcbfcd310de49895d6ff6c2f07bb21aa558f4ccbd",
+      "revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+      "model_id": "google/gemma-2-2b-it",
+      "v31_input_digest": "19794f3a76dacaddb5dcefe841009c765069e0a5613f20fd638acaa24cbd54c2",
+      "v31_input_tokens": 72562
+    }
+  },
+  "decoder": {
+    "sampling": false,
+    "beams": 1,
+    "cache": true,
+    "attention": {
+      "B1": "sdpa",
+      "B2": "sdpa",
+      "B3": "eager"
+    }
+  },
+  "custody": "v4b-archivo",
+  "evaluation": {
+    "labels": [
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "invalid": "\u22a5",
+    "window": "native JSON + valid ID selection + expanded contract + required EOS",
+    "document": "all scheduled windows valid",
+    "pressure": "report separately, never exclude",
+    "bootstrap": 10000,
+    "group": "group_id",
+    "reads": [
+      "A",
+      "B"
+    ],
+    "adjudicated": false,
+    "extra_limits_unapproved": [
+      1024,
+      4096
+    ]
+  },
+  "quantization": null,
+  "batch": 1,
+  "authorized_requests": 174,
+  "max_colab_units": 40,
+  "authorization_date": "2026-12-16",
+  "base_commit": "5d23fdeecaa8584307b9ec937552f9b6f290be42",
+  "requires_live_billing": true
+}

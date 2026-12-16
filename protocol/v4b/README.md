@@ -62,3 +62,11 @@ El control CPU no consume solicitudes. Las tarifas de la sesión V3.1 permiten p
 ## Uso futuro en VaR
 
 Por dimensión, mask devuelve (0, ausente) para −1 y (1, grado) para 0–3. Conservar por separado la disponibilidad diaria de texto y los fallos. Agregar solo episodios anteriores al corte UTC, deduplicados por familia. Si se necesita imputación, ajustarla exclusivamente sobre entrenamiento y conservar la máscara. Nunca usar −1 como gravedad ni rellenar silencio con estabilidad. No se ajustó ningún modelo de pronóstico.
+
+## Lanzamiento autorizado el 16 de diciembre de 2026
+
+El archivo launch.json activa únicamente las dos condiciones aprobadas. El manifiesto original manifest.json conserva la fase de diseño. El cuaderno actualizado usa HF_TOKEN para las revisiones, GITHUB_TOKEN para el archivo y V4B_KEY como clave independiente de la campaña. Estas instrucciones sustituyen el nombre V4B_GITHUB del borrador.
+
+Antes de solicitar una A100 se revisan en CPU las tres revisiones, los identificadores y el presupuesto. El cálculo requiere tarifa real, saldo, hora de asignación, consumo de sesiones anteriores de V4-B y posiciones restantes contrastadas con el registro. La proyección inicial toma dos veces la duración histórica y añade el tiempo transcurrido. Si supera 40 unidades o el saldo, se interrumpe. Se reservan cuatro minutos al final antes de aceptar otra solicitud. Es una estimación de tiempo, sin acceso en tiempo real a la facturación. Supervisar la tarifa y el saldo durante el proceso. Una reserva sin respuesta bloquea la reanudación. No se ejecutan reintentos automáticos. El modo por defecto sigue desactivado.
+
+La autorización no equivale a evidencia de ejecución. No interpretar las pruebas sintéticas como resultados de modelos.
