@@ -676,7 +676,7 @@ The A100 session used 40 GB hardware. Generation took 940 and 1,410 seconds for 
 
 \section{Expanding the reference panel}
 \subsection{Eligibility and sampling frame}
-The audit recovered 125,897 story identifiers from 135,940 versions. Only 815 records contained usable full text. Retaining one English body per story left 189 Bitcoin Optech newsletters and 35 Department of Justice releases. The latter lack verified historical capture. Three newsletters fall outside the original calendar. Of the remaining 186, the historical design assigns 76 to fitting, 17 to development validation, seven to calibration and 86 to later evaluation. The seven calibration texts form the first reading exercise. No new grades have been collected.
+The audit recovered 125,897 story identifiers from 135,940 versions. Only 815 records contained usable full text. Retaining one English body per story left 189 Bitcoin Optech newsletters and 35 Department of Justice releases. The latter lack verified historical capture. Three newsletters fall outside the original calendar. Of the remaining 186, the historical design assigns 76 to fitting, 17 to development validation, seven to calibration and 86 to later evaluation. The seven calibration texts form the first reading exercise. The first reading is reported below.
 
 Character TF--IDF cosine similarity of at least 0.85 joined the 224 English texts into 219 connected components. Textual proximity cannot establish event independence. Before sampling, reviewers must link entities, dates, transactions and legal proceedings, quarantining events that cross periods. A lexical screen flagged 145 texts for review. These counts do not measure economic exposure.
 
@@ -695,6 +695,29 @@ One test &.301&.449&.574&.682&.759&.875&.939\\
 For a ten-point gain, 700 families attained 81.1\% power under the conservative correction. A subsequent single comparison reached 87.5\% at 400. These illustrative targets exceed the current frame and require reassessment for the selection score, prevalence and clustering. Selection and confirmation sets remain unfilled.
 
 Two independent readers would record sentence IDs and grades before adjudication. Nominal agreement would use all decisions. Linear weighted kappa and ordinal Krippendorff alpha would use jointly gradable pairs. Percentile intervals would resample whole families 10,000 times. A separate adjudicator would preserve both original readings. The second reader has yet to be appointed.
+
+\secpage
+\section{Financial corpus expansion and annotation efficiency}
+\subsection{Observed support and overlapping episodes}
+Reader A completed the seven calibration newsletters. Of 35 decisions, 25 indicated insufficient evidence and ten indicated low risk. The latter comprised five liquidity, four uncertainty and one regulatory judgment. Neither market nor counterparty risk had a gradable reference. Consequently $S$ is undefined for this block. Its label entropy was 0.863 bits, or 0.372 of the five-class maximum. The last three forms marked adapted passages. The annual review links to 19 earlier issues, including three in this block. These links motivate episode review before any independent resampling.
+
+\subsection{Retrospective eligibility}
+The search distinguished market conditions, counterparty obligations, liquidity, legal actions, economic uncertainty and a general stratum. Screening used 60 distinct headline records per stratum and 24 English Department of Justice releases dated 2023--2024. The 360 headline records lacked admissible local bodies. Review of the releases consolidated eight additional accounts of the same cases and excluded three incidental uses of Bitcoin. Thirteen texts remained, five from 2023 and eight from 2024. These cases have reported dates but lack verified historical capture. They are restricted to retrospective calibration.
+
+For each record let $g_{ij}$ denote a binary check for complete text, permitted use, Bitcoin linkage, editorial date, source, version traceability, family precedence or substantive relevance. Eligibility requires $\prod_{j=1}^{8}g_{ij}=1$. The mean of the checks describes completeness only. Characterization of the underlying case takes precedence over string similarity. The draw used seed 1701 and no model predictions. The 13 texts await annotation. Thirty places remain open, particularly for liquidity and uncertainty. This purposive sample cannot estimate population prevalence.
+
+\subsection{Planning with the evidence score}
+In 2,000 simulated panels per scenario, each document contributed five paired binary successes, including citation validity where required. Baseline success probabilities were 0.65 for insufficient evidence and 0.35 for gradable references. The alternative added 0.05 to each. A shared uniform draw linked the two systems with probability 0.60. Common shocks linked dimensions and adjacent families. Each replicate recalculated all ten denominators. Missing strata counted as unsuccessful comparisons.
+
+\begin{center}
+\captionof{table}{Simulated pass frequencies for one contrast using a two-sided normal approximation at $0.05/14$, adjacent-pair variance and an observed gain above 0.02.}
+\begin{tabular}{lrrr}\toprule
+Grading probabilities in M, C, L, R, U order & 200 & 400 & 700\\\midrule
+0.30 for each dimension & 0.400 & 0.796 & 0.982\\
+0.02, 0.05, 0.40, 0.20, 0.30 & 0.195 & 0.342 & 0.536\\\bottomrule
+\end{tabular}
+\end{center}
+This approximation addresses one pair of systems. It does not estimate simultaneous success against all rivals. A blinded feasibility review should measure support and reading time before fixing the selection and confirmation budgets. No new model calls were made.
 
 \section{Discussion}
 Qwen's 34.12\% agreement (paired-family bootstrap interval 17.65--50.59\% for each reading) comes entirely from abstentions. Constant abstention achieves 72.94\% and 74.12\% with zero graded coverage. Constant grade one yields 27.06\% and 25.88\%. Constant grades zero, two and three never match. The gate recovered some silence but gave little discrimination beyond chance on the binary task.
