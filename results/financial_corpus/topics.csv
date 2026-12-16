@@ -1,0 +1,14 @@
+stratum,reason,count
+C,admitted,1
+C,metadata,60
+G,admitted,3
+G,metadata,60
+G,related,3
+L,metadata,60
+M,admitted,1
+M,metadata,60
+R,admitted,8
+R,incidental,3
+R,metadata,60
+R,related,5
+U,metadata,60
