@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 600 300] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1944 >>
+stream
+1.0000 1.0000 1.0000 rg
+0 0 600 300 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 18 Tf 18 274 Td (Elapsed time per 29-window run) Tj ET
+0.2824 0.3804 0.4706 rg
+BT /F1 11 Tf 18 254 Td (Minutes from first reservation to final encrypted response) Tj ET
+0.1373 0.4902 0.4706 rg
+424 271 12 12 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 12 Tf 441 272 Td (V4-B1) Tj ET
+0.2039 0.3059 0.5333 rg
+508 271 12 12 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 12 Tf 525 272 Td (V4-B2) Tj ET
+0.8431 0.8784 0.9137 rg
+100 50 0.6 185 re f
+0.2824 0.3804 0.4706 rg
+BT /F1 11 Tf 96 33 Td (0) Tj ET
+0.8431 0.8784 0.9137 rg
+210 50 0.6 185 re f
+0.2824 0.3804 0.4706 rg
+BT /F1 11 Tf 206 33 Td (10) Tj ET
+0.8431 0.8784 0.9137 rg
+320 50 0.6 185 re f
+0.2824 0.3804 0.4706 rg
+BT /F1 11 Tf 316 33 Td (20) Tj ET
+0.8431 0.8784 0.9137 rg
+430 50 0.6 185 re f
+0.2824 0.3804 0.4706 rg
+BT /F1 11 Tf 426 33 Td (30) Tj ET
+0.8431 0.8784 0.9137 rg
+540 50 0.6 185 re f
+0.2824 0.3804 0.4706 rg
+BT /F1 11 Tf 536 33 Td (40) Tj ET
+0.0980 0.2039 0.3176 rg
+BT /F2 14 Tf 18 206 Td (Qwen) Tj ET
+0.1373 0.4902 0.4706 rg
+100 212 195.07 16 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 12 Tf 302.07 215 Td (17.7) Tj ET
+0.2039 0.3059 0.5333 rg
+100 191 280.87 16 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 12 Tf 387.87 194 Td (25.5) Tj ET
+0.0980 0.2039 0.3176 rg
+BT /F2 14 Tf 18 144 Td (Llama) Tj ET
+0.1373 0.4902 0.4706 rg
+100 150 208.45 16 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 12 Tf 315.45 153 Td (18.9) Tj ET
+0.2039 0.3059 0.5333 rg
+100 129 222.57 16 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 12 Tf 329.57 132 Td (20.2) Tj ET
+0.0980 0.2039 0.3176 rg
+BT /F2 14 Tf 18 82 Td (Gemma) Tj ET
+0.1373 0.4902 0.4706 rg
+100 88 336.78 16 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 12 Tf 443.78 91 Td (30.6) Tj ET
+0.2039 0.3059 0.5333 rg
+100 67 409.38 16 re f
+0.0980 0.2039 0.3176 rg
+BT /F2 12 Tf 516.38 70 Td (37.2) Tj ET
+0.2824 0.3804 0.4706 rg
+BT /F1 11 Tf 18 10 Td (Wall time includes storage and network delays. All six runs used a single A100 session.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2391
+%%EOF
