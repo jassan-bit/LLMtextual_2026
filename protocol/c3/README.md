@@ -2,7 +2,7 @@
 
 ## Del inventario a los textos completos
 
-La lectura A cubre 20 de 50 documentos y 100 decisiones. Siete fichas proceden de Bitcoin Optech y trece del Departamento de Justicia. Se verificó la integridad de ambos registros sin adjudicar las respuestas. Las 30 fichas siguientes están pendientes. Las anotaciones proceden de mensajes recibidos en conversación. No se ha certificado una segunda lectura independiente.
+Antes de la ampliación, la lectura A cubría 20 de 50 documentos y 100 decisiones. Siete fichas proceden de Bitcoin Optech y trece del Departamento de Justicia. Se verificó la integridad de ambos registros sin adjudicar las respuestas. El cierre posterior de las 50 fichas se documenta en el capítulo 142. Las anotaciones proceden de mensajes recibidos en conversación. No se ha certificado una segunda lectura independiente.
 
 El archivo contiene 135.940 versiones de 125.897 historias. En 815 versiones hay cuerpo autorizado. Las otras 135.125 conservan metadatos o titulares. Hay 21.562 registros sin URL original y 114.973 sin hora UTC de publicación. Estas carencias se superponen. Tras consolidar en inglés quedan 224 textos, incluidos 127 de desarrollo. Su uso previo o reserva impide contarlos como nuevas fichas financieras.
 

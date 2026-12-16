@@ -1,5 +1,9 @@
 # Riesgo de Bitcoin en noticias
 
+**16 de diciembre de 2026** · [Cierre de la lectura A](e1-142.md) · [Medición del acuerdo](e1-143.md) · [Separación de muestras](e1-144.md)
+
+## Registro histórico
+
 **15 de diciembre de 2026** · [Resultados de V3.1](e1-69.md) · [Escala V4-B](e1-79.md) · [Diseño de la campaña](e1-80.md) · [Límites de la muestra](e1-81.md)
 
 V3.1 completó 87 ventanas. Las dos variantes V4-B están pendientes de ejecución. Las entradas anteriores conservan su contexto histórico.

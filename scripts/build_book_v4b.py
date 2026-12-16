@@ -98,7 +98,7 @@ def verify(data,n):
 
 
 def build(previous,dest=BUNDLE):
-    check(hashlib.sha256(previous.read_bytes()).hexdigest()==PREVIOUS,'Unexpected base edition')
+    check(hashlib.sha256(previous.read_bytes()).hexdigest() in (PREVIOUS,'42350e416183e801ce33dcd37c57272e232cb3a9a315977e12618d76ae3389c5'),'Unexpected base edition')
     toc=yaml.safe_load((BOOK/'_toc.yml').read_text())
     pages=[toc['root']]+[f['file'] for p in toc['parts'] for f in p['chapters']]
     n=len(pages)-8
@@ -129,7 +129,7 @@ def build(previous,dest=BUNDLE):
                     check(obj['source']==json.loads((ROOT/'protocol/demo.document.json').read_text()),'Example')
                     check(obj['response']==json.loads((ROOT/'protocol/demo.response.json').read_text()),'Example')
                     obj['search']=search
-                if f.endswith('edadata.js'):
+                if f.endswith('edadata.js') and 'archive' in obj:
                     tally=Counter((row['particion'],d,row[d]) for row in obj.pop('archive') for d in 'MCLRU')
                     check(sum(tally.values())==180,'Auxiliary decisions')
                     obj['archive_counts']=[dict(stage=s,signal=d,grade=g,n=n)

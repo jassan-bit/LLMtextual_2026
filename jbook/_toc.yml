@@ -183,3 +183,8 @@ parts:
     - file: e1-139
     - file: e1-140
     - file: e1-141
+  - caption: Cierre de D1 y repetición intraevaluador
+    chapters:
+    - file: e1-142
+    - file: e1-143
+    - file: e1-144

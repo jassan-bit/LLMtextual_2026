@@ -2,9 +2,9 @@
 
 ## Calibración retrospectiva · 16 de diciembre de 2026
 
-[Libro actualizado, 141 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Auditoría y reproducción](protocol/c3/README.md) · [Ficha de fuentes](protocol/c3/sources.csv)
+[Libro actualizado, 144 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Auditoría y reproducción](protocol/c3/README.md) · [Ficha de fuentes](protocol/c3/sources.csv)
 
-La lectura A tiene 20 documentos completos de 50. El tercer bloque está fijado y pendiente de lectura. Las versiones anteriores y sus recuentos corresponden a los hitos indicados.
+Lectura A cerrada con 50 documentos y 250 decisiones, con asistencia de IA y revisión humana. La repetición intraevaluador está pendiente. [Protocolo D1](protocol/d1/README.md) · [Integridad](results/d1/SHA256SUMS). Las versiones anteriores y sus recuentos corresponden a los hitos indicados.
 
 ## 16 de diciembre · Validación CPU completada
 
