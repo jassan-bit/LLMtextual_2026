@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="708pt" height="212.88pt" viewBox="0 0 708 212.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T13:50:43.660446</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 212.88 
+L 708 212.88 
+L 708 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 78.740703 93.412969 
+L 166.859297 93.412969 
+Q 174.009297 93.412969 174.009297 86.262969 
+L 174.009297 75.617031 
+Q 174.009297 68.467031 166.859297 68.467031 
+L 78.740703 68.467031 
+Q 71.590703 68.467031 71.590703 75.617031 
+L 71.590703 86.262969 
+Q 71.590703 93.412969 78.740703 93.412969 
+z
+" style="fill: #153450"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="122.8" y="83.975313" transform="rotate(-0 122.8 83.975313)">Read dimension</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 295.636406 93.412969 
+L 412.363594 93.412969 
+Q 419.513594 93.412969 419.513594 86.262969 
+L 419.513594 75.617031 
+Q 419.513594 68.467031 412.363594 68.467031 
+L 295.636406 68.467031 
+Q 288.486406 68.467031 288.486406 75.617031 
+L 288.486406 86.262969 
+Q 288.486406 93.412969 295.636406 93.412969 
+z
+" style="fill: #153450"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="354" y="83.975313" transform="rotate(-0 354 83.975313)">Assess economic link</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 532.185156 93.412969 
+L 638.214844 93.412969 
+Q 645.364844 93.412969 645.364844 86.262969 
+L 645.364844 75.617031 
+Q 645.364844 68.467031 638.214844 68.467031 
+L 532.185156 68.467031 
+Q 525.035156 68.467031 525.035156 75.617031 
+L 525.035156 86.262969 
+Q 525.035156 93.412969 532.185156 93.412969 
+z
+" style="fill: #153450"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="585.2" y="83.975313" transform="rotate(-0 585.2 83.975313)">Set evidence flag E</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_5">
+     <path d="M 88.011641 169.552969 
+L 157.588359 169.552969 
+Q 164.738359 169.552969 164.738359 162.402969 
+L 164.738359 151.757031 
+Q 164.738359 144.607031 157.588359 144.607031 
+L 88.011641 144.607031 
+Q 80.861641 144.607031 80.861641 151.757031 
+L 80.861641 162.402969 
+Q 80.861641 169.552969 88.011641 169.552969 
+z
+" style="fill: #007368"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="122.8" y="160.115312" transform="rotate(-0 122.8 160.115312)">E = 0  →  −1</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_6">
+     <path d="M 302.834531 169.552969 
+L 405.165469 169.552969 
+Q 412.315469 169.552969 412.315469 162.402969 
+L 412.315469 151.757031 
+Q 412.315469 144.607031 405.165469 144.607031 
+L 302.834531 144.607031 
+Q 295.684531 144.607031 295.684531 151.757031 
+L 295.684531 162.402969 
+Q 295.684531 169.552969 302.834531 169.552969 
+z
+" style="fill: #007368"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="354" y="160.115312" transform="rotate(-0 354 160.115312)">E = 1  →  0, 1, 2, 3</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_7">
+     <path d="M 544.368516 169.552969 
+L 626.031484 169.552969 
+Q 633.181484 169.552969 633.181484 162.402969 
+L 633.181484 151.757031 
+Q 633.181484 144.607031 626.031484 144.607031 
+L 544.368516 144.607031 
+Q 537.218516 144.607031 537.218516 151.757031 
+L 537.218516 162.402969 
+Q 537.218516 169.552969 544.368516 169.552969 
+z
+" style="fill: #007368"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="585.2" y="160.115312" transform="rotate(-0 585.2 160.115312)">Verify citations</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #153450" x="354" y="202.44" transform="rotate(-0 354 202.44)">The flag precedes the grade. Only grades 0–3 enter ordinal distances.</text>
+   </g>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #153450" x="354" y="18.597656" transform="rotate(-0 354 18.597656)">Hierarchical classification within a single response</text>
+  </g>
+ </g>
+</svg>
