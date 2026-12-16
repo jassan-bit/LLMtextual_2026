@@ -121,7 +121,7 @@ def build(previous,dest=BUNDLE):
         for f in sorted(files):
             check('..' not in f and not f.startswith('/'),f)
             if f=='llm_bitcoin.pdf':
-                result[f]=(ROOT/'paper'/f).read_bytes()
+                result[f]=(ROOT/'paper'/'LLM_textual.pdf').read_bytes()
             elif f.startswith('_static/') and Path(f).stem in STATIC:
                 prefix,body=prev.read(f).decode().split('=',1)
                 obj=json.loads(body.strip().rstrip(';'))

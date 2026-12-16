@@ -1,0 +1,737 @@
+\RequirePackage{fix-cm}
+\documentclass[preprint,12pt]{elsarticle}
+\usepackage[a4paper,hmargin=24mm,vmargin=23mm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,array,etoolbox,longtable,ragged2e}
+\graphicspath{{figures/}}
+\usepackage{capt-of,placeins,needspace,amsmath,amssymb,amsfonts,amsthm}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{textcomp,xurl,microtype}
+\renewcommand{\encodingdefault}{OT1}\normalfont
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[hidelinks,hypertexnames=false,bookmarksdepth=3]{hyperref}
+\usepackage{fancyhdr,lastpage}
+\fancypagestyle{paperfooter}{%
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\small Arteta:\space\textit{Preprint submitted to Elsevier}}
+\fancyfoot[R]{\small Page~\thepage\ of~\pageref*{LastPage}}}
+\journal{Applied Soft Computing}
+\biboptions{sort&compress}
+\setlength{\bibsep}{.30em plus .08em}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{11pt plus 3pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{1.7em}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\raggedbottom
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\AtBeginEnvironment{thebibliography}{\small\interlinepenalty=10000}
+\AtBeginEnvironment{table}{\centering}
+\renewcommand{\topfraction}{.94}
+\renewcommand{\bottomfraction}{.90}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.68}
+\hypersetup{pdftitle={Extracting five Bitcoin risk signals from financial news with large language models},pdfsubject={Research manuscript for author review},pdfauthor={Jassan A. Arteta}}
+\makeatletter
+\let\ps@pprintTitle\ps@paperfooter
+\patchcmd{\pprintMaketitle}{\elsaddress\par\vskip36pt}{\elsaddress\par\vskip20pt}{}{}
+\renewenvironment{abstract}{%
+\global\setbox\absbox=\vbox\bgroup
+\hsize=\textwidth\def\baselinestretch{1}%
+\noindent\begin{minipage}[t]{.568\textwidth}%
+{\normalfont\bfseries\@elsarticleabstitle\par}\vspace{5pt}%
+\normalfont\fontsize{10.65}{12.65}\selectfont
+\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}\noindent\ignorespaces
+}{\par\end{minipage}\hfill
+\begin{minipage}[t]{.408\textwidth}%
+{\normalfont\bfseries Graphical abstract\par}\vspace{5pt}
+\centering\overview
+\end{minipage}\par\egroup}
+\makeatother
+\captionsetup{hypcap=false}
+\definecolor{ink}{HTML}{16324B}
+\definecolor{sea}{HTML}{006E70}
+\definecolor{bluegrey}{HTML}{567083}
+\definecolor{mist}{HTML}{ECF4F6}
+\definecolor{aqua}{HTML}{E2F3F0}
+\definecolor{amber}{HTML}{B45B1E}
+\definecolor{sand}{HTML}{FBF0E7}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcommand{\NE}{\ensuremath{\mathrm{NE}}}
+\newcommand{\id}[1]{\textsf{\bfseries\color{sea}#1}}
+\newcommand{\term}[1]{\textbf{\color{ink}#1}}
+\newcommand{\note}[1]{\par\smallskip{\small\color{ink}\noindent#1\par}}
+\newcommand{\markline}[1]{\par\medskip\noindent\textsf{\bfseries\color{sea}#1}\par\nobreak\smallskip}
+\newcommand{\panel}[2]{\par\medskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{mist}{\begin{minipage}{\dimexpr\linewidth-18pt\relax}\small\textsf{\bfseries\color{sea}#1}\par\smallskip #2\end{minipage}}\endgroup\par\medskip}
+\newcommand{\card}[1]{\href{https://huggingface.co/#1}{\texttt{\detokenize{#1}}}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcommand{\figtitle}[1]{\noindent{\sffamily\bfseries\color{ink}#1\par}\smallskip}
+\newcommand{\secpage}{\par\Needspace{8\baselineskip}}
+\newcommand{\overview}{%
+\begin{tikzpicture}[font=\sffamily\footnotesize, line width=.65pt,
+stage/.style={rounded corners=3pt,align=center,text width=5.7cm,inner sep=5pt,fill=mist,text=ink},
+arrow/.style={-{Stealth[length=2mm]},draw=sea}]
+\node[stage,fill=ink,text=white] (a) {\textbf{Bitcoin news}\\17 newsletters $\cdot$ 29 windows};
+\node[stage,below=7mm of a] (b) {\textbf{Three reference models}\\Qwen $\cdot$ Llama $\cdot$ Gemma};
+\node[stage,below=7mm of b] (c) {\textbf{Five risk dimensions}\\Market, credit, liquidity,\\regulation and uncertainty};
+\node[stage,below=7mm of c,fill=aqua] (d) {\textbf{V3.1 structural audit}\\87 of 87 valid windows};
+\node[stage,below=7mm of d,fill=sand] (e) {\textbf{Evidence audit}\\No abstentions in 255 decisions\\Best exact agreement: 20\%};
+\node[stage,below=7mm of e,draw=sea,fill=white] (f) {\textbf{V4-B evidence gate}\\Qwen recovered 29 abstentions\\Correct low grades: 0};
+\foreach \i/\j in {a/b,b/c,c/d,d/e,e/f}{\draw[arrow] (\i)--(\j);}
+\end{tikzpicture}}
+\tikzset{box/.style={rounded corners=2pt,fill=mist,text=ink,align=center,font=\sffamily\small,minimum height=12mm,inner sep=4pt},arr/.style={-{Stealth[length=2mm]},draw=bluegrey,thick}}
+\begin{document}
+\pagestyle{paperfooter}
+\begin{frontmatter}
+\title{Extracting five Bitcoin risk signals from financial news with large language models: evidence sufficiency and ordinal severity}
+\author{Jassan A. Arteta}
+\address{Maestría en Matemáticas, Universidad del Norte, Barranquilla, Colombia}
+\begin{abstract}
+Financial risk extraction requires a decision about whether a document supports a grade. This study examines market, counterparty, liquidity, regulatory and uncertainty signals from Bitcoin newsletters. A timestamp audit identifies admissible text on 276 of 608 dates. Two provisional readings of 17 development newsletters agree on 84 of 85 decisions. One involved AI assistance and prior exposure to the other.
+
+Six conditions across three pretrained models yield 522 responses. Identifier-based decoding completes all 87 windows in V3.1, yet every decision receives a grade. Integer coding alone leaves this pattern unchanged. With an explicit evidence gate, Qwen abstains on 39 of 85 decisions. It correctly identifies 29 of 62 insufficient-evidence cases under reading A and 29 of 63 under B. Both reductions in unsupported grading survive Holm correction ($p=0.0234$). All 174 integer-format responses satisfy the structural contract.
+
+Qwen's gate also loses ten gradable cases per reading and misses every low-risk grade. Constant abstention exceeds every model in exact agreement. The pilot supports separate evaluation of evidence and severity. Independent adjudication across the full scale is necessary before model selection.
+
+\end{abstract}
+\begin{keyword}
+Bitcoin \sep large language models \sep financial risk \sep ordinal classification \sep evidence extraction
+\end{keyword}
+\end{frontmatter}
+\clearpage
+\section{Introduction}
+\begingroup\linespread{1.02}\selectfont
+\noindent On 27 June 2022, Voyager Digital reported that Three Arrows Capital had failed to make payments on a loan that included 15,250 BTC. The same release stated that Voyager was still processing customer orders and withdrawals \cite{voyager}. For an analyst reading that release on the day it appeared, the first statement concerns a borrower's obligation and the second concerns a platform's ability to serve its customers. Assigning the same adverse judgment to both would misrepresent the evidence. A later suspension would describe a new state of affairs and could not justify changing what the earlier document said.
+
+Price movements, exchange failures and trading conditions provide different kinds of evidence about Bitcoin. Research on price variability motivates measuring market exposure \cite{baur}. Studies of exchange closures point to the importance of customer balances and repayment \cite{moore}. Order book data provide information about execution and depth \cite{book}. Regulatory decisions identify an authority, a stage and an affected activity \cite{law}. News-based indices distinguish uncertainty about prices from uncertainty about policy \cite{ucry}. These distinctions suggest five questions that can be asked about one document. They leave open how to grade the evidence, especially when the document describes only one of the five risks.
+
+Financial information extraction offers a starting point. SENTiVENT links events to their participants in financial reporting \cite{sentivent}. Pei et al.\ study company risk factors in 666 news articles \cite{pei}. FinBen evaluates language models across financial tasks, including extraction and forecasting \cite{finben}. Evidence benchmarks such as ERASER separate agreement with a human rationale from claims about what caused a model to predict a particular label \cite{eraser}. For Bitcoin risk assessment, a further question arises. Can a model preserve the identity of the exposed party while distinguishing an explicit statement of normal operation from silence about that operation?
+
+The historical material makes this distinction measurable. Of 85 decisions in a small archive from 2022, 65 lack the evidence needed to assign a grade under the original annotation scheme. An extractor that declines every judgment therefore appears accurate under an unweighted count. It never recognizes a single evaluable episode. Conversely, an extractor that always assigns zero asserts that the document established normal conditions, even when it says nothing about them. A useful comparison must penalize both errors and distinguish a correct grade backed by the wrong passage from one backed by the right passage.
+
+The development experiment compares six extraction conditions before any candidate selection. This study first measures how much of a timestamped Bitcoin archive can support document-level extraction. It then specifies a comparison of ten candidate language models and a separate test of a proposed evidence verifier. The central hypothesis is that requiring a single episode to support the asserted grade will reduce errors that combine a subject from one passage with a consequence from another. The test keeps the selected language model, document and candidate passages fixed. A gain under that comparison would support the verifier's contribution. A high position in the development ranking alone would leave that question open.\par\endgroup
+
+\secpage
+\section{What constitutes a Bitcoin risk signal?}
+\subsection{Unit of observation}
+Let $x_i$ denote one version of a document, with a headline, numbered sentences and an immutable identifier. Its five judgments form
+\begin{equation}
+\mathbf y_i=(y_{iM},y_{iC},y_{iL},y_{iR},y_{iU}),\qquad
+y_{id}\in\{\NE,0,1,2,3\}.
+\label{eq:target}
+\end{equation}
+A numeric decision identifies an episode, the party or position exposed to Bitcoin, and the sentence or sentences supporting the grade. The symbol $\NE$ records missing evidence for a particular dimension. A blank field denotes unfinished annotation. An unavailable document generates no document-level judgment.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Proposed Bitcoin annotation rubric, version 2. Read each row independently. Higher grades require stronger evidence within the same episode.}\label{tab:rubric}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}P{2.55cm}YYYY@{}}
+\toprule
+\textbf{Signal} & \textbf{0\quad Normal} & \textbf{1\quad Warning} & \textbf{2\quad Material} & \textbf{3\quad Severe}\\ \midrule
+\id{M} Market & Stable or favorable comparison & Identified downside pressure & Observed loss with a benchmark & Loss linked to widespread forced closures\\ \addlinespace
+\id{C} Credit or counterparty & Obligation met or fully covered & Specific threat to repayment & Confirmed shortfall or overdue return & Declared default, insolvency or realized loss\\ \addlinespace
+\id{L} Liquidity & Execution or withdrawals proceed & Less depth or likely capacity gap & Slippage, delay or partial restriction & Service-wide halt or widespread execution failure\\ \addlinespace
+\id{R} Regulatory or legal & Authorization or compliance established & Specific official proposal or warning & Formal action in progress & Binding sanction, sentence or prohibition\\ \addlinespace
+\id{U} Uncertainty & Economic issue resolved & Specific outcome remains open & Missing fact prevents valuation or planning & The unknown already blocks a critical action\\
+\bottomrule
+\end{tabularx}
+\end{minipage}
+\note{A price quote alone is insufficient for M. L records the affected market, withdrawal service or payment channel. R requires a substantive Bitcoin link. U refers to an unresolved economic outcome in the text, distinct from a model's confidence. These thresholds are proposed measurement rules.}
+
+\subsection{What an annotator must establish}
+The annotator first identifies the affected party, the Bitcoin link and the stage of the event. A complaint establishes a legal proceeding. Its allegations require independent support before the annotator records a default. Each grade, including zero, receives a sentence identifier. An NE judgment states the missing fact. Where several issues appear, the highest supported grade within one issue determines that dimension. Unrelated events cannot supply each other's missing conditions.
+
+\panel{Worked example \enspace / \enspace Two statements in the Voyager release}{The selected window describes a declared default by the borrower (\id{C3}) and ongoing withdrawals at the lender (\id{L0}). Its historical vector is $(\NE,3,0,\NE,\NE)$. The full release also discusses uncertainty over recovery \cite{voyager}. Expanding the window therefore requires a fresh U judgment. This example illustrates why a passage label cannot simply be copied onto a full article.}
+
+
+\secpage
+\section{How much evidence is available?}
+\subsection{Corpus and time of availability}
+The Bitcoin archive contains 135,940 versions of 125,897 stories across 11 source identifiers. Only 11,762 versions carry the archive's academic-text flag. They include 10,947 headlines from Katelabs, 779 English or French versions of Bitcoin Optech newsletters and 36 US Department of Justice releases \cite{kat,optech,doj}. The last group lacks a verified first-availability timestamp in this snapshot. It remains useful for retrospective reading.
+
+For a target date $t$, the audit accepts a version only if its recorded use permits academic text analysis and its first verifiable availability falls in $[t-1,t)$ at UTC midnight. The first-story filter is applied before intersecting the calendar, so a revision of a story first seen on an excluded date cannot become a new story. This calculation uses metadata only. It does not reveal reference judgments or market outcomes.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Availability by target date. Each column counts dates, regardless of the number of versions that arrived. The two first-appearance filters operate on different source sets.}\label{tab:days}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule Period & Targets & Any text & New story & Full text & English full & First English full\\\midrule
+Development &655&235&93&235&188&93\\
+Calibration &53&18&7&18&13&7\\
+2025 &365&127&51&127&100&51\\
+Jan--Aug 2026 &243&149&112&94&68&35\\\midrule
+\textbf{Evaluation} &\textbf{608}&\textbf{276}&\textbf{163}&\textbf{221}&\textbf{168}&\textbf{86}\\
+\bottomrule
+\end{tabular*}
+\note{Full text includes both languages. First English full counts the first eligible English body in each family. A date with any number of such arrivals counts once.}
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\figtitle{Which dates can support an English full-document extractor?}
+\centering
+\begin{tikzpicture}[x=.114cm,y=.81cm,font=\small\sffamily]
+\foreach \y/\txt/\a/\b/\c/\d in {2/2025/100/27/0/238,1/2026*/68/26/55/94}{
+\pgfmathsetmacro{\total}{\a+\b+\c+\d}
+\node[anchor=east,text=ink] at (-1,\y){\txt};
+\foreach \start/\n/\col/\tc in {0/\a/sea/white,\a/\b/bluegrey/white,\a+\b/\c/amber/white,\a+\b+\c/\d/mist/ink}{
+\ifnum\n>0
+\fill[\col] ({100*((\start)/\total)},\y-.32) rectangle ({100*((\start+\n)/\total)},\y+.32);
+\node[text=\tc] at ({100*((\start+0.5*\n)/\total)},\y){\n};
+\fi}}
+\foreach \pos/\col/\txt in {0/sea/English full,25/bluegrey/French only,51/amber/Headline only,80/mist/No text}{
+\fill[\col] (\pos,.05) rectangle ++(2.2,.31);
+\node[anchor=west,text=ink,font=\footnotesize\sffamily] at (\pos+2.45,.20){\txt};}
+\end{tikzpicture}
+\captionof{figure}{Coverage of all 608 evaluation dates. Bar widths are proportional to days within each period. Labels show counts. The 2026 period ends on 31 August. Categories follow the order in the legend, assigning each day to its first eligible category.}\label{fig:dates}
+\end{minipage}
+
+\subsection{A shift in the source mix}
+Any-text coverage rises from 34.8\% in 2025 to 61.3\% in the first eight months of 2026. English full-text coverage changes much less, from 27.4\% to 28.0\%. During 2026, 55 dates have only headlines and 26 have French bodies without an English body. Treating the broader series as daily English articles would change the information available to the model. The primary comparison therefore uses English full documents and reports headlines separately.
+
+There is a second source of variation within the English material. Only 86 of the 168 dates with an English body mark the first eligible English body of a story. The remaining 82 contain later versions only. A sensitivity analysis will keep just the first English body and will compare the resulting series with the version-inclusive record.
+
+\secpage
+\section{Retrospective controls and failure analysis}
+\subsection{Historical reference windows}
+The historical archive contains 36 purposively selected event families from 22 sources. Each contributes one English evidence window and five provisional judgments assigned by AI using the earlier rubric. Nineteen families from 2013--2021 supply fitting material. Seventeen from 2022 supply the retrospective check. The 180 decisions comprise 136 NE, 14 zeros, five ones, 16 twos and nine threes. These labels are useful for testing the evaluation procedure. Independent expert adjudication is still required to measure extraction accuracy.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{The 2022 check. Columns 0--3 and NE count provisional labels. The last column counts numeric comparisons shared by both Wordscores variants and the training median.}\label{tab:archive}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Risk dimension & NE & 0 & 1 & 2 & 3 & Gradable & Shared\\ \midrule
+Market &13&1&0&3&0&4&4\\
+Credit or counterparty &14&1&0&0&2&3&3\\
+Liquidity &13&1&1&1&1&4&3\\
+Regulatory or legal &12&1&0&3&1&5&1\\
+Uncertainty &13&1&2&1&0&4&0\\\midrule
+\textbf{Total} &\textbf{65}&\textbf{5}&\textbf{3}&\textbf{8}&\textbf{4}&\textbf{20}&\textbf{11}\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+\subsection{Grading after an external decision on evaluability}
+Wordscores assigns word weights using scored reference texts \cite{wordscores}. Recomputing the archived comparison yields 11 common grades out of 20 eligible decisions. Historical Wordscores matches 3 of 11, the synthetic variant matches 3 and the lower training median matches 5. Their respective mean absolute errors are 1.455, 1.000 and 1.364 grade steps. The median produces more exact matches than the synthetic system but also larger errors on average. Neither ranking covers uncertainty, for which the shared set is empty.
+
+\subsection{Removing the supplied eligibility decision}
+A fresh diagnostic fits one balanced logistic classifier per dimension to the historical passages. The flat version predicts the full label directly. A second version fits a binary evaluability classifier and then predicts grades on the numeric subset. Both use lowercased word unigrams and bigrams, sublinear term frequency, inverse document frequency fitted on the 19 training passages, $\ell_2$ normalization and an $\ell_2$ penalty with inverse strength 1.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Label-only results on the same 85 decisions. The last column counts exact grades among 20 numeric references, including missed decisions in the denominator.}\label{tab:linear}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule Control & Exact labels & Accuracy & Evaluability $F_1$ & Correct grades\\\midrule
+Always NE &65/85 &76.47\% &0.000&0/20\\
+Flat logistic &65/85 &76.47\% &0.000&0/20\\
+Two-stage logistic &63/85 &74.12\% &0.087&0/20\\\bottomrule
+\end{tabular*}
+\end{minipage}
+\note{The two-stage classifier issues three numeric decisions. One identifies an evaluable market case but assigns 3 instead of 2. The other two are false alarms. Table~\ref{tab:linear} tests a harder task than the conditional comparison above. The small, previously inspected sample supports diagnosis only.}
+
+\secpage
+\section{Comparing ten candidate language models}
+\subsection{Panel and controls}
+Table~\ref{tab:models} defines the proposed comparison set. The ten candidates span seven named lineages. The panel includes within-lineage alternatives to study whether a change of checkpoint alters extraction behavior. Model size, generation and training data can change together. Comparisons therefore concern deployed checkpoints. The selection favors downloadable instruction checkpoints small enough for a common inference setup. The panel is a proposed shortlist, subject to access and resource checks.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Proposed systems. Each checkpoint identifier links to its publisher's model card. Identifiers fix the intended release. The precise weight and tokenizer revisions must be locked before scoring.}\label{tab:models}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}lP{2.05cm}Yl@{}}
+\toprule ID & Lineage & Checkpoint or control & Role\\ \midrule
+\id{M1} & Qwen & \card{Qwen/Qwen2.5-7B-Instruct} & Candidate\\
+\id{M2} & Qwen & \card{Qwen/Qwen3-4B-Instruct-2507} & Candidate\\
+\id{M3} & Llama & \card{meta-llama/Llama-3.1-8B-Instruct} & Candidate\\
+\id{M4} & Mistral & \card{mistralai/Mistral-7B-Instruct-v0.3} & Candidate\\
+\id{M5} & Gemma & \card{google/gemma-2-9b-it} & Candidate\\
+\id{M6} & Gemma & \card{google/gemma-3-4b-it} & Candidate\\
+\id{M7} & Phi & \card{microsoft/Phi-3.5-mini-instruct} & Candidate\\
+\id{M8} & Phi & \card{microsoft/Phi-4-mini-instruct} & Candidate\\
+\id{M9} & OLMo & \card{allenai/OLMo-2-1124-7B-Instruct} & Candidate\\
+\id{M10} & Granite & \card{ibm-granite/granite-3.3-8b-instruct} & Candidate\\
+\midrule
+B1 & Qwen & \card{Qwen/Qwen2.5-1.5B-Instruct} & Reference\\
+B2 & Llama & \card{meta-llama/Llama-3.2-1B-Instruct} & Reference\\
+B3 & Gemma & \card{google/gemma-2-2b-it} & Reference\\
+C & Linear & TF--IDF and regularized logistic models & Classical\\
+T & Constant & Always issue NE & Trivial\\
+\bottomrule
+\end{tabularx}
+\end{minipage}
+
+\subsection{Identical evidence and a recorded budget}
+All systems receive identical numbered text and rubric anchors. Exclude source scores, reactions, later versions, returns and human judgments. Select the longest shared sentence window that fits every tokenizer after reserving the registered output budget. Overlap by one sentence, retain offsets for overlong sentences and fix one merger for all models.
+
+Use native chat templates and one greedy call per window. Stop on uncertain attempts. Count invalid answers and log revisions, prompt hashes, hardware, precision, tokens, latency and cost per 1,000 documents. Resolve access before ranking and disclose substitutions before evaluation.
+
+\subsection{Training the classical control}
+For C, compare word and character TF--IDF models on development folds only. Search inverse penalties $\{0.1,1,10\}$ with both direct and two-stage predictions. Select the supporting sentence with the largest decrease in the predicted class score when removed. This gives the classical model a testable citation under the same evidence review.
+
+\secpage
+\section{Evidence, scoring and selection}
+\subsection{Reference judgments}
+The annotation design starts with five practice documents, followed by 40 reserved double readings. The eligible training pool covers 91 Bitcoin Optech families and 19 US Department of Justice families. The latter can inform extraction without a forecasting timestamp. The pilot measures agreement and identifies unsupported grades. An independent, sufficiently varied set of adjudicated documents is needed for the final comparison.
+
+Two readers should work independently before reconciliation, preserving both judgments, sentence sets and reasons for disagreement. Report exact agreement and Cohen's kappa for evaluability and linearly weighted kappa for mutually gradable pairs, with weights $1-|a-b|/3$ \cite{agreement,cohen}. Report sentence-set Jaccard overlap for jointly positive cases. A human--AI pairing measures agreement for that pairing only. An independent reviewer must settle ambiguous cases without seeing model identities.
+
+\panel{Common response contract}{Return one entry for each of M, C, L, R and U. For a numeric grade, identify the actor, exposure, episode, supporting sentence IDs and verbatim excerpt. For NE, state the missing fact. Keep qualifications and negations. If there are several issues, retain the most severe one supported within a single episode. Keep candidate records for the verifier. Use only the supplied text.}
+
+\subsection{Balanced accuracy with verified support}
+For dimension $d$, let $N_d$ and $E_d$ denote the sets with an NE and a numeric reference, respectively. Define $b_{id}=1$ when the cited words occur at the claimed location and a blinded reviewer judges that they support the stated party, Bitcoin link and grade. Alternative valid passages may qualify. For a valid NE response require a nonempty reason. Review the quality of these reasons separately. Let $v_{id}$ indicate a structurally valid response. The proposed primary score is
+\begin{align}
+S_d &= \frac{1}{2|N_d|}\sum_{i\in N_d} v_{id}\mathbf{1}\{\hat y_{id}=\NE\}
++\frac{1}{2|E_d|}\sum_{i\in E_d} v_{id} b_{id}\mathbf{1}\{\hat y_{id}=y_{id}\},\label{eq:score}\\
+S&=\frac{1}{5}\sum_{d\in\{M,C,L,R,U\}} S_d .\label{eq:macro}
+\end{align}
+The two strata receive equal weight. A valid all-NE policy scores 0.5, while perfect evidence-backed classification scores 1. If either stratum is missing for any dimension, the full primary score is undefined. Report the support counts and expand the sample prospectively. Secondary measures include evaluability $F_1$, grade error on mutually numeric pairs, numeric coverage, unsupported claims and exact five-signal agreement.
+
+\subsection{Selecting the base model}
+Rank M1--M10 by mean validation $S$ over the prespecified runs. Break exact ties by lower cost per document, then lower 95th-percentile latency and finally the model ID. Let $m^\star$ denote this selection. Keep B1--B3, C and T visible in the same table. Lock the configuration before evaluating the proposed model on new families. Eligibility also requires an audit of citation support, paired robustness checks and complete resource logs. Selection uses fresh validation families. No candidate has received a validation score.
+
+\secpage
+\section{Proposed model with an ordinal evidence verifier}
+\subsection{One episode must support the grade}
+The proposed model $O$ augments $m^\star$ with a small trainable verifier. The fixed language model returns candidate records, each containing one episode, its provisional grade and the sentences it cites. Both the direct baseline and $O$ see the same records. A deterministic check removes candidates with nonexistent sentence IDs or nonliteral excerpts. An invalid response remains a failure. A valid reasoned NE decision is distinct from a failed check.
+
+\noindent\begin{minipage}{\linewidth}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=3.0cm] (x) at (1.7,0) {\textbf{Frozen $m^\star$}\\Episode records};
+\node[box,text width=3.15cm] (v) at (5.78,0) {\textbf{Source check}\\IDs and quotes};
+\node[box,fill=aqua,text width=3.65cm] (h) at (10.12,0) {\textbf{Neural verifier}\\Support and severity};
+\node[box,text width=2.4cm,fill=ink,text=white] (y) at (14.28,0) {\textbf{Decision}\\NE or 0--3};
+\draw[arr] (x)--(v);\draw[arr] (v)--(h);\draw[arr] (h)--(y);
+\node[font=\footnotesize\sffamily,text=bluegrey,align=center] (caption) at (8,-1.23) {The model keeps the winning episode and its original sentence identifiers for each dimension.};
+\end{tikzpicture}
+\captionof{figure}{Proposed inference path. An exact quotation verifies provenance. Its relationship to a risk grade still requires semantic evaluation.}
+\end{minipage}
+
+\subsection{Conditional ordinal probabilities}
+For episode $e$ and risk $d$, concatenate the frozen model's mean hidden state over the cited tokens, a dimension code and the provisional grade indicator into $z_{ed}$. A shared hidden layer $h_{ed}=\tanh(Wz_{ed}+b)$ feeds four sigmoid outputs $a_{ed,k}=\sigma(w_k^\top h_{ed}+b_k)$, $k=0,\ldots,3$. The first estimates whether the episode supports a numeric judgment. Each subsequent head estimates whether the next threshold is met given the preceding thresholds, adapting conditional ordinal regression \cite{corn}.
+\begin{equation}
+q_{ed,k}=\prod_{\ell=0}^{k}a_{ed,\ell},\qquad
+Q_{d,k}=\max_{e}q_{ed,k},\qquad
+\widehat y_d=\max\{k:Q_{d,k}\ge\tau\}.\label{eq:pool}
+\end{equation}
+Use $\max\varnothing=0$ for a pool of probabilities and return NE for an empty set of qualifying grades. If no threshold passes, record the unmet support requirement. For a numeric grade, cite the episode maximizing $q_{ed,\widehat y_d}$, breaking ties by earliest sentence. Tune one common $\tau$ on validation data.
+
+\markline{Why the order of operations matters}
+Since each factor lies in $[0,1]$, $q_{ed,k+1}\le q_{ed,k}$. Taking maxima preserves the order, so each higher grade also clears all lower thresholds. Duplicating a record cannot increase a maximum. For two illustrative episodes with head pairs $(0.95,0.20)$ and $(0.20,0.95)$, the strongest within-episode product is $0.19$. Multiplying separate maxima yields $0.9025$ and would pass a threshold of $0.5$ even though neither episode supports it. The guarantee is algebraic. A wrongly grouped episode can still lead to a false claim.
+
+\markline{Training objective}
+Use episode-level annotations on development families. Fit 32 hidden units and tune the common cutoff over $\{0.3,0.4,0.5,0.6,0.7\}$. Fit the first head on all proposed episodes, including irrelevant ones. Train head $k\ge1$ only for gradable records with reference grade at least $k-1$, using target $\mathbf1\{y_{ed}\ge k\}$ and binary cross-entropy. Document grades alone do not identify these episode labels.
+
+
+\secpage
+\section{Independent evaluation and the decision rule}
+\subsection{Protecting the final comparison}
+Assign every version, translation and derivative story about an episode to a common unit before splitting. Use a chronological sequence of fitting, validation, calibration and independent evaluation. Exclude boundary-crossing families from earlier partitions if their later information could influence fitting. A date that was held out for a market forecast is not automatically an independent test of a text extractor. Reserve the adjudicated evaluation cases before choosing $m^\star$, editing prompts or fitting the verifier.
+
+For stochastic components, pilot at least five seeds and retain every run. Estimate sample size by resampling complete families from the pilot under prespecified effects, preserving sparse grades and the dependence among the five signals. Target 80\% power for the joint comparison, and report the smallest detectable effect when the available sample is fixed. The 40 double readings are a reliability exercise. They do not establish power for fourteen comparisons.
+
+\subsection{Contrasts and uncertainty}
+Let $\mathcal J=\{M_1,\ldots,M_{10},B_1,B_2,B_3,C\}$ and let $\Delta_j=S_O-S_j$. Compute scores on paired documents and average over registered runs. Resample by event family, keeping all five judgments and model outputs together. When adjacent events remain dependent, use time blocks with a dependence length estimated on development data. Recompute both strata and every ratio in Eq.~\eqref{eq:score} inside each replicate \cite{dror}. Report the fraction of replicates missing a required stratum. If support is inadequate, defer the comparison.
+
+Use 10,000 paired draws for percentile intervals and centered bootstrap tests. Check the result with a studentized paired randomization test when the null permits exchange and a joint delta-method test based on family contributions to the score ratios. With inadequate support for these assumptions, report the unverified comparison. Within each procedure $k$, apply Holm's adjustment across the fourteen rivals \cite{holm}. The proposed rule requires, for every $j$,
+\begin{equation}
+\widehat\Delta_j>\delta,\qquad L_{j,95\%}>0,\qquad
+\max_k p^{\mathrm{Holm}}_{jk}<0.05 .\label{eq:win}
+\end{equation}
+Here $L_{j,95\%}$ is the lower endpoint of the paired interval. A proposed margin of $\delta=0.02$ requires a gain of two percentage points in $S$. Set the final margin before scoring. Claiming a population gain above the margin requires inference against $\delta$ itself.
+
+\subsection{Ablations and transfer}
+Compare the direct base, the base with literal checks only, a flat classifier on identical features, and an ordinal head that pools each threshold independently. Use separate multiplicity families for ablations and for the trivial control. Require a gain over T, acceptable calibration or citation reliability, and prespecified limits on development and temporal deterioration. Repeat the main analysis on fixed seed subsets and with evaluability $F_1$ as a secondary endpoint.
+
+A broader claim requires three additional, independently assembled corpora with compatible labels. For each rival, require a higher mean on at least two and no significant loss on any. Different slices of the same stories cannot demonstrate transfer. Until those corpora and reliability tolerances are fixed and evaluated, conclusions remain specific to the tested material.
+
+\secpage
+\section{Validation pilot with three reference models}\label{sec:pilot}
+\subsection{Agreement before adjudication}
+Seventeen English Bitcoin Optech newsletters from July to October 2024 supplied 85 paired judgments under rubric v2. The two forms used different orders. Matching used the frozen version hash and dimension. Reading B involved human review with AI assistance in a conversation containing earlier A decisions. Prior exposure could inflate agreement. These results describe this pairing and cannot establish independent human reliability.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Agreement on the 2024 validation set. Cohen's $\kappa$ contrasts numeric grades with \NE. Mean Jaccard overlap compares cited sentence sets within mutually numeric pairs. Dashes mark undefined quantities.}\label{tab:pairing}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Dimension & Exact & Both \NE & Both numeric & $\kappa$ & Jaccard\\
+\midrule
+Market & 17/17 & 17 & 0 & --- & ---\\
+Counterparty & 16/17 & 13 & 3 & 0.821 & 0.889\\
+Liquidity & 17/17 & 9 & 8 & 1.000 & 0.760\\
+Regulatory & 17/17 & 17 & 0 & --- & ---\\
+Uncertainty & 17/17 & 6 & 11 & 1.000 & 0.750\\
+\midrule
+\textbf{Pooled} & \textbf{84/85} & \textbf{62} & \textbf{22} & \textbf{0.970} & \textbf{0.773}\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+All five labels matched for 16 newsletters. Resampling the 17 provisional families together with their five dimensions gave 95\% percentile intervals of 96.47--100\% for exact agreement and 0.907--1.000 for pooled $\kappa$ (10,000 draws, seed 1701). Grade 1 was the only numeric grade, leaving ordinal reliability undefined. Of 22 jointly graded pairs, 12 cited identical sentence sets, nine overlapped partially and one had no overlap. Removing three pairs where AI located the citations for B raised mean Jaccard overlap from 0.773 to 0.789.
+
+The sole disagreement concerned whether a warning of operational loss established a counterparty obligation. The original records remain fixed. Independent review must address that case and 25 other flagged pairs where agreement on the grade leaves the supporting interpretation open.
+
+\subsection{Structural validity under three decoding conditions}
+After the initial 174 trials, constrained decoding allowed only valid continuations on the same 87 compact inputs. All trials used greedy BF16 decoding on an A100 with a 1,024-token limit. Every window had to pass schema, consistency and literal citation checks.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Counts for the original, compact and constrained conditions, in that order. Each model received the same 29 windows from 17 newsletters.}\label{tab:validation}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Reference & Readable JSON (29) & Valid windows (29) & Valid documents (17)\\
+\midrule
+B1 \quad Qwen2.5-1.5B & 0 / 0 / 8 & 0 / 0 / 8 & 0 / 0 / 1\\
+B2 \quad Llama-3.2-1B & 0 / 16 / 2 & 0 / 0 / 2 & 0 / 0 / 0\\
+B3 \quad Gemma-2-2B & 0 / 28 / 28 & 0 / 1 / 28 & 0 / 0 / 16\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+Only constrained decoding yielded complete documents. Of 87 windows, 38 passed and 49 were truncated, 32 during the market assessment. Literal matches do not establish economic relevance. Micro-$F_1$ awaits adjudication. Neither reading assigned market or regulatory grades, precluding estimation of $S$.
+
+\secpage
+\section{Why completion and evidence quality diverge}
+\subsection{Where the output budget went}
+A replay of all 87 constrained responses reproduced the saved checksums and terminal states. Thirty-two of 49 truncated outputs stopped in the first dimension. The token for the next dimension key starts a new interval. The initial prefix belongs to market risk and the terminal position to the last dimension reached. All intervals together recover the logged output length.
+
+\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[anchor=east,font=\sffamily\small\bfseries,text=ink] at (-.12,2.05) {Qwen};
+\fill[ink] (0.0000,1.780) rectangle (8.0274,2.320);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (4.0137,2.05) {M 58.0\%};
+\fill[sea] (8.0274,1.780) rectangle (10.2248,2.320);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (9.1261,2.05) {C 15.9\%};
+\fill[bluegrey] (10.2248,1.780) rectangle (11.8276,2.320);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (11.0262,2.05) {L 11.6\%};
+\fill[amber] (11.8276,1.780) rectangle (13.0516,2.320);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (12.4396,2.05) {R};
+\fill[mist] (13.0516,1.780) rectangle (13.8500,2.320);
+\node[text=ink,font=\sffamily\scriptsize\bfseries] at (13.4508,2.05) {U};
+\node[anchor=east,font=\sffamily\small\bfseries,text=ink] at (-.12,1.2499999999999998) {Llama};
+\fill[ink] (0.0000,0.980) rectangle (12.1397,1.520);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (6.0699,1.2499999999999998) {M 87.7\%};
+\fill[sea] (12.1397,0.980) rectangle (13.2557,1.520);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (12.6977,1.2499999999999998) {C};
+\fill[bluegrey] (13.2557,0.980) rectangle (13.6187,1.520);
+\fill[amber] (13.6187,0.980) rectangle (13.7246,1.520);
+\fill[mist] (13.7246,0.980) rectangle (13.8500,1.520);
+\node[anchor=east,font=\sffamily\small\bfseries,text=ink] at (-.12,0.44999999999999973) {Gemma};
+\fill[ink] (0.0000,0.180) rectangle (3.6942,0.720);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (1.8471,0.44999999999999973) {M 26.7\%};
+\fill[sea] (3.6942,0.180) rectangle (6.6816,0.720);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (5.1879,0.44999999999999973) {C 21.6\%};
+\fill[bluegrey] (6.6816,0.180) rectangle (9.0966,0.720);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (7.8891,0.44999999999999973) {L 17.4\%};
+\fill[amber] (9.0966,0.180) rectangle (11.5739,0.720);
+\node[text=white,font=\sffamily\scriptsize\bfseries] at (10.3352,0.44999999999999973) {R 17.9\%};
+\fill[mist] (11.5739,0.180) rectangle (13.8500,0.720);
+\node[text=ink,font=\sffamily\scriptsize\bfseries] at (12.7120,0.44999999999999973) {U 16.4\%};
+\end{tikzpicture}
+\captionof{figure}{Share of generated tokens by dimension, in M, C, L, R, U order. Totals are 27,859 for Qwen, 29,040 for Llama and 8,878 for Gemma. In Llama, R and U together account for 485 tokens.}\label{fig:budget}
+\end{minipage}
+
+Forty truncated responses contained a list with at least ten sentence identifiers. None of the 38 complete responses did. Twenty-nine stops occurred within a quotation. These groups overlap. Among the truncated responses, Llama repeated 16 closed episodes exactly within a dimension. Across all responses, the median completed justification was 173.5 characters for Qwen, 57 for Llama and 32 for Gemma. Short justifications alone cannot control the number of evidence items. These post hoc counts do not identify a causal effect of the tokenizer.
+
+\subsection{A zero requires affirmative support}
+Gemma completed 16 newsletters. Its 80 available decisions comprised 29 \NE, 50 zeros and one grade 1. In the valid windows, all 51 numeric exposure fields contained punctuation or a placeholder. Thirty-two of the 50 zero rationales matched an exploratory list of absence phrases. The sole grade 1 concerned market risk, yet the cited sentence documented a software fix. Neither reading identified a market event.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Gemma against each provisional reading. Rows are reference labels. Invalid outputs remain separate. Neither the references nor Gemma used grades 2 or 3.}\label{tab:gemmacross}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule Reading & Label & Predicted \NE & Predicted 0 & Predicted 1 & Invalid & Total\\
+\midrule
+A & \NE &19&39&1&3&62\\
+A & 1 &10&11&0&2&23\\
+B & \NE &20&39&1&3&63\\
+B & 1 &9&11&0&2&22\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+Among valid decisions, exact agreement was 23.75\% with A and 25.00\% with B. The corresponding 95\% percentile intervals were 8.75--41.18\% and 9.41--42.50\%, respectively, using 10,000 shared draws of whole provisional families. Evaluability $\kappa$ was $-0.106$ and $-0.077$. Absolute grade error averaged one on the 11 mutually numeric pairs in each comparison. The references were constant within those pairs, leaving weighted $\kappa$ undefined. No newsletter passed for all three models.
+
+\secpage
+\section{An identifier-based extraction protocol}
+\subsection{Separating selection from transcription}
+The third version asks for five ordered records. Each numeric record specifies a party, event, Bitcoin exposure, grade and ordered sentence identifiers for each episode. The decoder checks the maximum within the dimension. For \NE, the model must state a missing fact. Empty fields and punctuation-only placeholders fail the lexical check. An external projection returns each selected sentence in full, preserving negation and attribution for review. A reviewer must still establish whether that sentence supports the claim.
+
+\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=4.05cm] (x) at (2.23,0) {\textbf{Select}\\Grades and sentence IDs};
+\node[box,fill=aqua,text width=4.05cm] (y) at (8,0) {\textbf{Retrieve}\\Full source sentences};
+\node[box,fill=sand,text width=4.05cm] (z) at (13.77,0) {\textbf{Review}\\Economic support};
+\draw[arr] (x)--(y);\draw[arr] (y)--(z);
+\end{tikzpicture}
+\captionof{figure}{The raw selection and the retrieved evidence remain distinct. Only a completed selection can be projected back to the source.}\label{fig:idselection}
+\end{minipage}
+
+Let $B$ denote the output cap, $D$ the number of dimensions and $r(s)$ a conservative estimate of the tokens needed to close the current record in grammar state $s$. With one position reserved for termination, a candidate at cumulative position $t$ must satisfy
+\begin{equation}
+ t+r(s)\ \leq\ \left\lfloor d(B-1)/D\right\rfloor,\qquad d=1,\ldots,D .
+\end{equation}
+Unused capacity carries forward. A budget intervention, a repeated episode or a title-only citation triggers review. The filter can influence later choices. Flagged records remain in the denominator. A reduced output may still omit essential evidence.
+
+\subsection{CPU measurements without inference}
+The original tokenizers encoded three representations of each completed V2 output. The calculation holds the model-selected fields fixed and excludes the 49 incomplete prefixes. No prediction was repaired. The measured reduction of 47.8\% applies only to those 38 records.
+
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Retokenized output lengths, excluding stop tokens. The last column gives measured V2 generation time over all 29 attempts per model.}\label{tab:wire}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule Reference & Complete & Full JSON & IDs only & Compact arrays & V2 seconds\\
+\midrule
+Qwen & 8 & 6,320 & 4,567 & 3,659 & 873.1\\
+Llama & 2 & 1,325 & 776 & 554 & 528.7\\
+Gemma & 28 & 6,955 & 5,879 & 3,411 & 415.6\\
+\midrule
+Total & 38 & 14,600 & 11,222 & 7,624 & 1,817.3\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+
+Joint prompts used 210,316 input tokens across 87 windows. Separate prompts required 1,050,855 tokens across 435 inputs. A scripted example fit all three caps. Repeating a control word 260 times in each rationale required the 2,048 or 4,096 setting, while 480 repetitions required 4,096. A separate 1,024-token ablation would distinguish the proposed 2,048-token budget from the format change. These simulations preceded the V3.1 campaign reported below.
+
+\secpage
+\section{A closed comparison on 17 newsletters}
+\subsection{Experimental units and provenance}
+The development panel contains 17 newsletters. Long issues occupy multiple windows, so each checkpoint makes 29 calls for one condition. Each call addresses five dimensions jointly. Aggregating the windows yields 85 document--dimension decisions per checkpoint. The three checkpoints share documents and reference readings. Treating the 255 predictions as independent observations would therefore understate sampling uncertainty.
+
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth,height=.335\textheight,keepaspectratio]{v31_01.pdf}\captionof{figure}{From a fixed newsletter panel to matched decisions. The document remains the unit of comparison.}\end{minipage}\end{center}
+The historical ledger contains 174 calls across the two V1 formats and 87 under V2. The V3.1 registry adds 87 attempts and 87 corresponding results, with a recorded end token in every result. The aggregate report contains no retries or exceptions. The archive has a registry, a binding and two encrypted entries per attempt. Aggregate checks reproduce the published counts without exposing individual responses.
+
+Generation used greedy decoding, one sequence per batch, BF16 and a 2,048-token output ceiling. The three pinned revisions identify Qwen2.5-1.5B-Instruct, Llama-3.2-1B-Instruct and Gemma-2-2B-IT. V3.1 changes both output representation and budget. A causal interpretation of either change in isolation would require a separate intervention.
+\secpage
+\subsection{Document completion and the ceiling effect}
+The primary endpoint requires every scheduled window of a newsletter to pass. A valid prefix cannot rescue a document with one failed window. The resulting rates differ from the fraction of valid windows, especially for a checkpoint that completes short newsletters but fails on multi-window documents.
+
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth,height=.335\textheight,keepaspectratio]{v31_02.pdf}\captionof{figure}{Structural completion across the four historical conditions. Each checkpoint has the same opportunity count.}\end{minipage}\end{center}
+Qwen moved from one complete newsletter to 17. Llama moved from zero to 17 and Gemma from 16 to 17. All three thus reached the same endpoint from different baselines. The maximum observable improvement for Gemma was only one newsletter, or 5.88 percentage points.
+
+Let $G_m$ and $L_m$ count gains and losses for checkpoint $m$. The paired effect is $100(G_m-L_m)/17$ percentage points. The exact two-sided test conditions on the discordant documents. Holm adjustment across the three checkpoints gives approximately 0.000061, 0.000046 and 1.000, respectively. A common final rate provides little information about differences in economic interpretation.
+\secpage
+\subsection{Decoding pressure and truncation}
+V2 terminated prematurely on 49 of 87 windows. The corresponding counts were 21, 27 and one. Under V3.1 all windows ended within the allocated budget. The decoder reserves space for unfinished fields and subsequent dimensions. A proposed continuation may be rejected even when it satisfies the current grammatical prefix.
+
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth,height=.335\textheight,keepaspectratio]{v31_03.pdf}\captionof{figure}{Confirmed truncations by checkpoint. The denominators count all scheduled windows.}\end{minipage}\end{center}
+The guard reported budget pressure in 22 Qwen windows, 26 Llama windows and nine Gemma windows. These records remain in the comparison. Removing them would condition on a downstream consequence of the decoding strategy and would preferentially remove demanding inputs.
+
+Literal quotation recovery follows deterministically from valid sentence identifiers. An identifier can point to a real sentence that concerns an unrelated party or a hypothetical outcome. A structural success therefore establishes traceability. Establishing financial support also requires checking the actor, exposure, economic mechanism and status of the event.
+\secpage
+\subsection{Where the label errors occur}
+Reading A assigns insufficient evidence to 62 of 85 decisions. Reading B assigns it to 63. All remaining judgments are grade one. Every model returns an ordinal grade in every cell. Consequently, the recall of insufficient evidence is zero and its precision is undefined because no prediction uses that code.
+
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth,height=.335\textheight,keepaspectratio]{v31_04.pdf}\captionof{figure}{Confusion counts for the two provisional readings. Empty reference rows indicate absent support.}\end{minipage}\end{center}
+Qwen matches 14 judgments under A and 13 under B. Llama matches two under each reading. Gemma matches 17 under each. The corresponding exact rates are 16.47 and 15.29 percent, 2.35 percent and 20.00 percent. These rates measure agreement with provisional readings after exposure to development documents.
+
+A constant abstention rule matches 72.94 percent under A and 74.12 percent under B. It recognizes zero gradable cases. The opposite policy of always assigning a grade also attains binary balanced accuracy of one half. Both extremes demonstrate why a report of exact accuracy alone is inadequate.
+\secpage
+\subsection{Dimension-specific interpretation}
+Market and regulatory risk have no gradable reference observation in this panel. In credit, liquidity and uncertainty, A contributes four, eight and eleven gradable observations. The corresponding B counts are three, eight and eleven. The single reading discrepancy concerns credit. B was AI-assisted with prior exposure to A.
+
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth,height=.335\textheight,keepaspectratio]{v31_05.pdf}\captionof{figure}{Exact matches by dimension. A zero in a cell is an observed match count.}\end{minipage}\end{center}
+Gemma matches 17 of the 23 grade-one decisions under A and 17 of 22 under B. Conditional errors only describe the cases for which both sources assign a severity. Under A the conditional mean absolute errors for Qwen, Llama and Gemma are 0.391, 1.435 and 0.261. A small conditional error may coexist with frequent unsupported assignments.
+
+The lack of grade-zero observations prevents an empirical estimate of correct recognition of documented normality. The absence of grades two and three precludes an assessment of escalation. The next sample must cover these cases without reusing event families from development.
+\secpage
+\subsection{Computation and resource accounting}
+Token counts depend on the vocabulary and on the length of the generated explanation. The three checkpoint runs consumed 210,316 input tokens and generated 138,765 output tokens. All calls, including those with diagnostic flags, contribute to these totals.
+
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth,height=.335\textheight,keepaspectratio]{v31_06.pdf}\captionof{figure}{Prompt and output volume across conditions. Counts are specific to each tokenizer.}\end{minipage}\end{center}
+The model timers sum to 4,357.12 seconds. The session record covers 4,746.17 seconds, leaving about 389 seconds for other operations. At the historical reference rate of 13.1 compute units per hour the generation component alone corresponds to 15.86 units.
+
+Two repetitions of the measured wall time imply approximately 158.2 minutes and 34.54 units. This projection assumes the same platform and workload. Shared model loading may reduce overhead, while the extra evidence field may increase output length. The balance change during the earlier run included another runtime and cannot establish the per-model invoice.
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.94\linewidth,height=.215\textheight,keepaspectratio]{v31_07.pdf}\captionof{figure}{Time and cost per completed document, conditional on a nonzero denominator.}\end{minipage}\end{center}
+\secpage
+\subsection{Paired uncertainty and sensitivity to the denominator}
+The historical analysis draws 17 families with replacement 10,000 times using seed 1701. Each draw preserves all dimensions and both conditions. Circular blocks of two, four and eight consecutive families probe sensitivity to neighboring issues. A replicate lacking a required denominator makes the corresponding interval unavailable.
+
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth,height=.335\textheight,keepaspectratio]{v31_08.pdf}\captionof{figure}{Paired changes in structural completion and exact agreement. The comparison uses the same documents.}\end{minipage}\end{center}
+The 95 percent percentile intervals for changes in document completion are [82.35, 100], [100, 100] and [0, 17.65] percentage points. For Llama every observed pair changes in the same direction, so the empirical distribution collapses. The point interval cannot establish certainty on future families.
+
+Gemma illustrates the distinction between completion and agreement. Its penalized accuracy against A changes from 19/85 to 17/85, a difference of $-2.35$ points with interval $[-22.35,15.29]$. The original valid-only denominator of 80 would answer a different question. Jointly valid subsets are reported as sensitivity analyses.
+\secpage
+\subsection{Silence, normality and the cost of an unsupported grade}
+Gemma emits 16 zeros in V3.1. Ten overlap with insufficient evidence under A and eleven under B. Thus 62.5 percent of its zeros contradict the evidentiary status assigned by A. Conversely, only 10 of the 62 insufficient cases receive zero. The other 52 receive a positive severity.
+
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth,height=.335\textheight,keepaspectratio]{v31_09.pdf}\captionof{figure}{The two conditional proportions reverse the denominator. Both are needed to interpret false stability.}\end{minipage}\end{center}
+The full error partition separates failed generation from disagreement among valid responses. With every V3.1 document complete, the remaining errors belong to the latter category. The next protocol asks whether the wire representation or an explicit decision about evidence changes this behavior.
+
+The original grammar admitted the string NE. Its availability in the schema does not ensure that a model will select it. Token competition under constrained greedy decoding offers one possible mechanism. Document composition, example selection and the ordering of decisions remain plausible alternatives.
+\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=.94\linewidth,height=.215\textheight,keepaspectratio]{v31_10.pdf}\captionof{figure}{Partition of all 85 scheduled decisions for each reading.}\end{minipage}\end{center}
+\secpage
+\section{Numerical Encoding of Insufficient Evidence and Hierarchical Ordinal Risk Classification}
+\subsection{Two interventions in the development panel}
+The development results motivate a controlled change in the representation of evidence. Research on verbalizers examines how labels are expressed in language models \cite{verb}. Grammar-constrained decoding restricts the available continuations \cite{geng4}. Together these observations motivate a test of integer serialization. They provide no evidence that a minus sign will improve a particular checkpoint.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.96\linewidth]{v4b_01.pdf}
+\captionof{figure}{Historical conditions and integer representations.}
+\end{minipage}\end{center}
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\captionof{table}{Reversible coding of document evidence. Only the last four rows have ordinal meaning.}
+\begin{tabularx}{\linewidth}{ccY}
+\toprule Legacy & Integer & Minimum interpretation under the relevant dimension rule\\\midrule
+\NE & $-1$ & A fact required to choose a grade is absent.\\
+0 & 0 & The text documents stability, compliance, performance or resolution.\\
+1 & 1 & An attributable adverse signal meets the first anchor.\\
+2 & 2 & The second anchor is met, such as a confirmed shortfall.\\
+3 & 3 & The highest anchor is met, such as a declared default on an identified obligation.\\\bottomrule
+\end{tabularx}
+\end{minipage}\end{center}
+
+V4-B1 retains the numbered source, episode fields, order and substantive anchors. Integer literals replace all quoted grades, including episode grades. Differences from V3.1 therefore estimate the effect of the full serialization change, including tokenization and grammar. V4-B2 additionally emits $E$ before each decision in the same generation. This explicit gate changes the instructions and output length. The comparison with V4-B1 estimates their joint contribution.
+
+The design draws on selective prediction \cite{select4} and language-model abstention \cite{abst4}. Here the target concerns sufficiency of evidence in a document. A model can be confident that a necessary economic link is absent. No calibrated confidence is inferred from the selected code. Numerical reasoning over financial disclosures \cite{finqa4} motivates maintaining links to source facts. The ordered part of the problem follows the distinction between nominal and ordinal prediction \cite{ord4}.
+
+\secpage
+\subsection{Evidence, ordered severity and traceability}
+For a document $t$ and a dimension $d$ in $\{M,C,L,R,U\}$, let $\mathcal K_{td}$ denote the set of grades whose dimension-specific anchors are supported by at least one episode. Define
+\[
+ E_{td}=\mathbf1\{\mathcal K_{td}\ne\varnothing\},\qquad
+ X_{td}=\begin{cases}-1&E_{td}=0,\\\max\mathcal K_{td}&E_{td}=1.\end{cases}
+\]
+An isolated price lacks a comparison. Explicit stability relative to an earlier close supports zero. A documented adverse change with a comparator can support two, while widespread forced liquidations linked to that change support three. The distinction depends on the reported episode rather than a universal percentage cutoff.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.99\linewidth]{v4b_03.pdf}
+\captionof{figure}{Evidence screening within a single V4-B2 response.}
+\end{minipage}\end{center}
+\panel{Algorithm 1. Extraction and verification}{
+1. For each fixed window, read the numbered sentences and assess each dimension separately.\\
+2. In V4-B2 emit $E$ first. If evidence is insufficient, emit $-1$, a missing fact and an empty list. Otherwise emit a grade from 0 to 3 and at least one episode.\\
+3. Store the original output. Reject inconsistent gates, missing identifiers, unordered citations or a grade different from the maximum episode grade. Reconstruct quotations from source identifiers in a separate view.\\
+4. Require every scheduled window. Record incomplete output as failure. Across valid windows take the highest supported grade, retaining $-1$ if none is gradable.}
+The verifier checks structure and flags suspect rationales. A matching identifier cannot determine whether an economic claim follows from a sentence. The advanced learned verifier remains a separate future experiment. For subsequent forecasting the input is the pair $(E_{td},G_{td})$, where $G_{td}=X_{td}$ when $E_{td}=1$ and is missing otherwise. Generation failure has its own status. No forecasting model was fitted in this phase.
+
+\secpage
+\subsection{Prespecified contrasts and limits of identification}
+The fixed design comprised $2\times3\times29=174$ generations, with no retry and no separate request for the gate. All effects are defined as the later condition minus its comparator. The provisional readings are analyzed separately. The 17 development families have already informed the design.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\captionof{table}{Directional hypotheses. The alternative is the strict complement of each null.}
+\begin{tabularx}{\linewidth}{lP{31mm}Yl}
+\toprule Test & Comparison & Endpoint & Null\\\midrule
+H1 & B1 vs. V3.1 & Recall of $-1$ over all insufficient references & $\Delta\le0$\\
+H2 & B2 vs. B1 & Correct zero rate on documented normality, with H1 recall reported alongside & $\Delta\le0$\\
+H3 & B2 vs. V3.1 & Fraction of insufficient cases assigned any grade 0--3 & $\Delta\ge0$\\
+H4 & B2 vs. V3.1 & Absolute error on common gradable pairs & $\Delta\ge0.25$\\\bottomrule
+\end{tabularx}
+\note{B1 and B2 in this table abbreviate V4-B1 and V4-B2, independently of checkpoint identifiers.}
+\end{minipage}\end{center}
+
+H2 is unidentifiable in this panel. H3 can improve through failures, so a favorable interpretation also requires no decline in document completion. H4 uses a provisional quarter-grade margin, equivalent to one additional one-step error per four decisions. The margin requires independent justification before confirmation. A non-inferiority claim further requires no decline in gradable reference coverage and improved insufficient-evidence recall. A nonsignificant difference alone cannot establish non-inferiority.
+
+One-sided sign randomization enumerates document contributions under symmetry at the null boundary. Holm adjustment at 0.05 includes all 24 planned hypothesis, checkpoint and reading combinations, retaining unavailable slots. Paired percentile intervals use 10,000 family draws with seed 1701. The analysis reports undefined replicates, supported-label macro-F1, full-label availability and the constant abstention control. Nominal agreement uses valid pairs. Severity distances exclude abstentions and failures.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.81\linewidth,height=.215\textheight,keepaspectratio]{v4b_04.pdf}
+\captionof{figure}{Observed reference support before any V4-B inference.}
+\end{minipage}\end{center}
+Independent confirmation requires new episode families, blinded readings, adjudication and coverage of documented normality and higher grades. The following estimates concern the development panel alone.
+
+\secpage
+\section{Results of the numerical and hierarchical conditions}
+\subsection{Structural checks and exact agreement}
+The experiment used frozen pretrained checkpoints, greedy decoding, a batch size of one, BF16 and a maximum of 2,048 new tokens. No weights were updated. Each of the 174 encrypted responses was paired with its reservation and authenticated. Replaying the tokenizers reproduced every message digest, input token digest and decoded response. All windows passed the grammar and ended normally. Each row below therefore represents all 85 decisions. Coverage counts grades from zero to three.
+
+\begin{center}
+\captionof{table}{Development results in percent. Paired entries give A and B. Macro-F1 averages the two supported labels. Balanced accuracy concerns evidence detection.}
+\small
+\begin{tabular}{llrrrr}\toprule
+Model & Format & Exact & Macro-F1 & Balanced & Coverage\\\midrule
+Qwen & V4-B1 & 27.06 / 25.88 & 21.50 / 20.75 & 50.00 / 50.00 & 100\\
+ & V4-B2 & 34.12 / 34.12 & 28.71 / 28.43 & 51.65 / 50.29 & 54.12\\
+Llama & V4-B1 & 3.53 / 3.53 & 6.67 / 6.82 & 50.00 / 50.00 & 100\\
+ & V4-B2 & 12.94 / 12.94 & 15.28 / 15.49 & 50.00 / 50.00 & 100\\
+Gemma & V4-B1 & 14.12 / 14.12 & 16.67 / 16.90 & 50.00 / 50.00 & 100\\
+ & V4-B2 & 11.76 / 10.59 & 16.67 / 15.25 & 50.00 / 50.00 & 100\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.96\linewidth]{closed08.pdf}
+\captionof{figure}{Counts for reading A. Only insufficient evidence and low risk occur in the reference. Each panel contains 85 decisions.}
+\end{minipage}\end{center}
+Qwen under V4-B1 recovered every low-risk grade while grading all insufficient cases. Screening reversed this trade-off. Under A, ten of 23 low-risk cases received an abstention and nine received the highest grade. Among the 62 insufficient cases, 16 received that highest grade. An ungrounded alert and a missed exposure have different implications for a risk analyst.
+
+\secpage
+\subsection{Paired inference and identification}
+Integer coding alone produced zero change in abstention recall for every checkpoint (H1). Neither reading contained a documented zero, leaving H2 unidentified. Qwen with screening reduced the grade rate on insufficient evidence from 100\% to 53.23\% for A and 53.97\% for B (H3). The reductions were 46.77 percentage points (95\% interval 25.37 to 68.33) and 46.03 points (24.99 to 67.24). Both one-sided probabilities were 0.000977 before adjustment and 0.02344 after Holm correction. Document completion remained unchanged. The intervals excluded zero for circular blocks of two, four and eight families. Neither other checkpoint abstained.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.97\linewidth]{closed13.pdf}
+\captionof{figure}{Change relative to V3.1. The right panel marks the noninferiority margin of 0.25. Each Qwen severity comparison lost its denominator in one of 10,000 draws. The points remain estimable.}
+\end{minipage}\end{center}
+H4 failed its joint requirements throughout. On the 13 common ordinal pairs for A, Qwen's MAE increased from 0.46 to 1.69. On 12 pairs for B it rose from 0.50 to 1.67. Llama reduced MAE by 0.65 and 0.68 respectively but failed to improve abstention recall (adjusted $p=0.0752$ for both severity tests). Gemma's errors increased. Weighted ordinal agreement and five-class macro-F1 remain unavailable because the only observed severity was one.
+
+\subsection{Computational cost and interpretation}
+The A100 session used 40 GB hardware. Generation took 940 and 1,410 seconds for Qwen, 1,009 and 1,092 for Llama, and 1,716 and 2,114 for Gemma in B1 and B2 respectively. Throughput ranged from 21.0 to 54.5 output tokens per second. The archive interval including storage was 9,029 seconds. The account balance declined by 35.88 compute units including previous attempts. The provider did not itemize those attempts.
+
+\section{Discussion}
+Qwen's 34.12\% agreement (paired-family bootstrap interval 17.65--50.59\% for each reading) comes entirely from abstentions. Constant abstention achieves 72.94\% and 74.12\% with zero graded coverage. Constant grade one yields 27.06\% and 25.88\%. Constant grades zero, two and three never match. The gate recovered some silence but gave little discrimination beyond chance on the binary task.
+\subsection{The cost of treating silence as safety}
+A model that assigns a zero to every omitted risk would turn a technical newsletter into evidence of safe custody, sufficient liquidity and regulatory compliance. The inverse mistake also matters. Returning NE throughout the historical check produces 76.47\% agreement while discarding every numeric signal. A balanced score directly exposes the second error. Requiring an attributable passage for each zero also makes the first error visible to reviewers.
+
+The actual cost of the two errors can differ. A false default report can demand immediate investigation, while a missed reduction in depth may be most relevant when a position is large. For that reason the reporting table should retain the five separate dimension scores, confusion matrices and counts of missed grades 2 and 3. An aggregate gain that comes entirely from one dimension has a narrower use than a gain spread across all five.
+
+\subsection{From document evidence to a daily record}
+For each target date, let $\mathcal F_t$ contain eligible story families and retain a single version per family under the chosen update policy. For a numeric decision write $e_{fd}=1$ and otherwise $e_{fd}=0$. One transparent daily summary is
+\begin{equation}
+A_t=\mathbf1\{|\mathcal F_t|>0\},\qquad
+n_{td}=\sum_{f\in\mathcal F_t}e_{fd},\qquad
+X_{td}=\max_{f\in\mathcal F_t:\ e_{fd}=1}\widehat y_{fd}.
+\end{equation}
+Leave $X_{td}$ missing when $n_{td}=0$. Keeping the masks separates a day with no text, a day with text but no evidence for $d$, and an observed zero. The maximum preserves ordinal meaning, although more stories create more opportunities for a high score. A downstream study should compare against publication counts alone and examine sensitivity to first appearances and later revisions.
+
+\subsection{Limitations}
+The 17 newsletters now form a development set. The two readings are provisional and prior exposure limits their independence. A window may omit context available to a reader. Investigators have already inspected their outcomes. The English bodies with timed access come from a technical newsletter in this snapshot. This limits claims about market journalism. The absence of grades zero, two and three prevents estimation of their recall. Finally, a verifier can reject an unsupported episode but cannot recover evidence that the base model never proposed. Record retrieval recall separately from verification accuracy.
+
+\section{Conclusion}
+English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. On the 2024 newsletters, constrained decoding raised the valid window count from one to 38 out of 87. Truncation limited coverage at the document level. Gemma assigned zero 50 times. In 39 of these cases both readings found insufficient evidence. V3.1 completed all 87 windows and missed every insufficient-evidence decision. Integer coding preserved the failure. Only Qwen with explicit screening reduced unsupported grading, at the cost of all correct low-risk grades. The next study should diversify the adjudicated sample before comparing ten candidates. The proposed verifier requires independent judgments and adequate coverage of each dimension. Model selection and the effect on financial forecasting remain open questions.
+
+\Needspace{10\baselineskip}
+\linespread{1.015}\selectfont
+\section*{Data, code and review status}
+\noindent The \href{https://github.com/jassan-bit/LLMtextual_2026}{project repository} contains the model register, the annotation manual, aggregate results and analysis code. The constrained outputs and traces were archived before the repository became public. Access now follows repository visibility. Reader forms and full source documents remain excluded. The original data are subject to source-specific access conditions. A replication using the complete archive must match the input hashes. The data audit uses only timing and inventory fields from the later corpus. No independent reference labels for the candidate comparison are reported.
+
+\noindent\term{Use of AI.} AI assisted with historical labels, reading B, citation alignment, provisional discrepancy review, drafting, code and numerical checks. The proposed rubric, author list and conclusions require human review before submission.
+
+\begingroup
+\small
+\setlength{\bibsep}{3.3pt}
+\begin{thebibliography}{19}
+\bibitem{voyager} Voyager Digital Ltd., \href{https://www.prnewswire.com/news-releases/voyager-digital-provides-market-update-301575492.html}{Voyager Digital provides market update}, company release distributed by PR Newswire, 27 June 2022.
+\bibitem{baur} D.G. Baur, T. Dimpfl, The volatility of Bitcoin and its role as a medium of exchange and a store of value, Empirical Economics 61 (2021) 2663--2683. \doi{10.1007/s00181-020-01990-5}.
+\bibitem{moore} T. Moore, N. Christin, Beware the middleman: Empirical analysis of Bitcoin-exchange risk, Financial Cryptography and Data Security (2013) 25--33. \doi{10.1007/978-3-642-39884-1_3}.
+\bibitem{book} M. Schnaubelt, J. Rende, C. Krauss, Testing stylized facts of Bitcoin limit order books, Journal of Risk and Financial Management 12 (2019) 25. \doi{10.3390/jrfm12010025}.
+\bibitem{law} B.D. Feinstein, K. Werbach, The impact of cryptocurrency regulation on trading markets, Journal of Financial Regulation 7 (2021) 48--99. \doi{10.1093/jfr/fjab003}.
+\bibitem{ucry} B.M. Lucey, S.A. Vigne, L. Yarovaya, Y. Wang, The cryptocurrency uncertainty index, Finance Research Letters 45 (2022) 102147. \doi{10.1016/j.frl.2021.102147}.
+\bibitem{sentivent} G. Jacobs, V. Hoste, SENTiVENT: Enabling supervised information extraction of company-specific events in economic and financial news, Language Resources and Evaluation 56 (2022) 225--257. \doi{10.1007/s10579-021-09562-4}.
+\bibitem{pei} J. Pei, S. Vadlamannati, L.-K. Huang, D. Preotiuc-Pietro, X. Hua, Modeling and detecting company risks from news, NAACL Industry Track (2024) 63--72. \doi{10.18653/v1/2024.naacl-industry.6}.
+\bibitem{finben} Q. Xie et al., \href{https://proceedings.neurips.cc/paper_files/paper/2024/hash/adb1d9fa8be4576d28703b396b82ba1b-Abstract-Datasets_and_Benchmarks_Track.html}{FinBen: A holistic financial benchmark for large language models}, NeurIPS 37 (2024).
+\bibitem{eraser} J. DeYoung et al., ERASER: A benchmark to evaluate rationalized NLP models, ACL (2020) 4443--4458. \doi{10.18653/v1/2020.acl-main.408}.
+\bibitem{kat} A. Senkevich, Katelabs, \href{https://huggingface.co/datasets/katelabs/crypto-news-scored}{Crypto headlines scored at ingestion}, February--April 2026, snapshot \texttt{e0e0eea}. Only timestamped headline data were considered for coverage.
+\bibitem{optech} Bitcoin Optech, \href{https://github.com/bitcoinops/bitcoinops.github.io/tree/06250597562490acdd997d61c534f3a2532481f8/_posts}{Newsletter publication archive}, English and French versions, snapshot \texttt{0625059}.
+\bibitem{doj} US Department of Justice, \href{https://www.justice.gov/news}{News and press releases}, historical archive of English-language releases.
+\bibitem{wordscores} M. Laver, K. Benoit, J. Garry, Extracting policy positions from political texts using words as data, American Political Science Review 97 (2003) 311--331. \doi{10.1017/S0003055403000698}.
+\bibitem{agreement} R. Artstein, M. Poesio, Inter-coder agreement for computational linguistics, Computational Linguistics 34 (2008) 555--596. \href{https://aclanthology.org/J08-4004/}{ACL Anthology}.
+\bibitem{cohen} J. Cohen, Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit, Psychological Bulletin 70 (1968) 213--220. \doi{10.1037/h0026256}.
+\bibitem{corn} X. Shi, W. Cao, S. Raschka, Deep neural networks for rank-consistent ordinal regression based on conditional probabilities, \href{https://arxiv.org/abs/2111.08851}{arXiv:2111.08851}, version 5 (2023).
+\bibitem{dror} R. Dror, G. Baumer, S. Shlomov, R. Reichart, The hitchhiker's guide to testing statistical significance in natural language processing, ACL (2018) 1383--1392. \doi{10.18653/v1/P18-1128}.
+\bibitem{holm} S. Holm, A simple sequentially rejective multiple test procedure, Scandinavian Journal of Statistics 6 (1979) 65--70. \href{https://www.jstor.org/stable/4615733}{JSTOR 4615733}.
+\bibitem{verb} T. Thaminkaew et al., Label-Aware Automatic Verbalizer for Few-Shot Text Classification in Mid-To-Low Resource Languages, ACL Student Research Workshop (2024). \doi{10.18653/v1/2024.acl-srw.19}.
+\bibitem{geng4} S. Geng, M. Josifoski, M. Peyrard, R. West, Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning, EMNLP (2023). \doi{10.18653/v1/2023.emnlp-main.674}.
+\bibitem{select4} Y. Geifman, R. El-Yaniv, SelectiveNet: A Deep Neural Network with an Integrated Reject Option, ICML, PMLR 97 (2019) 2151--2159. \url{https://proceedings.mlr.press/v97/geifman19a.html}.
+\bibitem{abst4} N. Madhusudhan et al., Do LLMs Know When to NOT Answer? Investigating Abstention Abilities of Large Language Models, COLING (2025). \url{https://aclanthology.org/2025.coling-main.627/}.
+\bibitem{finqa4} Z. Chen et al., FinQA: A Dataset of Numerical Reasoning over Financial Data, EMNLP (2021). \doi{10.18653/v1/2021.emnlp-main.300}.
+\bibitem{ord4} E. Frank, M. Hall, A Simple Approach to Ordinal Classification, ECML (2001). \doi{10.1007/3-540-44795-4_13}.
+\end{thebibliography}
+\endgroup
+\end{document}
