@@ -1,0 +1,16 @@
+code,definition,method
+E01,falso positivo de evidencia,matrix
+E02,falso negativo de evidencia,matrix
+E03,confusión entre NE y cero,matrix
+E04,riesgo técnico frente a económico,blind review
+E05,fraude frente a liquidez,blind review
+E06,volumen frente a precio,blind review
+E07,acusación frente a sentencia,blind review
+E08,pérdida realizada frente a incertidumbre,blind review
+E09,sobreestimación ordinal,matrix
+E10,subestimación ordinal,matrix
+E11,segmento citado inexistente,blind review
+E12,cita existente irrelevante,blind review
+E13,justificación contradictoria,blind review
+E14,agregación incorrecta,blind review
+E15,error atribuible a segmentación,blind review
