@@ -1,0 +1,11 @@
+{
+  "edition": "D1-R1",
+  "date": "2026-12-17",
+  "algorithm": "RSA-OAEP-3072 SHA256 MGF1-SHA256",
+  "label": "D1-v1",
+  "spki_der_sha256": "1c0165e3033b454464459eb47cb3f5b3470cfb38d50e5fa855e464428a5fa542",
+  "envelope_sha256": "8659eaa76b5cd1be18be7f786cced451bc1242d52d387266d7f6f5949a937663",
+  "manifest_sha256": "005ca155bb7a76c0ac798cad79900948ad7c5c03c66998c2209700e4721a27c9",
+  "package_sha256": "22d17a668f18324e970115deed5c89e6c10a57c907fc5f98d65a91e7e70dce77",
+  "independent_restore_at_issue": "pending"
+}
