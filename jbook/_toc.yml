@@ -282,3 +282,4 @@ parts:
     - file: d1-concordancia
     - file: d1-ampliacion
     - file: d1-independencia
+    - file: d1-diversidad
