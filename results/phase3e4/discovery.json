@@ -1,0 +1,92 @@
+[
+  {
+    "title": "June 24, 2024",
+    "url": "https://www.mtgox.com/img/pdf/20240624_announcement_en.pdf",
+    "query": "site:mtgox.com repayment bitcoin creditors 2024 before:2025-01-01",
+    "state": "single overlapping repayment series"
+  },
+  {
+    "title": "July 24, 2024",
+    "url": "https://www.mtgox.com/img/pdf/20240724_aeedf9f1-7f27-40ec-ad70-26d2811167a5_announcement_en.pdf",
+    "query": "site:mtgox.com repayment bitcoin creditors 2024 before:2025-01-01",
+    "state": "single overlapping repayment series"
+  },
+  {
+    "title": "July 5, 2024",
+    "url": "https://www.mtgox.com/img/pdf/20240705_01_announcement_en.pdf",
+    "query": "site:mtgox.com repayment bitcoin creditors 2024 before:2025-01-01",
+    "state": "single overlapping repayment series"
+  },
+  {
+    "title": "July 16, 2024",
+    "url": "https://www.mtgox.com/img/pdf/20240716_c63b18e5-6a79-4f24-9c1c-3dbd74dc6f78_announcement_en.pdf",
+    "query": "site:mtgox.com repayment bitcoin creditors 2024 before:2025-01-01",
+    "state": "single overlapping repayment series"
+  },
+  {
+    "title": "Bitcoin’s Long-Term Compounding Effects",
+    "url": "https://www.nydig.com/research/bitcoins-long-term-compounding-effects",
+    "query": "site:nydig.com bitcoin volatility market depth before:2025-01-01",
+    "state": "not recovered"
+  },
+  {
+    "title": "Research Weekly - Bitcoin in Risk-Off Markets",
+    "url": "https://www.nydig.com/research/bitcoin-in-risk-off-markets",
+    "query": "site:nydig.com bitcoin volatility market depth before:2025-01-01",
+    "state": "not recovered"
+  },
+  {
+    "title": "Is Bitcoin Really Frictionless?",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2016/03/is-bitcoin-really-frictionless/",
+    "query": "site:bis.org OR site:newyorkfed.org bitcoin liquidity uncertainty before:2025-01-01",
+    "state": "review only"
+  },
+  {
+    "title": "The Bitcoin–Macro Disconnect - FEDERAL RESERVE BANK of NEW YORK",
+    "url": "https://www.newyorkfed.org/research/staff_reports/sr1052",
+    "query": "site:bis.org OR site:newyorkfed.org bitcoin liquidity uncertainty before:2025-01-01",
+    "state": "review only"
+  },
+  {
+    "title": "Announcing the Successful Resolution of Earn | Gemini",
+    "url": "https://www.gemini.com/blog/announcing-the-successful-resolution-of-earn",
+    "query": "site:gemini.com earn creditors distribution bitcoin June before:2025-01-01",
+    "state": "previous URL"
+  },
+  {
+    "title": "The Weekly Hash - December 16 - 20 - Kraken Blog Kraken Blog",
+    "url": "https://blog.kraken.com/crypto-education/market-reports/the-weekly-hash-december-16-20",
+    "query": "site:kraken.com \"Mt. Gox\" creditors distribution 2024 before:2025-01-01",
+    "state": "not recovered"
+  },
+  {
+    "title": "2022 Year In Review - Part 2 - Bitfinex blog",
+    "url": "https://blog.bitfinex.com/announcements/bitfinexs-2022-year-in-review-part-2/",
+    "query": "site:blog.bitfinex.com \"withdrawals\" \"resumed\" bitcoin before:2025-01-01",
+    "state": "review only"
+  },
+  {
+    "title": "BTC Holds Its Range Under Pressure - Bitfinex blog",
+    "url": "https://blog.bitfinex.com/bitfinex-alpha/btcs-floor-holds-as-bear-window-closes/",
+    "query": "site:blog.bitfinex.com \"withdrawals\" \"resumed\" bitcoin before:2025-01-01",
+    "state": "outside"
+  },
+  {
+    "title": "Contagion Report, June 2022",
+    "url": "https://blog.bitmex.com/wp-content/uploads/2022/07/BM_Pro_Contagion_Report_2022_06-2.pdf",
+    "query": "site:blog.bitmex.com bitcoin \"withdrawals\" processing before:2024-01-01",
+    "state": "review only"
+  },
+  {
+    "title": "Private Digital Cryptoassets as Investment? Bitcoin Ownership and Use in Canada, 2016-2021",
+    "url": "https://www.bankofcanada.ca/wp-content/uploads/2022/10/swp2022-44.pdf",
+    "query": "site:bankofcanada.ca bitcoin price volatility 2022 before:2025-01-01",
+    "state": "review only"
+  },
+  {
+    "title": "Financial System Review—2022 - Bank of Canada",
+    "url": "https://www.bankofcanada.ca/2022/06/financial-system-review-2022/",
+    "query": "site:bankofcanada.ca bitcoin price volatility 2022 before:2025-01-01",
+    "state": "review only"
+  }
+]
