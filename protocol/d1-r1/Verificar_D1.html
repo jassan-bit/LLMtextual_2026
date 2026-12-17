@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprobar el respaldo de D1-R1</title>
+<style>
+body{max-width:620px;margin:5vh auto;padding:1rem;background:#edf4f7;color:#15334a;font:17px/1.5 system-ui}
+article{padding:6%;background:white;border-radius:18px}small{font-weight:bold;color:#006555}
+h1{line-height:1.15}input,button{font:inherit;display:block;box-sizing:border-box;width:100%;padding:10px;border:1px solid #708494;border-radius:8px;margin:5px 0 16px}
+button{background:#006555;color:white;cursor:pointer}button:disabled{opacity:.5}output{font-weight:bold}
+</style><article><small>LLM TEXTUAL 2026 · D1-R1</small>
+<h1>Comprueba tu respaldo</h1>
+<p>Abre esta página en Chrome o Edge sin conexión. Selecciona los archivos de tu equipo. La prueba se realiza en memoria y no guarda ni muestra claves o respuestas.</p>
+<label>1. Archivo personal PRIVADO_D1_R1.json<input id="personal" type="file" accept=".json"></label>
+<label>2. Sobre recibido sobre_R1.bin<input id="envelope" type="file" accept=".bin"></label>
+<label>3. Paquete Datos_R1.zip sin descomprimir<input id="data" type="file" accept=".zip"></label>
+<label>4. Frase que usaste para crear el archivo privado<input id="pw" type="password" autocomplete="off"></label>
+<button id="run">Comprobar recuperación</button><output id="status" role="status"></output></article>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), web=crypto.subtle, enc=new TextEncoder(), dec=new TextDecoder();
+const un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const check=x=>{if(!x) throw Error()};
+async function sha(b){
+ return Array.from(new Uint8Array(await web.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+}
+// Read only expected, stored entries. Nothing is extracted to disk.
+function stored(bytes,names){
+ const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.length);
+ const u16=i=>view.getUint16(i,true),u32=i=>view.getUint32(i,true);
+ const files=new Map();
+ let pos=0;
+ for(const name of names){
+   check(u32(pos)===0x04034b50 && u16(pos+6)===0 && u16(pos+8)===0);
+   const n=u32(pos+18),start=pos+30,end=start+u16(pos+26);
+   check(n===u32(pos+22) && dec.decode(bytes.subarray(start,end))===name);
+   const offset=end+u16(pos+28);
+   pos=offset+n;
+   check(pos<=bytes.length);
+   files.set(name,bytes.subarray(offset,pos));
+ }
+ check(u32(pos)===0x02014b50);
+ return files;
+}
+async function verify(){
+ const personal=el('personal').files[0],env=el('envelope').files[0],data=el('data').files[0];
+ check(personal.size<10000 && env.size===384 && data.size<6000000);
+ const v=JSON.parse(await personal.text());
+ check(v.format==='D1-R1');
+ const k=await web.importKey('raw',enc.encode(el('pw').value),'PBKDF2',false,['deriveKey']);
+ el('pw').value='';
+ const aes=await web.deriveKey({name:'PBKDF2',salt:un(v.salt),iterations:600000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt']);
+ const raw=new Uint8Array(await web.decrypt({name:'AES-GCM',iv:un(v.iv),additionalData:enc.encode(v.pub)},aes,un(v.box)));
+ let priv;
+ try{priv=await web.importKey('pkcs8',raw,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt'])}finally{raw.fill(0)}
+ check(priv.algorithm.modulusLength===3072);
+ const keys=new Uint8Array(await web.decrypt({name:'RSA-OAEP',label:enc.encode('D1-v1')},priv,await env.arrayBuffer()));
+ try{
+   check(keys.length===96);
+   const buf=new Uint8Array(await data.arrayBuffer());
+   check(await sha(buf)==='22d17a668f18324e970115deed5c89e6c10a57c907fc5f98d65a91e7e70dce77');
+   const files=stored(buf,['SHA256SUMS','A.enc','B.enc','link.enc','records.enc','forms.zip','gate.json']);
+   const manifest=files.get('SHA256SUMS');
+   check(await sha(manifest)==='005ca155bb7a76c0ac798cad79900948ad7c5c03c66998c2209700e4721a27c9');
+   for(const line of dec.decode(manifest).trim().split('\n')){
+     const [digest,name]=line.split(/\s+/);
+     check(await sha(files.get(name))===digest);
+   }
+   const forms=stored(files.get('forms.zip'),Array.from({length:50},(_,i)=>'D1-B-'+String(i+1).padStart(3,'0')+'.enc'));
+   const imported=await Promise.all([0,32,64].map(i=>web.importKey('raw',keys.subarray(i,i+32),'AES-GCM',false,['decrypt'])));
+   for(const [name,b] of [...files,...forms]){
+     if(!name.endsWith('.enc'))continue;
+     const key=imported[name==='link.enc'?2:(name==='A.enc'||name==='records.enc')?0:1];
+     new Uint8Array(await web.decrypt({name:'AES-GCM',iv:b.subarray(0,12),additionalData:enc.encode(name)},key,b.subarray(12))).fill(0);
+   }
+ }finally{keys.fill(0)}
+}
+el('run').onclick=async()=>{
+ el('run').disabled=true;
+ el('status').textContent='Comprobando…';
+ try{await verify();el('status').textContent='Restauración y autenticación correctas.'}
+ catch{el('status').textContent='No se pudo verificar la restauración y autenticación.'}
+ finally{el('pw').value='';el('run').disabled=false}
+};
+</script></html>

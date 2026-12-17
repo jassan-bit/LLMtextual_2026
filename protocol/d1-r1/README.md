@@ -23,3 +23,11 @@ python scripts/d1_r1_restore.py RUTA_EXTERNA/PRIVADO_D1_R1.json RUTA_EXTERNA/sob
 ~~~
 
 B sigue sin iniciar. Para administrar B, trasladar los seis archivos y SHA256SUMS de R1 a una carpeta privada nueva, extraer allí los 50 objetos cifrados del ZIP y usar next_form con la clave B de R1 y requested=True sólo a petición expresa. No mostrar la correspondencia ni A. Registrar el intervalo respecto al cierre histórico y por separado la exposición durante la reconstrucción, el posible recuerdo y la asistencia efectiva. El control de fecha original se conserva como referencia histórica. No hay mínimo de espera. Mantener los registros posteriores de B en la misma edición. Revisar las incidencias de citas sólo después del cierre y antes de adjudicar sin mirar las predicciones.
+
+## Verificación local del paquete inicial
+
+Desde la raíz, ejecuta `python scripts/d1_r1_package.py Datos_R1.zip` para reunir los seis archivos congelados y el manifiesto de R1 en un ZIP sin compresión. El programa comprueba la huella del paquete y exige un destino nuevo. Guarda el ZIP fuera del entorno temporal. Incluye los formularios en blanco cifrados. Las respuestas posteriores de B necesitarán su propio respaldo incremental.
+
+Después de recibir el sobre de la pareja RSA de 3072 bits creada con el asistente, descarga [Verificar_D1.html](Verificar_D1.html). Ábrelo sin conexión en Chrome o Edge y selecciona localmente el JSON privado, el sobre y Datos_R1.zip sin extraer. Introduce la frase sólo en esa página. El verificador recupera las claves en memoria, comprueba el paquete, el manifiesto, los seis hashes y autentica 54 objetos mediante Web Crypto. Descarta el contenido sin interpretarlo. No exporta archivos. Conserva el sobre y los datos por separado de la frase. Comunica sólo el resultado.
+
+El ensayo técnico con una pareja efímera en Node Web Crypto aceptó el paquete correcto y rechazó frase errónea, sobre alterado, paquete alterado y clave de formularios incorrecta. Queda pendiente la comprobación independiente en Windows. Tras confirmarla se podrá usar el [mensaje de continuidad](Continuidad_B.txt) en un contexto separado con acceso seguro al mismo almacenamiento. No iniciar B sin solicitud expresa.

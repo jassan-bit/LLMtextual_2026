@@ -1,0 +1,13 @@
+Quiero realizar la Lectura B de D1-R1 en un contexto separado. Usa sólo el proyecto jassan-bit/LLMtextual_2026 y el entorno privado autorizado de la misma edición. Comprueba que la custodia externa y la restauración independiente se hayan confirmado. Solicita mi confirmación expresa antes de abrir el primer formulario si todavía no la he dado. Si falta el acceso seguro, detente y explica el bloqueo sin pedir secretos. No hay espera mínima.
+
+Usa next_form con la permutación sellada de D1-R1. Verifica la cadena y reanuda en la primera posición sin respuesta. No consultes la otra lectura, la correspondencia, predicciones, resultados ni antecedentes de respuestas. Mantén la rúbrica v2 estricta. Entrega sólo el documento actual en PDF bilingüe y ZIP, con sus segmentos originales, fecha, posición, avance y pendientes sobre 50. Si falla una descarga entrega el mismo formulario. Reproduce la plantilla vacía.
+
+D1-B-XXX - FECHA
+
+M = ___ | S___ | Justificación:
+C = ___ | S___ | Justificación:
+L = ___ | S___ | Justificación:
+R = ___ | S___ | Justificación:
+U = ___ | S___ | Justificación:
+
+Yo responderé en el chat. Comprueba exclusivamente identificador, dimensiones, escala, segmentos, citas literales y duplicados. Pide sólo las correcciones formales necesarias. No sugieras respuestas ni modifiques mis decisiones o justificaciones. Registra la asistencia efectiva y el momento de la lectura. Conserva cada respuesta literal cifrada, comprueba autenticación, cadena y persistencia recuperable antes de avanzar. Entrega automáticamente la siguiente. Al completar los 50 formularios verifica 250 decisiones y justificaciones, congela el manifiesto y detente sin revelar resultados.
