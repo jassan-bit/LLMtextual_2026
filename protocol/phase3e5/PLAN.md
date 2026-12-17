@@ -1,0 +1,15 @@
+# Fase 3E.5 · 17 de diciembre de 2026
+
+Base 60ece20fb840e57001a7909647401256ea76842d. Mantener D1, los paneles protegidos, la rúbrica v2, S y los dos formatos V4-B. Solo CPU. Sin inferencia ni decisiones humanas. No aceptar contratos ni contactar editores. Aplicar la conciliación conservadora y los once controles de 3E.4. Las admisiones requieren texto íntegro fechado, verificable, en inglés, posibilidad de uso bilingüe e independencia documentada. Revisión asistida por IA. Los datos ausentes permanecen desconocidos. Revisar licencias en cada documento y separar material de terceros, datos y elementos gráficos.
+
+## Adquisición por índices
+
+Población de ampliación propuesta dentro de los comunicados y análisis institucionales en inglés de 2015–2024. Consultar primero los índices históricos accesibles de GOV.UK (noticias), Federal Reserve Board, FTC, SEC, EIA y ECB. Priorizar editores que permiten reutilización de texto propio. Consultar por archivo anual, API pública o sitemap. Términos en título o índice: bitcoin, bitcoins, BTC, cryptoasset, cryptocurrency, crypto-asset, virtual currency, digital asset, crypto. Excluir eventos de calendario, traducciones, anexos, opiniones de terceros y URL registradas. No procesar cuerpos de reservas. Si falla el índice, conservar el hueco y usar búsquedas dirigidas fuera del marco. Respetar el acceso permitido y las pausas por servidor. Ordenar por mención explícita BTC primero, luego SHA-256 de URL dentro de editor y año. Hasta seis por emisor-año y 40 por emisor en esta tanda. Rotar por posición, año descendente, emisor y huella. Cerrar la lista antes de procesar cuerpos. No reemplazar fallos ni alterar la selección por resultados. Revisar rendimiento y elegibilidad antes de repetir.
+
+## Descubrimiento dirigido
+
+Consultar fuentes primarias de plataformas, organismos y bancos centrales para 2015–24. Buscar bitcoin o BTC junto a market depth, spread, liquidity, withdrawals, resumed, deposits, stable, repayment, redemption, price, volatility o uncertainty. Hasta cinco referencias por emisor, priorizando emisores nuevos, fecha verificable y orden SHA de URL en empates. Si la URL ya pertenece al índice se conserva allí. Conservar estas pistas separadas hasta comprobar permisos y dependencia. No añadir búsquedas a la muestra probabilística.
+
+## Revisión y decisión
+
+Revisar en bloques los 279 pendientes y 77 retenidos. Reaplicar las alertas a las familias, diferenciar versiones, boletines repetidos, fórmulas institucionales y nexos sustantivos. Prevalece la cuarentena ante riesgos de exposición no resueltos. Una alerta resuelta vuelve a revisión si hay controles desconocidos. Agrupar por acontecimiento y retener la primera versión admisible, desempate por SHA-256. Emisor-año es solo una sensibilidad. Registrar productividad por URL sin contar nuevamente el inventario anterior. Si las vías enumerables compatibles se agotan, documentar las restricciones y la decisión de alcance que requeriría la alternativa. No sortear sin al menos 100 familias y cierre del marco. No cambiar el instrumento ni los criterios de enriquecimiento de 3E.4.
