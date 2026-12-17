@@ -1,4 +1,10 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
+## E2.1 · Auditoría y simulaciones en CPU
+
+[Protocolo](protocol/e21/README.md) · [Libro de 225 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Paneles](results/e21/panels.csv) · [Simulaciones](results/e21/means.csv) · [Decisiones documentales](results/e21/relations.csv) · [Código](src/e21)
+
+E2 permanece inactivo. La edición descargable incluye el PDF histórico. Las secciones siguientes documentan etapas anteriores.
+
 
 ## E2 · Generalización fuera de muestra
 

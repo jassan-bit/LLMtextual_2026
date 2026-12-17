@@ -1,0 +1,20 @@
+{
+  "python": "3.12.16",
+  "packages": {
+    "scipy": "1.17.0",
+    "tokenizers": "0.22.2",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "transformers": "4.57.6",
+    "cryptography": "50.0.0"
+  },
+  "docs": 50,
+  "segments": 1700,
+  "windows": 59,
+  "B1": "matched E1, all boundaries and input hash",
+  "B2": "pending",
+  "B3": "pending",
+  "runtime": false
+}

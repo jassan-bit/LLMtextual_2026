@@ -1,0 +1,53 @@
+doc,span,episode,role
+D1-001,S023,"LDK pago asíncrono, ampliación posterior de invoice requests",C
+OP-321,S056,"LDK pago asíncrono, ampliación posterior de invoice requests",C
+D1-002,S035,"RBF por defecto, seguimiento de la configuración",C
+OP-315,S095,"RBF por defecto, seguimiento de la configuración",C
+D1-002,S039,"LDK BIP353, resolución DNS tras soporte de mensajes",C
+OP-324,S063,"LDK BIP353, resolución DNS tras soporte de mensajes",C
+D1-003,S032,aceptación de ephemeral dust tras propuesta,C
+D1-001,S009,aceptación de ephemeral dust tras propuesta,C
+D1-003,S037,xpay usa askrene como antecedente,D
+OP-316,S085,xpay usa askrene como antecedente,D
+D1-003,S036,ofertas habilitadas tras incorporación al estándar,C
+OP-323,S046,ofertas habilitadas tras incorporación al estándar,C
+D1-004,S024,consulta sobre ColliderScript ya descrito,D
+D1-003,S019,consulta sobre ColliderScript ya descrito,D
+D1-004,S048,mejora del solver askrene,C
+OP-316,S085,mejora del solver askrene,C
+D1-005,S026,corrección propuesta de timewarp Zawy-Murch,C
+OP-316,S004,corrección propuesta de timewarp Zawy-Murch,C
+D1-006,S096,IPC minero como ejemplo de interfaz,D
+OP-323,S023,IPC minero como ejemplo de interfaz,D
+D1-007,S374,libsecp256k1 versión 0.6.0,B
+D1-001,S017,libsecp256k1 versión 0.6.0,B
+D1-007,S385,John Law y protocolo OPR,B
+D1-002,S004,John Law y protocolo OPR,B
+D1-007,S322,"Strnad, sitio de transacciones signet",B
+D1-003,S014,"Strnad, sitio de transacciones signet",B
+D1-007,S306,lenguaje symbll y marcas de monedas,B
+D1-004,S016,lenguaje symbll y marcas de monedas,B
+D1-007,S125,propuesta de corrección de timewarp,B
+D1-005,S026,propuesta de corrección de timewarp,B
+D1-007,S100,divulgación de Wasabi,B
+D1-006,S019,divulgación de Wasabi,B
+D1-007,S068,vulnerabilidad Newbery y Uttarwar,B
+OP-310,S025,vulnerabilidad Newbery y Uttarwar,B
+D1-007,S235,ChillDKG Ruffing y Nick,B
+OP-312,S004,ChillDKG Ruffing y Nick,B
+D1-007,S246,Hyperion de Delgado,B
+OP-314,S043,Hyperion de Delgado,B
+D1-007,S250,reconstrucción de bloques compactos y estudio de propagación,B
+OP-315,S052,reconstrucción de bloques compactos y estudio de propagación,B
+D1-007,S087,descubrimiento de timewarp en testnet4,B
+OP-316,S004,descubrimiento de timewarp en testnet4,B
+D1-007,S319,"Kolobov, fondo OP_CAT de un millón",B
+OP-319,S009,"Kolobov, fondo OP_CAT de un millón",B
+D1-007,S344,pagos desconectados de Schroder,B
+OP-321,S009,pagos desconectados de Schroder,B
+D1-007,S339,presentación de Shielded CSV,B
+OP-322,S030,presentación de Shielded CSV,B
+D1-007,S372,parámetros de assumeUTXO,B
+OP-323,S012,parámetros de assumeUTXO,B
+D1-007,S092,vulnerabilidad de consenso btcd,B
+OP-324,S028,vulnerabilidad de consenso btcd,B

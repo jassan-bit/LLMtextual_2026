@@ -98,7 +98,7 @@ def verify(data,n):
 
 
 def build(previous,dest=BUNDLE):
-    check(hashlib.sha256(previous.read_bytes()).hexdigest() in (PREVIOUS,'f0bd7664714f0eab27bb60b7cd0d642291e8f7cef4c7d29fff5c46ec0fe7fe8b','bd783837a6342909177f20e5abaae0f5d61b69d682f0616c10d3c85aa3abb847','a9014951e780126c37496b39159950d68fda1b6a02c70f9e650431184ac104f5','808d49dcc809bb756404b2884b307bd921aeb210858c59873584a0363c2a4e0a','42350e416183e801ce33dcd37c57272e232cb3a9a315977e12618d76ae3389c5'),'Unexpected base edition')
+    check(hashlib.sha256(previous.read_bytes()).hexdigest() in (PREVIOUS,'cc83da713a2c38a0fc4d4c25be0066049d5a5b37fb5bfd8677feeaefd66c7c74','f0bd7664714f0eab27bb60b7cd0d642291e8f7cef4c7d29fff5c46ec0fe7fe8b','bd783837a6342909177f20e5abaae0f5d61b69d682f0616c10d3c85aa3abb847','a9014951e780126c37496b39159950d68fda1b6a02c70f9e650431184ac104f5','808d49dcc809bb756404b2884b307bd921aeb210858c59873584a0363c2a4e0a','42350e416183e801ce33dcd37c57272e232cb3a9a315977e12618d76ae3389c5'),'Unexpected base edition')
     toc=yaml.safe_load((BOOK/'_toc.yml').read_text())
     pages=[toc['root']]+[f['file'] for p in toc['parts'] for f in p['chapters']]
     n=len(pages)-8
@@ -121,7 +121,7 @@ def build(previous,dest=BUNDLE):
         for f in sorted(files):
             check('..' not in f and not f.startswith('/'),f)
             if f=='llm_bitcoin.pdf':
-                result[f]=(ROOT/'paper'/'LLM_textual.pdf').read_bytes()
+                result[f]=prev.read(f)  # Only the previously published article is distributed with this edition.
             elif f.startswith('_static/') and Path(f).stem in STATIC:
                 prefix,body=prev.read(f).decode().split('=',1)
                 obj=json.loads(body.strip().rstrip(';'))

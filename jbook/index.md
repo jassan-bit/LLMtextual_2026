@@ -1,4 +1,8 @@
 # Riesgo de Bitcoin en noticias
+La edición descargable incluye el PDF histórico de 32 páginas. La ampliación de E2.1 se documenta en los capítulos 201–225.
+
+
+[E2.1](e1-201.md) · [Potencia](e1-206.md) · [Costos](e1-223.md) · [Estado](e1-225.md)
 
 [E2](e1-185.md) · [Potencia](e1-193.md) · [Costos](e1-196.md) · [Estado](e1-200.md)
 
