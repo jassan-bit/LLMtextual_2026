@@ -208,7 +208,14 @@ def next_form(v,k,out,response=None,provenance=None,*,requested=False):
     gate=json.loads((v/'gate.json').read_text())
     # D1 amendment 2026-12-17. Preserve the sealed historical schedule.
     check(requested is True,'explicit researcher request required')
-    check(digest(v/'gate.json')=='60dfcf5ac52354bd30ff663629bd48998d3e198d2e6b1969a2476caa8d6b24c0','historical gate')
+    signature=digest(v/'gate.json')
+    if signature=='9b67c3c0d7e14d0a54d0990513823d298dad47a4c430d67365a15af0c40c8b91':
+        check(digest(v/'SHA256SUMS')=='005ca155bb7a76c0ac798cad79900948ad7c5c03c66998c2209700e4721a27c9','R1 manifest')
+        for line in (v/'SHA256SUMS').read_text().splitlines():
+            expected,name=line.split()
+            check(digest(v/name)==expected,'R1 artifact')
+    else:
+        check(signature=='60dfcf5ac52354bd30ff663629bd48998d3e198d2e6b1969a2476caa8d6b24c0','historical gate')
     check(digest(RUBRIC)==gate['rubric'],'rubric')
     key=(k/'B.key').read_bytes()
     packet=recover(key,v/'B.enc')

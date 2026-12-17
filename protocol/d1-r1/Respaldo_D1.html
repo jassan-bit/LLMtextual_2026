@@ -1,0 +1,55 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Respaldo local · D1-R1</title>
+<style>
+body{margin:auto;max-width:620px;background:#eff4f7;color:#102e43;padding:5vh 5vw;font:17px/1.5 system-ui}article{background:white;padding:6%;border-radius:16px}small{color:#0b6559;font-weight:700}h1{line-height:1.2;margin:12px 0}input,button{display:block;box-sizing:border-box;width:100%;font:inherit;padding:11px;border-radius:8px;margin:6px 0 16px}button{background:#144665;border:0;color:white;cursor:pointer}button:disabled{opacity:.4;cursor:auto}input{border:1px solid #8098a8}#publico{background:#006555}strong{color:#81370e}p{margin:12px 0}
+</style><article>
+<small>LLM TEXTUAL 2026 · D1-R1</small>
+<h1>Guarda tu respaldo en Windows</h1>
+<p>Esta página funciona sin conexión en Chrome o Edge. Genera dos archivos en tu equipo. Usa una frase larga y única que puedas conservar en tu gestor de contraseñas.</p>
+<label>Frase de al menos 16 caracteres<input type="password" autocomplete="new-password" id="pw"></label>
+<label>Repite la frase<input type="password" autocomplete="new-password" id="rep"></label>
+<button id="privado">1. Crear y guardar mi archivo privado</button>
+<p><strong>Conserva PRIVADO_D1_R1.json y la frase. No los envíes a nadie.</strong> Guarda otra copia privada en un lugar seguro.</p>
+<label>2. Selecciona de nuevo el archivo privado para comprobar que se guardó en tu equipo.
+<input id="file" type="file" accept=".json"></label>
+<button id="publico" disabled>3. Comprobar y descargar PUBLICA_D1_R1.txt</button>
+<p id="msg" role="status">Envía por el chat únicamente PUBLICA_D1_R1.txt para completar el respaldo. No cierres esta página hasta descargar ambos archivos.</p>
+</article>
+<script>
+const $=id=>document.getElementById(id), enc=new TextEncoder(), web=crypto.subtle;
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))), un=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));
+const alg={name:'RSA-OAEP',hash:'SHA-256'};
+function save(name,data){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/octet-stream'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)}
+async function derive(salt){
+ const p=$('pw').value;
+ if(p.length<16||p!==$('rep').value)throw Error('phrase');
+ const k=await web.importKey('raw',enc.encode(p),'PBKDF2',false,['deriveKey']);
+ return web.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+}
+$('privado').onclick=async()=>{
+ $('privado').disabled=true;
+ try{
+ const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),k=await derive(salt);
+ const pair=await web.generateKey({...alg,modulusLength:3072,publicExponent:new Uint8Array([1,0,1])},true,['encrypt','decrypt']);
+ const pub=b64(await web.exportKey('spki',pair.publicKey));
+ const box=await web.encrypt({name:'AES-GCM',iv,additionalData:enc.encode(pub)},k,await web.exportKey('pkcs8',pair.privateKey));
+ save('PRIVADO_D1_R1.json',JSON.stringify({format:'D1-R1',salt:b64(salt),iv:b64(iv),pub,box:b64(box)}));
+ $('msg').textContent='Selecciona el archivo que acabas de guardar en el paso 2. La comprobación se hace dentro de tu equipo.'
+ }catch(e){$('privado').disabled=false;$('msg').textContent='Verifica que las frases coincidan y tengan al menos 16 caracteres. Abre el archivo descargado en Chrome o Edge.'}
+};
+$('file').onchange=()=>{$('publico').disabled=!$('file').files.length};
+$('publico').onclick=async()=>{
+ try{
+ const f=$('file').files[0];if(f.size>10000)throw Error();
+ const v=JSON.parse(await f.text());if(v.format!=='D1-R1')throw Error();
+ const pk=await web.decrypt({name:'AES-GCM',iv:un(v.iv),additionalData:enc.encode(v.pub)},await derive(un(v.salt)),un(v.box));
+ const priv=await web.importKey('pkcs8',pk,alg,false,['decrypt']),pub=await web.importKey('spki',un(v.pub),alg,false,['encrypt']);
+ const test=crypto.getRandomValues(new Uint8Array(32)),spec={name:'RSA-OAEP',label:enc.encode('D1-v1')};
+ if(b64(await web.decrypt(spec,priv,await web.encrypt(spec,pub,test)))!==b64(test))throw Error();
+ save('PUBLICA_D1_R1.txt','-----BEGIN PUBLIC KEY-----\n'+v.pub.match(/.{1,64}/g).join('\n')+'\n-----END PUBLIC KEY-----\n');
+ $('msg').textContent='Comprobación correcta. Adjunta solo PUBLICA_D1_R1.txt en el chat. El respaldo se completa cuando recibas la confirmación del sellado.';$('pw').value=$('rep').value='';
+ }catch(e){$('msg').textContent='No se pudo comprobar. Revisa la frase y selecciona tu archivo privado original.'}
+}
+</script></html>
