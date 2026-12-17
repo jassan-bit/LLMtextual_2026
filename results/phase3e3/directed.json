@@ -1,0 +1,106 @@
+[
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/understanding-centralized-exchange-liquidity-data",
+    "day": "2023-10-19",
+    "title": "Understanding Centralized Exchange Liquidity.",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/moving-markets-liquidity-and-large-sell-orders",
+    "day": "2024-08-29",
+    "title": "Moving markets: liquidity and large sell orders",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/etf-anticipation-triggers-volatility",
+    "day": "2024-01-08",
+    "title": "ETF Anticipation Triggers Volatility",
+    "stream": "directed_only",
+    "within_line": false
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/btc-etfs-impact-on-spot-market-structure",
+    "day": "2024-06-27",
+    "title": "BTC ETFs’ Impact on Spot Market Structure",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/the-10-charts-that-defined-2023",
+    "day": "2023-12-21",
+    "title": "The 10 Charts That Defined 2023",
+    "stream": "directed_only",
+    "within_line": false
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/a-cheatsheet-for-bid-ask-spreads",
+    "day": "2023-06-01",
+    "title": "A Cheatsheet for Bid Ask Spreads",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/the-binance-effect",
+    "day": "2023-04-20",
+    "title": "The Binance Effect.",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/the-crypto-liquidity-concentration-report",
+    "day": "2023-09-07",
+    "title": "The Crypto Liquidity Concentration Report.",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/q2-crypto-liquidity-update",
+    "day": "2023-06-15",
+    "title": "Q2 Crypto Liquidity Update.",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/bybits-push-for-dominance",
+    "day": "2024-06-24",
+    "title": "Bybit’s push for dominance",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/bitcoin-cant-stop-climbing",
+    "day": "2024-03-11",
+    "title": "Bitcoin Can’t Stop Climbing.",
+    "stream": "directed_only",
+    "within_line": true
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/tusd-depegs-after-losing-top-use-case",
+    "day": "2024-01-22",
+    "title": "TUSD Depegs After Losing Top Use Case.",
+    "stream": "directed_only",
+    "within_line": false
+  },
+  {
+    "source": "Kaiko",
+    "url": "https://www.kaiko.com/resources/bitcoin-halving-is-here",
+    "day": "2024-04-22",
+    "title": "Bitcoin Halving Is Here.",
+    "stream": "directed_only",
+    "within_line": false
+  }
+]
