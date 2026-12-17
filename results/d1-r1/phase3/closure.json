@@ -1,0 +1,19 @@
+{
+  "version": "D1-R1-ADJ-v1",
+  "state": "FROZEN",
+  "utc": "2026-12-17T19:47:44.967924+00:00",
+  "documents": 50,
+  "dimensions": 5,
+  "paired": 250,
+  "human_reviews": 54,
+  "common": 196,
+  "pre_sha256": "f49923f2237a07a07e9064aa916b687a107a97c24097ca1f38cd6407088c791d",
+  "manifest_sha256": "82cae03abe8513351aa2e21e8ab82f95f5c8df640879142b2be4647a32d84356",
+  "ciphertext_sha256": "cfd712a4cac1819a33f8d319e03f8d07b5d66eaf267479f5a0722cd260b98b12",
+  "rubric": "b6b32fd34ecba052e075971fd75d16129511f370169a1ae64909a753e1bce13e",
+  "source_A": "c702a42053a1af80c857f0ba2ba08ed819f028373e3109caa5508dda7591e8a2",
+  "source_B": "feb8ec6f69ea72ca19ffaed0729426a05c231dd98bc89d3445fc2037238e4e33",
+  "last": "6c6ff9c765246f35c2886d3659de3facd536d725bc7f70e51b549dddca80f9be",
+  "score_S": null,
+  "reason": "No numerical liquidity cases. Human reference only. No inference."
+}
