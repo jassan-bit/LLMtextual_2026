@@ -1,0 +1,9 @@
+# Permisos por actividad · 17 de diciembre de 2026
+
+[Tabla de permisos](permissions.csv). Revisión operativa para una investigación académica. La región es orientativa. Las condiciones de cada versión y jurisdicción prevalecen. La página de evidencia puede ser una política de alcance parcial, una norma o un enlace sin texto recuperable, según la columna scope.
+
+**Compatibilidad del flujo local**. A indica compatibilidad documentada del texto propio bajo las exclusiones indicadas. B exige condiciones adicionales, autoría o autorización por pieza. C indica alcance indeterminado. D señala incompatibilidad del flujo íntegro tal como está, salvo autorización específica. La aceptación de nuevas obligaciones queda pendiente del investigador.
+
+**Actividades**. P significa permitido dentro del alcance de la fila, B condicionado, A requiere autorización, R restringido y U sin verificación suficiente. La atribución es la regla del proyecto en todas las filas. Los permisos para contenido de dominio público se interpretan para texto gubernamental original, nunca para todo lo alojado en el dominio. En procesamiento informático, B indica una valoración condicional sobre la reutilización del texto y no una cláusula expresa que mencione modelos. Respetar políticas de acceso, privacidad, cuotas y robots. U en modelos externos impide suponer derechos de transmisión o retención. No se usaron servicios de inferencia.
+
+Las columnas aggregate y metadata se refieren solo a recuentos propios, hechos bibliográficos mínimos y localizadores permitidos. Las fuentes con uso incierto no se redistribuyen. Separar datos y bases protegidas, gráficos, tablas, fotos, adjuntos y citas de terceros. Un permiso para lectura personal o extractos no habilita el PDF íntegro. Las políticas consultadas son actuales y no prueban qué términos regían años atrás. Se requiere reevaluación al seleccionar el texto definitivo.
