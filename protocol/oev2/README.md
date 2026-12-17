@@ -1,0 +1,85 @@
+# OEV-V2 y revisión de eventos
+
+Análisis exploratorio en CPU del 16 de diciembre de 2026. No modifica [S ni los desempates](../route63/selection_v3.md), las [ablaciones](../oev/README.md) o la muestra congelada. Se preservan las 522 inferencias históricas. No se abrieron referencias D1. No hay predicciones de candidatos, ganador, familias admitidas ni evidencia de utilidad para VaR.
+
+## Evidencia documental y derechos
+
+Las 977 huellas SHA-256 coinciden con el registro local y las secuencias S son contiguas. La coincidencia con una huella local no certifica autenticidad del editor. [Auditoría](../../results/oev2/audit.json) y [estados](../../results/oev2/states.csv). Se heredan las comprobaciones y restricciones del [marco de adquisición](../feasibility/README.md). Identificador, idioma, permiso declarado, publicación, captura, título, expediente, entidades por patrones y coincidencias previas permanecen en el entorno privado. La primera captura sólo acredita disponibilidad en ese instante. El orden por frecuencia de verbos es una pista falible de evento principal y secundarios. No sustituye la lectura semántica. No se ha establecido disponibilidad de traducciones, independencia de eventos, exhaustividad de permisos ni elegibilidad histórica para pronósticos.
+
+El filtro de 835 textos usa TF-IDF y MinHash, proximidad latente, coincidencia de expediente, versión y contenido canónico. Un grafo ampliado de advertencias contiene 1.949 aristas y 260 componentes. Sus nodos son registros. Se usa como alerta de contaminación, nunca para asignación automática. En 188 grupos aparecen vínculos externos y en 12 puntos de articulación internos. El enlace completo con distancia 1−coseno y corte 0,15 detecta 77 grupos heterogéneos. El mayor reúne 81 textos, con 57 bloques y similitud mínima 0,060. Un expediente legal puede incluir múltiples cambios y un boletín puede mezclar acontecimientos ajenos. Unir por conectividad o dividir por distancia sin adjudicar ambos extremos sesgaría el panel.
+
+Las 408 alertas incluyen boletines, posibles multieventos, correcciones y enlaces entre años. Los otros cuatro representantes son provisionales. El comando de revisión muestra únicamente alertas y sus vecinos, permite leer por ID y guarda decisiones acumulativas fuera de Git. No cambia etiquetas ni admite familias. Antes de asignar cualquier fila se debe conciliar cada evento, traducción, exposición, versión, derecho de uso y hora, y aplicar la puerta de src/oev/eligibility.py. Una familia que cruza cortes se excluye de la evaluación independiente. Priorizar puentes y fechas de frontera.
+
+[Consultas](queries.csv) y [pistas por dominio](leads.csv). Se encontraron 62 enlaces distintos después de retirar parámetros y anclas. Son pistas, incluso si proceden de empresas, EDGAR, bancos o trabajos académicos. No se presumen permisos de reproducción de terceros. Se limitaron las capturas adicionales a páginas institucionales y comunicados públicos seleccionados de [CFTC](https://www.cftc.gov/WebPolicy/index.htm) y [Federal Reserve](https://www.federalreserve.gov/disclaimer.htm). Se excluyen textos completos, ilustraciones y material ajeno de la distribución. Otros permisos permanecen pendientes. [Once capturas](../../results/oev2/supplement.csv) incluyen siete menciones de Bitcoin. [Tres](../../results/oev2/overlap.csv) ya constaban en protocol/oev/urls.txt. Cuatro son nuevas frente a esa lista y pueden repetir hechos. Ninguna se sumó al marco. Persiste la concentración estadounidense. No se incorporaron fuentes empresariales al corpus aprobado.
+
+## Tiempo y control de omisiones
+
+[Horas por escenario](../../results/oev2/hours.csv). A 160 palabras/minuto y diez minutos de registro, la lectura completa media toma 49,36 minutos. En tercios se añaden dos minutos por episodio, dos episodios en cada dimensión de desarrollo por pasada. La doble lectura de 300 documentos implica 600 formularios, 3.000 decisiones y 560,23 horas. Con 20 % de relecturas aleatorias completas serían 360 formularios, 1.800 decisiones y 336,14 horas. Suponer lectura del 40 % del texto reduce la proyección a 218,07. No se midieron tiempos reales.
+
+El selector puntúa cada segmento por dimensiones léxicas presentes, Bitcoin y marcadores económicos o contraevidencia. Retiene el 20 % superior más 10 % aleatorio de lo descartado, redondeando hacia arriba. Sobre los 412 representantes esto conserva el 38,49 % del volumen de palabras y proyecta 215,09 horas antes de revisiones adicionales. La segunda lectura aleatoria es íntegra. Si hace falta completar todos los documentos, la proyección vuelve a 336,14 horas sin contar duplicación del trabajo, traducción o adjudicación. El porcentaje de palabras no mide sensibilidad.
+
+Antes de evaluar el selector, sortear en desarrollo una muestra íntegra por fuente, longitud y periodo con probabilidades registradas. Ocultar la selección de segmentos durante la lectura completa. Fijar eventos, oraciones de apoyo y contraevidencia, y registrar casos que requieren varias oraciones. Comparar recuperación por segmento y por episodio completo, además de los falsos NE. Auditar negativos con las probabilidades reales de inclusión después del redondeo. Usar intervalos por familia y ponderación por diseño. La función sensitivity calcula la fracción no ponderada de citas recuperadas. No existe todavía referencia humana completa independiente para estimarla. Preservar lectura completa en ausencia de evidencia y en prueba hasta validación. No se han generado respuestas humanas.
+
+La opción de 150 documentos con 30 segundas lecturas completas supone 180 formularios, 900 decisiones y 168,07 horas antes de adjudicar. La diferencia de 392,16 horas frente al plan inicial también refleja reducir la muestra. A igual tamaño de 300, el ahorro teórico por revisión parcial completa es 40 %. No se ha aprobado ninguna reducción ni nivel de auditoría. Documentar quién anota, asistencia de IA, separación y adjudicación. Si repite la misma persona, el acuerdo es intraevaluador.
+
+## Formulación y diagnóstico
+
+[Antecedentes y diferencias](literature.csv). No se han verificado cuartiles. Se distinguen las consultas web de las fichas heredadas. La contribución candidata es evaluar por separado la decisión selectiva, la evidencia por episodio y el costo de remitir casos. Las técnicas ordinales, la temperatura, la moda y el rechazo tienen antecedentes.
+
+Para episodio e, cabeza j y temperatura positiva, usar a_ej = sigmoid(logit(h_ej)/T). Sea q_ej el producto de las cabezas 0 a j y Q_j el máximo entre episodios. El núcleo de V1 se mantiene. La puerta inicial trata evaluabilidad y el resto modela gravedad condicional. V1 umbraliza Q a 0,5 y remite si la distancia mínima cae por debajo de 0,10. El producto puede reducir las colas aun con soporte individual moderado. El primer factor no convierte NE en gravedad. Ninguna distancia numérica incluye NE.
+
+**Proposición de coherencia.** Para factores en [0,1], q_e,j+1 ≤ q_ej por multiplicación. El máximo puntual conserva esa desigualdad. El vector (1−Q0,Q0−Q1,Q1−Q2,Q2−Q3,Q3) tiene componentes no negativas cuya suma telescópica es uno. Una penalización multiplicativa por contradicción también conserva el orden si cada factor ajustado permanece en [0,1]. Sin indicadores independientes se fija penalización cero. Agregar E episodios requiere O(4E) tiempo y cuatro máximos con procedencia en una implementación incremental. El código vectorizado conserva la matriz completa.
+
+**Límite probabilístico.** Si dos episodios independientes tienen probabilidad 0,6 de aportar evidencia, la unión tiene probabilidad 0,84 y el máximo sigue siendo 0,6. Por ello la envolvente es un puntaje coherente, sin garantía de calibración como unión. La dependencia entre episodios no es identificable a partir de sus marginales. Un umbral nunca observado tampoco queda determinado por datos de ajuste que omiten grados. El ajuste se detiene si faltan clases.
+
+V2 elige la mayor masa con desempate por primer índice. Usa un umbral de confianza en la cuadrícula de 0 a 0,80 en pasos de 0,02. Minimiza errores a costo unitario más remisiones a costo 0,50 con cobertura de validación al menos del 80 %. En empate usa el umbral menor. Para masas condicionales verdaderas la moda minimiza el error cero-uno porque elegir j cuesta en esperanza 1−m_j. Con costo de revisión c conviene responder cuando la masa máxima supera 1−c. Esta propiedad no garantiza maximizar S. Para S con proporción NE π, bajo verificación perfecta, el crédito condicional se compara entre m_NE/(2π) y m_g/[2(1−π)] por grado. Con citas imperfectas el numerador numérico requiere probabilidad conjunta de grado y respaldo. No se cambió el criterio ni se adoptó esa variante. Los costos y la prevalencia deben justificarse fuera de D3.
+
+La ausencia documentada requiere motivo. La revisión por baja confianza y la extracción inválida no reciben crédito. U es una dimensión financiera separada. verify recibe comprobaciones externas de validez y conserva el identificador del episodio con cola máxima para el grado. La procedencia no demuestra respaldo semántico. El control de contradicción simulado modifica objetivos sin entregar la respuesta al sistema. No se impone una garantía conformal sin intercambiabilidad ni se entrena un selector adicional sin datos.
+
+## Experimento sintético y controles
+
+[Datos por semilla](../../results/oev2/synthetic.csv.gz), [medias](../../results/oev2/metrics.csv) y [fallos de ajuste](../../results/oev2/failures.csv). Tres tamaños de ajuste, diez semillas y diez condiciones. Cada corrida separa 200 casos de calibración, 200 de validación y 1.000 de prueba por condición. El ruido reemplaza el 15 % de las etiquetas de ajuste en expectativa, con posible coincidencia. Las condiciones de ruido y base comparten prueba para comparar ajustes. Los tres episodios por documento en multi comparten 65 % de varianza de atributos. La etiqueta de documento es el grado máximo entre episodios con soporte. En extracción se descarta aproximadamente el 15 % y se perturban rasgos por separado. La validación sintética de 200 episodios no demuestra que diez familias reales basten. No se usaron notas D1.
+
+Se conserva el diagnóstico regularizado de 32 unidades y penalización 0,001. Un modelo logístico acumulativo también es un CLM. El segundo usa probit. CORAL tiene pendientes compartidas. CORN y los dos verificadores usan el mismo ajuste condicional. T sólo se aplica a los verificadores. Las tasas se promedian por semilla. Penalized mantiene inválidos y remisiones en el denominador. Accuracy y risk son condicionales. Macro-F1 usa las cinco clases. MAE y kappa cuadrático excluyen NE por ambos lados. AURC promedia riesgos de prefijos válidos. Brier y ECE de diez intervalos emplean masas de clase antes de revisión. El tiempo mide CPU en este entorno y puede variar.
+
+Native reproduce la política de cada brazo. Full mantiene todas las extracciones válidas. Matched retiene exactamente 700 por prueba por orden de confianza sin observar etiquetas. Common_mode aplica la misma moda y confianza en todos los brazos. La columna proxy sólo balancea los dos tipos de referencia en un problema artificial sin citas. Nunca reemplaza S.
+
+En la base con 800 episodios, V1 y V2 pasan de 41,76 a 82,29 % de cobertura nativa y de 25,25 a 45,40 % de aciertos penalizados. Entre decisiones aceptadas la exactitud cae de 60,46 a 55,17 %. A cobertura igualada la exactitud sube de 48,90 a 58,61 %, pero los aciertos sobre todas las referencias numéricas bajan de 19,20 a 12,74 %. Al compartir la moda, V1 y V2 son idénticos. El enlace logístico alcanza 59,56 %. No se ha probado superioridad arquitectónica.
+
+## Sensibilidad y límites de decisión
+
+[Asignaciones](../../results/oev2/plans.csv), [escenarios](../../results/oev2/sensitivity.csv), [efecto detectable aparente](../../results/oev2/detectable.csv) y [soporte bootstrap](../../results/oev2/boot.csv). La distribución por tercios se compara con desarrollo del 30 % limitado a 60. No se optimizan particiones sobre resultados. Simulaciones de 1.000 paneles por configuración, con trayectorias compartidas por efecto. El 45 % de los vectores de evaluabilidad comparte un uniforme. Los pares temporales comparten fuente y choque de ±0,06. Una fuente del 20 % se toma en aproximadamente 44 % de los bloques enriquecidos, con probabilidades relativas de diseño. La tasa de acierto comparte un uniforme entre candidatos en el 60 % de las celdas. Se prueban ganancias hasta 25 puntos y ambas prevalencias del estudio previo.
+
+Por celda, Horvitz-Thompson estima totales sumando valores divididos por probabilidad de inclusión. Si se conoce el tamaño poblacional de celda puede dividirse por él. Hájek divide por la suma de los pesos de los miembros de esa celda. La simulación usa razones de Hájek y varianza por bloques de dos familias tras linealizar cada celda. Se requieren probabilidades positivas. El redondeo del último bloque impar y las celdas minúsculas limitan la aproximación. En un diseño de dos fases se deben multiplicar probabilidades de ambas fases. La asignación de Neyman requiere estimar dispersión fuera de prueba. Los paneles secuenciales y la eliminación se conservan en el [análisis previo](../feasibility/README.md). La selección adaptativa sólo sería admisible para buscar casos de desarrollo. Modelos jerárquicos requieren replicación dentro de fuentes y fechas y una comprobación explícita de sensibilidad a las distribuciones previas.
+
+A 100 familias escasas, sin enriquecimiento, 15 % carece de soporte y Holm con la aproximación normal arroja 22,6 % de error familiar bajo nula. El enriquecimiento baja esas cifras a 1,8 y 13,8 %. El IC de la pareja fija se evalúa sólo cuando es estimable. D3 es una aproximación marginal de pareja fija y no una segunda prueba sobre D2. Una diferencia observada mayor que 0,02 y significancia frente a cero definen éxito operacional. Las potencias y mínimos aparentes no son tamaños válidos para confirmación.
+
+Una comprobación adicional usa 20 paneles independientes por tamaño y 10.000 remuestreos por panel y esquema. Al fijar perfiles multivariados de evaluabilidad sobreviven las celdas presentes, pero los perfiles únicos quedan inmóviles y se pierde variación de composición. Con 300 familias se observan 5,85 perfiles unitarios en promedio. El experimento mide conservación de denominadores, no validez de intervalos. No se aprueba ese cambio. Se mantiene el bootstrap emparejado original, las 45 comparaciones con Holm, bloques temporales y los límites de soporte.
+
+## Ejecución y recursos
+
+[Registro](../../results/oev2/registry.csv). Las licencias, revisiones, arquitecturas, acceso declarado y parámetros coincidieron en el momento de la consulta. El contexto procede del registro anterior. M3, M5 y M6 siguen restringidos. Los otros siete verifican hash del tokenizador y vuelta de cinco JSON sintéticos simplificados. No se probó generación restringida ni se descargaron pesos. Congelar pesos, plantilla, esquema y precisión antes de inferencia. Mantener el mismo protocolo para todos. S y sus desempates por costo, p95 e ID no cambian. La prueba futura debe quedar intacta hasta congelar ganador, verificador, calibración y ablaciones.
+
+[Costos hipotéticos](../../results/oev2/gpu.csv) y [memoria](../../results/feasibility/memory.csv). Se conservan el perfil de longitudes y supuestos de velocidad anteriores, 25 % de margen y once cargas. La L4 BF16 excede el presupuesto teórico para M5. No se utilizó GPU ni Colab. No se sincronizaron señales con rendimientos. Un estudio VaR requerirá disponibilidad causal, origen rodante y pruebas de excepciones.
+
+En una instalación de reproducción con los requisitos de OEV, pandas, SciPy, scikit-learn, Matplotlib, PyMuPDF, NetworkX, datasketch, BeautifulSoup y pytest, desde la raíz del repositorio, se pueden regenerar los diagnósticos en una carpeta de trabajo limpia. Los tiempos de CPU varían. No ejecutar sobre archivos publicados que se deban conservar.
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1
+python -m src.oev2.experiment
+python -m src.oev2.design
+python -m src.oev2.bootstrap
+python -m src.oev2.costs
+python -m src.oev2.plots
+python -m pytest -q tests/oev2 tests/oev tests/feasibility tests/financial_corpus tests/reference_expansion
+~~~
+
+La adquisición independiente usa python -m src.oev2.sources CARPETA_NUEVA y python -m src.oev2.overlap CARPETA_NUEVA. El comando python -m src.oev2.registry sólo consulta metadatos y tokenizadores públicos. Los índices externos pueden cambiar. La auditoría documental requiere el inventario privado y capturas de la etapa anterior, con las rutas fuera del repositorio. No guardar respuestas ni decisiones privadas en Git.
+
+~~~sh
+python -m src.oev2.audit RUTA_PRIVADA/frame2
+python -m src.oev2.work RUTA_PRIVADA/frame2
+python -m src.oev2.review RUTA_PRIVADA/frame2
+~~~
+
+Los manifiestos se verifican en su revisión. Para results/feasibility/SHA256SUMS usar 0afcd6f58aff34da7955a9e1347647bc5a72a98b. El nuevo manifiesto results/oev2/SHA256SUMS abarca los cambios de esta entrega, incluidos libro y manuscrito.

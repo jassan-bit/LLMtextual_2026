@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="360pt" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 720 360 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 155.16 219.376563 
+C 163.454641 219.376563 171.410672 216.081067 177.275869 210.215869 
+C 183.141067 204.350672 186.436562 196.394641 186.436562 188.1 
+C 186.436562 179.805359 183.141067 171.849328 177.275869 165.984131 
+C 171.410672 160.118933 163.454641 156.823438 155.16 156.823438 
+C 146.865359 156.823438 138.909328 160.118933 133.044131 165.984131 
+C 127.178933 171.849328 123.883437 179.805359 123.883437 188.1 
+C 123.883437 196.394641 127.178933 204.350672 133.044131 210.215869 
+C 138.909328 216.081067 146.865359 219.376563 155.16 219.376563 
+z
+" style="fill: #143454"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(144.723281 185.260469)">835</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(133.883437 196.458281)">records</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 381.6 217.732813 
+C 389.448354 217.732813 396.976317 214.614628 402.525941 209.065004 
+C 408.075566 203.515379 411.19375 195.987417 411.19375 188.139063 
+C 411.19375 180.290708 408.075566 172.762746 402.525941 167.213121 
+C 396.976317 161.663497 389.448354 158.545313 381.6 158.545313 
+C 373.751646 158.545313 366.223683 161.663497 360.674059 167.213121 
+C 355.124434 172.762746 352.00625 180.290708 352.00625 188.139063 
+C 352.00625 195.987417 355.124434 203.515379 360.674059 209.065004 
+C 366.223683 214.614628 373.751646 217.732813 381.6 217.732813 
+z
+" style="fill: #00695d"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(371.163281 185.221406)">412</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(362.00625 196.419219)">groups</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 224.480374 188.1 
+Q 269.911255 188.1 313.106067 188.1 
+" style="fill: none; stroke: #143454; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 309.106067 186.1 
+L 313.106067 188.1 
+L 309.106067 190.1 
+" style="fill: none; stroke: #143454; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_5">
+     <path d="M 601.92 232.599219 
+C 613.721331 232.599219 625.040898 227.9105 633.385699 219.565699 
+C 641.7305 211.220898 646.419219 199.901331 646.419219 188.1 
+C 646.419219 176.298669 641.7305 164.979102 633.385699 156.634301 
+C 625.040898 148.2895 613.721331 143.600781 601.92 143.600781 
+C 590.118669 143.600781 578.799102 148.2895 570.454301 156.634301 
+C 562.1095 164.979102 557.420781 176.298669 557.420781 188.1 
+C 557.420781 199.901331 562.1095 211.220898 570.454301 219.565699 
+C 578.799102 227.9105 590.118669 232.599219 601.92 232.599219 
+z
+" style="fill: #a3411e"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(591.483281 185.260469)">260</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(567.420781 196.458281)">components</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 444.800374 188.1 
+Q 490.231255 188.1 533.426067 188.1 
+" style="fill: none; stroke: #143454; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 529.426067 186.1 
+L 533.426067 188.1 
+L 529.426067 190.1 
+" style="fill: none; stroke: #143454; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="265.32" y="129.24" transform="rotate(-0 265.32 129.24)">Text or docket</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="491.76" y="129.24" transform="rotate(-0 491.76 129.24)">Potential links</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="381.6" y="272.466" transform="rotate(-0 381.6 272.466)">77 groups split under complete linkage     •     188 have external links</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00695d" x="36" y="26.28" transform="rotate(-0 36 26.28)">BITCOIN      /      OEV    02      /      DOCUMENT AUDIT</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #143454" x="36" y="66.6" transform="rotate(-0 36 66.6)">Event graph at three linkage thresholds</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #143454" x="36" y="343.08" transform="rotate(-0 36 343.08)">Edges represent aggregation, not confirmed economic equivalence. The last step uses a warning graph.</text>
+  </g>
+ </g>
+</svg>

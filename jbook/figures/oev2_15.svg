@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="360pt" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 720 360 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 133.814844 147.677969 
+L 200.985156 147.677969 
+Q 208.985156 147.677969 208.985156 139.677969 
+L 208.985156 118.802031 
+Q 208.985156 110.802031 200.985156 110.802031 
+L 133.814844 110.802031 
+Q 125.814844 110.802031 125.814844 118.802031 
+L 125.814844 139.677969 
+Q 125.814844 147.677969 133.814844 147.677969 
+z
+" style="fill: #143454"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(133.814844 126.400469)">UTC release</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(154.694531 137.598281)">time</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 233.660281 129.24 
+Q 274.500366 129.24 313.439793 129.24 
+" style="fill: none; stroke: #143454; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 309.439793 127.24 
+L 313.439793 129.24 
+L 309.439793 131.24 
+" style="fill: none; stroke: #143454; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <g id="patch_4">
+     <path d="M 355.092969 147.756094 
+L 408.107031 147.756094 
+Q 416.107031 147.756094 416.107031 139.756094 
+L 416.107031 118.723906 
+Q 416.107031 110.723906 408.107031 110.723906 
+L 355.092969 110.723906 
+Q 347.092969 110.723906 347.092969 118.723906 
+L 347.092969 139.756094 
+Q 347.092969 147.756094 355.092969 147.756094 
+z
+" style="fill: #143454"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(355.092969 126.322344)">Eligibility</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(357.628125 137.598281)">at origin</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 447.860281 129.24 
+Q 488.700366 129.24 527.639793 129.24 
+" style="fill: none; stroke: #143454; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 523.639793 127.24 
+L 527.639793 129.24 
+L 523.639793 131.24 
+" style="fill: none; stroke: #143454; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_6">
+     <path d="M 562.386719 147.717031 
+L 629.213281 147.717031 
+Q 637.213281 147.717031 637.213281 139.717031 
+L 637.213281 118.684844 
+Q 637.213281 110.684844 629.213281 110.684844 
+L 562.386719 110.684844 
+Q 554.386719 110.684844 554.386719 118.684844 
+L 554.386719 139.717031 
+Q 554.386719 147.717031 562.386719 147.717031 
+z
+" style="fill: #143454"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(562.386719 126.361406)">Five signals</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(572.008594 137.637344)">+ masks</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 134.490625 257.589031 
+L 200.309375 257.589031 
+Q 208.309375 257.589031 208.309375 249.589031 
+L 208.309375 228.556844 
+Q 208.309375 220.556844 200.309375 220.556844 
+L 134.490625 220.556844 
+Q 126.490625 220.556844 126.490625 228.556844 
+L 126.490625 249.589031 
+Q 126.490625 257.589031 134.490625 257.589031 
+z
+" style="fill: #00695d"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(134.490625 236.233406)">Lagged risk</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(141.552344 247.509344)">variables</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 233.660281 239.112 
+Q 274.500366 239.112 313.439793 239.112 
+" style="fill: none; stroke: #143454; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 309.439793 237.112 
+L 313.439793 239.112 
+L 309.439793 241.112 
+" style="fill: none; stroke: #143454; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_9">
+     <path d="M 337.0125 257.589031 
+L 426.1875 257.589031 
+Q 434.1875 257.589031 434.1875 249.589031 
+L 434.1875 228.556844 
+Q 434.1875 220.556844 426.1875 220.556844 
+L 337.0125 220.556844 
+Q 329.0125 220.556844 329.0125 228.556844 
+L 329.0125 249.589031 
+Q 329.0125 257.589031 337.0125 257.589031 
+z
+" style="fill: #00695d"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(337.0125 236.233406)">Rolling quantile</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(358.428906 247.509344)">forecast</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 447.860281 239.112 
+Q 488.700366 239.112 527.639793 239.112 
+" style="fill: none; stroke: #143454; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 523.639793 237.112 
+L 527.639793 239.112 
+L 523.639793 241.112 
+" style="fill: none; stroke: #143454; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_11">
+     <path d="M 556.141406 257.589031 
+L 635.458594 257.589031 
+Q 643.458594 257.589031 643.458594 249.589031 
+L 643.458594 228.556844 
+Q 643.458594 220.556844 635.458594 220.556844 
+L 556.141406 220.556844 
+Q 548.141406 220.556844 548.141406 228.556844 
+L 548.141406 249.589031 
+Q 548.141406 257.589031 556.141406 257.589031 
+z
+" style="fill: #00695d"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(556.98125 236.233406)">Coverage and</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(556.141406 247.509344)">independence</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 593.816061 156.953325 
+Q 381.601913 183.194763 171.274055 209.202952 
+" style="fill: none; stroke: #486580; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 175.489262 210.696951 
+L 171.274055 209.202952 
+L 174.998379 206.727186 
+" style="fill: none; stroke: #486580; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00695d" x="36" y="26.28" transform="rotate(-0 36 26.28)">BITCOIN      /      OEV    15      /      PROPOSED DESIGN</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #143454" x="36" y="66.6" transform="rotate(-0 36 66.6)">Connecting evidence to a future tail forecast</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #143454" x="36" y="343.08" transform="rotate(-0 36 343.08)">The original information set must be observable at forecast time. No backtest has been run here.</text>
+  </g>
+ </g>
+</svg>

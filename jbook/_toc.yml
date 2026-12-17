@@ -212,3 +212,25 @@ parts:
     - file: e1-162
     - file: e1-163
     - file: e1-164
+  - caption: Auditoría de eventos y decisión selectiva
+    chapters:
+    - file: e1-165
+    - file: e1-166
+    - file: e1-167
+    - file: e1-168
+    - file: e1-169
+    - file: e1-170
+    - file: e1-171
+    - file: e1-172
+    - file: e1-173
+    - file: e1-174
+    - file: e1-175
+    - file: e1-176
+    - file: e1-177
+    - file: e1-178
+    - file: e1-179
+    - file: e1-180
+    - file: e1-181
+    - file: e1-182
+    - file: e1-183
+    - file: e1-184

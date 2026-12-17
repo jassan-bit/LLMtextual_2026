@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Auditoría de eventos y OEV-V2
+
+[Libro de 184 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Reproducción](protocol/oev2/README.md) · [Resultados en CPU](results/oev2)
+
+Ningún modelo seleccionado. Los contrastes de reglas de decisión son sintéticos. La certificación de familias queda pendiente.
+
 ## Viabilidad del estudio por familias
 
 [Libro de 164 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Protocolo de simulación](protocol/feasibility/README.md) · [Tablas](results/feasibility)

@@ -813,6 +813,43 @@ Averaging over $k\sim\mathrm{Binomial}(300,0.02)$ gives 0.0941 for $B=10{,}000$.
 \paragraph{Verifier and workload}
 A pilot could allocate 100 families each to episode annotation, selection and subsequent evaluation. Episode labels require direct annotation of supporting and contradictory spans. In a synthetic single-episode diagnostic across five seeds, the calibrated verifier retained 36.96\% coverage at a 0.10 decision margin. Counting referrals as misses yielded 22.74\% accuracy versus 43.06\% for the conditional ordinal baseline. This finding motivates a coverage audit before deployment. Two readings of 300 documents plus episode annotation would take approximately 560 hours before adjudication. Exhaustive selection would bring the pilot to about 6,417 requests under the assumed windowing policy. No candidate was run for this analysis.
 
+\subsection{Event linkage and selective decisions}
+Complete linkage at cosine similarity 0.85 split 77 of the 412 provisional groups. The largest group contained 81 records and yielded 57 text clusters. Shared wording can connect unrelated filings, whereas different accounts can describe a single event. Accordingly, the audit flagged 408 groups for review and certified none. A separate screen retrieved eleven Federal Reserve and CFTC documents. Seven mentioned Bitcoin explicitly. Their eligibility remains open.
+
+\paragraph{Annotation budget}
+At the observed mean length, a pilot of 150 families with one complete reading per family and a second reading of 30 randomly selected families would require about 168 hours including episode work, before adjudication. An illustrative split reserves 50 families each for development, selection and independent testing. In a separate 300-family scenario, lexical retrieval plus sampled negatives retained 38.49\% of words by total volume and implied about 215 hours. Evidence recall requires blinded full readings. Omitted passages cannot establish NE.
+
+\paragraph{Decision rule}
+Calibration and selective classification have established precedents \cite{guooev}. The question here is whether an apparent improvement comes from the conditional model or from decoding. For each document let $Q_j$ be the maximum across episodes of the product of calibrated conditional probabilities through grade $j$. The experimental V2 policy forms
+\begin{equation}
+m=(1-Q_0,Q_0-Q_1,Q_1-Q_2,Q_2-Q_3,Q_3).
+\end{equation}
+Products of factors in $[0,1]$ are nonincreasing, a property preserved by pointwise maxima. The differences are therefore nonnegative and telescope to unit mass. This property alone does not imply document calibration. V2 chooses the largest mass and refers low-confidence decisions for review. Aggregation costs $O(4E)$ for $E$ episodes. An exact grade still requires a supporting span from one episode.
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\captionof{table}{Synthetic accuracy among accepted cases at 70\% coverage. Ten seeds used 800 training episodes, 200 each for calibration and validation, and 1,000 test cases per seed. The last column applies the same modal rule to all methods.}\label{tab:modal}
+\small
+\begin{tabular}{lrr}
+\hline
+Method & Own rule (\%) & Common rule (\%)\\
+\hline
+Ordered logit & 49.37 & 59.56\\
+Ordered probit & 49.29 & 59.51\\
+CORAL & 49.47 & 59.51\\
+CORN & 49.81 & 58.33\\
+OEV V1 & 48.90 & 58.61\\
+OEV V2 & 58.61 & 58.61\\
+\hline
+\end{tabular}
+\end{minipage}
+\end{center}
+
+Table~\ref{tab:modal} isolates a policy effect. V1 and V2 share the fitted probabilities. At matched coverage, correct grades among all numeric references fell from 19.20\% to 12.74\% despite higher overall accuracy. In the low-NE condition, accepted accuracy also fell, from 33.79\% to 31.06\%. The simulation provides no evidence of architectural superiority or financial citation validity.
+
+\paragraph{Limits of power approximations}
+A second stress test used 1,000 simulated panels per setting, shared dimension draws and shocks common to successive pairs of families. At 100 families under sparse support, the estimated block variance and normal critical values produced a familywise null rejection rate of 22.6\% after Holm adjustment. Enriching a source stratum reduced this to 13.8\%, still above 5\%. These approximations cannot authorize confirmatory inference. Future work must validate coverage and event independence before model selection.
+
 \section{Conclusion}
 English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. On the 2024 newsletters, constrained decoding raised the valid window count from one to 38 out of 87. Truncation limited coverage at the document level. Gemma assigned zero 50 times. In 39 of these cases both readings found insufficient evidence. V3.1 completed all 87 windows and missed every insufficient-evidence decision. Integer coding preserved the failure. Only Qwen with explicit screening reduced unsupported grading, at the cost of all correct low-risk grades. The next study should diversify the adjudicated sample before comparing ten candidates. The proposed verifier requires independent judgments and adequate coverage of each dimension. Model selection and the effect on financial forecasting remain open questions.
 

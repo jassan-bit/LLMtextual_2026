@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="360pt" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 720 360 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 75.6 225.378 
+L 192.171429 225.378 
+L 192.171429 150.822 
+L 75.6 150.822 
+z
+" clip-path="url(#p25a86b6a51)" style="fill: #143454"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 192.171429 225.378 
+L 231.028571 225.378 
+L 231.028571 150.822 
+L 192.171429 150.822 
+z
+" clip-path="url(#p25a86b6a51)" style="fill: #00695d"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 231.028571 225.378 
+L 269.885714 225.378 
+L 269.885714 150.822 
+L 231.028571 150.822 
+z
+" clip-path="url(#p25a86b6a51)" style="fill: #a3411e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 269.885714 225.378 
+L 464.171429 225.378 
+L 464.171429 150.822 
+L 269.885714 150.822 
+z
+" clip-path="url(#p25a86b6a51)" style="fill: #604980"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 464.171429 225.378 
+L 658.457143 225.378 
+L 658.457143 150.822 
+L 464.171429 150.822 
+z
+" clip-path="url(#p25a86b6a51)" style="fill: #486580"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(127.118136 185.544422)">Fit</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(127.623683 195.622453)">60</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(199.566016 185.544422)">Tune</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(205.337969 195.622453)">20</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(240.865815 185.544422)">Cal.</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(244.195112 195.622453)">20</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(335.61365 185.544422)">D2 selection</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(357.635525 195.622453)">100</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(542.848817 185.544422)">D3 test</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(551.921239 195.622453)">100</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="172.742857" y="135.126" transform="rotate(-0 172.742857 135.126)">Development</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="464.171429" y="135.126" transform="rotate(-0 464.171429 135.126)">Separate evaluation families</text>
+   </g>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00695d" x="36" y="26.28" transform="rotate(-0 36 26.28)">BITCOIN      /      OEV    05      /      PROPOSED DESIGN</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #143454" x="36" y="66.6" transform="rotate(-0 36 66.6)">Three independent panels within a 300-family pilot</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #143454" x="36" y="343.08" transform="rotate(-0 36 343.08)">Illustrative allocation only. Event overlap invalidates assignment.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p25a86b6a51">
+   <rect x="75.6" y="90" width="612" height="196.2"/>
+  </clipPath>
+ </defs>
+</svg>

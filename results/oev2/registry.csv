@@ -1,0 +1,11 @@
+candidate,repo,revision,license,architecture,parameters,context_registry,gated,metadata,roundtrip,generation
+M1,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,apache-2.0,Qwen2ForCausalLM,7615616512,32768,False,match,pass,not_run
+M2,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,apache-2.0,Qwen3ForCausalLM,4022468096,262144,False,match,pass,not_run
+M3,meta-llama/Llama-3.1-8B-Instruct,0e9e39f249a16976918f6564b8830bc894c89659,llama3.1,LlamaForCausalLM,8030261248,131072,manual,match,restricted,not_run
+M4,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41dac9275d15a8fff4eca08d52bab71,apache-2.0,MistralForCausalLM,7248023552,32768,False,match,pass,not_run
+M5,google/gemma-2-9b-it,11c9b309abf73637e4b6f9a3fa1e92e615547819,gemma,Gemma2ForCausalLM,9241705984,8192,manual,match,restricted,not_run
+M6,google/gemma-3-4b-it,093f9f388b31de276ce2de164bdc2081324b9767,gemma,Gemma3ForConditionalGeneration,4300079472,131072,manual,match,restricted,not_run
+M7,microsoft/Phi-3.5-mini-instruct,2fe192450127e6a83f7441aef6e3ca586c338b77,mit,Phi3ForCausalLM,3821079552,131072,False,match,pass,not_run
+M8,microsoft/Phi-4-mini-instruct,cfbefacb99257ffa30c83adab238a50856ac3083,mit,Phi3ForCausalLM,3836021760,131072,False,match,pass,not_run
+M9,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,apache-2.0,Olmo2ForCausalLM,7298617344,4096,False,match,pass,not_run
+M10,ibm-granite/granite-3.3-8b-instruct,51dd4bc2ade4059a6bd87649d68aa11e4fb2529b,apache-2.0,GraniteForCausalLM,8170864640,131072,False,match,pass,not_run

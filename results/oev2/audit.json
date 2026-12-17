@@ -1,0 +1,14 @@
+{
+  "authenticated": 977,
+  "groups": 412,
+  "flagged": 408,
+  "split": 77,
+  "external": 188,
+  "bridge": 12,
+  "largest": 81,
+  "blocks": 57,
+  "largest_cos": 0.05998425089175769,
+  "edges": 1949,
+  "components": 260,
+  "admitted": 0
+}
