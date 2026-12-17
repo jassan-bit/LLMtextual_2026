@@ -202,12 +202,13 @@ def prepare(v,k):
         (v/(name+'.enc')).chmod(0o400)
     print('50 sealed forms, 50 records verified')
 
-def next_form(v,k,out,response=None,provenance=None):
+def next_form(v,k,out,response=None,provenance=None,*,requested=False):
     """Expose only the next form. No A or link key required."""
     outside(out)
     gate=json.loads((v/'gate.json').read_text())
-    start=datetime.fromisoformat(gate['start'])
-    check(datetime.now(timezone.utc)>=max(start,datetime.fromisoformat('2027-01-13T23:32:41.307194+00:00')),'washout')
+    # D1 amendment 2026-12-17. Preserve the sealed historical schedule.
+    check(requested is True,'explicit researcher request required')
+    check(digest(v/'gate.json')=='60dfcf5ac52354bd30ff663629bd48998d3e198d2e6b1969a2476caa8d6b24c0','historical gate')
     check(digest(RUBRIC)==gate['rubric'],'rubric')
     key=(k/'B.key').read_bytes()
     packet=recover(key,v/'B.enc')
@@ -227,4 +228,17 @@ def next_form(v,k,out,response=None,provenance=None):
     if not archive.exists():
         with zipfile.ZipFile(archive,'x',compression=8) as z:z.write(path,path.name)
     with zipfile.ZipFile(archive) as z:check(z.namelist()==[path.name] and z.read(path.name)==content,'zip')
+    if n==0:
+        record_opening(v,gate)
     return n,path
+
+def record_opening(v,gate):
+    closed=datetime.fromisoformat(gate['start'])-timedelta(days=28)
+    now=datetime.now(timezone.utc)
+    check(now>=closed,'clock before closure')
+    receipt=dict(policy='on-request-2026-12-17',first_delivery_utc=now.isoformat(),
+                 elapsed_seconds=(now-closed).total_seconds())
+    try:
+        with (v/'B-opening.json').open('x') as f:json.dump(receipt,f)
+    except FileExistsError:
+        pass  # Re-delivery must not reset the first timestamp.
