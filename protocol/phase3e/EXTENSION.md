@@ -1,0 +1,5 @@
+# 3E · segunda ronda limitada al resto del índice · 17 diciembre 2026
+
+La primera ronda está cerrada en ROUND1.sha256. De 400 URL del índice solo 188 presentaron mención directa. De ellas, 16 filas enlazan 11 casos de D1. Un cribado por actores y expedientes produce 90 unidades provisionales para revisión y otras cinco en cuarentena si se mantienen los grupos conservadores. Esta cifra es insuficiente para sortear 100. No hay admisiones ni etiquetas nuevas.
+
+Se amplía prospectivamente el procesamiento a las 131 URL restantes de la misma enumeración, contenidas en páginas de API ya capturadas. No se cambia la población, la rúbrica, la fecha de corte, los paneles, el presupuesto humano ni los criterios de admisión. No se incorporan nuevas fuentes por rendimiento ni se filtra según grados. Incluir las 131 sin reemplazos hasta agotar el marco enumerado. Conservar el indicador de primera ronda, el orden y las alertas iniciales. Recalcular los vínculos en el universo completo por dependencia del TF-IDF de la colección. Requerir verificación histórica y económica antes de extraer una muestra. Los 71 registros dirigidos permanecen separados.

@@ -1,0 +1,12 @@
+{
+  "texts": 447,
+  "prior": 430,
+  "pairs": 291891,
+  "internal": 99681,
+  "alerts": 2517,
+  "lexical": 806,
+  "normalized": 1,
+  "exact": 1,
+  "components": 26,
+  "admitted": 0
+}
