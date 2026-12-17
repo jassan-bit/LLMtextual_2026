@@ -234,3 +234,21 @@ parts:
     - file: e1-182
     - file: e1-183
     - file: e1-184
+  - caption: Generalización fuera de muestra · E2
+    chapters:
+    - file: e1-185
+    - file: e1-186
+    - file: e1-187
+    - file: e1-188
+    - file: e1-189
+    - file: e1-190
+    - file: e1-191
+    - file: e1-192
+    - file: e1-193
+    - file: e1-194
+    - file: e1-195
+    - file: e1-196
+    - file: e1-197
+    - file: e1-198
+    - file: e1-199
+    - file: e1-200

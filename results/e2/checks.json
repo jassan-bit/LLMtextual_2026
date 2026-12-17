@@ -1,0 +1,18 @@
+{
+  "V1": "174 index rows",
+  "V2": "87 archive replay",
+  "sealed": [
+    {
+      "commit": "526a221fbd174d577b9e523018fcf6f67488de62",
+      "items": 176,
+      "slots": 87,
+      "check": "tree only"
+    },
+    {
+      "commit": "4e6081dc3b327ac03c64c9e5052161b282b441f8",
+      "items": 350,
+      "slots": 174,
+      "check": "tree only"
+    }
+  ]
+}

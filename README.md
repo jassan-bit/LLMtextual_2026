@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## E2 · Generalización fuera de muestra
+
+[Libro de 200 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Protocolo](protocol/e2/README.md) · [Cuaderno inactivo](colab/E2_GENERALIZATION.ipynb) · [Costos](results/e2/budget.csv)
+
+Preparación en CPU. No hay resultados de modelos para E2.
+
 ## Auditoría de eventos y OEV-V2
 
 [Libro de 184 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Reproducción](protocol/oev2/README.md) · [Resultados en CPU](results/oev2)

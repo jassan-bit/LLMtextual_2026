@@ -1,0 +1,10 @@
+{
+  "n": 50,
+  "segments": 1700,
+  "historical_flags": 6,
+  "within_flags": 13,
+  "either": 13,
+  "duplicates": 0,
+  "pretraining": "unknown",
+  "certified": 0
+}

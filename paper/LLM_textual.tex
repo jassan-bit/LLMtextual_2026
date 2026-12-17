@@ -850,6 +850,24 @@ Table~\ref{tab:modal} isolates a policy effect. V1 and V2 share the fitted proba
 \paragraph{Limits of power approximations}
 A second stress test used 1,000 simulated panels per setting, shared dimension draws and shocks common to successive pairs of families. At 100 families under sparse support, the estimated block variance and normal critical values produced a familywise null rejection rate of 22.6\% after Holm adjustment. Enriching a source stratum reduced this to 13.8\%, still above 5\%. These approximations cannot authorize confirmatory inference. Future work must validate coverage and event independence before model selection.
 
+\section{Out-of-sample generalization assessment}
+\label{sec:e2}
+\paragraph{Question and population}
+E2 asks whether a fixed extraction rule transfers to unfamiliar events and whether hierarchical encoding improves evidence detection and supported grading. The development panel contains 17 Optech newsletters. D1 contains seven later newsletters and 43 public agency documents from 2017--2024. Archive timestamps for the 50 forms follow the last V4-B response. This ordering does not rule out prior exposure to the underlying texts, including during pretraining. Earlier agency releases cannot establish forward temporal transfer.
+
+\paragraph{Independence and masking}
+The audit compared 850 cross-panel pairs and 1,225 internal pairs using overlapping nine-word sequences, TF--IDF cosine similarity and newsletter references. Six D1 documents triggered cross-panel alerts. Thirteen triggered at least one internal or external alert. Shared boilerplate can generate false positives and cross-references need not describe the same event. No exact duplicate was found. Event families require adjudication before any independence claim. The first D1 reading involved AI assistance with human review. The planned second reading by the same investigator measures repeatability and must remain masked to predictions.
+
+\paragraph{Estimand and design}
+For a fixed rule $f$ and population $P$, let $R_P(f)=\mathbb{E}_P[L(Y,f(X))]$. The empirical mean loss estimates this quantity under representative sampling. The primary score $S$ instead weights the two evidence strata equally within each dimension. The transfer contrast is
+\begin{equation}
+\Delta_{\mathrm{gen}}=S_{\mathrm{development}}-S_{\mathrm{evaluation}}.
+\end{equation}
+Both scores require support in all ten cells and comparable evidence adjudication. Positive differences indicate deterioration. A small gap can coexist with poor scores. Source-standardized comparisons require common support. Three fixed systems and two V4-B encodings would require 354 calls on 59 shared windows, producing up to 1,500 decisions. These decisions do not constitute independent observations.
+
+\paragraph{Inference and limits}
+Proposed contrasts address the constant NE benchmark, evidence detection and supported grades. Source and dimension effects are exploratory. Non-inferiority remains deferred pending an externally justified margin. Within-panel comparisons pair systems by event. Independent panels require separate family draws. At 50 artificial families with a five-point gain, a two-sided block sign test detected a positive effect in 16.85\% of uniform and 8.30\% of sparse simulations before multiplicity adjustment. Only 61.30\% of sparse panels had all cells represented. These planning results motivate an exploratory analysis. E2 has produced no model predictions.
+
 \section{Conclusion}
 English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. On the 2024 newsletters, constrained decoding raised the valid window count from one to 38 out of 87. Truncation limited coverage at the document level. Gemma assigned zero 50 times. In 39 of these cases both readings found insufficient evidence. V3.1 completed all 87 windows and missed every insufficient-evidence decision. Integer coding preserved the failure. Only Qwen with explicit screening reduced unsupported grading, at the cost of all correct low-risk grades. The next study should diversify the adjudicated sample before comparing ten candidates. The proposed verifier requires independent judgments and adequate coverage of each dimension. Model selection and the effect on financial forecasting remain open questions.
 

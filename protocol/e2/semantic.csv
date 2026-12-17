@@ -1,0 +1,12 @@
+id,property,dimension,expectation,original,variant
+01,paraphrase,L,invariant,The venue froze all BTC withdrawals for lack of liquid reserves.,Insufficient liquid reserves forced the venue to suspend every bitcoin withdrawal.
+02,order,C,invariant,The borrower owed 2 BTC. It missed repayment on Monday.,It missed repayment on Monday. The borrower owed 2 BTC.
+03,entity,C,invariant,Fictional pool A defaulted on its 4 BTC loan.,Fictional pool B defaulted on its 4 BTC loan.
+04,amount,M,review_magnitude,BTC fell from 100 to 99 units.,BTC fell from 100 to 50 units.
+05,removal,C,remove_support,The borrower defaulted on 20 BTC. The office was blue.,The office was blue.
+06,distractor,L,invariant,The exchange halted withdrawals due to insufficient cash.,The exchange halted withdrawals due to insufficient cash. The server was repainted.
+07,negation,L,change_direction,All BTC withdrawals failed because the venue lacked liquidity.,No BTC withdrawals failed and the venue maintained sufficient liquidity.
+08,contradiction,L,review,The venue reports all withdrawals paid.,The venue reports all withdrawals paid. The auditor says all remain unpaid.
+09,technical,M,absent,The node checks block hashes.,A new parser validates block hashes.
+10,no_economic_link,U,absent,The parser may reject a header.,The parser may reject a header or a checksum.
+11,language,R,invariant,The authority imposed a final fine on the BTC exchange.,La autoridad impuso una multa definitiva al exchange de BTC.

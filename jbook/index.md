@@ -1,5 +1,7 @@
 # Riesgo de Bitcoin en noticias
 
+[E2](e1-185.md) · [Potencia](e1-193.md) · [Costos](e1-196.md) · [Estado](e1-200.md)
+
 [Auditoría](e1-165.md) · [OEV-V2](e1-172.md) · [Comparación](e1-177.md) · [Cierre](e1-184.md)
 
 [Corpus](e1-155.md) · [Diseños](e1-159.md) · [Presupuesto](e1-163.md) · [Diagnóstico OEV](e1-164.md)
