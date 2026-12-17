@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Viabilidad del estudio por familias
+
+[Libro de 164 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Protocolo de simulación](protocol/feasibility/README.md) · [Tablas](results/feasibility)
+
+412 grupos provisionales y cero altas en D2 o D3. Los diseños alternativos siguen en estudio.
+
 ## Verificación ordinal · 16 de diciembre de 2026
 
 [Protocolo OEV](protocol/oev/README.md) · [Revisión dirigida](protocol/oev/literature.csv) · [Diez versiones](protocol/oev/models.json) · [Cribado](results/oev/screen.csv) · [Potencia simulada](results/oev/power_S.csv)

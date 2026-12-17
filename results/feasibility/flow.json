@@ -1,0 +1,25 @@
+{
+  "frame": 977,
+  "missing": [],
+  "retrieved": 977,
+  "full": 909,
+  "prior_texts": 658,
+  "eligible_screen": 835,
+  "groups": 412,
+  "flags": {
+    "M": 127,
+    "C": 221,
+    "L": 192,
+    "R": 216,
+    "U": 62
+  },
+  "no_flags": 52,
+  "status": {
+    "same_cluster": 423,
+    "linkage_review": 312,
+    "editorial_review": 100,
+    "weak_link": 74,
+    "incomplete_or_date": 68
+  },
+  "admitted": 0
+}

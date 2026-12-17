@@ -98,7 +98,7 @@ def verify(data,n):
 
 
 def build(previous,dest=BUNDLE):
-    check(hashlib.sha256(previous.read_bytes()).hexdigest() in (PREVIOUS,'808d49dcc809bb756404b2884b307bd921aeb210858c59873584a0363c2a4e0a','42350e416183e801ce33dcd37c57272e232cb3a9a315977e12618d76ae3389c5'),'Unexpected base edition')
+    check(hashlib.sha256(previous.read_bytes()).hexdigest() in (PREVIOUS,'a9014951e780126c37496b39159950d68fda1b6a02c70f9e650431184ac104f5','808d49dcc809bb756404b2884b307bd921aeb210858c59873584a0363c2a4e0a','42350e416183e801ce33dcd37c57272e232cb3a9a315977e12618d76ae3389c5'),'Unexpected base edition')
     toc=yaml.safe_load((BOOK/'_toc.yml').read_text())
     pages=[toc['root']]+[f['file'] for p in toc['parts'] for f in p['chapters']]
     n=len(pages)-8

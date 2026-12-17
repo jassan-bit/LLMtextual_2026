@@ -1,5 +1,7 @@
 # Riesgo de Bitcoin en noticias
 
+[Corpus](e1-155.md) · [Diseños](e1-159.md) · [Presupuesto](e1-163.md) · [Diagnóstico OEV](e1-164.md)
+
 [Verificador ordinal](e1-145.md) · [Candidatos](e1-148.md) · [Potencia simulada](e1-153.md) · [VaR](e1-154.md)
 
 **16 de diciembre de 2026** · [Cierre de la lectura A](e1-142.md) · [Medición del acuerdo](e1-143.md) · [Separación de muestras](e1-144.md)

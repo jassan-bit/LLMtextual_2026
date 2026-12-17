@@ -781,6 +781,38 @@ Leave $X_{td}$ missing when $n_{td}=0$. Keeping the masks separates a day with n
 The additional screen retrieved 44 federal HTML records. Ten provisional groups await semantic review. None has been admitted to D2 or D3. Editorial and translation linkage, permissions and temporal eligibility remain open. Synthetic checks establish software behavior only. The proposed comparison requires independent labels at episode level and sufficient examples at each threshold.
 The 17 newsletters now form a development set. The two readings are provisional and prior exposure limits their independence. A window may omit context available to a reader. Investigators have already inspected their outcomes. The English bodies with timed access come from a technical newsletter in this snapshot. This limits claims about market journalism. The absence of grades zero, two and three prevents estimation of their recall. Finally, a verifier can reject an unsupported episode but cannot recover evidence that the base model never proposed. Record retrieval recall separately from verification accuracy.
 
+\subsection{Feasibility of an independent event panel}
+A search across 32 domains led to two collections suitable for automated retrieval in this pass. Of 977 Federal Register and Bitcoin Optech records retrieved, 909 passed automated checks of language, date and text completeness. The Bitcoin relevance filter retained 835. Linking by text and docket yielded 412 provisional groups. Of these, 312 require further linkage checks and 100 await editorial review. None has been admitted to selection or testing. All 105 representatives dated 2025--2026 come from the federal collection. A temporal holdout would therefore confound changes in source composition with changes in performance.
+
+\paragraph{Power and support}
+A separate planning simulation used 5,000 replicates per setting, independent families and five independent dimensions. The leading system gained five percentage points in each conditional accuracy. Table~\ref{tab:feasgrid} reports the first tested size reaching 80\% marginal power under a normal approximation with known null variance. Selection required the true leader to clear the practical margin and the multiplicity correction against every remaining rival. Screening changes the comparison set. Stratification assumes an observable proxy whose enrichment is known in simulation. These assumptions differ from the dependent pilot scenarios and leave the registered analysis unchanged.
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\captionof{table}{Simulated planning thresholds in families. The last column is a separate fixed comparison on fresh families.}\label{tab:feasgrid}
+\small
+\begin{tabular}{lrrr}
+\hline
+Design & Uniform D2 & Sparse D2 & D3 uniform / sparse\\
+\hline
+All 45 pairs & 500 & 2,300 & 150 / 700\\
+Screen then compare three & 400 & 1,600 & 150 / 700\\
+Weighted strata & 500 & 1,200 & 150 / 700\\
+Two planned looks & 500 & 2,300 & 150 / 700\\
+\hline
+\end{tabular}
+\end{minipage}
+\end{center}
+
+For a stratum observed in $k$ of $n$ families, the probability that all $B$ ordinary bootstrap samples contain both strata is
+\begin{equation}
+\left[1-(1-k/n)^n-(k/n)^n\right]^B .
+\end{equation}
+Averaging over $k\sim\mathrm{Binomial}(300,0.02)$ gives 0.0941 for $B=10{,}000$. This upper bound on joint support concerns one dimension alone. Even allocating all 300 families to the final test would seldom meet the support requirement in this scenario.
+
+\paragraph{Verifier and workload}
+A pilot could allocate 100 families each to episode annotation, selection and subsequent evaluation. Episode labels require direct annotation of supporting and contradictory spans. In a synthetic single-episode diagnostic across five seeds, the calibrated verifier retained 36.96\% coverage at a 0.10 decision margin. Counting referrals as misses yielded 22.74\% accuracy versus 43.06\% for the conditional ordinal baseline. This finding motivates a coverage audit before deployment. Two readings of 300 documents plus episode annotation would take approximately 560 hours before adjudication. Exhaustive selection would bring the pilot to about 6,417 requests under the assumed windowing policy. No candidate was run for this analysis.
+
 \section{Conclusion}
 English full documents cover 168 of 608 evaluation dates. A historical control can match most labels despite missing every gradable case. On the 2024 newsletters, constrained decoding raised the valid window count from one to 38 out of 87. Truncation limited coverage at the document level. Gemma assigned zero 50 times. In 39 of these cases both readings found insufficient evidence. V3.1 completed all 87 windows and missed every insufficient-evidence decision. Integer coding preserved the failure. Only Qwen with explicit screening reduced unsupported grading, at the cost of all correct low-risk grades. The next study should diversify the adjudicated sample before comparing ten candidates. The proposed verifier requires independent judgments and adequate coverage of each dimension. Model selection and the effect on financial forecasting remain open questions.
 
