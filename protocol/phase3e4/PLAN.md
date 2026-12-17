@@ -1,0 +1,17 @@
+# 3E.4 · Enmienda de adquisición y control, 17 diciembre 2026
+
+Partida 52147e9. Mantener cerradas las reservas y excluir cualquier versión con exposición incompatible. La conciliación A/B confirma identidades. El silencio de los índices históricos no prueba ausencia de exposición. C/D con riesgo pendiente permanecen en cuarentena. No usar anotaciones o predicciones para recuperar, certificar o seleccionar.
+
+## Adquisición antes de ver cuerpos nuevos
+
+Marco de factibilidad de comunicados y análisis de emisores en inglés de 2015–2024. Ampliar los índices ya enumerados de Bitstamp, Bitfinex, Kraken, CoinShares y Bitwise. Dos series neutrales por URL. Operación (withdraw, deposit, operati, maintenan, status, service, trading-pair, lending, repay, redeem, refund, recover, settlement, update salvo market-update), y periódica (weekly, monthly, daily-market, market-report, market-update, week-in, recap). Un año inequívoco 2015–24, sin 2025–26, URL inglesa principal. Omitir toda URL canónica ya registrada. Orden SHA-256 sobre URL por emisor, año y serie, hasta dos adicionales por celda, 16 por emisor y 60 en total. Rotar por posición, año descendente y emisor. No sustituir fallos. Revalidar fecha editorial. El incremento se registra separado del marco previo. No imponer cuotas semánticas.
+
+Registro dirigido separado, sin probabilidad de inclusión. Revisar los 13 enlaces Kaiko y buscar hasta 20 referencias originales adicionales, máximo cuatro por institución, en plataformas, bancos centrales, acreedores y administradores. Consultas Bitcoin/BTC con order book, spread, depth, slippage, withdrawals resumed, deposits normal, repayments, redemption, distributions, creditor recovery, uncertainty, valuation o volatility. Sujetar la búsqueda a fecha anterior a 2025. Prioridad a materiales de instituciones nuevas y orden SHA en empates dentro de cada institución. Cerrar al agotar esa tanda. Filtrar por fecha, fuente, nexo y condiciones. Registrar fragmentos como tales. No redistribuir cuerpos.
+
+## Auditoría y parada
+
+Comprobar las 397 filas y los nuevos textos. Conservar las cuarentenas, tratar alertas como revisión y exigir todos los requisitos de elegibilidad verificados. Agrupar por acontecimiento documentado. Para diagnóstico conservar actores previos y emisor-año solo como aproximación. Comparar ±15 y ±40 palabras y coincidencia dentro de oración con el vocabulario 3E.3. Medir solapamiento y concentración en las cinco dimensiones. Ningún indicador léxico equivale a juicio humano. Sin 100 familias certificadas no se sortea. Una laguna de permiso o exposición común a una clase requiere resolver esa limitación antes de multiplicar capturas de esa clase.
+
+## Reglas previas del enriquecimiento
+
+Fijar colas temáticas disjuntas por episodio antes de conocer etiquetas, prioridad de desempate L, M, continuidad, U, C, R y SHA-256. Excluir todas las familias del principal, D1 y conjuntos incompatibles. Solo tras cerrar el principal, activar colas con algún grado ausente o menos de diez familias en cualquiera de los dos estratos NE y gradable de la dimensión. Activar continuidad si falta algún cero. Diez es un umbral operativo exploratorio, no de potencia. Rotar una familia por cola activa hasta 50 o agotamiento. No realimentar con grados del enriquecido ni predicciones. Mantener ambos estimandos separados. Relecturas aleatorias del 40 % según protocolo, hasta 40 y 20. S, rúbrica, semilla 1701 y modelos sin cambios.
