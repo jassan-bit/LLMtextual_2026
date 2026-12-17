@@ -1,0 +1,9 @@
+2026-12-17 | CPU only | Python 3.12.16 | g++ 14.2.0 -O3 -std=c++17
+D1 manifest 82cae03abe8513351aa2e21e8ab82f95f5c8df640879142b2be4647a32d84356 | 61/61 OK
+Input c2427aa2e4b79c9bee106452b8452b670ceb88f8 | plan 077700dc3405950d7b546ddcb3ff03f756aaf646
+Main MC mt19937_64 seed 1701+5000*scenario, common random numbers across effects and nested sizes. 25 jobs, 5 workers, 69.674 s elapsed. 245 settings, 10000 trials, 2205 contrast rows. Independent rebuild and replay 2/5 exact byte match.
+Agreement and length simulations NumPy default_rng 1701. Supplementary failures default_rng 9800+n.
+30 leads, 28 rendered extracts, 2254 text comparisons. P30 concatenated XBRL removed from budget proxy only. No admission.
+Unit checks 5/5 OK. Notebook default cells executed sequentially. 10 plates checked after removing duplicate titles. PNG metadata verified 600 dpi.
+Jupyter Book HTML build succeeded. Overleaf restored-point label Antes de fase 3D · 17 dic 2026. Recompiled and checked corrected Table 16 page 28/36.
+No new annotations, no LLM runs, no GPU or Colab units.
