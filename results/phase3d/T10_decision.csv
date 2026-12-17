@@ -1,0 +1,6 @@
+option,role,additional_families,first,second,decision
+A,D1 descriptive,0,0,0,defer
+B,merged campaign,,,,reject naive pooling
+C,independent transfer pilot,100,100,40,conditional
+D,disjoint pilots total,150,150,60,conditional after audit
+E,withhold inference,0,0,0,recommended now

@@ -1,0 +1,6 @@
+strategy,frame_validity,selection_bias,coverage,source_diversity,independence,power,reproducibility,human_cost,compute,external_validity,publication
+A_random,high if complete,low within frame,rare slow,proportional,event first,low under rarity,seeded,high for L,high for L,frame only,benchmark
+B_stratified,requires known strata,proxy error,variable,controlled,deduplicate first,design dependent,freeze proxy,medium,variable,weights needed,secondary
+C_enriched,unknown probabilities,high,topic yield unknown,concentrated,event first,conditional only,query drift,screening,long filings,stress only,secondary
+D_hybrid,two frames,separate,diagnostic,monitor,disjoint events,do not pool,freeze both,210 pilot,variable,first frame only,preferred
+E_sequential,depends on base,optional stopping,adaptive,track strata,freeze blocks,needs fresh validation,lock stopping,staged,delayed,base dependent,feasibility only
