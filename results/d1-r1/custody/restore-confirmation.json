@@ -1,0 +1,10 @@
+{
+  "edition": "D1-R1",
+  "confirmed_on": "2026-12-17",
+  "timezone": "America/Bogota",
+  "receipt_commit": "a7e258c46c949338fd4e5c38a9d5cf95ecf169c6",
+  "evidence": "Custodian-provided screenshot of local verifier success. Screenshot retained outside the repository.",
+  "status": "Restauración y autenticación correctas.",
+  "scope": "Initial encrypted package and recovery envelope. Future B responses require separate incremental backup.",
+  "reading_B_at_confirmation": "unopened"
+}
