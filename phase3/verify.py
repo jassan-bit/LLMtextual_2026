@@ -3,7 +3,7 @@ from src.financial_corpus.d1_lock import *
 from src.financial_corpus.annotate_c3 import parse_response
 import pandas as pd
 P=PRIVATE/'phase3';P.mkdir(exist_ok=True,mode=0o700)
-O=Path('phase3/output');O.mkdir(exist_ok=True)
+O=Path(os.environ.get('D1R1_OUTPUT','phase3/output'));O.mkdir(exist_ok=True,parents=True)
 v=PRIVATE/'rebuild/sealed';k=KEYS/'d1-r1'
 key=(k/'B.key').read_bytes()
 def load():
