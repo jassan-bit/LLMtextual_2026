@@ -76,9 +76,30 @@ def plan(tok,mid,arms,docs,tasks):
             ids=tok.encode(msg,add_special_tokens=False)
             if len(ids)+2048>min(tok.model_max_length,dict(B1=32768,B2=131072,B3=8192)[mid]):raise ValueError('overflow, no resegmentation')
             yield dict(row,arm=arm,model=mid,order='MCLRU',source=src,ids=ids,request_hash=sha(msg.encode()))
+def verify_release():
+    for line in (ROOT/'protocol/baselines/frozen.sha256').read_text().splitlines():
+        expected,name=line.split('  ',1)
+        if sha((ROOT/name).read_bytes())!=expected:raise ValueError('baseline drift: '+name)
+
+def validate_windows(docs,tasks):
+    if len(tasks)!=59 or list(docs)!=[f'D1-{i:03}' for i in range(1,51)]:raise ValueError('panel')
+    for doc,source in docs.items():
+        n=len(source)-1
+        if list(source)!=['T000']+[f'S{i:03}' for i in range(1,n+1)]:raise ValueError('segments')
+        last=0
+        for i,t in enumerate((x for x in tasks if x['doc']==doc),1):
+            if t['w']!=i or t['a']!=max(1,last) or not last<t['b']<=n:raise ValueError('alignment')
+            last=t['b']
+        if last!=n:raise ValueError('missing span')
+    if any(x['doc'] not in docs for x in tasks):raise ValueError('unknown doc')
+
 def run(raw,userdata,cache,**auth):
     deadline=gate(**auth)
-    docs,tasks=read_bundle(raw);design=auth['design'];arms=OPTIONS[design]
+    if 'prior' not in auth:raise PermissionError('declare prior usage before reserving')
+    verify_release()
+    docs,tasks=read_bundle(raw)
+    validate_windows(docs,tasks)
+    design=auth['design'];arms=OPTIONS[design]
     import torch
     from transformers import AutoTokenizer,AutoModelForCausalLM
     v3.runtime_lock();e1.require_a100(torch.cuda)
@@ -100,27 +121,34 @@ def run(raw,userdata,cache,**auth):
     torch.manual_seed(1701);receipts=[]
     for m in mids:
         model=None;groups={}
-        for j,t in enumerate(pre[m]):
-            if time.time()+300>=deadline:raise PermissionError('budget')
-            key=dict(binding,model=m,arm=t['arm'],doc=t['doc'],w=t['w'],request=t['request_hash'],ids=sha(dump(t['ids'])),revision=v4.CFG['assets'][m]['revision'])
-            name=f'{m}-{j:03}'
-            if model is None and vault.read(name+'-claim') is None:
-                d=e1.snapshot(m,info[m],token,cache,weights=True)
-                if sha((d/'manifest.json').read_bytes())!=v4.CFG['assets'][m]['snapshot']:raise ValueError('snapshot')
-                tok=AutoTokenizer.from_pretrained(str(d),local_files_only=True,trust_remote_code=False,use_fast=True)
-                vocab=Vocabulary(tok,m)
-                model=AutoModelForCausalLM.from_pretrained(str(d),local_files_only=True,trust_remote_code=False,use_safetensors=True,dtype=torch.bfloat16,attn_implementation=v4.CFG['decoder']['attention'][m]).to('cuda').eval()
-            def generate():
-                if model is None or time.time()+300>=deadline:raise PermissionError('stop')
-                result=(v3 if t['arm']=='V3.1' else v4).generate_one(model,vocab,t,2048)
-                result.update(units_estimate=auth['prior']+auth['rate']*(time.time()-auth['start'])/3600,input_tokens=len(t['ids']))
-                return result
-            res=once(vault,name,key,generate)
-            if res['stop']=='exception' or res['output_sha256']!=sha(res['raw'].encode()):raise RuntimeError('inspect sealed outcome')
-            groups.setdefault((t['doc'],t['arm']),[]).append(res)
-            receipts.append(sha(dump([key,res])))
-        del model
-        gc.collect();torch.cuda.empty_cache()
+        try:
+            for j,t in enumerate(pre[m]):
+                if time.time()+300>=deadline:raise PermissionError('budget')
+                key=dict(binding,model=m,arm=t['arm'],doc=t['doc'],w=t['w'],request=t['request_hash'],ids=sha(dump(t['ids'])),revision=v4.CFG['assets'][m]['revision'])
+                name=f'{m}-{j:03}'
+                if model is None and vault.read(name+'-claim') is None:
+                    d=e1.snapshot(m,info[m],token,cache,weights=True)
+                    if sha((d/'manifest.json').read_bytes())!=v4.CFG['assets'][m]['snapshot']:raise ValueError('snapshot')
+                    tok=AutoTokenizer.from_pretrained(str(d),local_files_only=True,trust_remote_code=False,use_fast=True)
+                    vocab=Vocabulary(tok,m)
+                    model=AutoModelForCausalLM.from_pretrained(str(d),local_files_only=True,trust_remote_code=False,use_safetensors=True,dtype=torch.bfloat16,attn_implementation=v4.CFG['decoder']['attention'][m]).to('cuda').eval()
+                def generate():
+                    if model is None or time.time()+300>=deadline:raise PermissionError('stop')
+                    result=(v3 if t['arm']=='V3.1' else v4).generate_one(model,vocab,t,2048)
+                    result.update(units_estimate=auth['prior']+auth['rate']*(time.time()-auth['start'])/3600,input_tokens=len(t['ids']))
+                    return result
+                if time.time()+300>=deadline:raise PermissionError('stop before claim')
+                res=once(vault,name,key,generate)
+                if res['stop']=='exception' or res['output_sha256']!=sha(res['raw'].encode()):raise RuntimeError('inspect sealed outcome')
+                if t['arm'] in ('V4-B1','V4-B2') and res['complete']:
+                    from src.v4b import verify
+                    if verify(res['raw'],t['source'],t['arm'])['verified']!=res['verified']:raise ValueError('replay')
+                groups.setdefault((t['doc'],t['arm']),[]).append(res)
+                receipts.append(sha(dump([key,res])))
+        finally:
+            model=None
+            gc.collect()
+            torch.cuda.empty_cache()
         summary=[dict(doc=doc,arm=arm,grades=aggregate(v)) for (doc,arm),v in groups.items()]
         if len(summary)!=50*len(arms):raise RuntimeError('missing documents')
         old=vault.read(m+'-summary')

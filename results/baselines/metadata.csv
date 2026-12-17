@@ -1,0 +1,14 @@
+model,revision,status,gated,license,parameters,tokenizer_json,listed_safetensors
+Qwen/Qwen2.5-1.5B-Instruct,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,matched,False,apache-2.0,1543714304,True,1
+meta-llama/Llama-3.2-1B-Instruct,9213176726f574b556790deb65791e0c5aa438b6,matched,manual,llama3.2,1235814400,True,1
+google/gemma-2-2b-it,299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8,matched,manual,gemma,2614341888,True,2
+Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,matched,False,apache-2.0,7615616512,True,4
+Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,matched,False,apache-2.0,4022468096,True,3
+meta-llama/Llama-3.1-8B-Instruct,0e9e39f249a16976918f6564b8830bc894c89659,matched,manual,llama3.1,8030261248,True,4
+mistralai/Mistral-7B-Instruct-v0.3,c170c708c41dac9275d15a8fff4eca08d52bab71,matched,False,apache-2.0,7248023552,True,4
+google/gemma-2-9b-it,11c9b309abf73637e4b6f9a3fa1e92e615547819,matched,manual,gemma,9241705984,True,4
+google/gemma-3-4b-it,093f9f388b31de276ce2de164bdc2081324b9767,matched,manual,gemma,4300079472,True,2
+microsoft/Phi-3.5-mini-instruct,2fe192450127e6a83f7441aef6e3ca586c338b77,matched,False,mit,3821079552,True,2
+microsoft/Phi-4-mini-instruct,cfbefacb99257ffa30c83adab238a50856ac3083,matched,False,mit,3836021760,True,2
+allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,matched,False,apache-2.0,7298617344,True,3
+ibm-granite/granite-3.3-8b-instruct,51dd4bc2ade4059a6bd87649d68aa11e4fb2529b,matched,False,apache-2.0,8170864640,True,4

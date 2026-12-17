@@ -1,0 +1,11 @@
+candidate,model,revision,license,gated,parameters,architecture,context_registry,bf16_weights_GiB,tokenizer,tokenizer_json,listed_safetensors,verified_v3_grammar
+M1,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,apache-2.0,False,7615616512,Qwen2ForCausalLM,32768,14.185,Qwen2TokenizerFast,True,4,pending
+M2,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,apache-2.0,False,4022468096,Qwen3ForCausalLM,262144,7.492,Qwen2TokenizerFast,True,3,pending
+M3,meta-llama/Llama-3.1-8B-Instruct,0e9e39f249a16976918f6564b8830bc894c89659,llama3.1,manual,8030261248,llama,131072,14.958,pending_access,True,4,pending
+M4,mistralai/Mistral-7B-Instruct-v0.3,c170c708c41dac9275d15a8fff4eca08d52bab71,apache-2.0,False,7248023552,MistralForCausalLM,32768,13.5,LlamaTokenizerFast,True,4,pending
+M5,google/gemma-2-9b-it,11c9b309abf73637e4b6f9a3fa1e92e615547819,gemma,manual,9241705984,gemma2,8192,17.214,pending_access,True,4,pending
+M6,google/gemma-3-4b-it,093f9f388b31de276ce2de164bdc2081324b9767,gemma,manual,4300079472,gemma3,131072,8.01,pending_access,True,2,pending
+M7,microsoft/Phi-3.5-mini-instruct,2fe192450127e6a83f7441aef6e3ca586c338b77,mit,False,3821079552,Phi3ForCausalLM,131072,7.117,LlamaTokenizerFast,True,2,pending
+M8,microsoft/Phi-4-mini-instruct,cfbefacb99257ffa30c83adab238a50856ac3083,mit,False,3836021760,Phi3ForCausalLM,131072,7.145,GPT2TokenizerFast,True,2,pending
+M9,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,apache-2.0,False,7298617344,Olmo2ForCausalLM,4096,13.595,GPT2TokenizerFast,True,3,pending
+M10,ibm-granite/granite-3.3-8b-instruct,51dd4bc2ade4059a6bd87649d68aa11e4fb2529b,apache-2.0,False,8170864640,GraniteForCausalLM,131072,15.219,GPT2TokenizerFast,True,4,pending

@@ -1,0 +1,16 @@
+dependency,target,local,match
+python,3.13.18,3.12.16,False
+torch,2.14.1+cu130,,False
+transformers,5.24.1,4.57.6,False
+numpy,2.4.6,2.3.5,False
+tokenizers,0.23.3,0.22.2,False
+pandas,2.2.3,2.2.3,True
+accelerate,1.16.0,,False
+scikit-learn,1.6.1,1.8.0,False
+jsonschema,4.26.0,4.26.0,True
+krippendorff,0.9.0,0.9.0,True
+scipy,1.16.3,1.17.0,False
+safetensors,0.8.0,0.8.0,True
+huggingface-hub,1.33.0,0.36.2,False
+Jinja2,3.1.6,3.1.6,True
+cryptography,50.0.0,50.0.0,True
