@@ -281,3 +281,4 @@ parts:
     - file: e1-225
     - file: d1-concordancia
     - file: d1-ampliacion
+    - file: d1-independencia
