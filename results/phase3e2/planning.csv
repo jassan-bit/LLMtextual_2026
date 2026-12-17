@@ -1,0 +1,16 @@
+scenario,quantity,mean,p05,p95
+main,hours,36.95,35.07,38.89
+main,windows,125.75,115.00,137.00
+main,calls,754.50,690.00,822.00
+main,A100,122.56,112.34,133.25
+main,L4,85.94,78.67,93.56
+directed,hours,19.98,18.54,21.50
+directed,windows,66.23,60.00,73.00
+directed,calls,397.35,360.00,438.00
+directed,A100,65.96,60.04,72.40
+directed,L4,45.67,41.45,50.25
+combined,hours,56.93,54.57,59.40
+combined,windows,191.98,180.00,205.00
+combined,calls,1151.85,1080.00,1230.00
+combined,A100,185.53,174.14,197.91
+combined,L4,130.75,122.65,139.57

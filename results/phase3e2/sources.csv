@@ -1,0 +1,14 @@
+source,prior,expanded,miners_only_addition,prior_groups,units,miner_units,issuer_stress
+Block,0,13,0,0,4,0,1
+CleanSpark,0,23,23,0,5,5,1
+Coinbase,0,12,0,0,3,0,1
+Core,0,12,12,0,3,3,1
+DOJ,164,164,164,91,91,91,91
+FCA,0,23,0,0,7,0,1
+FinCEN,2,2,2,2,2,2,2
+HIVE,0,16,16,0,7,7,1
+IRS,3,3,3,3,3,3,3
+MARA,0,28,28,0,6,6,1
+Riot,0,32,32,0,7,7,1
+SEC,3,3,3,3,3,3,3
+TeraWulf,0,14,14,0,3,3,1
