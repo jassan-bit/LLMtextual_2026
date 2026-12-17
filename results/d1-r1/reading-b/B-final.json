@@ -1,0 +1,13 @@
+{
+  "edition": "D1-R1",
+  "status": "FROZEN",
+  "utc": "2026-12-17T19:04:48.554524+00:00",
+  "records_commit": "4fdfc10f65e0f734839f4cc7d27ad6dafd1a2795",
+  "manifest": "SHA256SUMS-B-final",
+  "sha256": "feb8ec6f69ea72ca19ffaed0729426a05c231dd98bc89d3445fc2037238e4e33",
+  "seal_sha256": "832ea83f560ea1a8f4ce7c20a45301ad912725f2e187d05559fca67bcb9396da",
+  "base_manifest_sha256": "005ca155bb7a76c0ac798cad79900948ad7c5c03c66998c2209700e4721a27c9",
+  "records": 50,
+  "decisions": 250,
+  "justifications": 250
+}
