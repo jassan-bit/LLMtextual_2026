@@ -283,3 +283,4 @@ parts:
     - file: d1-ampliacion
     - file: d1-independencia
     - file: d1-diversidad
+    - file: d1-cobertura
