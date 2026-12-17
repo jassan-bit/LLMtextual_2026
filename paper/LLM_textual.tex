@@ -117,6 +117,8 @@ The development experiment compares six extraction conditions before any candida
 
 \secpage
 \section{What constitutes a Bitcoin risk signal?}
+\subsection{Related work and research gap}
+Financial event extraction links participants to events \cite{sentivent,pei}. FinQA tests numerical reasoning \cite{finqa4}, while FinLFQA evaluates attribution in financial answers \cite{longoev}. Separate work directly forecasts tail risk from numeric time series \cite{peleoev}. Here the input is one supplied document. The question is whether a single cited episode supports a grade for a specified Bitcoin exposure. The study tests the incremental value of that constraint under a fixed extraction budget. Historical availability must be established separately before using any signal in a return forecast.
 \subsection{Unit of observation}
 Let $x_i$ denote one version of a document, with a headline, numbered sentences and an immutable identifier. Its five judgments form
 \begin{equation}
@@ -240,7 +242,7 @@ Two-stage logistic &63/85 &74.12\% &0.087&0/20\\\bottomrule
 Table~\ref{tab:models} defines the proposed comparison set. The ten candidates span seven named lineages. The panel includes within-lineage alternatives to study whether a change of checkpoint alters extraction behavior. Model size, generation and training data can change together. Comparisons therefore concern deployed checkpoints. The selection favors downloadable instruction checkpoints small enough for a common inference setup. The panel is a proposed shortlist, subject to access and resource checks.
 
 \noindent\begin{minipage}{\linewidth}
-\captionof{table}{Proposed systems. Each checkpoint identifier links to its publisher's model card. Identifiers fix the intended release. The precise weight and tokenizer revisions must be locked before scoring.}\label{tab:models}
+\captionof{table}{Proposed systems. Each checkpoint identifier links to its publisher's model card. Identifiers fix the intended release. Publisher revisions and tokenizer object identifiers are recorded for M1--M10. Seven public tokenizers passed a CPU smoke test. M3, M5 and M6 remain access restricted.}\label{tab:models}
 \small\setlength{\tabcolsep}{3pt}
 \begin{tabularx}{\linewidth}{@{}lP{2.05cm}Yl@{}}
 \toprule ID & Lineage & Checkpoint or control & Role\\ \midrule
@@ -328,8 +330,41 @@ Use episode-level annotations on development families. Fit 32 hidden units and t
 
 
 \secpage
+\subsection{Calibration and selective review}
+The working name Ordinal Evidence Verifier (OEV) refers to a conditional model. CORAL shares threshold weights \cite{caooev}. Conditional heads allow different slopes, at the cost of fewer observations at high thresholds. A common positive temperature $T$ limits calibration to one parameter \cite{guooev}. For verified contradiction flags $c_{ej}\in[0,1]$, conditional logits $l_{ej}$ and a fixed $\lambda\ge0$, the proposed sensitivity analysis uses
+\begin{equation}
+q_{ek}=\prod_{j=0}^k \sigma(l_{ej}/T)\exp(-\lambda c_{ej}),\qquad
+\mathcal L=-\sum_{e,j}m_{ej}\log P_{ej}(t_{ej})/\sum_{e,j}m_{ej}.
+\end{equation}
+Here $m$ selects eligible training pairs, $t$ is the binary threshold target and $P$ is its Bernoulli mass before the penalty. Temperature fitting uses held-out development episodes. Each factor is at most one, preserving the order in Eq.~\eqref{eq:pool}. A maximum across episodes is a score whose document calibration requires separate validation. The default penalty is zero.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=3.2cm] (g) at (2,0) {Threshold scores};
+\node[box,fill=aqua,text width=3.7cm] (m) at (7,0) {Distance to cutoff};
+\node[box,text width=3.7cm] (r) at (12,0.53) {Close: review};
+\node[box,text width=3.7cm] (s) at (12,-0.53) {Clear: NE or grade};
+\draw[arr] (g)--(m);\draw[arr] (m)--(r);\draw[arr] (m)--(s);
+\end{tikzpicture}
+\captionof{figure}{Proposed routing for valid records. NE requires a documented reason.}
+\end{center}
+
+A margin $\min_k|Q_{d,k}-\tau|<\epsilon$ routes a decision to review. Review remains a failure in the primary score. The economic uncertainty signal U describes the event. The margin describes model ambiguity. For $E$ episodes, feature width $p$ and hidden width $h$, verification costs $O(Eph+4Eh)$ beyond extraction, with $O(ph+4h)$ parameters.
+
+\secpage
 \section{Independent evaluation and the decision rule}
 \subsection{Protecting the final comparison}
+The proposed D2 comparison adjusts 45 paired tests by Holm. The primary D3 comparison pairs the frozen winner with its verified version. A cumulative sequence adds source checks, ordinal scoring, temperature scaling and review, followed by the complete specification with conflict handling. Four additional leave-one-component-out contrasts assess conditional contributions. The additional eight contrasts form a separate exploratory Holm family.
+
+\begin{center}
+\captionof{table}{Synthetic planning only. First tested family count reaching an estimated 80 percent per-contrast pass rate for a gain of 0.05 under the paired normal approximation.}
+\begin{tabular}{lrr}\toprule
+Scenario & D2 (45 tests) & D3 (one test)\\\midrule
+Balanced grading propensity & 700 & 400\\
+Sparse grading propensity & 1,600 & 700\\\bottomrule
+\end{tabular}
+\end{center}
+The grid uses 2,000 simulations per scenario, shared draws with probability 0.60 and adjacent-family shocks. The sparse grading probabilities are 0.02, 0.05, 0.40, 0.20 and 0.30. The other scenario uses 0.30 throughout. A Bonferroni bound approximates planning for D2. These counts do not establish joint power or determine the final sample size.
 Assign every version, translation and derivative story about an episode to a common unit before splitting. Use a chronological sequence of fitting, validation, calibration and independent evaluation. Exclude boundary-crossing families from earlier partitions if their later information could influence fitting. A date that was held out for a market forecast is not automatically an independent test of a text extractor. Reserve the adjudicated evaluation cases before choosing $m^\star$, editing prompts or fitting the verifier.
 
 For stochastic components, pilot at least five seeds and retain every run. Estimate sample size by resampling complete families from the pilot under prespecified effects, preserving sparse grades and the dependence among the five signals. Target 80\% power for the joint comparison, and report the smallest detectable effect when the available sample is fixed. The 40 double readings are a reliability exercise. They do not establish power for fourteen comparisons.
@@ -743,6 +778,7 @@ X_{td}=\max_{f\in\mathcal F_t:\ e_{fd}=1}\widehat y_{fd}.
 Leave $X_{td}$ missing when $n_{td}=0$. Keeping the masks separates a day with no text, a day with text but no evidence for $d$, and an observed zero. The maximum preserves ordinal meaning, although more stories create more opportunities for a high score. A downstream study should compare against publication counts alone and examine sensitivity to first appearances and later revisions.
 
 \subsection{Limitations}
+The additional screen retrieved 44 federal HTML records. Ten provisional groups await semantic review. None has been admitted to D2 or D3. Editorial and translation linkage, permissions and temporal eligibility remain open. Synthetic checks establish software behavior only. The proposed comparison requires independent labels at episode level and sufficient examples at each threshold.
 The 17 newsletters now form a development set. The two readings are provisional and prior exposure limits their independence. A window may omit context available to a reader. Investigators have already inspected their outcomes. The English bodies with timed access come from a technical newsletter in this snapshot. This limits claims about market journalism. The absence of grades zero, two and three prevents estimation of their recall. Finally, a verifier can reject an unsupported episode but cannot recover evidence that the base model never proposed. Record retrieval recall separately from verification accuracy.
 
 \section{Conclusion}
@@ -784,6 +820,10 @@ English full documents cover 168 of 608 evaluation dates. A historical control c
 \bibitem{abst4} N. Madhusudhan et al., Do LLMs Know When to NOT Answer? Investigating Abstention Abilities of Large Language Models, COLING (2025). \url{https://aclanthology.org/2025.coling-main.627/}.
 \bibitem{finqa4} Z. Chen et al., FinQA: A Dataset of Numerical Reasoning over Financial Data, EMNLP (2021). \doi{10.18653/v1/2021.emnlp-main.300}.
 \bibitem{ord4} E. Frank, M. Hall, A Simple Approach to Ordinal Classification, ECML (2001). \doi{10.1007/3-540-44795-4_13}.
+\bibitem{longoev} Y. Long et al., FinLFQA: Evaluating Attributed Text Generation of LLMs in Financial Long-Form Question Answering, Findings of EMNLP (2025). \url{https://aclanthology.org/2025.findings-emnlp.908/}.
+\bibitem{peleoev} D. T. Pele et al., In the beginning was the Word: LLM-VaR and LLM-ES, Expert Systems with Applications 295 (2026) 128676. \doi{10.1016/j.eswa.2025.128676}.
+\bibitem{caooev} W. Cao, V. Mirjalili, S. Raschka, Rank consistent ordinal regression for neural networks with application to age estimation, Pattern Recognition Letters (2020). \doi{10.1016/j.patrec.2020.11.008}.
+\bibitem{guooev} C. Guo et al., On Calibration of Modern Neural Networks, ICML (2017). \url{https://proceedings.mlr.press/v70/guo17a.html}.
 \end{thebibliography}
 \endgroup
 \end{document}

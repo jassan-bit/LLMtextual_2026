@@ -1,0 +1,28 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Respaldo privado D1</title>
+<style>body{max-width:620px;margin:8vh auto;padding:24px;font:18px/1.55 system-ui;color:#153652;background:#f3f7fb}button,a{background:#075d63;color:white;padding:14px;border-radius:8px;font:inherit;border:0;cursor:pointer;display:block;margin:18px 0}small{color:#65431e}h1{line-height:1.1}a[hidden],section[hidden]{display:none}</style>
+<strong>LLM TEXTUAL · D1</strong><h1>Protege tu investigación</h1>
+<p>Abre este archivo descargado en Chrome o Edge. Funciona sin internet. Los dos archivos se crean en tu equipo y no se envían a ningún sitio.</p>
+<button id="start">Crear mi par de archivos</button><p id="status" role="status"></p>
+<section id="done" hidden>
+<p>1. Guarda el archivo privado en un lugar seguro y conserva una segunda copia en una unidad cifrada. Quien lo tenga podrá abrir el respaldo.</p>
+<a id="priv" download="PRIVADA_NO_COMPARTIR.pem">Guardar PRIVADA_NO_COMPARTIR.pem</a>
+<p>2. Adjunta en el chat únicamente el archivo público. Así podremos cifrar el respaldo para ti.</p>
+<a id="pub" hidden download="PUBLICA_D1.txt">Guardar PUBLICA_D1.txt</a>
+<small>Conserva ambos archivos de esta misma sesión. Generar otro par no recupera el primero. Falta recibir el respaldo cifrado y probarlo antes de dar el proceso por terminado.</small>
+</section>
+<script>
+const el=id=>document.getElementById(id);
+function pem(raw,kind){const k=kind+' KEY',b=btoa(String.fromCharCode(...new Uint8Array(raw)));return URL.createObjectURL(new Blob(['-----BEGIN '+k+'-----\n'+b.match(/.{1,64}/g).join('\n')+'\n-----END '+k+'-----\n'],{type:'application/octet-stream'}))}
+el('start').onclick=async()=>{
+ el('start').disabled=true;el('status').textContent='Generando en tu equipo…';
+ try{
+ const s=crypto.subtle,p=await s.generateKey({name:'RSA-OAEP',modulusLength:3072,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['encrypt','decrypt']);
+ el('priv').href=pem(await s.exportKey('pkcs8',p.privateKey),'PRIVATE');
+ el('pub').href=pem(await s.exportKey('spki',p.publicKey),'PUBLIC');
+ el('priv').onclick=()=>el('pub').hidden=false;el('done').hidden=false;
+ el('status').textContent='Listo. Guarda primero el archivo privado.'}
+ catch(e){el('status').textContent='Descarga el archivo HTML y ábrelo localmente en un navegador actualizado.';el('start').disabled=false}
+}
+</script></html>

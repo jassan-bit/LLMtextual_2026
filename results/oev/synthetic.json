@@ -1,0 +1,71 @@
+{
+  "scope": "SYNTHETIC ONLY. No candidate outputs.",
+  "runs": [
+    {
+      "seed": 1701,
+      "fit": 400,
+      "temperature_holdout": 100,
+      "width_smoke_only": 3,
+      "dimensions": 5,
+      "T": 2.359614506737875
+    },
+    {
+      "seed": 1702,
+      "fit": 400,
+      "temperature_holdout": 100,
+      "width_smoke_only": 3,
+      "dimensions": 5,
+      "T": 2.040824389178719
+    },
+    {
+      "seed": 1703,
+      "fit": 400,
+      "temperature_holdout": 100,
+      "width_smoke_only": 3,
+      "dimensions": 5,
+      "T": 1.2787253850162055
+    },
+    {
+      "seed": 1704,
+      "fit": 400,
+      "temperature_holdout": 100,
+      "width_smoke_only": 3,
+      "dimensions": 5,
+      "T": 1.2259914596763146
+    },
+    {
+      "seed": 1705,
+      "fit": 400,
+      "temperature_holdout": 100,
+      "width_smoke_only": 3,
+      "dimensions": 5,
+      "T": 1.665756765347375
+    }
+  ],
+  "bootstrap": [
+    {
+      "block": 1,
+      "replicates": 10000,
+      "pairs": 45,
+      "undefined": 0
+    },
+    {
+      "block": 2,
+      "replicates": 10000,
+      "pairs": 45,
+      "undefined": 0
+    },
+    {
+      "block": 4,
+      "replicates": 10000,
+      "pairs": 45,
+      "undefined": 0
+    },
+    {
+      "block": 8,
+      "replicates": 10000,
+      "pairs": 45,
+      "undefined": 0
+    }
+  ]
+}

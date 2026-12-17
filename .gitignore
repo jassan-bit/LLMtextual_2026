@@ -61,3 +61,7 @@ __pycache__/
 *.key
 **/v31_recovered*/
 **/vault.v3.*
+
+# Private offline custody files
+PRIVADA_NO_COMPARTIR.pem
+sobre.bin

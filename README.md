@@ -1,8 +1,14 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Verificación ordinal · 16 de diciembre de 2026
+
+[Protocolo OEV](protocol/oev/README.md) · [Revisión dirigida](protocol/oev/literature.csv) · [Diez versiones](protocol/oev/models.json) · [Cribado](results/oev/screen.csv) · [Potencia simulada](results/oev/power_S.csv)
+
+El prototipo solo se probó con datos artificiales. No se eligió ganador. D2 y D3 permanecen sin completar.
+
 ## Calibración retrospectiva · 16 de diciembre de 2026
 
-[Libro actualizado, 144 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Auditoría y reproducción](protocol/c3/README.md) · [Ficha de fuentes](protocol/c3/sources.csv)
+[Libro actualizado, 154 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Artículo](paper/LLM_textual.pdf) · [Auditoría y reproducción](protocol/c3/README.md) · [Ficha de fuentes](protocol/c3/sources.csv)
 
 Lectura A cerrada con 50 documentos y 250 decisiones, con asistencia de IA y revisión humana. La repetición intraevaluador está pendiente. [Protocolo D1](protocol/d1/README.md) · [Integridad](results/d1/SHA256SUMS). Las versiones anteriores y sus recuentos corresponden a los hitos indicados.
 

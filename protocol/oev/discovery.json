@@ -1,0 +1,63 @@
+{
+  "search": [
+    "site:justice.gov bitcoin forfeiture bitcoin fraud 2024 2023 bitcoin seized",
+    "site:cftc.gov PressReleases Bitcoin bitcoin fraud 2022 2019 2021 bitcoin losses",
+    "site:sec.gov bitcoin fraud 2018 2019 2020 bitcoin Ponzi enforcement charges",
+    "site:justice.gov bitcoin exchange bankruptcy 2022 2023 2024 bitcoin price restitution",
+    "site:cftc.gov bitcoin futures price volatility 2017 2018 market bitcoin trading halt",
+    "site:federalreserve.gov bitcoin market liquidity crypto assets bitcoin volatility 2023 2022",
+    "site:justice.gov bitcoin hack Bitfinex bitcoin stolen 2016 laundering 2024 Silk Road bitcoin",
+    "site:sec.gov bitcoin market bitcoin ETF 2024 charges cryptocurrency lending bitcoins",
+    "site:ftc.gov bitcoin scam losses bitcoin crypto ATM 2021 2022 investing",
+    "site:justice.gov bitcoin ATM seized bitcoin court order 2025 2026 victims",
+    "site:cftc.gov bitcoin fraud orders 2025 bitcoin leveraged digital asset restitution",
+    "site:sec.gov 2025 bitcoin SEC press release crypto ETF bitcoin redemption"
+  ],
+  "additional_metadata": [
+    [
+      "BIS",
+      "site:bis.org Bitcoin price liquidity crypto shocks retail losses BIS bulletin",
+      "https://www.bis.org/publications/bulletin-69-crypto-shocks-and-retail-losses"
+    ],
+    [
+      "IMF",
+      "site:imf.org bitcoin legal tender El Salvador risk 2024 bitcoin",
+      "https://meetings.imf.org/en/-/media/files/publications/cr/2025/english/1slvea2025004-source-pdf.pdf#page=63"
+    ],
+    [
+      "FSB",
+      "site:fsb.org crypto asset risks Bitcoin liquidity stablecoin FSB",
+      "https://www.fsb.org/2022/02/assessment-of-risks-to-financial-stability-from-crypto-assets/"
+    ],
+    [
+      "ESMA",
+      "site:esma.europa.eu bitcoin volatility crypto assets markets euro 2024",
+      "https://www.esma.europa.eu/sites/default/files/2025-06/ESMA34-2087785638-1548_Final_report_on_the_Technical_Advice_on_the_review_of_the_UCITS_EAD.pdf#page=143"
+    ],
+    [
+      "FCA",
+      "site:fca.org.uk bitcoin cryptoasset high risk warning market 2023 2024",
+      "https://www.fca.org.uk/publication/research-notes/cryptoasset-regulation-consumer-decision-making-evidence-online-experiment-annex.pdf#page=10"
+    ],
+    [
+      "ECB",
+      "site:ecb.europa.eu Bitcoin risks ETF volatility 2024 blog",
+      "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/pdf/ecb.fsr202505~0cde5244f6.en.pdf#page=89"
+    ],
+    [
+      "Coinbase",
+      "site:coinbase.com/blog bitcoin trading outage exchange 2024",
+      "https://www.coinbase.com/blog/a-postmortem-of-our-may-7-2026-outage"
+    ],
+    [
+      "Optech",
+      "site:bitcoinops.org/en/ newsletters liquidity bitcoin Lightning payments",
+      "https://bitcoinops.org/en/newsletters/"
+    ],
+    [
+      "SEC",
+      "site:sec.gov 10-K bitcoin fair value holdings impairment Bitcoin strategy",
+      "https://www.sec.gov/Archives/edgar/data/1050446/000119312526186922/d249984dars.pdf#page=71"
+    ]
+  ]
+}

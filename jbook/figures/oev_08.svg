@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="334.8pt" viewBox="0 0 864 334.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 334.8 
+L 864 334.8 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 31.68 79.2 
+L 832.32 79.2 
+" clip-path="url(#p3c8bfe6ed9)" style="fill: none; stroke: #becfd8; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 72 124.56 
+L 72 262.8 
+L 262.8 262.8 
+" clip-path="url(#p3c8bfe6ed9)" style="fill: none; stroke: #45647b; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 72 262.753641 
+L 91.208054 262.568216 
+L 101.452349 262.254017 
+L 107.855034 261.868592 
+L 112.977181 261.374013 
+L 116.818792 260.839698 
+L 120.660403 260.109113 
+L 124.502013 259.113611 
+L 127.063087 258.259468 
+L 129.624161 257.215632 
+L 132.185235 255.94413 
+L 134.746309 254.40145 
+L 137.307383 252.538753 
+L 139.868456 250.302697 
+L 142.42953 247.637105 
+L 144.990604 244.48577 
+L 147.551678 240.796577 
+L 150.112752 236.527043 
+L 152.673826 231.651061 
+L 155.234899 226.166226 
+L 157.795973 220.10068 
+L 160.357047 213.517955 
+L 164.198658 202.902531 
+L 174.442953 173.842045 
+L 177.004027 167.25932 
+L 179.565101 161.193774 
+L 182.126174 155.708939 
+L 184.687248 150.832957 
+L 187.248322 146.563423 
+L 189.809396 142.87423 
+L 192.37047 139.722895 
+L 194.931544 137.057303 
+L 197.492617 134.821247 
+L 200.053691 132.95855 
+L 202.614765 131.41587 
+L 205.175839 130.144368 
+L 207.736913 129.100532 
+L 210.297987 128.246389 
+L 214.139597 127.250887 
+L 217.981208 126.520302 
+L 223.103356 125.842142 
+L 228.225503 125.397148 
+L 234.628188 125.050589 
+L 243.591946 124.791784 
+L 257.677852 124.631219 
+L 262.8 124.606359 
+L 262.8 124.606359 
+" clip-path="url(#p3c8bfe6ed9)" style="fill: none; stroke: #006d70; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 342 124.56 
+L 342 262.8 
+L 532.8 262.8 
+" clip-path="url(#p3c8bfe6ed9)" style="fill: none; stroke: #45647b; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 342 260.313586 
+L 348.402685 259.565824 
+L 354.805369 258.600136 
+L 359.927517 257.63159 
+L 365.049664 256.450264 
+L 370.171812 255.014724 
+L 374.013423 253.743221 
+L 377.855034 252.280798 
+L 381.696644 250.604528 
+L 385.538255 248.690646 
+L 389.379866 246.515217 
+L 393.221477 244.055025 
+L 397.063087 241.28872 
+L 400.904698 238.198225 
+L 404.746309 234.770341 
+L 408.587919 230.998495 
+L 412.42953 226.884492 
+L 416.271141 222.440086 
+L 420.112752 217.688171 
+L 425.234899 210.935422 
+L 430.357047 203.812115 
+L 440.601342 189.048026 
+L 448.284564 178.175821 
+L 453.406711 171.318493 
+L 457.248322 166.471185 
+L 461.089933 161.921158 
+L 464.931544 157.695184 
+L 468.773154 153.808624 
+L 472.614765 150.266437 
+L 476.456376 147.064655 
+L 480.297987 144.19209 
+L 484.139597 141.632101 
+L 487.981208 139.364265 
+L 491.822819 137.365846 
+L 495.66443 135.613036 
+L 499.50604 134.081931 
+L 503.347651 132.749264 
+L 508.469799 131.243047 
+L 513.591946 130.00227 
+L 518.714094 128.984109 
+L 525.116779 127.968172 
+L 531.519463 127.180961 
+L 532.8 127.046414 
+L 532.8 127.046414 
+" clip-path="url(#p3c8bfe6ed9)" style="fill: none; stroke: #006d70; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 612 124.56 
+L 612 262.8 
+L 802.8 262.8 
+" clip-path="url(#p3c8bfe6ed9)" style="fill: none; stroke: #45647b; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 612 246.321388 
+L 618.402685 244.271455 
+L 624.805369 242.010053 
+L 631.208054 239.526307 
+L 637.610738 236.811489 
+L 644.013423 233.859711 
+L 650.416107 230.668637 
+L 656.818792 227.240178 
+L 663.221477 223.581109 
+L 670.904698 218.903287 
+L 678.587919 213.942811 
+L 687.551678 207.856706 
+L 697.795973 200.614977 
+L 729.809396 177.735937 
+L 738.773154 171.73473 
+L 746.456376 166.864226 
+L 754.139597 162.288242 
+L 760.542282 158.72027 
+L 766.944966 155.386237 
+L 773.347651 152.290905 
+L 779.750336 149.434406 
+L 786.15302 146.812899 
+L 792.555705 144.419273 
+L 798.958389 142.243861 
+L 802.8 141.038612 
+L 802.8 141.038612 
+" clip-path="url(#p3c8bfe6ed9)" style="fill: none; stroke: #006d70; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #006d70" x="31.68" y="25.799375" transform="rotate(-0 31.68 25.799375)">BTC    /    METHODS     08      •      DESIGN</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102f48" x="30.96" y="60.880625" transform="rotate(-0 30.96 60.880625)">Temperature scaling</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #45647b" x="32.4" y="315.959375" transform="rotate(-0 32.4 315.959375)">The same positive temperature is used for each conditional logit.</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006d70" x="167.76" y="109.15125" transform="rotate(-0 167.76 109.15125)">T = 0.5</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102f48" x="59.76" y="128.483438" transform="rotate(-0 59.76 128.483438)">1</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102f48" x="59.76" y="265.283437" transform="rotate(-0 59.76 265.283437)">0</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #45647b" x="167.76" y="284.723437" transform="rotate(-0 167.76 284.723437)">Logit   −4 to 4</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006d70" x="437.76" y="109.15125" transform="rotate(-0 437.76 109.15125)">T = 1</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102f48" x="329.76" y="128.483438" transform="rotate(-0 329.76 128.483438)">1</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102f48" x="329.76" y="265.283437" transform="rotate(-0 329.76 265.283437)">0</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #45647b" x="437.76" y="284.723437" transform="rotate(-0 437.76 284.723437)">Logit   −4 to 4</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006d70" x="707.76" y="109.15125" transform="rotate(-0 707.76 109.15125)">T = 2</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102f48" x="599.76" y="128.483438" transform="rotate(-0 599.76 128.483438)">1</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102f48" x="599.76" y="265.283437" transform="rotate(-0 599.76 265.283437)">0</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #45647b" x="707.76" y="284.723437" transform="rotate(-0 707.76 284.723437)">Logit   −4 to 4</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3c8bfe6ed9">
+   <rect x="0" y="0" width="864" height="334.8"/>
+  </clipPath>
+ </defs>
+</svg>

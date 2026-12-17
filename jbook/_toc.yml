@@ -188,3 +188,15 @@ parts:
     - file: e1-142
     - file: e1-143
     - file: e1-144
+  - caption: Diseño del verificador y evaluación sintética
+    chapters:
+    - file: e1-145
+    - file: e1-146
+    - file: e1-147
+    - file: e1-148
+    - file: e1-149
+    - file: e1-150
+    - file: e1-151
+    - file: e1-152
+    - file: e1-153
+    - file: e1-154
