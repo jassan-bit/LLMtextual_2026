@@ -285,3 +285,4 @@ parts:
     - file: d1-diversidad
     - file: d1-cobertura
     - file: d1-permisos
+    - file: d1-instituciones

@@ -1,0 +1,332 @@
+frame,unit,stratum,n,M,C,L,R,U,continuity
+previous,source,Bitstamp,22,18,6,3,10,2,6
+previous,source,Bitwise,18,12,0,1,7,6,4
+previous,source,Block,13,1,0,0,0,0,0
+previous,source,CleanSpark,23,15,8,4,15,5,13
+previous,source,CoinShares,12,6,2,1,4,2,1
+previous,source,Coinbase,12,1,0,1,0,0,0
+previous,source,Core,12,10,7,4,4,3,7
+previous,source,DOJ,164,25,14,17,121,5,9
+previous,source,FCA,23,0,0,0,0,0,0
+previous,source,FTC,1,1,0,0,0,0,0
+previous,source,FinCEN,2,0,0,0,0,0,0
+previous,source,HIVE,16,11,2,0,1,1,4
+previous,source,Home Office,1,0,0,0,1,0,0
+previous,source,IRS,3,0,0,0,1,0,0
+previous,source,Kraken,18,15,0,0,0,0,1
+previous,source,MARA,28,25,5,10,10,14,20
+previous,source,Ministry of Justice,1,0,0,0,0,0,0
+previous,source,Riot,32,21,5,8,11,20,19
+previous,source,SEC,3,2,0,1,0,0,0
+previous,source,TeraWulf,14,11,6,2,14,14,12
+previous,year,2015,4,1,1,1,4,0,0
+previous,year,2016,5,1,1,1,2,0,0
+previous,year,2017,10,1,0,0,9,0,0
+previous,year,2018,17,5,2,2,10,1,1
+previous,year,2019,37,11,5,2,25,3,2
+previous,year,2020,40,13,3,5,14,2,8
+previous,year,2021,72,36,2,10,32,7,9
+previous,year,2022,80,35,14,15,30,16,12
+previous,year,2023,74,32,11,11,37,23,30
+previous,year,2024,79,39,16,5,36,20,34
+previous,region,CA,16,11,2,0,1,1,4
+previous,region,Global,18,15,0,0,0,0,1
+previous,region,Jersey/UK,12,6,2,1,4,2,1
+previous,region,LU/US,22,18,6,3,10,2,6
+previous,region,UK,25,0,0,0,1,0,0
+previous,region,US,325,124,45,48,183,67,84
+previous,genre,legacy mixed,243,146,41,34,76,67,87
+previous,genre,release,175,28,14,18,123,5,9
+round,source,Cabinet Office,2,0,0,0,0,0,0
+round,source,"Department for Digital, Culture, Media & Sport (2017 to 2023)",2,0,0,0,1,0,0
+round,source,"Department for Science, Innovation and Technology",1,0,0,0,0,0,0
+round,source,Environment Agency,1,0,0,0,1,0,1
+round,source,"Foreign, Commonwealth & Development Office",1,0,0,0,0,0,0
+round,source,Government Actuary's Department,2,2,0,2,0,0,1
+round,source,Government Office for Science,1,0,0,0,0,0,0
+round,source,HM Treasury,4,0,1,0,3,0,0
+round,source,Home Office,2,1,0,0,1,0,0
+round,source,Ministry of Defence,1,1,0,0,0,0,0
+round,source,The Charity Commission,1,0,0,0,0,0,0
+round,year,2015,2,0,0,0,1,0,0
+round,year,2016,4,0,1,0,0,0,0
+round,year,2018,4,1,0,0,3,0,0
+round,year,2020,1,1,0,0,0,0,0
+round,year,2021,4,2,0,2,1,0,2
+round,year,2022,1,0,0,0,1,0,0
+round,year,2023,1,0,0,0,0,0,0
+round,year,2024,1,0,0,0,0,0,0
+round,region,UK,18,4,1,2,6,0,2
+round,genre,news_story,3,0,1,0,0,0,0
+round,genre,press_release,4,0,0,0,1,0,1
+round,genre,research,2,2,0,2,0,0,1
+round,genre,speech,9,2,0,0,5,0,0
+expanded,source,Bitstamp,22,18,6,3,10,2,6
+expanded,source,Bitwise,18,12,0,1,7,6,4
+expanded,source,Block,13,1,0,0,0,0,0
+expanded,source,Cabinet Office,2,0,0,0,0,0,0
+expanded,source,CleanSpark,23,15,8,4,15,5,13
+expanded,source,CoinShares,12,6,2,1,4,2,1
+expanded,source,Coinbase,12,1,0,1,0,0,0
+expanded,source,Core,12,10,7,4,4,3,7
+expanded,source,DOJ,164,25,14,17,121,5,9
+expanded,source,"Department for Digital, Culture, Media & Sport (2017 to 2023)",2,0,0,0,1,0,0
+expanded,source,"Department for Science, Innovation and Technology",1,0,0,0,0,0,0
+expanded,source,Environment Agency,1,0,0,0,1,0,1
+expanded,source,FCA,23,0,0,0,0,0,0
+expanded,source,FTC,1,1,0,0,0,0,0
+expanded,source,FinCEN,2,0,0,0,0,0,0
+expanded,source,"Foreign, Commonwealth & Development Office",1,0,0,0,0,0,0
+expanded,source,Government Actuary's Department,2,2,0,2,0,0,1
+expanded,source,Government Office for Science,1,0,0,0,0,0,0
+expanded,source,HIVE,16,11,2,0,1,1,4
+expanded,source,HM Treasury,4,0,1,0,3,0,0
+expanded,source,Home Office,3,1,0,0,2,0,0
+expanded,source,IRS,3,0,0,0,1,0,0
+expanded,source,Kraken,18,15,0,0,0,0,1
+expanded,source,MARA,28,25,5,10,10,14,20
+expanded,source,Ministry of Defence,1,1,0,0,0,0,0
+expanded,source,Ministry of Justice,1,0,0,0,0,0,0
+expanded,source,Riot,32,21,5,8,11,20,19
+expanded,source,SEC,3,2,0,1,0,0,0
+expanded,source,TeraWulf,14,11,6,2,14,14,12
+expanded,source,The Charity Commission,1,0,0,0,0,0,0
+expanded,year,2015,6,1,1,1,5,0,0
+expanded,year,2016,9,1,2,1,2,0,0
+expanded,year,2017,10,1,0,0,9,0,0
+expanded,year,2018,21,6,2,2,13,1,1
+expanded,year,2019,37,11,5,2,25,3,2
+expanded,year,2020,41,14,3,5,14,2,8
+expanded,year,2021,76,38,2,12,33,7,11
+expanded,year,2022,81,35,14,15,31,16,12
+expanded,year,2023,75,32,11,11,37,23,30
+expanded,year,2024,80,39,16,5,36,20,34
+expanded,region,CA,16,11,2,0,1,1,4
+expanded,region,Global,18,15,0,0,0,0,1
+expanded,region,Jersey/UK,12,6,2,1,4,2,1
+expanded,region,LU/US,22,18,6,3,10,2,6
+expanded,region,UK,43,4,1,2,7,0,2
+expanded,region,US,325,124,45,48,183,67,84
+expanded,genre,legacy mixed,243,146,41,34,76,67,87
+expanded,genre,news_story,3,0,1,0,0,0,0
+expanded,genre,press_release,4,0,0,0,1,0,1
+expanded,genre,release,175,28,14,18,123,5,9
+expanded,genre,research,2,2,0,2,0,0,1
+expanded,genre,speech,9,2,0,0,5,0,0
+pending,source,Bitstamp,11,8,3,1,3,1,1
+pending,source,Block,2,1,0,0,0,0,0
+pending,source,CleanSpark,18,13,8,4,11,5,10
+pending,source,CoinShares,12,6,2,1,4,2,1
+pending,source,Coinbase,1,1,0,1,0,0,0
+pending,source,Core,12,10,7,4,4,3,7
+pending,source,DOJ,38,3,3,6,32,0,1
+pending,source,FinCEN,1,0,0,0,0,0,0
+pending,source,HIVE,16,11,2,0,1,1,4
+pending,source,HM Treasury,1,0,0,0,1,0,0
+pending,source,Kraken,15,14,0,0,0,0,1
+pending,source,MARA,22,20,5,6,8,13,16
+pending,source,Riot,32,21,5,8,11,20,19
+pending,source,TeraWulf,14,11,6,2,14,14,12
+pending,year,2015,2,0,0,0,2,0,0
+pending,year,2016,1,1,1,1,1,0,0
+pending,year,2017,6,0,0,0,5,0,0
+pending,year,2018,7,2,1,1,3,0,0
+pending,year,2019,11,5,1,1,6,0,2
+pending,year,2020,19,6,1,4,3,2,6
+pending,year,2021,35,27,2,5,14,7,8
+pending,year,2022,40,26,11,10,15,12,10
+pending,year,2023,32,22,10,7,19,20,19
+pending,year,2024,42,30,14,4,21,18,27
+pending,region,CA,16,11,2,0,1,1,4
+pending,region,Global,15,14,0,0,0,0,1
+pending,region,Jersey/UK,12,6,2,1,4,2,1
+pending,region,LU/US,11,8,3,1,3,1,1
+pending,region,UK,1,0,0,0,1,0,0
+pending,region,US,140,80,34,31,80,55,65
+pending,genre,legacy mixed,155,116,38,27,56,59,71
+pending,genre,release,39,3,3,6,32,0,1
+pending,genre,speech,1,0,0,0,1,0,0
+excluded,source,Block,11,0,0,0,0,0,0
+excluded,source,Cabinet Office,2,0,0,0,0,0,0
+excluded,source,Coinbase,11,0,0,0,0,0,0
+excluded,source,DOJ,31,6,4,0,23,2,1
+excluded,source,"Department for Digital, Culture, Media & Sport (2017 to 2023)",1,0,0,0,0,0,0
+excluded,source,"Department for Science, Innovation and Technology",1,0,0,0,0,0,0
+excluded,source,Environment Agency,1,0,0,0,1,0,1
+excluded,source,FCA,23,0,0,0,0,0,0
+excluded,source,FTC,1,1,0,0,0,0,0
+excluded,source,Government Office for Science,1,0,0,0,0,0,0
+excluded,source,HM Treasury,1,0,1,0,0,0,0
+excluded,source,Ministry of Justice,1,0,0,0,0,0,0
+excluded,year,2016,5,0,1,0,0,0,0
+excluded,year,2017,2,0,0,0,2,0,0
+excluded,year,2018,2,0,0,0,0,0,0
+excluded,year,2019,7,2,2,0,5,1,0
+excluded,year,2020,6,1,1,0,2,0,1
+excluded,year,2021,16,1,0,0,6,0,1
+excluded,year,2022,16,0,1,0,1,0,0
+excluded,year,2023,16,3,0,0,5,1,0
+excluded,year,2024,15,0,0,0,3,0,0
+excluded,region,UK,31,0,1,0,1,0,1
+excluded,region,US,54,7,4,0,23,2,1
+excluded,genre,legacy mixed,45,0,0,0,0,0,0
+excluded,genre,news_story,2,0,1,0,0,0,0
+excluded,genre,press_release,3,0,0,0,1,0,1
+excluded,genre,release,33,7,4,0,23,2,1
+excluded,genre,speech,2,0,0,0,0,0,0
+open_groups,source,Bitstamp,2,2,1,1,1,0,0
+open_groups,source,Block,2,1,0,0,0,0,0
+open_groups,source,CleanSpark,5,3,2,1,2,2,2
+open_groups,source,CoinShares,2,0,0,0,1,0,0
+open_groups,source,Coinbase,1,1,0,1,0,0,0
+open_groups,source,Core,3,2,1,1,2,1,2
+open_groups,source,DOJ,69,12,5,5,45,3,4
+open_groups,source,FinCEN,1,0,0,0,0,0,0
+open_groups,source,HIVE,7,5,1,0,0,0,1
+open_groups,source,HM Treasury,1,0,0,0,1,0,0
+open_groups,source,Home Office,1,0,0,0,0,0,0
+open_groups,source,IRS,2,0,0,0,1,0,0
+open_groups,source,Kraken,4,3,0,0,0,0,0
+open_groups,source,MARA,6,6,1,1,3,3,3
+open_groups,source,Riot,7,4,0,2,1,3,4
+open_groups,source,SEC,2,2,0,1,0,0,0
+open_groups,source,TeraWulf,3,1,0,0,3,3,3
+open_groups,year,2015,5,0,0,0,4,0,0
+open_groups,year,2016,3,1,1,1,1,0,0
+open_groups,year,2017,3,1,0,0,2,0,0
+open_groups,year,2018,7,2,1,1,5,0,0
+open_groups,year,2019,14,4,2,1,9,1,1
+open_groups,year,2020,16,6,0,2,7,0,2
+open_groups,year,2021,19,9,0,2,9,1,2
+open_groups,year,2022,21,9,3,4,11,6,3
+open_groups,year,2023,13,4,2,1,6,4,5
+open_groups,year,2024,17,6,2,1,6,3,6
+open_groups,region,CA,7,5,1,0,0,0,1
+open_groups,region,Global,4,3,0,0,0,0,0
+open_groups,region,Jersey/UK,2,0,0,0,1,0,0
+open_groups,region,LU/US,2,2,1,1,1,0,0
+open_groups,region,UK,2,0,0,0,1,0,0
+open_groups,region,US,101,32,9,12,57,15,18
+open_groups,genre,legacy mixed,42,28,6,7,13,12,15
+open_groups,genre,news_story,1,0,0,0,0,0,0
+open_groups,genre,release,74,14,5,6,46,3,4
+open_groups,genre,speech,1,0,0,0,1,0,0
+quarantine,source,Bitstamp,11,10,3,2,7,1,5
+quarantine,source,Bitwise,18,12,0,1,7,6,4
+quarantine,source,CleanSpark,5,2,0,0,4,0,3
+quarantine,source,DOJ,43,5,4,9,34,0,4
+quarantine,source,"Department for Digital, Culture, Media & Sport (2017 to 2023)",1,0,0,0,1,0,0
+quarantine,source,FinCEN,1,0,0,0,0,0,0
+quarantine,source,"Foreign, Commonwealth & Development Office",1,0,0,0,0,0,0
+quarantine,source,Government Actuary's Department,2,2,0,2,0,0,1
+quarantine,source,HM Treasury,2,0,0,0,2,0,0
+quarantine,source,Home Office,2,1,0,0,2,0,0
+quarantine,source,IRS,1,0,0,0,0,0,0
+quarantine,source,Kraken,3,1,0,0,0,0,0
+quarantine,source,MARA,6,5,0,4,2,1,4
+quarantine,source,Ministry of Defence,1,1,0,0,0,0,0
+quarantine,source,SEC,1,0,0,0,0,0,0
+quarantine,source,The Charity Commission,1,0,0,0,0,0,0
+quarantine,year,2015,1,1,1,1,1,0,0
+quarantine,year,2016,1,0,0,0,1,0,0
+quarantine,year,2017,1,0,0,0,1,0,0
+quarantine,year,2018,8,3,1,1,6,1,1
+quarantine,year,2019,10,2,0,0,7,1,0
+quarantine,year,2020,8,4,1,0,5,0,1
+quarantine,year,2021,16,7,0,7,8,0,1
+quarantine,year,2022,15,6,1,4,9,2,1
+quarantine,year,2023,22,7,1,4,11,2,11
+quarantine,year,2024,17,9,2,1,10,2,6
+quarantine,region,Global,3,1,0,0,0,0,0
+quarantine,region,LU/US,11,10,3,2,7,1,5
+quarantine,region,UK,10,4,0,2,5,0,1
+quarantine,region,US,75,24,4,14,47,7,15
+quarantine,genre,legacy mixed,43,30,3,7,20,8,16
+quarantine,genre,press_release,1,0,0,0,0,0,0
+quarantine,genre,release,47,5,4,9,35,0,4
+quarantine,genre,research,2,2,0,2,0,0,1
+quarantine,genre,speech,6,2,0,0,4,0,0
+groups,source,Bitstamp,4,4,1,1,3,0,0
+groups,source,Bitwise,7,5,0,0,3,3,1
+groups,source,Block,4,1,0,0,0,0,0
+groups,source,Cabinet Office,1,0,0,0,0,0,0
+groups,source,CleanSpark,5,3,2,1,2,2,2
+groups,source,CoinShares,2,0,0,0,1,0,0
+groups,source,Coinbase,3,1,0,1,0,0,0
+groups,source,Core,3,2,1,1,2,1,2
+groups,source,DOJ,91,15,7,6,62,3,7
+groups,source,"Department for Digital, Culture, Media & Sport (2017 to 2023)",1,0,0,0,0,0,0
+groups,source,"Department for Science, Innovation and Technology",1,0,0,0,0,0,0
+groups,source,Environment Agency,1,0,0,0,1,0,1
+groups,source,FCA,7,0,0,0,0,0,0
+groups,source,FTC,1,1,0,0,0,0,0
+groups,source,FinCEN,2,0,0,0,0,0,0
+groups,source,Government Actuary's Department,1,1,0,1,0,0,0
+groups,source,Government Office for Science,1,0,0,0,0,0,0
+groups,source,HIVE,7,5,1,0,0,0,1
+groups,source,HM Treasury,4,0,1,0,3,0,0
+groups,source,Home Office,3,1,0,0,2,0,0
+groups,source,IRS,3,0,0,0,1,0,0
+groups,source,Kraken,6,3,0,0,0,0,0
+groups,source,MARA,6,6,1,1,2,2,3
+groups,source,Ministry of Justice,1,0,0,0,0,0,0
+groups,source,Riot,7,4,0,2,1,3,4
+groups,source,SEC,3,2,0,1,0,0,0
+groups,source,TeraWulf,3,1,0,0,3,3,3
+groups,source,The Charity Commission,1,0,0,0,0,0,0
+groups,year,2015,6,1,1,1,5,0,0
+groups,year,2016,6,0,1,0,1,0,0
+groups,year,2017,3,1,0,0,2,0,0
+groups,year,2018,13,3,1,1,9,0,0
+groups,year,2019,22,7,2,1,12,2,1
+groups,year,2020,22,8,1,2,10,0,3
+groups,year,2021,26,12,0,4,11,1,3
+groups,year,2022,30,9,4,4,15,6,3
+groups,year,2023,23,6,2,1,9,4,8
+groups,year,2024,28,8,2,1,12,4,6
+groups,region,CA,7,5,1,0,0,0,1
+groups,region,Global,6,3,0,0,0,0,0
+groups,region,Jersey/UK,2,0,0,0,1,0,0
+groups,region,LU/US,4,4,1,1,3,0,0
+groups,region,UK,22,2,1,1,6,0,1
+groups,region,US,138,41,11,13,76,17,22
+groups,genre,legacy mixed,64,35,6,7,17,14,16
+groups,genre,news_story,2,0,1,0,0,0,0
+groups,genre,press_release,4,0,0,0,1,0,1
+groups,genre,release,102,18,7,7,64,3,7
+groups,genre,research,1,1,0,1,0,0,0
+groups,genre,speech,6,1,0,0,4,0,0
+federal_upper,source,DOJ,69,12,5,5,45,3,4
+federal_upper,source,FinCEN,1,0,0,0,0,0,0
+federal_upper,source,IRS,2,0,0,0,1,0,0
+federal_upper,source,SEC,2,2,0,1,0,0,0
+federal_upper,year,2015,3,0,0,0,3,0,0
+federal_upper,year,2016,3,1,1,1,1,0,0
+federal_upper,year,2017,2,1,0,0,2,0,0
+federal_upper,year,2018,5,1,1,1,4,0,0
+federal_upper,year,2019,11,2,2,1,9,1,0
+federal_upper,year,2020,11,3,0,1,7,0,0
+federal_upper,year,2021,11,3,0,0,7,0,1
+federal_upper,year,2022,13,3,1,2,8,2,1
+federal_upper,year,2023,6,0,0,0,2,0,1
+federal_upper,year,2024,9,0,0,0,3,0,1
+federal_upper,region,US,74,14,5,6,46,3,4
+federal_upper,genre,release,74,14,5,6,46,3,4
+certified,source,DOJ,52,11,3,2,32,3,3
+certified,source,Home Office,1,0,0,0,0,0,0
+certified,source,IRS,2,0,0,0,1,0,0
+certified,source,SEC,2,2,0,1,0,0,0
+certified,year,2015,3,0,0,0,2,0,0
+certified,year,2016,2,0,0,0,0,0,0
+certified,year,2017,1,1,0,0,1,0,0
+certified,year,2018,4,1,0,0,4,0,0
+certified,year,2019,9,2,2,1,7,1,0
+certified,year,2020,8,3,0,1,4,0,0
+certified,year,2021,9,3,0,0,5,0,1
+certified,year,2022,10,3,1,1,6,2,1
+certified,year,2023,5,0,0,0,2,0,0
+certified,year,2024,6,0,0,0,2,0,1
+certified,region,UK,1,0,0,0,0,0,0
+certified,region,US,56,13,3,3,33,3,3
+certified,genre,news_story,1,0,0,0,0,0,0
+certified,genre,release,56,13,3,3,33,3,3
