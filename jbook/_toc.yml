@@ -284,3 +284,4 @@ parts:
     - file: d1-independencia
     - file: d1-diversidad
     - file: d1-cobertura
+    - file: d1-permisos

@@ -1,0 +1,28 @@
+date,url,method,status
+2024-01-10,https://www.sec.gov/newsroom/speeches-statements/crenshaw-statement-spot-bitcoin-011023,"site:sec.gov/newsroom/speeches-statements ""bitcoin"" ""liquidity"" before:2025-01-01",shared ETF decision
+2024-01-10,https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-spot-bitcoin-011023,"site:sec.gov/newsroom/speeches-statements ""bitcoin"" ""liquidity"" before:2025-01-01",shared ETF decision
+2023-02-10,https://www.federalreserve.gov/newsevents/speech/waller20230210a.htm,site:federalreserve.gov/newsevents/speech bitcoin price liquidity before:2025-01-01,no literal BTC in retrieved text
+2023-03-09,https://www.federalreserve.gov/newsevents/speech/barr20230309a.htm,site:federalreserve.gov/newsevents/speech bitcoin price liquidity before:2025-01-01,review
+2018-05-15,https://www.federalreserve.gov/newsevents/speech/files/brainard20180515a.pdf,site:federalreserve.gov/newsevents/speech bitcoin price liquidity before:2025-01-01,review
+2019-10-16,https://www.federalreserve.gov/newsevents/speech/files/brainard20191016a.pdf,site:federalreserve.gov/newsevents/speech bitcoin price liquidity before:2025-01-01,review
+2023-06-23,https://www.ecb.europa.eu/press/key/date/2023/html/ecb.sp230623_1~80751450e6.en.html,"site:ecb.europa.eu/press/blog bitcoin price volatility ""bitcoin"" before:2025-01-01 English",named author
+2018-05,https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr201805.en.html,"site:ecb.europa.eu/press/blog bitcoin price volatility ""bitcoin"" before:2025-01-01 English",partial
+2014-02-15,https://blog.bitstamp.net/post/bitcoin-withdrawals-are-once-again-fully-automated/,site:blog.bitstamp.net withdrawals BTC resumed before:2025-01-01,outside
+2017-07-27,https://blog.bitstamp.net/post/bitcoin-hard-fork-our-position/,site:blog.bitstamp.net withdrawals BTC resumed before:2025-01-01,previously recorded
+2024-07-24,https://blog.bitstamp.net/post/bitstamp-to-restore-crypto-assets-to-mt-gox-creditors/,site:blog.bitstamp.net withdrawals BTC resumed before:2025-01-01,previously recorded
+2014-02-11,https://blog.bitstamp.net/post/bitcoin-withdraws-suspended/,site:blog.bitstamp.net withdrawals BTC resumed before:2025-01-01,outside
+2014-02-14,https://blog.bitstamp.net/post/bitcoin-withdrawals-processing-soon/,site:blog.bitstamp.net withdrawals BTC resumed before:2025-01-01,outside
+2022-07-08,https://www.federalreserve.gov/newsevents/speech/brainard20220708a.htm,"site:federalreserve.gov ""bitcoin"" ""liquidity"" price 2022 before:2025-01-01",review
+2023-10-19,https://www.kaiko.com/resources/understanding-centralized-exchange-liquidity-data,prior directed,Kaiko C: reuse unresolved
+2024-08-29,https://www.kaiko.com/resources/moving-markets-liquidity-and-large-sell-orders,prior directed,Kaiko C: reuse unresolved
+2024-01-08,https://www.kaiko.com/resources/etf-anticipation-triggers-volatility,prior directed,Kaiko C: reuse unresolved
+2024-06-27,https://www.kaiko.com/resources/btc-etfs-impact-on-spot-market-structure,prior directed,Kaiko C: reuse unresolved
+2023-12-21,https://www.kaiko.com/resources/the-10-charts-that-defined-2023,prior directed,Kaiko C: reuse unresolved
+2023-06-01,https://www.kaiko.com/resources/a-cheatsheet-for-bid-ask-spreads,prior directed,Kaiko C: reuse unresolved
+2023-04-20,https://www.kaiko.com/resources/the-binance-effect,prior directed,Kaiko C: reuse unresolved
+2023-09-07,https://www.kaiko.com/resources/the-crypto-liquidity-concentration-report,prior directed,Kaiko C: reuse unresolved
+2023-06-15,https://www.kaiko.com/resources/q2-crypto-liquidity-update,prior directed,Kaiko C: reuse unresolved
+2024-06-24,https://www.kaiko.com/resources/bybits-push-for-dominance,prior directed,Kaiko C: reuse unresolved
+2024-03-11,https://www.kaiko.com/resources/bitcoin-cant-stop-climbing,prior directed,Kaiko C: reuse unresolved
+2024-01-22,https://www.kaiko.com/resources/tusd-depegs-after-losing-top-use-case,prior directed,Kaiko C: reuse unresolved
+2024-04-22,https://www.kaiko.com/resources/bitcoin-halving-is-here,prior directed,Kaiko C: reuse unresolved
