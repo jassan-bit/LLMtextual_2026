@@ -1,0 +1,236 @@
+[
+ {
+  "i": 0,
+  "title": "Bitcoin Taproot address now supported on Kraken - Kraken Blog Kraken Blog",
+  "url": "https://blog.kraken.com/product/bitcoin-taproot-address-now-supported-on-kraken",
+  "query": "site:kraken.com/blog bitcoin withdrawals deposit normal bitcoin 2023 liquidity before:2025-01-01"
+ },
+ {
+  "i": 10,
+  "title": "Changes to tick sizes",
+  "url": "https://blog.bitstamp.net/post/changes-to-tick-sizes/",
+  "query": "site:blog.bitstamp.net \"liquidity\" \"BTC\" spread 2022 market depth before:2025-01-01"
+ },
+ {
+  "i": 12,
+  "title": "Bitstamp Monthly Briefing – August 2024",
+  "url": "https://blog.bitstamp.net/post/bitstamp-monthly-briefing-august-2024/",
+  "query": "site:blog.bitstamp.net \"liquidity\" \"BTC\" spread 2022 market depth before:2025-01-01"
+ },
+ {
+  "i": 15,
+  "title": "Bitstamp Monthly Briefing – July 2023",
+  "url": "https://blog.bitstamp.net/post/bitstamp-monthly-briefing-july-2023/",
+  "query": "site:blog.bitstamp.net \"liquidity\" \"BTC\" spread 2022 market depth before:2025-01-01"
+ },
+ {
+  "i": 17,
+  "title": "The Resurgence in USDC - Coinbase Institutional Market Intelligence",
+  "url": "https://www.coinbase.com/zh-tw/institutional/research-insights/research/market-intelligence/usdc-resurgence",
+  "query": "site:coinbase.com/institutional/research \"bitcoin\" \"market depth\" 2024 liquidity execution before:2025-01-01"
+ },
+ {
+  "i": 18,
+  "title": "Shifting Odds - Coinbase Institutional Weekly Market Commentary",
+  "url": "https://www.coinbase.com/fr-ca/institutional/research-insights/research/weekly-market-commentary/weekly-2024-07-19",
+  "query": "site:coinbase.com/institutional/research \"bitcoin\" \"market depth\" 2024 liquidity execution before:2025-01-01"
+ },
+ {
+  "i": 19,
+  "title": "Ready, Set, Wait - Coinbase Institutional Monthly Outlook",
+  "url": "https://www.coinbase.com/institutional/research-insights/research/monthly-outlook/ready-set-wait-oct-2023",
+  "query": "site:coinbase.com/institutional/research \"bitcoin\" \"market depth\" 2024 liquidity execution before:2025-01-01"
+ },
+ {
+  "i": 25,
+  "title": "Q1 2024 Guide to Crypto Markets | Coinbase Institutional",
+  "url": "https://www.coinbase.com/institutional/research-insights/research/market-intelligence/q1-2024-guide-to-crypto-markets",
+  "query": "site:coinbase.com/institutional/research Bitcoin \"liquidity\" 2023 depth order book before:2025-01-01"
+ },
+ {
+  "i": 26,
+  "title": "Market impact / orderbook liquidity - Coinbase Institutional Trading Insights",
+  "url": "https://www.coinbase.com/en-gb/institutional/research-insights/research/trading-insights/market-impact-order-book-liquidity",
+  "query": "site:coinbase.com/institutional/research Bitcoin \"liquidity\" 2023 depth order book before:2025-01-01"
+ },
+ {
+  "i": 28,
+  "title": "Bitcoin's Stealth Recovery - Coinbase Institutional Monthly Outlook",
+  "url": "https://www.coinbase.com/institutional/research-insights/research/monthly-outlook/bitcoins-stealth-recovery-april-2023",
+  "query": "site:coinbase.com/institutional/research Bitcoin \"liquidity\" 2023 depth order book before:2025-01-01"
+ },
+ {
+  "i": 29,
+  "title": "Uneasy resilience - Coinbase Institutional Weekly Market Commentary",
+  "url": "https://www.coinbase.com/institutional/research-insights/research/weekly-market-commentary/uneasy-resilience-january-27-2023",
+  "query": "site:coinbase.com/institutional/research Bitcoin \"liquidity\" 2023 depth order book before:2025-01-01"
+ },
+ {
+  "i": 30,
+  "title": "2023 Crypto Market Outlook",
+  "url": "https://www.coinbase.com/institutional/research-insights/research/market-intelligence/2023-crypto-market-outlook",
+  "query": "site:coinbase.com/institutional/research Bitcoin \"liquidity\" 2023 depth order book before:2025-01-01"
+ },
+ {
+  "i": 31,
+  "title": "Using institution-focused analytics to navigate the crypto market - Coinbase Institutional Insights Reports",
+  "url": "https://www.coinbase.com/en-nl/institutional/research-insights/research/insights-reports/using-institution-focused-analytics-to-navigate-the-crypto-market",
+  "query": "site:coinbase.com/institutional/research Bitcoin \"liquidity\" 2023 depth order book before:2025-01-01"
+ },
+ {
+  "i": 33,
+  "title": "Risk in rates and liquidity - Coinbase Institutional Weekly Market Commentary",
+  "url": "https://www.coinbase.com/en-in/institutional/research-insights/research/weekly-market-commentary/risk-in-rates-and-liquidity-april-28-2023",
+  "query": "site:coinbase.com/institutional/research Bitcoin \"liquidity\" 2023 depth order book before:2025-01-01"
+ },
+ {
+  "i": 36,
+  "title": "Cryptocurrencies and the economics of money",
+  "url": "https://www.bis.org/speeches/20180623-cryptocurrencies-and-economics-money.pdf",
+  "query": "site:bis.org liquidity bitcoin spread \"bitcoin\" cryptocurrency 2021 before:2025-01-01"
+ },
+ {
+  "i": 37,
+  "title": "Pandemic twist and inflation challenge markets",
+  "url": "https://www.bis.org/publications/pandemic-twist-and-inflation-challenge-markets",
+  "query": "site:bis.org liquidity bitcoin spread \"bitcoin\" cryptocurrency 2021 before:2025-01-01"
+ },
+ {
+  "i": 40,
+  "title": "Crypto carry",
+  "url": "https://www.bis.org/publications/working-paper-1087-crypto-carry",
+  "query": "site:bis.org liquidity bitcoin spread \"bitcoin\" cryptocurrency 2021 before:2025-01-01"
+ },
+ {
+  "i": 46,
+  "title": "Crypto dominos: the bursting crypto bubbles and the destiny of digital finance",
+  "url": "https://www.ecb.europa.eu/press/key/date/2022/html/ecb.sp221207_1_annex~c1bf6177ac.en.pdf",
+  "query": "site:ecb.europa.eu price bitcoin \"2022\" market liquidity spreads before:2025-01-01"
+ },
+ {
+  "i": 54,
+  "title": "Bitcoin Awareness, Ownership and Use: 2016–20",
+  "url": "https://www.bankofcanada.ca/wp-content/uploads/2022/04/sdp2022-10.pdf",
+  "query": "site:bankofcanada.ca bitcoin losses bitcoin price holdings volatility survey 2023 before:2025-01-01"
+ },
+ {
+  "i": 55,
+  "title": "Five things we learned about Canadian Bitcoin owners in 2021 - Bank of Canada",
+  "url": "https://www.bankofcanada.ca/2022/10/five-things-we-learned-about-canadian-bitcoin-owners-in-2021/",
+  "query": "site:bankofcanada.ca bitcoin losses bitcoin price holdings volatility survey 2023 before:2025-01-01"
+ },
+ {
+  "i": 56,
+  "title": "The Role of Beliefs Entering and Exiting the Bitcoin Market",
+  "url": "https://www.bankofcanada.ca/wp-content/uploads/2024/06/swp2024-22.pdf",
+  "query": "site:bankofcanada.ca bitcoin losses bitcoin price holdings volatility survey 2023 before:2025-01-01"
+ },
+ {
+  "i": 57,
+  "title": "Cryptoasset Ownership and Use in Canada: An Update for 2022",
+  "url": "https://www.bankofcanada.ca/2023/07/staff-discussion-paper-2023-14/",
+  "query": "site:bankofcanada.ca bitcoin losses bitcoin price holdings volatility survey 2023 before:2025-01-01"
+ },
+ {
+  "i": 60,
+  "title": "How Futures Trading Changed Bitcoin Prices",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/frbsf/frbsf_let/frbsf_let_20180507.pdf",
+  "query": "site:stlouisfed.org price Bitcoin volatility 2018 price changes before:2025-01-01"
+ },
+ {
+  "i": 62,
+  "title": "Is Bitcoin a Waste of Resources?",
+  "url": "https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/publications/review/pdfs/2018/04/16/is-bitcoin-a-waste-of-resources.pdf",
+  "query": "site:stlouisfed.org price Bitcoin volatility 2018 price changes before:2025-01-01"
+ },
+ {
+  "i": 64,
+  "title": "Economic Synopses: Whither the Price of Bitcoin?, No. 1",
+  "url": "https://fraser.stlouisfed.org/files/docs/publications/frbsl_econosynops/economicsynopses_stls_20190111.pdf",
+  "query": "site:stlouisfed.org price Bitcoin volatility 2018 price changes before:2025-01-01"
+ },
+ {
+  "i": 66,
+  "title": "Bitcoin: Money or Financial Investment? | St. Louis Fed",
+  "url": "https://www.stlouisfed.org/publications/page-one-economics/2018/03/01/bitcoin-money-or-financial-investment",
+  "query": "site:stlouisfed.org price Bitcoin volatility 2018 price changes before:2025-01-01"
+ },
+ {
+  "i": 67,
+  "title": "Crypto Prices Move More in Sync With Stocks, Posing New Risks",
+  "url": "https://www.imf.org/en/blogs/articles/2022/01/11/crypto-prices-move-more-in-sync-with-stocks-posing-new-risks",
+  "query": "site:imf.org blog bitcoin volatility price stability bitcoin 2021 2022 before:2025-01-01"
+ },
+ {
+  "i": 74,
+  "title": "Crypto is More in Line with Asian Equities, Highlighting Need for Regulation",
+  "url": "https://www.imf.org/en/Blogs/Articles/2022/08/21/blogs-crypto-asian-equities-082122",
+  "query": "site:imf.org blog bitcoin volatility price stability bitcoin 2021 2022 before:2025-01-01"
+ },
+ {
+  "i": 83,
+  "title": "Upcoming Bitcoin Hard Fork: Modified Exchange Operations | Gemini",
+  "url": "https://www.gemini.com/blog/upcoming-bitcoin-hard-fork-modified-exchange-operations",
+  "query": "site:gemini.com/blog gemini \"bitcoin\" \"withdrawals\" reserves 2022 proof deposits before:2025-01-01"
+ },
+ {
+  "i": 85,
+  "title": "Information related to Gemini’s policy on an upcoming Chain Split | Gemini",
+  "url": "https://www.gemini.com/blog/information-related-to-geminis-policy-on-an-upcoming-chain-split",
+  "query": "site:gemini.com/blog gemini \"bitcoin\" \"withdrawals\" reserves 2022 proof deposits before:2025-01-01"
+ },
+ {
+  "i": 86,
+  "title": "Gemini Upgrades Wallet with Full Support of SegWit | Gemini",
+  "url": "https://www.gemini.com/blog/gemini-upgrades-wallet-with-full-support-of-segwit",
+  "query": "site:gemini.com/blog gemini \"bitcoin\" \"withdrawals\" reserves 2022 proof deposits before:2025-01-01"
+ },
+ {
+  "i": 87,
+  "title": "UPDATE #2: Bitcoin Hard Fork / Bitcoin Cash | Gemini",
+  "url": "https://www.gemini.com/blog/update-2-bitcoin-hard-fork-bitcoin-cash",
+  "query": "site:gemini.com/blog gemini \"bitcoin\" \"withdrawals\" reserves 2022 proof deposits before:2025-01-01"
+ },
+ {
+  "i": 88,
+  "title": "Gemini: Securely Withdrawing Your Crypto From Gemini",
+  "url": "https://www.gemini.com/blog/securely-withdrawing-your-crypto-from-gemini",
+  "query": "site:gemini.com/blog gemini \"bitcoin\" \"withdrawals\" reserves 2022 proof deposits before:2025-01-01"
+ },
+ {
+  "i": 89,
+  "title": "Bitcoin Hard & Soft Forks: Modified Exchange Operations | Gemini",
+  "url": "https://www.gemini.com/blog/bitcoin-hard-soft-forks-modified-exchange-operations",
+  "query": "site:gemini.com/blog gemini \"bitcoin\" \"withdrawals\" reserves 2022 proof deposits before:2025-01-01"
+ },
+ {
+  "i": 91,
+  "title": "Verify Your Bitcoin and Ether Balances on Kraken with Proof of Reserves - Kraken Blog Kraken Blog",
+  "url": "https://blog.kraken.com/news/verify-your-bitcoin-and-ether-balances-on-kraken-with-proof-of-reserves",
+  "query": "site:blog.kraken.com \"bitcoin\" proof of reserves balances verified \"2022\" before:2025-01-01"
+ },
+ {
+  "i": 92,
+  "title": "What is Proof of Reserves? A Beginner’s Guide",
+  "url": "https://blog.kraken.com/news/what-is-proof-of-reserves-a-beginners-guide",
+  "query": "site:blog.kraken.com \"bitcoin\" proof of reserves balances verified \"2022\" before:2025-01-01"
+ },
+ {
+  "i": 119,
+  "title": "Platform Service Update",
+  "url": "https://www.bitfinex.com/post/platform-service-update/133/",
+  "query": "site:bitfinex.com \"bitcoin\" \"deposits\" \"withdrawals\" resumed 2018 before:2025-01-01"
+ },
+ {
+  "i": 121,
+  "title": "Bitfinex Launches Support for the Lightning Network",
+  "url": "https://www.bitfinex.com/post/bitfinex-launches-support-for-the-lightning-network/440/",
+  "query": "site:bitfinex.com \"bitcoin\" \"deposits\" \"withdrawals\" resumed 2018 before:2025-01-01"
+ },
+ {
+  "i": 125,
+  "title": "A Response To Recent Online Rumours - The Bitfinex Blog",
+  "url": "https://blog.bitfinex.com/announcements/response-to-online-rumours/",
+  "query": "site:bitfinex.com \"bitcoin\" \"deposits\" \"withdrawals\" resumed 2018 before:2025-01-01"
+ }
+]
