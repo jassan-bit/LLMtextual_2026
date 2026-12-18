@@ -1,0 +1,209 @@
+panel,documents,families,control,metric,estimate,low95,high95,undefined_draws
+CLEAN,41,41,always_NE,TN,130,NA,NA,NA
+CLEAN,41,41,always_NE,FP,0,NA,NA,NA
+CLEAN,41,41,always_NE,FN,75,NA,NA,NA
+CLEAN,41,41,always_NE,TP,0,NA,NA,NA
+CLEAN,41,41,always_NE,accuracy,0.634146341,0.580487805,0.687804878,0
+CLEAN,41,41,always_NE,sensitivity,0,0,0,0
+CLEAN,41,41,always_NE,specificity,1,1,1,0
+CLEAN,41,41,always_NE,balanced_accuracy,0.5,0.5,0.5,0
+CLEAN,41,41,always_NE,precision,NA,NA,NA,10000
+CLEAN,41,41,always_NE,F1,0,0,0,0
+CLEAN,41,41,always_numeric,TN,0,NA,NA,NA
+CLEAN,41,41,always_numeric,FP,130,NA,NA,NA
+CLEAN,41,41,always_numeric,FN,0,NA,NA,NA
+CLEAN,41,41,always_numeric,TP,75,NA,NA,NA
+CLEAN,41,41,always_numeric,accuracy,0.365853659,0.312195122,0.419512195,0
+CLEAN,41,41,always_numeric,sensitivity,1,1,1,0
+CLEAN,41,41,always_numeric,specificity,0,0,0,0
+CLEAN,41,41,always_numeric,balanced_accuracy,0.5,0.5,0.5,0
+CLEAN,41,41,always_numeric,precision,0.365853659,0.312195122,0.419512195,0
+CLEAN,41,41,always_numeric,F1,0.535714286,0.475836431,0.591065292,0
+CLEAN,41,41,dictionary_presence,TN,120,NA,NA,NA
+CLEAN,41,41,dictionary_presence,FP,10,NA,NA,NA
+CLEAN,41,41,dictionary_presence,FN,40,NA,NA,NA
+CLEAN,41,41,dictionary_presence,TP,35,NA,NA,NA
+CLEAN,41,41,dictionary_presence,accuracy,0.756097561,0.702439024,0.809756098,0
+CLEAN,41,41,dictionary_presence,sensitivity,0.466666667,0.382716049,0.560606061,0
+CLEAN,41,41,dictionary_presence,specificity,0.923076923,0.874015748,0.966386555,0
+CLEAN,41,41,dictionary_presence,balanced_accuracy,0.694871795,0.649326805,0.74561016,0
+CLEAN,41,41,dictionary_presence,precision,0.777777778,0.673469388,0.888888889,0
+CLEAN,41,41,dictionary_presence,F1,0.583333333,0.504672897,0.661157025,0
+CLEAN,41,41,rule_presence,TN,130,NA,NA,NA
+CLEAN,41,41,rule_presence,FP,0,NA,NA,NA
+CLEAN,41,41,rule_presence,FN,60,NA,NA,NA
+CLEAN,41,41,rule_presence,TP,15,NA,NA,NA
+CLEAN,41,41,rule_presence,accuracy,0.707317073,0.658536585,0.756097561,0
+CLEAN,41,41,rule_presence,sensitivity,0.2,0.121621622,0.281690141,0
+CLEAN,41,41,rule_presence,specificity,1,1,1,0
+CLEAN,41,41,rule_presence,balanced_accuracy,0.6,0.560810811,0.64084507,0
+CLEAN,41,41,rule_presence,precision,1,1,1,0
+CLEAN,41,41,rule_presence,F1,0.333333333,0.21686747,0.43956044,0
+CLEAN,41,41,dictionary_presence minus rule_presence,accuracy,0.0487804878,0,0.0926829268,0
+CLEAN,41,41,dictionary_presence minus rule_presence,balanced_accuracy,0.0948717949,0.0382823444,0.157189344,0
+CLEAN,41,41,dictionary_presence minus rule_presence,sensitivity,0.266666667,0.16,0.385982456,0
+CLEAN,41,41,dictionary_presence minus rule_presence,specificity,-0.0769230769,-0.125984252,-0.0336134454,0
+CLEAN,41,41,dictionary_presence minus always_NE,accuracy,0.12195122,0.0780487805,0.165853659,0
+CLEAN,41,41,dictionary_presence minus always_NE,balanced_accuracy,0.194871795,0.149326805,0.24561016,0
+CLEAN,41,41,dictionary_presence minus always_NE,sensitivity,0.466666667,0.382716049,0.560606061,0
+CLEAN,41,41,dictionary_presence minus always_NE,specificity,-0.0769230769,-0.125984252,-0.0336134454,0
+CLEAN,41,41,rule_presence minus always_NE,accuracy,0.0731707317,0.043902439,0.107317073,0
+CLEAN,41,41,rule_presence minus always_NE,balanced_accuracy,0.1,0.0608108108,0.14084507,0
+CLEAN,41,41,rule_presence minus always_NE,sensitivity,0.2,0.121621622,0.281690141,0
+CLEAN,41,41,rule_presence minus always_NE,specificity,0,0,0,0
+FULL,50,43,always_NE,TN,169,NA,NA,NA
+FULL,50,43,always_NE,FP,0,NA,NA,NA
+FULL,50,43,always_NE,FN,81,NA,NA,NA
+FULL,50,43,always_NE,TP,0,NA,NA,NA
+FULL,50,43,always_NE,accuracy,0.676,0.590697674,0.761302182,0
+FULL,50,43,always_NE,sensitivity,0,0,0,0
+FULL,50,43,always_NE,specificity,1,1,1,0
+FULL,50,43,always_NE,balanced_accuracy,0.5,0.5,0.5,0
+FULL,50,43,always_NE,precision,NA,NA,NA,10000
+FULL,50,43,always_NE,F1,0,0,0,0
+FULL,50,43,always_numeric,TN,0,NA,NA,NA
+FULL,50,43,always_numeric,FP,169,NA,NA,NA
+FULL,50,43,always_numeric,FN,0,NA,NA,NA
+FULL,50,43,always_numeric,TP,81,NA,NA,NA
+FULL,50,43,always_numeric,accuracy,0.324,0.238697818,0.409302326,0
+FULL,50,43,always_numeric,sensitivity,1,1,1,0
+FULL,50,43,always_numeric,specificity,0,0,0,0
+FULL,50,43,always_numeric,balanced_accuracy,0.5,0.5,0.5,0
+FULL,50,43,always_numeric,precision,0.324,0.238697818,0.409302326,0
+FULL,50,43,always_numeric,F1,0.489425982,0.385401202,0.580858086,0
+FULL,50,43,dictionary_presence,TN,152,NA,NA,NA
+FULL,50,43,dictionary_presence,FP,17,NA,NA,NA
+FULL,50,43,dictionary_presence,FN,45,NA,NA,NA
+FULL,50,43,dictionary_presence,TP,36,NA,NA,NA
+FULL,50,43,dictionary_presence,accuracy,0.752,0.704347826,0.8,0
+FULL,50,43,dictionary_presence,sensitivity,0.444444444,0.363636364,0.536231884,0
+FULL,50,43,dictionary_presence,specificity,0.899408284,0.852625753,0.957142857,0
+FULL,50,43,dictionary_presence,balanced_accuracy,0.671926364,0.625150435,0.725799118,0
+FULL,50,43,dictionary_presence,precision,0.679245283,0.5,0.863636364,0
+FULL,50,43,dictionary_presence,F1,0.537313433,0.44295302,0.62992126,0
+FULL,50,43,rule_presence,TN,168,NA,NA,NA
+FULL,50,43,rule_presence,FP,1,NA,NA,NA
+FULL,50,43,rule_presence,FN,66,NA,NA,NA
+FULL,50,43,rule_presence,TP,15,NA,NA,NA
+FULL,50,43,rule_presence,accuracy,0.732,0.659562379,0.796774194,0
+FULL,50,43,rule_presence,sensitivity,0.185185185,0.109756098,0.2625,0
+FULL,50,43,rule_presence,specificity,0.99408284,0.986547085,1,0
+FULL,50,43,rule_presence,balanced_accuracy,0.589634013,0.55198689,0.629411765,0
+FULL,50,43,rule_presence,precision,0.9375,0.785714286,1,0
+FULL,50,43,rule_presence,F1,0.309278351,0.195638918,0.412371134,0
+FULL,50,43,dictionary_presence minus rule_presence,accuracy,0.02,-0.0400135135,0.0837209302,0
+FULL,50,43,dictionary_presence minus rule_presence,balanced_accuracy,0.0822923515,0.0270833012,0.146314236,0
+FULL,50,43,dictionary_presence minus rule_presence,sensitivity,0.259259259,0.157303371,0.376623377,0
+FULL,50,43,dictionary_presence minus rule_presence,specificity,-0.0946745562,-0.13698804,-0.0428571429,0
+FULL,50,43,dictionary_presence minus always_NE,accuracy,0.076,0,0.15,0
+FULL,50,43,dictionary_presence minus always_NE,balanced_accuracy,0.171926364,0.125150435,0.225799118,0
+FULL,50,43,dictionary_presence minus always_NE,sensitivity,0.444444444,0.363636364,0.536231884,0
+FULL,50,43,dictionary_presence minus always_NE,specificity,-0.100591716,-0.147374247,-0.0428571429,0
+FULL,50,43,rule_presence minus always_NE,accuracy,0.056,0.0245614035,0.0933333333,0
+FULL,50,43,rule_presence minus always_NE,balanced_accuracy,0.0896340127,0.0519868903,0.129411765,0
+FULL,50,43,rule_presence minus always_NE,sensitivity,0.185185185,0.109756098,0.2625,0
+FULL,50,43,rule_presence minus always_NE,specificity,-0.00591715976,-0.0134529148,0,0
+DOMAIN,43,42,always_NE,TN,135,NA,NA,NA
+DOMAIN,43,42,always_NE,FP,0,NA,NA,NA
+DOMAIN,43,42,always_NE,FN,80,NA,NA,NA
+DOMAIN,43,42,always_NE,TP,0,NA,NA,NA
+DOMAIN,43,42,always_NE,accuracy,0.627906977,0.577272727,0.680952381,0
+DOMAIN,43,42,always_NE,sensitivity,0,0,0,0
+DOMAIN,43,42,always_NE,specificity,1,1,1,0
+DOMAIN,43,42,always_NE,balanced_accuracy,0.5,0.5,0.5,0
+DOMAIN,43,42,always_NE,precision,NA,NA,NA,10000
+DOMAIN,43,42,always_NE,F1,0,0,0,0
+DOMAIN,43,42,always_numeric,TN,0,NA,NA,NA
+DOMAIN,43,42,always_numeric,FP,135,NA,NA,NA
+DOMAIN,43,42,always_numeric,FN,0,NA,NA,NA
+DOMAIN,43,42,always_numeric,TP,80,NA,NA,NA
+DOMAIN,43,42,always_numeric,accuracy,0.372093023,0.319047619,0.422727273,0
+DOMAIN,43,42,always_numeric,sensitivity,1,1,1,0
+DOMAIN,43,42,always_numeric,specificity,0,0,0,0
+DOMAIN,43,42,always_numeric,balanced_accuracy,0.5,0.5,0.5,0
+DOMAIN,43,42,always_numeric,precision,0.372093023,0.319047619,0.422727273,0
+DOMAIN,43,42,always_numeric,F1,0.542372881,0.483754513,0.594249201,0
+DOMAIN,43,42,dictionary_presence,TN,125,NA,NA,NA
+DOMAIN,43,42,dictionary_presence,FP,10,NA,NA,NA
+DOMAIN,43,42,dictionary_presence,FN,44,NA,NA,NA
+DOMAIN,43,42,dictionary_presence,TP,36,NA,NA,NA
+DOMAIN,43,42,dictionary_presence,accuracy,0.748837209,0.695454545,0.804651163,0
+DOMAIN,43,42,dictionary_presence,sensitivity,0.45,0.369047619,0.544117647,0
+DOMAIN,43,42,dictionary_presence,specificity,0.925925926,0.877697842,0.969230769,0
+DOMAIN,43,42,dictionary_presence,balanced_accuracy,0.687962963,0.644927338,0.737981376,0
+DOMAIN,43,42,dictionary_presence,precision,0.782608696,0.68,0.891891892,0
+DOMAIN,43,42,dictionary_presence,F1,0.571428571,0.496124031,0.649583333,0
+DOMAIN,43,42,rule_presence,TN,135,NA,NA,NA
+DOMAIN,43,42,rule_presence,FP,0,NA,NA,NA
+DOMAIN,43,42,rule_presence,FN,65,NA,NA,NA
+DOMAIN,43,42,rule_presence,TP,15,NA,NA,NA
+DOMAIN,43,42,rule_presence,accuracy,0.697674419,0.65,0.747619048,0
+DOMAIN,43,42,rule_presence,sensitivity,0.1875,0.109756098,0.266666667,0
+DOMAIN,43,42,rule_presence,specificity,1,1,1,0
+DOMAIN,43,42,rule_presence,balanced_accuracy,0.59375,0.554878049,0.633333333,0
+DOMAIN,43,42,rule_presence,precision,1,1,1,0
+DOMAIN,43,42,rule_presence,F1,0.315789474,0.197802198,0.421052632,0
+DOMAIN,43,42,dictionary_presence minus rule_presence,accuracy,0.0511627907,0.00476190476,0.0954545455,0
+DOMAIN,43,42,dictionary_presence minus rule_presence,balanced_accuracy,0.094212963,0.0407400794,0.155178172,0
+DOMAIN,43,42,dictionary_presence minus rule_presence,sensitivity,0.2625,0.162162162,0.378378378,0
+DOMAIN,43,42,dictionary_presence minus rule_presence,specificity,-0.0740740741,-0.122302158,-0.0307692308,0
+DOMAIN,43,42,dictionary_presence minus always_NE,accuracy,0.120930233,0.080952381,0.161904762,0
+DOMAIN,43,42,dictionary_presence minus always_NE,balanced_accuracy,0.187962963,0.144927338,0.237981376,0
+DOMAIN,43,42,dictionary_presence minus always_NE,sensitivity,0.45,0.369047619,0.544117647,0
+DOMAIN,43,42,dictionary_presence minus always_NE,specificity,-0.0740740741,-0.122302158,-0.0307692308,0
+DOMAIN,43,42,rule_presence minus always_NE,accuracy,0.0697674419,0.0380952381,0.102325581,0
+DOMAIN,43,42,rule_presence minus always_NE,balanced_accuracy,0.09375,0.0548780488,0.133333333,0
+DOMAIN,43,42,rule_presence minus always_NE,sensitivity,0.1875,0.109756098,0.266666667,0
+DOMAIN,43,42,rule_presence minus always_NE,specificity,0,0,0,0
+ROBUST,50,43,always_NE,TN,137.357143,NA,NA,NA
+ROBUST,50,43,always_NE,FP,0,NA,NA,NA
+ROBUST,50,43,always_NE,FN,77.6428571,NA,NA,NA
+ROBUST,50,43,always_NE,TP,0,NA,NA,NA
+ROBUST,50,43,always_NE,accuracy,0.638870432,0.58538206,0.691694352,0
+ROBUST,50,43,always_NE,sensitivity,0,0,0,0
+ROBUST,50,43,always_NE,specificity,1,1,1,0
+ROBUST,50,43,always_NE,balanced_accuracy,0.5,0.5,0.5,0
+ROBUST,50,43,always_NE,precision,NA,NA,NA,10000
+ROBUST,50,43,always_NE,F1,0,0,0,0
+ROBUST,50,43,always_numeric,TN,0,NA,NA,NA
+ROBUST,50,43,always_numeric,FP,137.357143,NA,NA,NA
+ROBUST,50,43,always_numeric,FN,0,NA,NA,NA
+ROBUST,50,43,always_numeric,TP,77.6428571,NA,NA,NA
+ROBUST,50,43,always_numeric,accuracy,0.361129568,0.308305648,0.41461794,0
+ROBUST,50,43,always_numeric,sensitivity,1,1,1,0
+ROBUST,50,43,always_numeric,specificity,0,0,0,0
+ROBUST,50,43,always_numeric,balanced_accuracy,0.5,0.5,0.5,0
+ROBUST,50,43,always_numeric,precision,0.361129568,0.308305648,0.41461794,0
+ROBUST,50,43,always_numeric,F1,0.53063217,0.471305231,0.5861907,0
+ROBUST,50,43,dictionary_presence,TN,126.357143,NA,NA,NA
+ROBUST,50,43,dictionary_presence,FP,11,NA,NA,NA
+ROBUST,50,43,dictionary_presence,FN,42.1428571,NA,NA,NA
+ROBUST,50,43,dictionary_presence,TP,35.5,NA,NA,NA
+ROBUST,50,43,dictionary_presence,accuracy,0.75282392,0.702325581,0.804651163,0
+ROBUST,50,43,dictionary_presence,sensitivity,0.457221711,0.377245509,0.548630784,0
+ROBUST,50,43,dictionary_presence,specificity,0.919916797,0.873111782,0.962549315,0
+ROBUST,50,43,dictionary_presence,balanced_accuracy,0.688569254,0.644479795,0.737036983,0
+ROBUST,50,43,dictionary_presence,precision,0.76344086,0.66,0.873417722,0
+ROBUST,50,43,dictionary_presence,F1,0.571921749,0.495998374,0.647062402,0
+ROBUST,50,43,rule_presence,TN,137.214286,NA,NA,NA
+ROBUST,50,43,rule_presence,FP,0.142857143,NA,NA,NA
+ROBUST,50,43,rule_presence,FN,62.6428571,NA,NA,NA
+ROBUST,50,43,rule_presence,TP,15,NA,NA,NA
+ROBUST,50,43,rule_presence,accuracy,0.707973422,0.660465116,0.75448505,0
+ROBUST,50,43,rule_presence,sensitivity,0.193192272,0.116298864,0.270177809,0
+ROBUST,50,43,rule_presence,specificity,0.998959958,0.99680341,1,0
+ROBUST,50,43,rule_presence,balanced_accuracy,0.596076115,0.557732489,0.634518302,0
+ROBUST,50,43,rule_presence,precision,0.990566038,0.9625,1,0
+ROBUST,50,43,rule_presence,F1,0.323325635,0.208064262,0.424828284,0
+ROBUST,50,43,dictionary_presence minus rule_presence,accuracy,0.0448504983,-0.00166112957,0.0906976744,0
+ROBUST,50,43,dictionary_presence minus rule_presence,balanced_accuracy,0.0924931385,0.0364247566,0.154611333,0
+ROBUST,50,43,dictionary_presence minus rule_presence,sensitivity,0.264029439,0.158534076,0.385207814,0
+ROBUST,50,43,dictionary_presence minus rule_presence,specificity,-0.0790431617,-0.125465804,-0.0370336203,0
+ROBUST,50,43,dictionary_presence minus always_NE,accuracy,0.113953488,0.0720930233,0.155813953,0
+ROBUST,50,43,dictionary_presence minus always_NE,balanced_accuracy,0.188569254,0.144479795,0.237036983,0
+ROBUST,50,43,dictionary_presence minus always_NE,sensitivity,0.457221711,0.377245509,0.548630784,0
+ROBUST,50,43,dictionary_presence minus always_NE,specificity,-0.0800832033,-0.126888218,-0.0374506853,0
+ROBUST,50,43,rule_presence minus always_NE,accuracy,0.06910299,0.0405315615,0.10166113,0
+ROBUST,50,43,rule_presence minus always_NE,balanced_accuracy,0.0960761154,0.0577324894,0.134518302,0
+ROBUST,50,43,rule_presence minus always_NE,sensitivity,0.193192272,0.116298864,0.270177809,0
+ROBUST,50,43,rule_presence minus always_NE,specificity,-0.0010400416,-0.0031965903,0,0

@@ -2,11 +2,13 @@
 
 ## Diagnóstico retrospectivo E2
 
-El archivo experimental contiene 354 pares de reserva y resultado, 118 por modelo. Se cotejaron los 715 objetos añadidos con GitHub. El análisis de contenido requiere autenticar los registros y cruzarlos con las 250 decisiones adjudicadas. El inventario permite comprobar la cobertura esperada de archivos. La tasa de respuestas válidas sigue pendiente.
+El archivo experimental contiene 354 pares de reserva y resultado, 118 por modelo. Se cotejaron los 715 objetos añadidos con GitHub. Se verificaron las 250 decisiones adjudicadas y sus referencias a segmentos. Falta autenticar las respuestas de los modelos y cruzarlas con esas decisiones. El inventario permite comprobar la cobertura esperada de archivos. La tasa de respuestas válidas sigue pendiente.
 
 ![Distribución de las 250 decisiones de referencia](e2-support.svg)
 
 El control constante 2 obtiene un error absoluto medio de 0,765 en los 81 pares numéricos y genera 169 falsas alarmas. El diccionario marca cinco casos de liquidez, todos falsos positivos, y omite las 15 referencias numéricas de incertidumbre. Estos controles ilustran por qué la evaluación distingue detección, gravedad y respaldo documental.
+
+En el panel principal CLEAN, el diccionario detectó 35 de 75 casos con evidencia y generó 10 falsas alarmas. Las reglas detectaron 15 de 75 sin falsas alarmas observadas. La exactitud balanceada fue 69,49 % y 60,00 %, respectivamente. La diferencia exploratoria fue de 9,49 puntos porcentuales (IC 95 % de 3,83 a 15,72, con 10 000 remuestreos pareados por familia). El [análisis emparejado](https://github.com/jassan-bit/LLMtextual_2026/blob/main/results/e2_postrun/paired_controls.csv) evalúa detección binaria. La clasificación de la gravedad requiere una comparación separada.
 
 [Tablas, matrices y límites por dimensión](https://github.com/jassan-bit/LLMtextual_2026/tree/main/results/e2_postrun) · [Cuaderno de reproducción](https://github.com/jassan-bit/LLMtextual_2026/blob/main/results/e2_postrun/support.ipynb)
 
