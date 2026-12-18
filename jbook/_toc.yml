@@ -286,3 +286,4 @@ parts:
     - file: d1-cobertura
     - file: d1-permisos
     - file: d1-instituciones
+    - file: d1-internacional
