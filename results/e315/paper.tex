@@ -1,0 +1,101 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=14pt]{geometry}
+\usepackage{graphicx,booktabs,amsmath,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{18354B}\definecolor{sea}{HTML}{176659}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=ink}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{sea} FINANCIAL TEXT RESEARCH\quad / \quad E3.15}\rhead{\small 18 DEC 2026}\rfoot{\small Retrospective analysis\quad / \quad \thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{sea}#1\par}}
+\newcommand{\chart}[1]{\par\centerline{\includegraphics[width=.91\linewidth]{figures/f#1.pdf}}}
+\begin{document}
+{\small\bfseries\color{sea} RESEARCH NOTE \quad / \quad PARTIAL IDENTIFICATION}\par
+{\LARGE\bfseries Error diagnosis and interpretable post-processing of small language model predictions for financial risk extraction from cryptocurrency-related documents\par}
+\head{1 \quad Abstract}
+This retrospective study asks whether fixed rules can reduce false alarms without losing detections. It combines archived contingency tables with a deterministic replay of two controls on 50 Bitcoin documents. Integer constraints bound 28 comparisons without imputing individual responses. Requiring dictionary confirmation of Qwen V4-B2 would remove 102--115 false alarms while losing 28--39 of 60 true positives. No registered variant satisfies both requirements.
+\head{2 \quad Introduction}
+A gain in balanced accuracy can conceal a large reduction in sensitivity. Before adopting a correction, analysts can sometimes establish that even its best feasible outcome would violate a necessary condition. The present analysis addresses that question on an already examined corpus.
+\chart{01}
+\head{3 \quad Related work}
+Financial dictionaries [1] motivate lexical controls. Rationale and citation studies [2,3] distinguish passage matching from semantic support. Financial entailment research [4] cautions against untested domain transfer.
+\head{4 \quad Problem formulation}
+For document $X$ and dimension $k$, let $Z=1$ denote sufficient evidence, including explicit stability. Conditional grade $G$ takes values zero through three. NE denotes insufficient evidence. A correction $f(P,E,X,D,R)$ can use the original prediction $P$, cited evidence $E$, dictionary $D$ and rules $R$. Human labels are excluded from its inputs.
+\newpage
+\head{5 \quad Experimental data}
+The 50 documents contained 1,700 numbered sentences plus titles. All dates, segment counts and control totals matched the archived inventory. The historical pipeline processed 59 windows under each of six conditions and retained the highest verified grade per dimension. The 1,500 comparisons share 43 document families.
+\head{6 \quad Human reference standard}
+Two readings by one evaluator were adjudicated. The resulting reference contained 169 NE decisions and 81 numeric grades. Grades one through three occurred 25, 19 and 37 times. Grade zero was absent. Liquidity had no numeric reference and market risk had only one. The original joint criterion remains undefined.
+\head{7 \quad Original model performance}
+\begin{center}\small
+\begin{tabular}{lrrrrr}\toprule
+Condition & TP & TN & FP & FN & Balanced accuracy\\\midrule
+Each V4-B1 &81&0&169&0&50.00\%\\
+Qwen V4-B2 &60&50&119&21&51.83\%\\
+Llama V4-B2 &74&8&161&7&48.05\%\\
+Gemma V4-B2 &72&15&154&9&48.88\%\\
+Dictionary &36&152&17&45&67.19\%\\
+Rules &15&168&1&66&58.96\%\\\bottomrule
+\end{tabular}
+\end{center}
+\head{8 \quad Error taxonomy}
+There were 941 false positives, 37 omissions, 299 underestimates, 45 overestimates and 178 exact hits. Hits comprise 73 correct NE decisions and 105 exact grades. All 39 three-step errors were grade three read as zero. Of 224 zero predictions, 86 were genuine detections of numeric cases. Converting every zero to NE would discard those detections.
+\chart{05}
+\newpage
+\head{9 \quad Mathematical error analysis}
+For sets of sizes $a,b$ among $n$ positions, intersection size lies between $\max(0,a+b-n)$ and $\min(a,b)$. Simultaneous constraints strengthen these elementary bounds. Subtracting nested CLEAN, DOMAIN and FULL panels yields disjoint groups of 41, 2 and 7 documents.
+
+Within each group and dimension the variables are nonnegative integer counts. A cell specifies the reference gate, both control calls and one state per V4-B2 model. Negative references allow NE or a number. Positive references allow NE, an exact grade or a different number. The system $Ax=b$ fixes group sizes, control overlaps, true and false positives, exact grade hits, pairwise numeric counts and selected joint error totals. No variable identifies a document.
+
+For rule $h$, let $t_h,f_h$ indicate true and false positive cells. On FULL the bounds minimize and maximize
+\[
+ B_h(x)=\frac12+\frac{t_h^\top x}{162}-\frac{f_h^\top x}{338},
+ \qquad Ax=b,\quad x\geq 0,\quad x\text{ integral}.
+\]
+Extrema of individual counts need not occur together. Additional private information may narrow the bounds. A singleton identifies a sample result under these constraints.
+\head{10 \quad Proposed post-processing framework}
+C6 and C7 intersect or unite each gate with each control. C8 requires two or three positive votes within each format. This gives 24 control operations and four votes. Votes use the corresponding Qwen baseline. Binary rescues do not supply severity grades. Exact deduplication preserves maxima.
+\chart{10}
+\newpage
+\head{11 \quad Validation methodology}
+The finite screen was documented after exposure to historical outcomes and before computing correction bounds. It requires fewer false positives, higher balanced accuracy and preservation of sensitivity, coverage and common-pair grade quality. Failure of any necessary condition suffices for rejection. For $a$ corrected false positives and $b$ lost true positives, a positive-cost trade would require $c_{FN}/c_{FP}<a/b$ when $b>0$. No external cost ratio was assumed.
+\head{12 \quad Statistical inference}
+The archived Qwen B2 minus dictionary difference was $-15.36$ percentage points with a pointwise family bootstrap interval of $-22.97$ to $-8.85$. Current identification bounds are not confidence intervals. New bootstrap differences and group deletion require aligned responses. No parameters were fitted and no new significance tests were claimed.
+\head{13 \quad Comparative results}
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+Qwen B2 comparator & TP & FP & Balanced accuracy (\%)\\\midrule
+Original &60&119&51.83\\
+Dictionary intersection &21--32&4--17&57.93--68.57\\
+Dictionary union &64--75&119--132&50.45--61.09\\
+Rule intersection &2--15&0--1&50.94--59.26\\
+Rule union &60--73&119--120&51.53--59.85\\
+Majority within B2 &78&161--166&49.04--50.52\\
+Unanimity within B2 &47&99--104&48.24--49.72\\\bottomrule
+\end{tabular}
+\end{center}
+Unions retain every false alarm. Intersections detect at most as many positives as their control. Both B1 votes reproduce the all-positive gate. Majority B2 sacrifices specificity and unanimity B2 sacrifices sensitivity.
+\chart{16}
+\newpage
+\head{14 \quad Ablation study}
+With an always-positive B1 gate, removing the model from an intersection leaves the control unchanged. Removing the control recovers the original gate. Per model the dictionary recovers 152 negatives and loses 45 positives. The rule recovers 168 negatives and loses 66 positives. No components qualified for combination.
+\head{15 \quad Computational complexity}
+Fixed gates require linear work in the number of positions. The integer programs scale with the number of state combinations and have no general polynomial time guarantee. The public workflow uses CPU resources exclusively.
+\head{16 \quad Discussion}
+A selector with full knowledge of the reference could find an exact match at 34 of 250 positions within B1 and 108 within B2. Conservative bounds across all six conditions are 109--129 positions, including 42--61 of 81 numeric grades. At least 20 numeric targets cannot be recovered simply by choosing an available grade. With both binary controls an ideal selector could cover every binary decision. This does not identify how to choose the correct output.
+
+The V4-B1 grammar permits the NE code. Its all-numeric behavior cannot be attributed to a structural ban. The literal word uncertainty was absent from all 50 texts. Keyword counts alone cannot establish a model's reasoning. Across 36,432 literal expansions, semantic validity remains unverified.
+\head{17 \quad Limitations}
+Archive hashes were checked, but private credentials were unavailable for individual authentication. Interpretation depends on archived margins. The sample was exposed during development and has limited class support.
+\head{18 \quad Conclusions}
+No candidate passed the simultaneous screening criteria. The original responses should remain intact. The conclusion is limited to the registered rules.
+\head{19 \quad Reproducibility statement}
+The companion directory contains the constraints, tests, aggregates, vector charts and an offline Windows checker. Its authenticated path remains untested with real credentials.
+\head{20 \quad References}
+\small
+[1] Cecchini et al. (2010). \href{https://doi.org/10.1016/j.dss.2010.07.012}{Making words work}. Decision Support Systems.
+
+[2] DeYoung et al. (2020). \href{https://aclanthology.org/2020.acl-main.408/}{ERASER}. ACL.
+
+[3] Xing et al. (2025). \href{https://aclanthology.org/2025.naacl-long.282/}{Evaluating evidence attribution in generated fact checking explanations}. NAACL.
+
+[4] Magomere et al. (2025). \href{https://aclanthology.org/2025.findings-naacl.257/}{FinNLI}. Findings of NAACL.
+\end{document}

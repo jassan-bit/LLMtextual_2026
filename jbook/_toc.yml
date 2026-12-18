@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: e315
     - file: e3-v5
     - file: d1-cierre
     - file: senales

@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## E3.15 · Diagnóstico y corrección de resultados existentes
+
+[Informe ejecutivo](results/e315/README.md) · [Artículo](results/e315/paper.pdf) · [Atlas](results/e315/atlas.pdf) · [Cuaderno](results/e315/E315.ipynb) · [Capítulo](jbook/e315.md)
+
+El cribado se cerró sin aplicar correcciones. Ninguna de las 28 variantes consigue reducir falsas alarmas y conservar la sensibilidad bajo los criterios registrados. Se mantienen las salidas históricas.
+
 ## E3 · Diagnóstico y propuesta V5
 
 [Resultados del diagnóstico](results/e3/README.md) · [Manuscrito](results/e3/paper.pdf) · [Cuaderno CPU](results/e3/E3.ipynb) · [Capítulo](jbook/e3-v5.md)

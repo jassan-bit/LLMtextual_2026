@@ -1,0 +1,12 @@
+E3.15 | Comprobación privada opcional en Windows
+
+Usa el equipo y el entorno Python con cryptography que ya usaste para E2.
+1. Extrae E315_Windows.zip en una carpeta privada local fuera de repositorios y carpetas sincronizadas.
+2. Abre VERIFY.cmd. Selecciona Verificador_E2_Windows.zip ORIGINAL, luego PRIVADO_D1_R1.json.
+3. En la consola introduce la frase D1 y la clave hexadecimal E2 de 64 caracteres. No se muestran al escribir. No envíes ninguno de esos datos.
+
+El programa no necesita Internet. No sube nada. Comprueba la huella del ZIP original, la cadena humana y el cierre E2. Solo extrae temporalmente los componentes cifrados y administrativos del respaldo. Las decisiones descifradas se usan en memoria. El resultado E315_agregados_FECHA.json se guarda junto al programa. Nunca solicita la clave privada del sobre de revisión.
+
+Si los controles no coinciden exactamente con las llamadas de los PDF ingleses, se omiten C6 y C7. La salida informa si los controles se verificaron. C8 no necesita concordancia de textos. El informe de movimientos es binario, las puertas no generan grados. Los indicadores de palabras son señales para revisión, no diagnósticos semánticos. Los intervalos son percentiles de 10.000 sorteos pareados por familia. El valor nulo identifica un denominador ausente. No publica ni modifica el repositorio.
+
+Si falla la integridad, conserva todos los originales. Comprueba que el ZIP no se haya vuelto a comprimir, que los dos secretos correspondan al respaldo indicado y que Python sea el del verificador anterior. Si aparece ModuleNotFoundError comprueba que extrajiste todo el paquete. No pegues claves en el chat.

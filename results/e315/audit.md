@@ -1,0 +1,32 @@
+# Auditoría técnica e inventario
+
+Base pública b40a779cfcb75b9eb0897ea65af18f17ed1433bd. Los antecedentes E1, las dos representaciones enteras de V4-B, el cierre de D1, E2 y la revisión E3 se consultaron antes de calcular los límites. Se conservan las entradas originales. El registro de cribado [d735c52](https://github.com/jassan-bit/LLMtextual_2026/commit/d735c52caefab7381ac89a56191a506533a367bc) precede al cálculo y forma parte de esta entrega. La elección de reglas estuvo informada por resultados conocidos.
+
+## Contenido y procedencia
+
+|Material|Comprobación realizada|Alcance|
+|---|---|---|
+|Solo_E2.enc y Solo_E2(1).enc|SHA-256 idéntico 64145e25a9b26d0bf18ab791864277f5d26683a3792adf7fcff9d618923b8522|Sobre de revisión, requiere la clave de revisión correspondiente|
+|Evaluacion_E2.enc|344a4d64bfda118bf27866eb7e910c34bd37d8322990a2dd98bb34127352275b|Sobre de 1.444 bytes. El programa admite una exportación solo humana. No se infiere su contenido por tamaño|
+|Verificador_E2_Windows.zip|5868b20cbca4bd1581750818511b5dc8cb72b4386dbc55ad0684d15f3c732646 y prueba CRC|Contiene los originales necesarios para la ruta privada|
+|715 objetos de sealed|Huella de inventario a02e471a21a3eaff6984977e9a77e3c320e8b4f3d67311aae8b02d6b19b640e0|Reservas, resultados y cierre requieren clave E2 original|
+|D1_R1_ADJ_v1.zip interno|89b02fcb011b9e30b62161f0a37762d45b3c3f0fafd4d90ef8b3ea53bfc72013|El sobre de las claves A, B y enlace se abre con PRIVADO_D1_R1.json y su frase local|
+|Panel inglés|50 PDF originales, 1.700 segmentos y 50 títulos. Fechas, tamaños de secuencia y recuentos del control coinciden|No se vuelven a publicar los textos. El cotejo de la huella íntegra con las ventanas requiere las peticiones|
+|Resultados publicados|Verificación de SHA256SUMS de E3, entradas E2 y márgenes reproducidos|La coincidencia no autentica individualmente lo descifrado en otra sesión|
+
+Los 50 textos se procesaron con el lector de E2. Se ejecutaron solo las expresiones congeladas sin etiquetas de entrenamiento. Las puertas binarias sumaron 53 llamadas positivas de diccionario y 16 de reglas, con 14 simultáneas. También se verificó el patrón completo de llamadas por huella con y sin los títulos de los PDF. No se liberan las máscaras individuales. En el archivo privado el texto B podría no coincidir con los PDF. En ese caso se omiten los contrastes de controles, sin utilizar una aproximación.
+
+## Revisión del código
+
+- [Gramática](../../src/v4b.py) y [decodificación](../../src/structured_v2.py). La opción −1 está permitida y es distinta de 0. Se comprobó la transición byte a byte de las etiquetas enteras, orden, rechazo de grados inválidos, citas inexistentes y cierres incompletos. B2 obliga a coherencia entre indicador y grado. El selector comprueba continuaciones legales tras rechazar el máximo sin restricciones. Los contadores de cambios de argmax son agregados. Sin logits, tokens originales completos y contexto del paso no se identifica el motivo por el cual se evitó −1.
+- [Ejecución](../../src/e2/session.py), [reanudación](../../src/e2/resume_01.py) y [auditoría](../../src/e2/audit_sealed.py). La agregación descarta lotes incompletos. El verificador comprueba revisiones, identificación, huellas de salidas y recuentos. La estructura histórica informa 354 terminaciones completas y cero cortes por límite. Los dos tests históricos de archivo y métricas pasaron con sus fixtures. Las pruebas de código no constituyen inferencia.
+- [Ventanas](../../src/e2/budget.py) y [replay](../../src/e2/replay_closed.py). Hay solapamiento de borde. El máximo de un multiconjunto finito es invariante a duplicados idénticos. Distintos eventos o una cita sin soporte sí pueden cambiarlo. Las tres fuentes de más de 60 segmentos suman 77 falsas alarmas vía resta de estratos. Longitud y número de ventanas no son equivalentes. Sin asignar ventanas, como máximo 90 de las 941 podrían proceder de los tres documentos multiventana. No se atribuye causalidad.
+- [Métricas](../../src/e2/postrun.py) y [tablas](../../src/e2/diagnose.py). Se verificaron por una segunda vía exactitud, BA, kappa, MCC, F1 y error numérico. Los registros completos hacen equivalentes algunos denominadores que dejarían de serlo con abstenciones. El F1 macro aquí incluye las clases presentes en la referencia. La versión de cinco clases queda sin soporte. En las tablas históricas, los nombres fp_NE y fn_NE en describe tratan NE como clase positiva, al contrario de la detección económica. Esta entrega explicita la orientación y no modifica resultados históricos.
+- [Estadística](../../src/e2/stats.py). Se verificaron casos límite de Holm y McNemar. Los IC publicados se importaron sin simular pares. No hay base para intercambiar etiquetas por familia ni para calcular Friedman con valores ausentes. El verificador local calcula 10.000 remuestreos comunes por familia y rangos al excluir una familia o una fuente. Usa el generador de Python con semilla 1701, no reproduce byte a byte las extracciones NumPy históricas. No hay ajuste, selección interna, validación externa ni afirmación confirmatoria.
+- La taxonomía automática histórica de E2 tiene códigos diferentes a E3. En esta entrega se usa la [taxonomía E3](../e3/taxonomy.csv). E01–04 son estados observables mutuamente excluyentes. E05–18 admiten solapamiento y no se marcan automáticamente como demostrados. No se identificó un error numérico que justifique reescribir E2.
+
+## Comprobación privada
+
+El [paquete](E315_Windows.zip) contiene el programa, librerías de verificación del repositorio, pertenencia pública a familias y límites esperados. No contiene claves, fuentes ni decisiones individuales. Seguir [LOCAL.txt](LOCAL.txt). El ZIP de entrada debe ser el respaldo original sin recomprimir. El programa comprueba su hash antes de extraer los objetos sellados y no ejecuta programas del ZIP de entrada. El programa no necesita la clave de los sobres de revisión.
+
+Se comprobaron la importación del paquete extraído, la identidad de reglas, los conteos, las rutas de rechazo y una prueba del remuestreo sin datos privados. La prueba completa en Windows con claves reales queda pendiente. El resultado local contiene solo agregados. La base en memoria conserva lectura, grado, actores, eventos, citas, forma y revisión. Las decisiones candidatas se computan por separado sin reemplazar originales. En C8 se evalúa solo la puerta. Los indicadores de palabras no deciden el respaldo semántico.
