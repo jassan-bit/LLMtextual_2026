@@ -4,7 +4,9 @@
 
 [Análisis y tablas](results/e2_postrun/README.md) · [Capítulo del libro](jbook/d1-cierre.md) · [Cuaderno CPU](results/e2_postrun/support.ipynb) · [Código](src/e2/postrun.py)
 
-El archivo contiene 354 pares de reserva y resultado. Las mediciones disponibles aquí describen los controles convencionales y el soporte de la referencia. El contenido de las respuestas queda pendiente de autenticación para la comparación financiera. Las 81 decisiones graduadas de FULL excluyen liquidez y estabilidad explícita. El criterio global S queda indefinido.
+[Revisión de las seis condiciones](results/e2_review/README.md) · [Informe científico](results/e2_review/report.md) · [Cuaderno reproducible](results/e2_review/review.ipynb)
+
+Las 354 ventanas se consolidaron en 1.500 comparaciones con 250 decisiones humanas. Qwen V4-B2 logró 64 aciertos de 250. Su detección balanceada fue del 51,83 % frente al 67,19 % del diccionario. El criterio S sigue sin estimarse por falta de soporte. El análisis de controles enlazado arriba corresponde a la etapa previa a la apertura de E2. La revisión actual reproduce los agregados y documenta los límites de autenticación.
 
 ## E2.1 · Auditoría y simulaciones en CPU
 
