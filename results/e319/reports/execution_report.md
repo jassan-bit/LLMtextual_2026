@@ -36,3 +36,33 @@ El resultado anterior permanece sin cambios. Se implementó la restricción de l
 Se aprobaron 25 pruebas, incluidas las dos regresiones de formato, los casos de identificadores incorrectos y el aislamiento de la llamada directa. Otras 100 comprobaciones de recorrido con el tokenizador oficial cubrieron las cinco dimensiones de los cinco textos. En cada posición se ensayaron cuatro respuestas artificiales, dos válidas y dos inválidas. Estas comprobaciones no realizaron inferencia.
 
 La restricción controla el formato. Un objeto bien formado todavía puede carecer de sustento económico, y la generación puede agotar su límite. No se ha probado la nueva ruta con pesos reales. No se modificó la función que obtiene los logits A/B. El estado sigue siendo cero pares reales y cero estimaciones de mejora. El intento previo queda cerrado.
+
+## Ejecución autorizada con extractor restringido · 18 de diciembre de 2026
+
+**Resultado técnico del segundo intento.** Se alcanzó el límite de 1.536 tokens de salida antes de obtener un JSON completo o emitir EOS. Hubo una solicitud real de extracción y ninguna clasificación. El control de parada impidió aceptar una respuesta parcial. Se cerró la A100 y se verificó desde otro proceso de CPU el inicio y el evento de parada mediante las huellas de sus commits, la cadena de hashes y las etiquetas de autenticación.
+
+[Notebook base de la ejecución](https://github.com/jassan-bit/LLMtextual_2026/blob/58d1a8111df2994fede799546eef546cc99647ab/colab/E2_GENERALIZATION.ipynb) y [trabajador corregido](https://github.com/jassan-bit/LLMtextual_2026/blob/22b7083ab290897e501003d1f3e0b9e7089b398b/results/e319/src/pilot19.py). La sesión privada habilitó una única ejecución del código revisado con identidad distinta, conservando el intento anterior. Los parámetros de autorización se retiraron del entorno. Se usaron el mismo panel, revisión de pesos, extractor textual, P3, BF16, SDPA, semilla 1701, A100 de 40 GB y versiones aisladas de Transformers 4.57.3 y tokenizers 0.22.2. La gramática se aplicó solo a la extracción. El manifiesto y las 25 pruebas pasaron antes del lanzamiento.
+
+|Indicador|Intento inicial|Intento corregido|
+|---|---:|---:|
+|Solicitudes de extracción|1|1|
+|Tokens de entrada|706|706|
+|Tokens generados|41|1.536|
+|Pasadas forward de generación|41|1.536|
+|Extracciones válidas|0|0|
+|Pares de logits de clasificación|0|0|
+|Reintentos automáticos|0|0|
+
+### Qué cambió y qué sigue sin medirse
+
+La salida guardada, recorrida byte a byte por el mismo analizador en CPU, era un prefijo permitido sin envoltura Markdown. Había 30 objetos cerrados y uno sin completar. Se llegó a la quinta dimensión dentro de una cadena. Ninguna cadena cerrada llegó al máximo de 300 caracteres y la mayor tenía 13. El volumen procede de la cantidad de objetos y de sus campos. Se contaron 30 citas de 11 identificadores distintos. No se repitió un mismo conjunto de identificadores dentro de la misma dimensión. Impedir solo duplicados dentro de una dimensión no habría evitado el corte.
+
+Ninguno de los 30 objetos completos tenía simultáneamente valores no vacíos de activo, evento, canal y consecuencia. Son los cuatro campos que comprueba la función reason de E3.17 para una decisión positiva. Esto mide completitud de campos. No determina si existe evidencia humana ni si los objetos son falsos positivos. Tampoco permite saber qué habría contestado el clasificador.
+
+La confirmación local de las 25 posiciones humanas no se usó para seleccionar ni filtrar resultados. No hay decisiones binarias emitidas. Precisión, exactitud, sensibilidad, falsos positivos y negativos de clasificación, AUROC, calibración y diferencias pareadas frente a B2 quedan sin estimar. Las dos ejecuciones conciernen al mismo documento y no son dos observaciones independientes.
+
+### Única intervención propuesta, pendiente de autorización
+
+Reducir la salida generada a cinco listas de identificadores válidos, ordenados y sin duplicados por dimensión. Resolver las citas literales por código y conservar el documento íntegro para la decisión independiente. Haría falta adaptar explícitamente el criterio de revisión que actualmente espera campos semánticos. Un identificador válido por sí solo no acredita un vínculo financiero. No convertir campos faltantes en ausencias.
+
+Como diagnóstico de tamaño en CPU, se serializó cada documento con todos sus identificadores en las cinco listas, usando JSON compacto y el tokenizador oficial. Las representaciones canónicas midieron entre 287 y 862 tokens incluyendo una posición EOS. Con claves fijas, identificadores ASCII de cuatro caracteres y sin espacios, incluso el máximo de 34 oraciones ocupa 1.221 bytes más EOS. Este cálculo no es una nueva inferencia ni una medición de calidad. No se aplicó la propuesta al piloto y no se aumentó el límite.

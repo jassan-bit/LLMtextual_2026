@@ -2,7 +2,7 @@
 
 ## E3.19 · Piloto de Qwen
 
-El piloto se detuvo en la primera extracción por un error de formato. Se conservó la respuesta cifrada y se cerró la GPU. No se obtuvieron puntuaciones binarias.
+El primer intento falló por formato. En el segundo, el extractor restringido alcanzó el límite de 1.536 tokens antes de cerrar el JSON. Se conservaron los registros cifrados y se desconectó la GPU. Ningún intento llegó a la clasificación binaria.
 
 [Registro y estado](results/e319/README.md) · [Protocolo](results/e319/protocol/registry.md) · [Capítulo](jbook/e319.md)
 

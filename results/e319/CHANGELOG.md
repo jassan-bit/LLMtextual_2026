@@ -7,3 +7,5 @@ El piloto se detuvo en la primera extracción. El notebook existente de E2 recib
 ## Corrección del extractor tras la parada
 
 Se reutiliza GreedyGuard exclusivamente en la generación de evidencia. El procesador exige objetos completos y citas del documento. Las decisiones directas de P3 no reciben el procesador. El manifiesto activo identifica la corrección y apunta al [manifiesto histórico](https://github.com/jassan-bit/LLMtextual_2026/blob/0b7a6e5e46270506df08ffcfa5534ffd31a82edd/results/e319/config/frozen.json). La revisión histórica del experimento y su respuesta cifrada se conservan. Sin reintentos, sin cambios de pesos, prompts, orden, umbral ni modelo.
+
+Se ejecutó el piloto corregido con autorización expresa y presupuesto acumulado. Parada al alcanzar 1.536 tokens en la primera extracción. Recuperación en CPU confirmada. Cero pares de logits de clasificación. No se modificó P3 después del resultado.

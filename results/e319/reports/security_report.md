@@ -7,3 +7,7 @@ El adaptador requiere ID y nombre exactos del repositorio privado, visibilidad p
 Se comprobó la visibilidad privada y el acceso restringido al repositorio secundario. La recuperación del registro artificial funcionó en otra sesión de Colab. El paquete de cinco entradas se autenticó en CPU y GPU. La referencia humana y las credenciales no se incluyeron en las entradas.
 
 La primera consulta dejó un inicio y un evento de parada. La escritura remota del segundo evento tuvo éxito, pero la comparación local de lectura notificó estado desconocido. El diagnóstico reproducido en CPU confirmó que las tuplas del error y la extracción se convierten a listas al serializar en JSON. Se verificaron ambos commits, la cadena de hashes y las etiquetas de autenticación desde una nueva sesión. El registro de parada conserva la generación original. Se corrigió la comparación posterior normalizando el evento antes de escribirlo, con prueba sintética de regresión. Esta corrección no modifica la salida del modelo ni valida la extracción.
+
+## Ejecución con restricción de formato
+
+El nuevo espacio de registros conservó intacta la ejecución previa. Se comprobaron los dos commits de inicio y parada, su encadenamiento y la autenticidad de la generación incompleta en otra sesión. La huella del prefijo usado coincidió con la reconstrucción desde la entrada cifrada y la plantilla nativa. No se repitió ninguna solicitud ni se trasladaron registros individuales al repositorio público.
