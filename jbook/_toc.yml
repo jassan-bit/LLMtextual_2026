@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: cobertura_btc_var
     - file: var_btc_cpu
     - file: e319
     - file: e318
