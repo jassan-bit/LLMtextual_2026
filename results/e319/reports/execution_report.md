@@ -146,3 +146,15 @@ La comprobación del panel cifrado y del tokenizador pasó con 5.161 tokens de e
 La parada ocurrió antes de llamar al modelo. Hubo cero extracciones, cero decisiones, cero pares de logits y cero reintentos. No se creó un registro de inicio para este intento. Queda sin evaluar el extractor simplificado. Tampoco se pueden estimar precisión, exactitud, falsos positivos, falsos negativos ni discriminación.
 
 Después del cierre se hicieron tres consultas de metadatos en CPU desde el mismo Colab, con pausas de 3 y 35 segundos. Las tres devolvieron HTTP 200 y verificaron identidad, privacidad y permiso de escritura declarado. No se probó ninguna escritura. El fallo no se reprodujo. El cuaderno ahora informa el estado HTTP inesperado y dos indicadores de límite de solicitudes. Se mantienen las comprobaciones y la parada inmediata. La instrumentación pasó siete casos simulados de GET y PUT. El lanzamiento sigue bloqueado.
+
+## Revisión del selector de evidencia en CPU
+
+El extractor del piloto recibía solo la inclusión de cada dimensión. P3 recibía además la exclusión. El [selector propuesto](../src/evidence_review.py) añade las exclusiones y los casos límite de la rúbrica al extractor. Pide localizar el sujeto, la exposición y la consecuencia específica, admitir estabilidad explícita y no elegir la primera oración por defecto. Señala las citas repetidas entre dimensiones para revisión, sin suprimirlas. Se conserva el formato de identificadores. Esta implementación queda fuera de la ruta congelada hasta su evaluación.
+
+En CPU se comprobaron las cinco entradas con el tokenizador oficial. Suman 6.436 tokens frente a 5.161 anteriormente. La mayor tiene 1.913 de 6.144 permitidos. Las 25 preguntas P3 coinciden con las originales tanto con listas vacías como con todos los identificadores. Las 37 pruebas pasaron. Estas comprobaciones no miden el efecto predictivo del cambio.
+
+### Discriminación y validación posterior
+
+De las 144 comparaciones entre clases, 36 enfrentan los 9 verdaderos positivos con los 4 verdaderos negativos. Todas favorecen al positivo por construcción. Al considerar solo las 21 decisiones de presencia, quedan 66 puntos de concordancia sobre 108 comparaciones entre los 9 aciertos y los 12 falsos positivos (61,11 %, medio punto por empate). Esta medida condicionada al corte es exploratoria. El único empate en el corte fue falso positivo. Exigir margen estrictamente positivo eliminaría ese error y dejaría 11 falsos positivos en la muestra.
+
+Antes de validar un corte se debe fijar el extractor y separar familias de documentos independientes para calibración y prueba. Excluir los cinco documentos y sus duplicados o familias relacionadas. Verificar ambas clases en cada partición y la cobertura por dimensión. Acordar el coste de FP y FN o el mínimo de sensibilidad antes de elegir el umbral solo en calibración. Congelar el corte y evaluarlo una vez en prueba, frente a 0,5 con el mismo extractor. Comparar también extractores a 0,5 para aislar su efecto. Reportar cambios pareados de FP, FN, precisión y exactitud e incertidumbre por familia. No se dispone aún de puntuaciones independientes para esa validación.
