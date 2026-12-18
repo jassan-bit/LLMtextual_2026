@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## E3 · Diagnóstico y propuesta V5
+
+[Resultados del diagnóstico](results/e3/README.md) · [Manuscrito](results/e3/paper.pdf) · [Cuaderno CPU](results/e3/E3.ipynb) · [Capítulo](jbook/e3-v5.md)
+
+Se revisaron 941 falsas alarmas. V5 propone fijar la evidencia antes de graduar y aún no se ha ejecutado.
+
 ## E2 · Diagnóstico retrospectivo
 
 [Análisis y tablas](results/e2_postrun/README.md) · [Capítulo del libro](jbook/d1-cierre.md) · [Cuaderno CPU](results/e2_postrun/support.ipynb) · [Código](src/e2/postrun.py)

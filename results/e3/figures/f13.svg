@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="360pt" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T00:00:00+00:00</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 720 360 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 48.1248 177.2064 
+L 331.1712 177.2064 
+Q 344.2752 177.2064 344.2752 172.4544 
+L 344.2752 114.9552 
+Q 344.2752 110.2032 331.1712 110.2032 
+L 48.1248 110.2032 
+Q 35.0208 110.2032 35.0208 114.9552 
+L 35.0208 172.4544 
+Q 35.0208 177.2064 48.1248 177.2064 
+z
+" clip-path="url(#pd5b63c469c)" style="fill: #a5dace; opacity: 0.55"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 382.2768 177.2064 
+L 665.3232 177.2064 
+Q 678.4272 177.2064 678.4272 172.4544 
+L 678.4272 114.9552 
+Q 678.4272 110.2032 665.3232 110.2032 
+L 382.2768 110.2032 
+Q 369.1728 110.2032 369.1728 114.9552 
+L 369.1728 172.4544 
+Q 369.1728 177.2064 382.2768 177.2064 
+z
+" clip-path="url(#pd5b63c469c)" style="fill: #b2c9e9; opacity: 0.55"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 48.1248 255.6144 
+L 331.1712 255.6144 
+Q 344.2752 255.6144 344.2752 250.8624 
+L 344.2752 193.3632 
+Q 344.2752 188.6112 331.1712 188.6112 
+L 48.1248 188.6112 
+Q 35.0208 188.6112 35.0208 193.3632 
+L 35.0208 250.8624 
+Q 35.0208 255.6144 48.1248 255.6144 
+z
+" clip-path="url(#pd5b63c469c)" style="fill: #efba98; opacity: 0.55"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 382.2768 255.6144 
+L 665.3232 255.6144 
+Q 678.4272 255.6144 678.4272 250.8624 
+L 678.4272 193.3632 
+Q 678.4272 188.6112 665.3232 188.6112 
+L 382.2768 188.6112 
+Q 369.1728 188.6112 369.1728 193.3632 
+L 369.1728 250.8624 
+Q 369.1728 255.6144 382.2768 255.6144 
+z
+" clip-path="url(#pd5b63c469c)" style="fill: #cfc2ed; opacity: 0.55"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 48.1248 334.0224 
+L 331.1712 334.0224 
+Q 344.2752 334.0224 344.2752 329.2704 
+L 344.2752 271.7712 
+Q 344.2752 267.0192 331.1712 267.0192 
+L 48.1248 267.0192 
+Q 35.0208 267.0192 35.0208 271.7712 
+L 35.0208 329.2704 
+Q 35.0208 334.0224 48.1248 334.0224 
+z
+" clip-path="url(#pd5b63c469c)" style="fill: #f2da90; opacity: 0.55"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 382.2768 334.0224 
+L 665.3232 334.0224 
+Q 678.4272 334.0224 678.4272 329.2704 
+L 678.4272 271.7712 
+Q 678.4272 267.0192 665.3232 267.0192 
+L 382.2768 267.0192 
+Q 369.1728 267.0192 369.1728 271.7712 
+L 369.1728 329.2704 
+Q 369.1728 334.0224 382.2768 334.0224 
+z
+" clip-path="url(#pd5b63c469c)" style="fill: #a5dace; opacity: 0.55"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="49.4352" y="131.112" transform="rotate(-0 49.4352 131.112)">A0   Baseline</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="49.4352" y="156.918575" transform="rotate(-0 49.4352 156.918575)">Frozen V4-B2</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="383.5872" y="131.112" transform="rotate(-0 383.5872 131.112)">A1–A2   Order</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="383.5872" y="156.918575" transform="rotate(-0 383.5872 156.918575)">Split the gate and extract evidence first</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="49.4352" y="209.52" transform="rotate(-0 49.4352 209.52)">A3   Mechanism</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="49.4352" y="235.326575" transform="rotate(-0 49.4352 235.326575)">Require an explicit economic link</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="383.5872" y="209.52" transform="rotate(-0 383.5872 209.52)">A4–A5   Safety checks</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="383.5872" y="235.326575" transform="rotate(-0 383.5872 235.326575)">Verify support and permit review</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="49.4352" y="287.928" transform="rotate(-0 49.4352 287.928)">A6–A7   Aggregation</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="49.4352" y="313.734575" transform="rotate(-0 49.4352 313.734575)">Add rules and compare pooling policies</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="383.5872" y="287.928" transform="rotate(-0 383.5872 287.928)">A8   Full design</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="383.5872" y="313.734575" transform="rotate(-0 383.5872 313.734575)">Compare at matched token and call budgets</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #206960" x="36" y="26.64" transform="rotate(-0 36 26.64)">E3    /    13      •      PROPOSED DESIGN</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="36" y="58.32" transform="rotate(-0 36 58.32)">Ablation design</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334b" x="36" y="81.36" transform="rotate(-0 36 81.36)">E3 identifiers are local. Compare cumulative steps and single-component removals.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd5b63c469c">
+   <rect x="32.4" y="102.6" width="655.2" height="237.6"/>
+  </clipPath>
+ </defs>
+</svg>

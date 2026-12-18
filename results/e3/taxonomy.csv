@@ -1,0 +1,19 @@
+code,name,rule,count,denominator,percent,scope,hypothesis,mitigation,verification
+E01,False positive,Numeric on NE,941,1014,92.80,All models and dimensions,Overcalling,Require link,Confusion matrix
+E02,False negative,NE on numeric,37,486,7.61,B2 M C R U,Strict gate,Audit omissions,Confusion matrix
+E03,Overestimation,Predicted grade above reference,45,449,10.02,Numeric pairs,Anchor escalation,Ordinal contrasts,Upper triangle
+E04,Underestimation,Predicted grade below reference,299,449,66.59,Numeric pairs,Low grade preference,Anchor contrasts,Lower triangle
+E05,Unsupported inference,No cited economic mechanism,NA,NA,NA,Pending,Implicit association,Require mechanism,Blind entailment
+E06,Attribution,Wrong actor or sentence,NA,NA,NA,Pending,Coreference error,Resolve actors,Manual span check
+E07,Dimension confusion,Only another dimension supported,NA,NA,NA,Pending,Shared vocabulary,Separate anchors,Dual coding
+E08,Keyword reliance,Decisions follow cue without link,NA,NA,NA,Pending,Lexical shortcut,Hard negatives,Matched cue audit then intervention
+E09,Context,Qualifier changes interpretation,NA,NA,NA,Pending,Window boundary,Retrieve context,Compare full passage
+E10,Technical confusion,Protocol update alone becomes financial loss,NA,NA,NA,Pending,Technical jargon,Require exposure,Blind event review
+E11,Time,Historical event called ongoing,NA,NA,NA,Pending,Stale event,Date fields,Timeline audit
+E12,Modality,Conditional reported as realized,NA,NA,NA,Pending,Ignored modality,Separate status,Verb audit
+E13,Stability,Zero without favorable anchor,NA,NA,NA,Pending,Silence conflated with stability,Positive evidence for zero,Blind stability check
+E14,Forced output,NE unavailable at relevant token,NA,NA,NA,Pending,Decoding mask,Inspect legal continuations,Trace decoder state
+E15,Pooling,Maximum propagates unsupported episode,NA,NA,NA,Pending,Multiple opportunities,Verify episodes,Window replay
+E16,Excess citations,Removable irrelevant sentences,NA,NA,NA,Pending,Broad span selection,Minimal support,Deletion test
+E17,Economic link,Asset exposure absent for alleged effect,NA,NA,NA,Pending,Asset mentioned nearby,Validate channel,Independent review
+E18,Negation,Explicit denial read as assertion,NA,NA,NA,Pending,Scope reversal,Polarity field,Negation audit

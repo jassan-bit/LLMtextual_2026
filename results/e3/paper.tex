@@ -1,0 +1,109 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=14pt]{geometry}
+\usepackage{graphicx,booktabs,amsmath,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{18354B}\definecolor{sea}{HTML}{176659}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=ink}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{sea} FINANCIAL TEXT RESEARCH\quad / \quad E3}\rhead{\small 18 DEC 2026}\rfoot{\small E2 audit and V5 proposal\quad / \quad \thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{sea}#1\par}}
+\newcommand{\chart}[1]{\par\centerline{\includegraphics[width=.91\linewidth]{figures/f#1.pdf}}}
+\begin{document}
+\color{ink}
+{\small\bfseries\color{sea} RESEARCH NOTE \quad / \quad PRELIMINARY MANUSCRIPT}\par
+{\LARGE\bfseries Evidence-grounded hierarchical extraction of financial risk signals from cryptocurrency-related documents using small language models\par}
+\head{Provisional abstract}
+Six frozen conditions were examined across 50 Bitcoin documents. Among 1,014 opportunities for false alarms, the models made 941 positive calls on insufficient evidence. A dictionary detected fewer graded cases than the strongest observed language model on pooled balanced detection, yet identified 102 more of the 169 negative cases. This study isolates the contribution of specificity and proposes collecting evidence before grading. The proposed pipeline has not been evaluated. No forecast improvement is claimed.
+\head{1 \quad Introduction}
+An analyst needs to distinguish silence about withdrawals from an explicit assurance that withdrawals settled on time. A third outcome arises when the source is contradictory. Conflating those situations can create spurious signals before a forecasting model even receives the data.
+\chart{01}
+\head{2 \quad Related work}
+Financial dictionaries [1], numerical reasoning [2] and domain adaptation [3] address different tasks. FinBen [5] and studies of smaller models [6] motivate task-specific evaluation. Financial entailment [7], attribution [8], contextual bias [9] and rationale assessment [10] motivate a separate audit of economic support. No cited result establishes transfer to this corpus.
+\newpage
+\head{3 \quad Problem formulation}
+Each document is read as of its first verified publication. A target asset and one of five dimensions specify the question. A numerical answer requires an explicit economic mechanism. Grade zero means affirmative stability. NE means insufficient evidence, even when the document names the target asset. An unreadable text is an input failure.
+\head{4 \quad Human reference framework}
+Two readings by one evaluator were adjudicated. They measure repeatability within a reader [11]. Of 250 decisions, 169 were NE. Grades 0, 1, 2 and 3 occurred 0, 25, 19 and 37 times. The absence of numeric liquidity cases precludes estimation of liquidity sensitivity and the original joint criterion. The next study requires independent blinded readers.
+\chart{03}
+\head{5 \quad Previous experimental results}
+Three models processed the same 59 windows under each format. A maximum across eligible episodes reduced 354 windows to 300 document-condition decisions with five outputs each. The archived aggregate tables record complete structures for all windows.
+\begin{center}\small
+\begin{tabular}{llrrrrr}\toprule
+Model & Format & Exact /250 & Balanced (\%) & FP & FN & MAE (pairs)\\\midrule
+Qwen2.5 1.5B & B1 & 23 &50.00&169&0&1.235 (81)\\
+ & B2 &64&51.83&119&21&0.983 (60)\\
+Llama 3.2 1B & B1 &17&50.00&169&0&1.222 (81)\\
+ & B2 &31&48.05&161&7&1.000 (74)\\
+Gemma 2 2B & B1 &16&50.00&169&0&1.444 (81)\\
+ & B2 &27&48.88&154&9&1.625 (72)\\\bottomrule
+\end{tabular}
+\end{center}
+Balanced detection averages sensitivity and specificity after pooling dimensions. MAE uses jointly numeric decisions. Different denominators prevent direct ranking by MAE.
+\newpage
+\head{6 \quad Error analysis}
+V4-B1 allowed a negative-one code for NE. All 750 final positions received numbers. This accounts descriptively for 507 false positives, or 53.88\% of all false positives. The fraction caused by the format is unidentified. With V4-B2 the same systems recovered 73 negatives but missed 37 positive cases. Among 449 jointly numeric pairs across both formats, 299 grades were too low and 45 too high.
+\chart{04}
+\textbf{Why the dictionary led.} The dictionary recovered 36/81 positives and 152/169 negatives. Qwen B2 recovered 60/81 and 50/169. The dictionary's advantage in balanced accuracy was
+\[
+ \tfrac12\{(36-60)/81+(152-50)/169\}=0.1536.
+\]
+The archived 95\% paired family interval for this difference was 0.0885 to 0.2297. It is a pointwise retrospective comparison. The interval for Qwen B2 alone was 46.97--56.41\%. The result illustrates why the cost of a missed event matters when selecting a screening system.
+
+\textbf{Composition and scope.} Market and liquidity contributed 554/941 false alarms. They also provided 594/1,014 negative opportunities. The raw count alone cannot establish particular semantic confusion. Only three documents had multiple windows, limiting the maximum possible contribution of multi-window pooling to 90 positions. Temporal ambiguity, keyword reliance and unsupported claims require inspection of individual records.
+
+\textbf{Grounding.} Qwen B2 shared at least one reference sentence in 16 of 60 jointly numeric pairs. A different sentence may still support the label. Independent reviewers should assess actor, time, negation, obligation and economic exposure before attributing a hallucination.
+\newpage
+\head{7 \quad Proposed V5 methodology}
+The first candidate for a controlled pilot is V5-B. It asks for minimal evidence before any severity decision. A second pass receives the original context and immutable identifiers for active windows. Unresolved scope or material contradictions lead to review. An independent challenge stage is reserved for V5-C. A matched two-pass gate is the principal architectural control.
+\chart{06}
+\head{8 \quad Mathematical framework}
+For input $X$ including asset and dimension, write $q=P(Z=1\mid X)$ for sufficient evidence and $r_j=P(G=j\mid Z=1,X)$ for the conditional grade. For final state $T$, the product rule yields
+\[
+P(T=\mathrm{NE}\mid X)=1-q,\qquad P(T=j\mid X)=qr_j,\quad j=0,1,2,3.
+\]
+These probabilities sum to one because the states partition the outcome space. No independence assumption is required. At $q=0$ the conditional grade distribution is unidentified. Nested ordinal tails $u_j=P(G\geq j\mid Z=1,X)$ yield
+\[
+r=(1-u_1,u_1-u_2,u_2-u_3,u_3),\quad 1\geq u_1\geq u_2\geq u_3\geq0.
+\]
+The action minimizes $\sum_t C(a,t)P(T=t\mid X)$ over labels and review. A constant review cost defines a rejection threshold. Absent validated costs, the study will report risk against coverage. Hierarchy, ordered thresholds, prior shift, selective decision and calibration draw on [12--16]. The framework requires valid scores for probabilistic evaluation. A verbal confidence rating cannot establish calibration.
+\newpage
+\head{9 \quad Experimental design}
+The 50 historical documents remain development material. An initial planning scenario adds 200 documents, with 20 pilot, 30 validation, 120 representative test and 30 enriched cases. Event families remain intact. Targeted sampling of rare outcomes is reported separately. No selection uses model predictions. Only eligible 2023--2024 sources with verified availability can enter this phase.
+
+Ablations separate gating, evidence order, explicit economic links, verification, abstention, rules and pooling. Comparisons hold the checkpoint, source window, decoding policy and token budget fixed. Retrieval, if included, is restricted to the supplied version [17].
+\head{10 \quad Statistical evaluation protocol}
+The proposed primary contrast compares Qwen V5-B with the frozen dictionary on a new test panel. It averages within-dimension balanced detection across all five dimensions. Missing support leaves the estimand undefined. Abstentions and failures contribute no correct decisions. The protocol specifies 10,000 paired family resamples, seed 1701, and Holm correction for six secondary comparisons. Grade error, supported exact hits, citation overlap and review workload remain separate outcomes.
+
+A planning sensitivity uses a paired correctness difference of 0.15 within one stratum, discordance 0.30 and three comparisons. At 20\% prevalence, mean family size 1.25 and intraclass correlation 0.30, the approximate requirement is 736 test documents. This calculation cannot certify power for the macro endpoint. Pilot estimates must inform a new calculation before locking the panel.
+\chart{11}
+\newpage
+\head{11 \quad Computational complexity}
+Let $W$ denote windows and $H$ the subset requiring grading. V5-B uses $W+H$ calls per model. The historical three-model average is calculated from 177 B2 windows. The central scenario for 200 new documents assumes 236 windows and 118 active windows per model. It projects 1,062 calls and 20.13 A100 hours including loading and contingency. This excludes the baseline, independent verification and ablations.
+\chart{14}
+\head{12 \quad Limitations}
+The audit reproduced aggregate arithmetic. Individual records and decoding traces remained sealed. The prior corpus is exposed, concentrated in particular sources and thin in rare classes. Previously reported family intervals were read from archived estimates. The study cannot identify causal prompt effects, calibrated probabilities, or the true rate of unsupported financial claims. Processing times for future stages and larger models are unknown.
+\head{13 \quad Future research}
+A blinded two-reader pilot should establish whether independent reviewers can distinguish missing evidence from explicit stability and document actual reading time. A later study could combine availability masks and verified risk signals with lagged market data for BTCUSDT, ETHUSDT, BNBUSDT and SOLUSDT. It should compare against robust market-only baselines [4] at identical forecast origins, evaluating volatility loss and Value-at-Risk exceedances under chronological holdout. The forecasting question remains open.
+\newpage
+\head{14 \quad References}
+The linked records correspond to the accompanying literature matrix. Full bibliographic metadata and a separate source-screening register are supplied with the project.
+\small
+\begin{enumerate}
+\item Cecchini et al. (2010). \href{https://doi.org/10.1016/j.dss.2010.07.012}{Making words work: Using financial text as a predictor of financial events}. \textit{Decision Support Systems}.
+\item Chen et al. (2021). \href{https://aclanthology.org/2021.emnlp-main.300/}{FinQA: A Dataset of Numerical Reasoning over Financial Data}. \textit{EMNLP}.
+\item Peng et al. (2021). \href{https://aclanthology.org/2021.econlp-1.5/}{Is Domain Adaptation Worth Your Investment? Comparing BERT and FinBERT on Financial Tasks}. \textit{EconLP workshop}.
+\item Catania et al. (2022). \href{https://doi.org/10.1016/j.ijforecast.2021.06.005}{Forecasting cryptocurrency volatility}. \textit{International Journal of Forecasting}.
+\item Xie et al. (2024). \href{https://proceedings.neurips.cc/paper_files/paper/2024/hash/adb1d9fa8be4576d28703b396b82ba1b-Abstract-Datasets_and_Benchmarks_Track.html}{FinBen: A Holistic Financial Benchmark for Large Language Models}. \textit{NeurIPS Datasets and Benchmarks}.
+\item Phogat et al. (2024). \href{https://aclanthology.org/2024.findings-emnlp.617/}{Fine-tuning Smaller Language Models for Question Answering over Financial Documents}. \textit{Findings of EMNLP}.
+\item Magomere et al. (2025). \href{https://aclanthology.org/2025.findings-naacl.257/}{FinNLI: Novel Dataset for Multi-Genre Financial Natural Language Inference Benchmarking}. \textit{Findings of NAACL}.
+\item Xing et al. (2025). \href{https://aclanthology.org/2025.naacl-long.282/}{Evaluating Evidence Attribution in Generated Fact Checking Explanations}. \textit{NAACL}.
+\item Hu et al. (2026). \href{https://aclanthology.org/2026.findings-acl.279/}{Fin-Bias: Comprehensive Evaluation for LLM Decision-Making under human bias in Finance Domain}. \textit{Findings of ACL}.
+\item DeYoung et al. (2020). \href{https://aclanthology.org/2020.acl-main.408/}{ERASER: A Benchmark to Evaluate Rationalized NLP Models}. \textit{ACL}.
+\item Artstein et al. (2008). \href{https://aclanthology.org/J08-4004/}{Survey Article: Inter-Coder Agreement for Computational Linguistics}. \textit{Computational Linguistics}.
+\item Silla et al. (2011). \href{https://doi.org/10.1007/s10618-010-0175-9}{A survey of hierarchical classification across different application domains}. \textit{Data Mining and Knowledge Discovery}.
+\item Cao et al. (2020). \href{https://doi.org/10.1016/j.patrec.2020.11.008}{Rank consistent ordinal regression for neural networks with application to age estimation}. \textit{Pattern Recognition Letters}.
+\item Ren et al. (2020). \href{https://proceedings.neurips.cc/paper/2020/hash/2ba61cc3a8f44143e1f2f13b2b729ab3-Abstract.html}{Balanced Meta-Softmax for Long-Tailed Visual Recognition}. \textit{NeurIPS}.
+\item Geifman et al. (2019). \href{https://proceedings.mlr.press/v97/geifman19a}{SelectiveNet: A Deep Neural Network with an Integrated Reject Option}. \textit{ICML}.
+\item Guo et al. (2017). \href{https://proceedings.mlr.press/v70/guo17a}{On Calibration of Modern Neural Networks}. \textit{ICML}.
+\item Lewis et al. (2020). \href{https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf}{Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks}. \textit{NeurIPS}.
+\end{enumerate}
+\end{document}

@@ -1,0 +1,1569 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "prefixItems": [
+    {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "M"
+            },
+            "status": {
+              "enum": [
+                "graded"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "missing": {
+              "enum": [
+                null
+              ]
+            },
+            "grade": {
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "M"
+            },
+            "status": {
+              "enum": [
+                "NE"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "maxItems": 0
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "M"
+            },
+            "status": {
+              "enum": [
+                "review"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "C"
+            },
+            "status": {
+              "enum": [
+                "graded"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "missing": {
+              "enum": [
+                null
+              ]
+            },
+            "grade": {
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "C"
+            },
+            "status": {
+              "enum": [
+                "NE"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "maxItems": 0
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "C"
+            },
+            "status": {
+              "enum": [
+                "review"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "L"
+            },
+            "status": {
+              "enum": [
+                "graded"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "missing": {
+              "enum": [
+                null
+              ]
+            },
+            "grade": {
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "L"
+            },
+            "status": {
+              "enum": [
+                "NE"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "maxItems": 0
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "L"
+            },
+            "status": {
+              "enum": [
+                "review"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "R"
+            },
+            "status": {
+              "enum": [
+                "graded"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "missing": {
+              "enum": [
+                null
+              ]
+            },
+            "grade": {
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "R"
+            },
+            "status": {
+              "enum": [
+                "NE"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "maxItems": 0
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "R"
+            },
+            "status": {
+              "enum": [
+                "review"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "U"
+            },
+            "status": {
+              "enum": [
+                "graded"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "missing": {
+              "enum": [
+                null
+              ]
+            },
+            "grade": {
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "U"
+            },
+            "status": {
+              "enum": [
+                "NE"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true,
+              "maxItems": 0
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dimension": {
+              "const": "U"
+            },
+            "status": {
+              "enum": [
+                "review"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S[0-9]{3,}$"
+                    }
+                  },
+                  "actor": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "mechanism": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "time": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "modality": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "polarity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "ids",
+                  "actor",
+                  "asset",
+                  "event",
+                  "mechanism",
+                  "time",
+                  "modality",
+                  "polarity"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true
+            },
+            "missing": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "grade": {
+              "enum": [
+                null
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "dimension",
+            "status",
+            "evidence",
+            "missing",
+            "grade",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  ],
+  "items": false,
+  "minItems": 5,
+  "maxItems": 5
+}
