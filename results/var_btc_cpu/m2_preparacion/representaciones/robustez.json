@@ -1,0 +1,12 @@
+{
+  "last": {
+    "nearest_original": 6,
+    "beyond_typical_distance": 25,
+    "ratio": 1.3504737016300064
+  },
+  "mean": {
+    "nearest_original": 32,
+    "beyond_typical_distance": 0,
+    "ratio": 0.009374764009583437
+  }
+}
