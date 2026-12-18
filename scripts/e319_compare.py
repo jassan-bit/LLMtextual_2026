@@ -234,6 +234,23 @@ def compare(rows, ref):
     )
 
 
+def compare_colab(snapshot_path, reference_dir, encrypted_identity):
+    """Explicit call only, in a fresh private CPU runtime with verified D1 modules.
+    Uses the existing Colab secrets and returns only the aggregate report.
+    The caller must verify the reference package before importing bridge_e2.
+    """
+    from google.colab import userdata
+    import bridge_e2
+
+    blobs = snapshot(Path(snapshot_path))
+    chain(blobs)
+    rows = decode(blobs, userdata.get("E1_ARCHIVE_KEY").strip().encode())
+    ref = bridge_e2.human(
+        Path(reference_dir), Path(encrypted_identity), userdata.get("D1_PASSPHRASE")
+    )
+    return compare(rows, ref)
+
+
 def main():
     warnings.simplefilter("error", getpass.GetPassWarning)
     step = "Verificador_E2_Windows.zip y PRIVADO_D1_R1.json"

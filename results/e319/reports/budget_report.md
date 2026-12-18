@@ -27,3 +27,7 @@ El intervalo observado hasta confirmar la desconexión de A100 fue de unos 214 s
 ## Comparación humana en CPU
 
 Se autorizó un máximo adicional de 0,1 unidades. La tarifa observada fue 0,08 unidades/h, con desconexión automática al terminar y temporizador de 25 minutos. El saldo visible pasó de 389,52 a 389,51 unidades. El descenso de 0,01 no constituye una liquidación individual del proveedor. Se confirmó tarifa cero y cero sesiones activas. No hubo inferencias adicionales.
+
+## Auditoría posterior de las citas
+
+Se mantuvo el límite adicional acumulado de 0,1 unidades. La sesión que esperaba entrada manual se interrumpió. La primera lectura del secreto agotó el tiempo de espera durante la autorización. Tras verificar el permiso del cuaderno se completó la auditoría en CPU a 0,08 unidades/h. El saldo visible al inicio y al final de esta revisión fue 389,51. El descenso visible desde el inicio de la comparación humana fue de 0,01. La interfaz indicó cero sesiones activas y tarifa cero al cierre. No se cargaron pesos ni se hizo inferencia.

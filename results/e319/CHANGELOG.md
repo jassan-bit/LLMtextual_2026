@@ -23,3 +23,7 @@ Se verificaron 25 pares de logits en CPU tras completar las 30 solicitudes. Los 
 ## Comparación humana del piloto
 
 Se autenticó la referencia definitiva y se verificaron las métricas de las 25 posiciones. Se conservan el corte original y los registros cifrados. Se documentó el efecto de exigir citas sin aplicar ese cambio.
+
+## Revisión de citas y márgenes
+
+Se documentaron las categorías de las nueve posiciones falsas positivas con cita y las distribuciones de margen por clase. Se añadió una función explícita de evaluación en CPU con secretos de Colab, sin valores de credenciales ni ejecución automática. El clasificador y el umbral permanecen congelados.

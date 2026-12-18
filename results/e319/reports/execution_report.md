@@ -158,3 +158,30 @@ En CPU se comprobaron las cinco entradas con el tokenizador oficial. Suman 6.436
 De las 144 comparaciones entre clases, 36 enfrentan los 9 verdaderos positivos con los 4 verdaderos negativos. Todas favorecen al positivo por construcción. Al considerar solo las 21 decisiones de presencia, quedan 66 puntos de concordancia sobre 108 comparaciones entre los 9 aciertos y los 12 falsos positivos (61,11 %, medio punto por empate). Esta medida condicionada al corte es exploratoria. El único empate en el corte fue falso positivo. Exigir margen estrictamente positivo eliminaría ese error y dejaría 11 falsos positivos en la muestra.
 
 Antes de validar un corte se debe fijar el extractor y separar familias de documentos independientes para calibración y prueba. Excluir los cinco documentos y sus duplicados o familias relacionadas. Verificar ambas clases en cada partición y la cobertura por dimensión. Acordar el coste de FP y FN o el mínimo de sensibilidad antes de elegir el umbral solo en calibración. Congelar el corte y evaluarlo una vez en prueba, frente a 0,5 con el mismo extractor. Comparar también extractores a 0,5 para aislar su efecto. Reportar cambios pareados de FP, FN, precisión y exactitud e incertidumbre por familia. No se dispone aún de puntuaciones independientes para esa validación.
+
+## Auditoría agregada de las citas y los márgenes
+
+Se recuperaron las 25 puntuaciones originales y se volvió a verificar la referencia adjudicada. Antes del cruce, se agruparon las 101 oraciones por secciones temáticas. Las categorías describen el contexto de la cita. Una sección puede incluir un encabezado, una descripción o una medida de mitigación. El análisis no identifica la causa interna de una decisión ni sustituye una segunda adjudicación humana.
+
+| Contexto de los nueve falsos positivos con cita | Casos | Qué debe verificar el selector |
+| --- | ---: | --- |
+| Vulnerabilidad técnica y su tratamiento | 4 | Qué capacidad, operación o exposición económica se ve afectada y en qué condiciones. |
+| Página informativa | 2 | Si se describe una medida concreta aplicable al activo, más allá de la difusión de información. |
+| Fecha | 1 | Qué hecho económico sustantivo está fechado. Una fecha aislada no lo establece. |
+| Metadatos judiciales | 1 | Alcance y consecuencia para el activo. La identificación de un expediente es insuficiente por sí sola. |
+| Criptomoneda y denuncia | 1 | La relación explícita entre la exposición y la dimensión evaluada. |
+
+Se usaron 10 oraciones distintas para 16 posiciones con cita. En 8 posiciones se reutilizó una oración en varias dimensiones del mismo documento. Cinco de esas ocho fueron falsos positivos, frente a cuatro de las ocho restantes. Ninguna posición citó exclusivamente la primera oración. La reutilización merece revisión, pero prohibirla podría descartar evidencia válida. Los 3 falsos positivos sin cita se analizan aparte porque P3 también leyó el documento.
+
+### Distribución del margen de presencia menos ausencia
+
+| Grupo | n | Media | Mediana | m < 0 | m = 0 | 0 < m ≤ 1 | m > 1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Presencia humana (todos VP) | 9 | 1,4444 | 1,375 | 0 | 0 | 4 | 5 |
+| Ausencia humana | 16 | 0,6484 | 1,000 | 4 | 1 | 3 | 8 |
+| De las ausencias, FP | 12 | 1,1875 | 1,250 | 0 | 1 | 3 | 8 |
+| De las ausencias, VN | 4 | −0,9688 | −0,875 | 4 | 0 | 0 | 0 |
+
+La diferencia entre las medianas de VP y FP es 0,125. Ocho de los doce FP tienen margen superior a 1. El error no se concentra en el empate. Como comprobación descriptiva, exigir m > 1 (q > 0,731 aproximadamente) habría dejado 5 VP, 8 VN, 8 FP y 4 FN. La exactitud se mantendría en 52 %, la precisión bajaría a 38,46 % y la sensibilidad a 55,56 %. No se recomienda adoptar ese corte. El piloto conserva m ≥ 0. Con cero FN iniciales solo es posible mantenerlos o aumentarlos en estas mismas posiciones.
+
+La prioridad es comprobar el vínculo financiero específico por dimensión en la selección de citas. El resultado del selector propuesto y el umbral óptimo siguen sin validación independiente.
