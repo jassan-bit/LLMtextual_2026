@@ -1,0 +1,7 @@
+year,source,pares,anterior,mismo_dia,posterior,hora_compatible,hora_invertida,concordantes,con_margen,solapamiento
+2023,newsbtc.com,757,0,0,757,0,0,0,0,8
+2023,yahoo.com,814,0,1,813,813,1,0,0,4
+2024,newsbtc.com,1693,31,1143,519,0,0,1067,1064,0
+2024,yahoo.com,815,8,386,421,797,18,376,375,5
+2025,newsbtc.com,34,0,32,2,0,0,29,29,0
+2025,yahoo.com,464,1,101,362,463,1,101,101,0

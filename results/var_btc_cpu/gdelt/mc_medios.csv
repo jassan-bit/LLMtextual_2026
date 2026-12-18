@@ -1,0 +1,11 @@
+year,media_name,filas,anterior,mismo_dia,posterior,mismo_dia_30min,mediana_dias,dias_editoriales,dias_indexacion
+2023,bitcoin.com,668,0,0,668,0,359.0,166,29
+2023,newsbtc.com,3329,0,0,3329,0,241.0,354,67
+2023,yahoo.com,7309,0,0,7309,0,249.0,365,75
+2024,bitcoin.com,41,0,13,28,13,2.0,34,32
+2024,newsbtc.com,4095,0,2731,1364,2718,0.0,359,349
+2024,yahoo.com,6820,0,2844,3976,2816,2.0,366,371
+2025,bitcoin.com,1,0,0,1,0,11.0,1,1
+2025,coinpedia.org,1,0,0,1,0,477.0,1,1
+2025,newsbtc.com,5141,0,4743,398,4725,0.0,365,365
+2025,yahoo.com,11273,1,5884,5388,5861,0.0,365,369
