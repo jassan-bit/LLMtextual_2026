@@ -1,5 +1,15 @@
 # ¿Qué puede demostrar la evaluación de Bitcoin?
 
+## Diagnóstico retrospectivo E2
+
+La prioridad actual es localizar los errores de Qwen, Llama y Gemma en los 50 documentos que el investigador ya evaluó. Se autenticaron las dos lecturas, las 54 adjudicaciones y la referencia definitiva de 250 decisiones. Los 1 700 segmentos coinciden con el paquete experimental. Las dos configuraciones de cada modelo utilizarán 59 ventanas por condición, para un total de 354 solicitudes. No hay resultados nuevos de los modelos.
+
+CLEAN conserva 41 documentos como vista principal. FULL permite describir los 50. Cada vista se obtiene de la misma ejecución. En liquidez se podrán contar falsas alarmas, pero falta evidencia humana graduada para estimar cuántos riesgos reales se detectan. Tampoco se observó el grado cero en ninguna dimensión. Por eso S quedará indefinido y el diagnóstico no podrá determinar un ganador global. La exactitud de responder siempre NE en FULL es 169 de 250, equivalente al 67,6 %. Esta estrategia omite todos los casos graduables.
+
+La [comprobación previa de E2](https://github.com/jassan-bit/LLMtextual_2026/blob/main/results/e2_readiness/retrospective.md) detalla las pruebas, el presupuesto y los límites de interpretación. La ampliación académica queda en pausa.
+
+## Evaluación externa posterior
+
 La pregunta es si cada modelo distingue un riesgo respaldado, la normalidad documentada y la insuficiencia de evidencia al cambiar de acontecimiento, fuente y periodo. El [piloto](piloto.md) aporta experiencia con boletines. La prueba externa todavía requiere 34 familias adicionales como mínimo. Los resultados del piloto no permiten elegir un ganador para este dominio.
 
 ## Cómo leer un documento
