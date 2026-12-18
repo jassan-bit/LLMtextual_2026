@@ -1,0 +1,4 @@
+caso,prefijos,tokens,minimo,mediana,p95,maximo
+extract,5922,1687602,271,284.0,294.0,319
+P3_empty,29610,6454140,199,218.0,228.0,257
+P3_cited,29610,7282375,213,245.0,265.0,319
