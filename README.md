@@ -1,9 +1,16 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
+
+## E2 · Diagnóstico retrospectivo
+
+[Análisis y tablas](results/e2_postrun/README.md) · [Capítulo del libro](jbook/d1-cierre.md) · [Cuaderno CPU](results/e2_postrun/support.ipynb) · [Código](src/e2/postrun.py)
+
+El archivo contiene 354 pares de reserva y resultado. Las mediciones disponibles aquí describen los controles convencionales y el soporte de la referencia. El contenido de las respuestas queda pendiente de autenticación para la comparación financiera. Las 81 decisiones graduadas de FULL excluyen liquidez y estabilidad explícita. El criterio global S queda indefinido.
+
 ## E2.1 · Auditoría y simulaciones en CPU
 
 [Protocolo](protocol/e21/README.md) · [Libro de 225 capítulos](jbook/Jupyter_Book_Bitcoin.zip) · [Paneles](results/e21/panels.csv) · [Simulaciones](results/e21/means.csv) · [Decisiones documentales](results/e21/relations.csv) · [Código](src/e21)
 
-E2 permanece inactivo. La edición descargable incluye el PDF histórico. Las secciones siguientes documentan etapas anteriores.
+Durante esta etapa histórica E2 permanecía inactivo. La edición descargable incluye el PDF histórico. Las secciones siguientes documentan etapas anteriores.
 
 
 ## E2 · Generalización fuera de muestra

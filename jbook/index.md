@@ -1,8 +1,10 @@
 # Riesgo de Bitcoin en noticias
  
-[Guía de evaluación de Qwen, Llama y Gemma](d1-cierre.md)
+[Evaluación de Qwen, Llama y Gemma · Controles y límites de E2](d1-cierre.md)
 
-La edición descargable incluye el PDF histórico de 32 páginas. La ampliación de E2.1 se documenta en los capítulos 201–225.
+[Tablas de referencia y controles](https://github.com/jassan-bit/LLMtextual_2026/tree/main/results/e2_postrun)
+
+La edición histórica descargable incluye el PDF histórico de 32 páginas. La ampliación de E2.1 se documenta en los capítulos 201–225.
 
 
 [E2.1](e1-201.md) · [Potencia](e1-206.md) · [Costos](e1-223.md) · [Estado](e1-225.md)
