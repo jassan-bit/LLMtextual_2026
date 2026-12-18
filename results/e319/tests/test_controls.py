@@ -174,23 +174,81 @@ def test_illegal_prefix(bad):
     assert EvidenceState(fake_doc()).feed(bad) is None
 
 
-def test_strings_and_episodes():
-    obj = evidence_obj()
-    for value in ["", "a" * 300, 'Árbol / ₿\n"\\', "字" * 300]:
-        raw = evidence_json([obj, dict(obj, actor=value)])
-        state = EvidenceState(fake_doc())
-        for b in raw.encode():
+from panel19 import resolve_ids, serialize_ids, check_bound, EMPTY_IDS, prompt, Tok
+from pilot19 import decision_fields
+
+
+@pytest.mark.parametrize(
+    "bad",
+    [
+        ["S003", "S001"],
+        ["S001", "S001"],
+        ["T000"],
+        ["S002"],
+        ["S009"],
+        ["S01"],
+        ["S001", None],
+        [evidence_obj()],
+        ["S003", "S003"],
+    ],
+)
+def test_invalid_lists(bad):
+    raw = evidence_json(bad)
+    assert EvidenceState(fake_doc()).feed(raw.encode()) is None
+    with pytest.raises(ValueError):
+        resolve_ids(raw, fake_doc())
+
+
+def test_complete():
+    doc = fake_doc()
+    doc["S001"] = 'Precio "BTC"\n€'
+    for ids in [[], ["S001"], ["S003"], ["S001", "S003"]]:
+        raw = serialize_ids(dict.fromkeys(p.KEYS, ids))
+        state = EvidenceState(doc)
+        for b in raw.encode("ascii"):
             state = state.feed(bytes([b]))
             assert state is not None
         assert state.action == "complete" and state.feed(b" extra") is None
-        assert p.resolve(raw, fake_doc())["M"][0]["quotes"] == ["Primera", "Tercera"]
-    for bad in [
-        [obj, obj],
-        [dict(obj, actor="a" * 301)],
-        [dict(obj, modality="bad")],
-        [dict(obj, polarity="bad")],
-    ]:
-        assert EvidenceState(fake_doc()).feed(evidence_json(bad).encode()) is None
+        assert all(
+            v == [dict(id=i, quote=doc[i]) for i in ids]
+            for v in resolve_ids(raw, doc).values()
+        )
+    with pytest.raises(ValueError):
+        resolve_ids(raw[:-1], doc)
+    with pytest.raises(ValueError):
+        resolve_ids(raw + " ", doc)
+    with pytest.raises(ValueError):
+        resolve_ids(raw.replace('{"M":', '{"M":[],"M":'), doc)
+
+
+def test_isolation():
+    t = Tok()
+    doc = fake_doc()
+    a = evidence_json(["S003"])
+    b = serialize_ids(dict(M=["S003"], C=["S001"], L=[], R=[], U=[]))
+    for k in p.KEYS:
+        prefix, _ = prompt(t, doc, "2000-01-01", k, EMPTY_IDS)
+        assert prefix == t.chat(p.request("P3", doc, "2000-01-01", k, []))
+    assert prompt(t, doc, "2000-01-01", "M", a) == prompt(t, doc, "2000-01-01", "M", b)
+    assert prompt(t, doc, "2000-01-01", "C", a) != prompt(t, doc, "2000-01-01", "C", b)
+    assert "Primera" in prefix and "Tercera" in prefix
+    assert decision_fields(0.5, []) == dict(
+        decision="positive", review=True, citation_count=0
+    )
+    assert decision_fields(0.499, [{}])["decision"] == "negative"
+    assert decision_fields(0.01, [])["decision"] == "negative"
+    with pytest.raises(ValueError):
+        decision_fields(float("nan"), [])
+
+
+def test_bound():
+    for n in (11, 13, 19, 24, 34):
+        doc = {f"S{i:03}": "X" for i in range(1, n + 1)}
+        raw = serialize_ids(dict.fromkeys(p.KEYS, list(doc)))
+        assert check_bound(doc) == len(raw.encode("ascii")) + 1 == 32 + 35 * n
+        assert EvidenceState(doc).feed(raw.encode()).action == "complete"
+    with pytest.raises(ValueError):
+        EvidenceState({f"S{i:03}": "X" for i in range(50)})
 
 
 def test_separation():
@@ -233,7 +291,7 @@ def test_real_vocabulary_guard():
     def encoded(text):
         return tok.encode(text, add_special_tokens=False)
 
-    for items in [[], [evidence_obj()]]:
+    for items in [[], ["S001"], ["S001", "S003"]]:
         guard = ExtractionGuard(vocab, fake_doc(), 12, [eos])
         raw = evidence_json(items)
         chosen = []
@@ -252,6 +310,6 @@ def test_real_vocabulary_guard():
     g = ExtractionGuard(vocab, fake_doc(), 12, [eos])
     g.state = g.state.feed(b'{"M":[')
     scores = np.full(151936, -np.inf)
-    scores[encoded('"')[0]] = 90
-    scores[encoded("{")[0]] = 2
-    assert g.choose(scores) == encoded("{")[0]
+    scores[encoded('"')[0]] = 2
+    scores[encoded("{")[0]] = 90
+    assert g.choose(scores) == encoded('"')[0]

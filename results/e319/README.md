@@ -1,4 +1,4 @@
-# E3.19 · Piloto de Qwen detenido en la extracción
+# E3.19 · Piloto de Qwen y extracción por identificadores
 
 [Protocolo](protocol/registry.md) · [Controles](reports/execution_report.md) · [Costes](reports/budget_report.md) · [Custodia](reports/security_report.md) · [Notebook público](notebooks/E319_Qwen_Pilot.ipynb) · [Código](src/) · [Pruebas](tests/)
 
@@ -6,4 +6,4 @@
 
 Las [mediciones](tables/cpu.csv) usan los originales bajo custodia y la revisión congelada de Qwen. El entorno de validación de E3.18 se mantiene separado del verificador nativo de Transformers. El programa panel19.py requiere los cinco originales y la caché de archivos oficiales verificados. No se distribuyen esos materiales.
 
-**Corrección posterior a la parada.** Se incorporó generación restringida solo para el extractor. [Comprobaciones en CPU](reports/execution_report.md#corrección-posterior-a-la-parada--solo-cpu). La clasificación binaria sigue usando un forward independiente. No se repitió la solicitud fallida.
+**Corrección posterior en CPU.** El [extractor](src/pilot19.py) devuelve cinco listas de identificadores. [Python recupera las citas](src/panel19.py) y las incorpora a cada decisión independiente. La cota de 1.222 tokens para estos cinco documentos deja 314 posiciones de margen bajo el límite de 1.536. Se verificaron 505 citas en casos sintéticos. No se ha ejecutado el modelo con esta corrección. [Verificación y criterios de revisión](reports/execution_report.md).

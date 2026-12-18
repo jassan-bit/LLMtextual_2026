@@ -66,3 +66,19 @@ La confirmación local de las 25 posiciones humanas no se usó para seleccionar 
 Reducir la salida generada a cinco listas de identificadores válidos, ordenados y sin duplicados por dimensión. Resolver las citas literales por código y conservar el documento íntegro para la decisión independiente. Haría falta adaptar explícitamente el criterio de revisión que actualmente espera campos semánticos. Un identificador válido por sí solo no acredita un vínculo financiero. No convertir campos faltantes en ausencias.
 
 Como diagnóstico de tamaño en CPU, se serializó cada documento con todos sus identificadores en las cinco listas, usando JSON compacto y el tokenizador oficial. Las representaciones canónicas midieron entre 287 y 862 tokens incluyendo una posición EOS. Con claves fijas, identificadores ASCII de cuatro caracteres y sin espacios, incluso el máximo de 34 oraciones ocupa 1.221 bytes más EOS. Este cálculo no es una nueva inferencia ni una medición de calidad. No se aplicó la propuesta al piloto y no se aumentó el límite.
+
+## Extracción de identificadores · Comprobación en CPU
+
+Después de los dos intentos detenidos se simplificó únicamente la generación del extractor. El código de [preparación de entradas](../src/panel19.py) y el [trabajador](../src/pilot19.py) exigen un objeto compacto de cinco listas en orden M, C, L, R, U. Solo se admiten identificadores de oraciones existentes, no vacías y ordenadas, sin repetir un identificador dentro de una dimensión. Se excluyen los títulos. Una oración puede ser relevante para varias dimensiones. El modelo no tiene que volver a producir el texto ni completar nueve campos por hallazgo.
+
+Python valida la estructura por segunda vez y recupera el texto literal asociado a cada identificador. Cada consulta P3 recibe el documento íntegro y las citas de su propia dimensión. El prompt P3, los logits A/B sin máscara y el corte de 0,5 se mantienen. El formato de la entrada de evidencia cambió. El identificador por sí solo no acredita sustento económico.
+
+**Decisión de implementación.** La respuesta binaria se conserva siempre que se obtenga una puntuación válida. Un positivo sin citas se marca por separado para revisión. No se cuenta como acierto operativo automático. Una lista vacía aún permite puntuar la dimensión y un identificador inválido detiene el proceso. La nueva marca no comprueba la suficiencia semántica de las citas ni reproduce el control histórico de cuatro campos.
+
+### Verificación y límites
+
+La gramática solo permite caracteres ASCII en JSON compacto. Para n oraciones con identificadores de cuatro caracteres, el máximo es 31 + 35n bytes si las cinco listas contienen todos los identificadores. Cada token ordinario admitido consume al menos un byte y EOS usa una posición adicional. Para 34 oraciones la cota es 1.222 tokens, por debajo de 1.536. El programa calcula la cota con los identificadores reales antes de cada extracción y se detiene si no cabe. Esta garantía cubre la longitud de una secuencia admisible, no el coste de ejecución, un fallo del motor o la precisión.
+
+Se aprobaron 36 pruebas y 100 recorridos de respuestas sintéticas con el tokenizador oficial. En la prueba exhaustiva de inclusión se cotejaron literalmente 505 referencias (101 oraciones por cinco dimensiones). Las salidas canónicas completas midieron de 287 a 862 tokens con EOS. La mayor entrada de clasificación medida al insertar todas las citas fue de 3.119 tokens bajo el límite de 6.144. Las cinco entradas del extractor sumaron 5.161 tokens y las 25 preguntas P3 sumaron 24.130 sin citas o 45.290 al incluirlas todas. Son mediciones de tamaño, no decisiones de Qwen.
+
+Se mantiene el tope acumulado de siete unidades, sin restablecerlo. No hubo GPU, generación, entrenamiento ni llamadas adicionales al modelo en esta comprobación. El piloto permanece cerrado. No se recalcularon métricas de calidad.

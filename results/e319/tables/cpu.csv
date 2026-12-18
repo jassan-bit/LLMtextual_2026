@@ -8,3 +8,12 @@ native_templates,30,base
 suffixes,60,base
 extract_tokens,5456,base
 P3_tokens,24130,empty_evidence
+id_only_tests,36,CPU
+id_only_replays,100,synthetic
+id_only_verbatim_matches,505,all_sentences
+id_only_extract_input,5161,5_documents
+id_only_P3_input,24130,25_empty_lists
+id_only_P3_input,45290,25_full_lists
+id_only_max_P3_input,3119,all_sentences
+id_only_max_canonical_with_eos,862,all_sentences
+id_only_max_byte_bound_with_eos,1222,5_documents

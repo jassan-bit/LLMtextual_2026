@@ -5,129 +5,36 @@ from control19 import ORDER, classify
 import time
 
 
-import codecs
-import re
-from functools import lru_cache
+from panel19 import sentence_ids, resolve_ids, serialize_ids, check_bound
 from src.structured_v2 import State, Vocabulary, GreedyGuard, quoted
-
-TEXT_FIELDS = ("actor", "asset", "event", "channel", "consequence", "time")
 
 
 class EvidenceState(State):
-    """Canonical JSON subset. Immutable state members allow State.feed to speculate."""
+    """Only compact lists of sorted document IDs. Empty lists are always admissible."""
 
     def __init__(self, doc):
-        self.ids = tuple(
-            sorted(
-                (
-                    s
-                    for s, v in doc.items()
-                    if re.fullmatch(r"S[0-9]{3,}", s) and v.strip()
-                ),
-                key=lambda s: int(s[1:]),
-            )
-        )
-        require(
-            self.ids and len({int(s[1:]) for s in self.ids}) == len(self.ids),
-            "ambiguous or missing sentence IDs",
-        )
+        check_bound(doc)
+        self.ids = sentence_ids(doc)
         self.dim = 0
         self.begin_dimension()
 
     def begin_dimension(self):
-        self.seen = frozenset()
         self.choices(
             "array",
             (b"{" if self.dim == 0 else b",") + quoted(p.KEYS[self.dim]) + b":[",
         )
 
-    def choose_id(self):
-        self.choices("id", *(quoted(s) for s in self.ids[self.floor :]))
-
-    def free_byte(self, c):
-        # Direct UTF-8 plus JSON short escapes; count decoded Unicode characters.
-        if self.escaped:
-            if c not in b'"\\/bfnrt':
-                return False
-            self.buf += bytes([c])
-            self.escaped = False
-            self.count += 1
-        elif not self.partial and c == 34:
-            self.values += (p.strict((b'"' + self.buf + b'"').decode()),)
-            self.next_text()
-        elif self.count >= 300 or c < 32:
-            return False
-        elif not self.partial and c == 92:
-            self.escaped = True
-            self.buf += b"\\"
-        else:
-            chunk = self.partial + bytes([c])
-            try:
-                chars, n = codecs.utf_8_decode(chunk, "strict", False)
-            except UnicodeDecodeError:
-                return False
-            self.partial = chunk[n:]
-            self.count += len(chars)
-            self.buf += bytes([c])
-        return True
-
-    def next_text(self):
-        if len(self.values) < len(TEXT_FIELDS):
-            self.choices("open", b"," + quoted(TEXT_FIELDS[len(self.values)]) + b':"')
-        else:
-            self.choices(
-                "modality",
-                *(
-                    v
-                    for v in (
-                        b',"modality":' + quoted(x) for x in self.enums("modality")
-                    )
-                    if self.available_polarities(v)
-                ),
-            )
-
-    @staticmethod
-    @lru_cache(None)
-    def enums(k):
-        return tuple(p.schema()["properties"]["M"]["items"]["properties"][k]["enum"])
-
-    def available_polarities(self, modality):
-        signature = (self.chosen, self.values, modality)
-        options = (b',"polarity":' + quoted(v) + b"}" for v in self.enums("polarity"))
-        return tuple(o for o in options if (signature, o) not in self.seen)
-
     def advance(self, action, value):
         if action == "array":
-            self.choices("entry", b"]", b'{"ids":[')
-        elif action == "entry" and value != b"]":
-            self.floor = 0
-            self.chosen = ()
-            self.values = ()
-            self.choose_id()
-        elif action == "id":
+            self.choices("item", b"]", *(quoted(s) for s in self.ids))
+        elif action == "item" and value != b"]":
             self.floor = self.ids.index(value[1:-1].decode()) + 1
-            self.chosen += (self.floor,)
             self.choices(
-                "more", *([b"]", b","] if self.floor < len(self.ids) else [b"]"])
+                "separator", *([b"]", b","] if self.floor < len(self.ids) else [b"]"])
             )
-        elif action == "more":
-            if value == b",":
-                self.choose_id()
-            else:
-                self.next_text()
-        elif action == "open":
-            self.partial = self.buf = b""
-            self.count = 0
-            self.escaped = False
-            self.action = "string"
-            self.options = None
-        elif action == "modality":
-            self.signature = (self.chosen, self.values, value)
-            self.choices("closed", *self.available_polarities(value))
-        elif action == "closed":
-            self.seen = self.seen | {(self.signature, value)}
-            self.choices("entry", b"]", b',{"ids":[')
-        elif action == "entry":
+        elif action == "separator" and value == b",":
+            self.choices("item", *(quoted(s) for s in self.ids[self.floor :]))
+        elif action in ("separator", "item") and value == b"]":
             self.dim += 1
             if self.dim == len(p.KEYS):
                 self.choices("end", b"}")
@@ -136,7 +43,17 @@ class EvidenceState(State):
         elif action == "end":
             self.choices("complete")
         else:
-            raise ValueError("unknown extraction state")
+            raise ValueError("illegal transition")
+
+
+def decision_fields(q, ev):
+    require(0 <= q <= 1, "invalid probability")
+    positive = bool(q >= 0.5)
+    return dict(
+        decision="positive" if positive else "negative",
+        review=positive and not ev,
+        citation_count=len(ev),
+    )
 
 
 class ExtractionGuard(GreedyGuard):
@@ -198,7 +115,7 @@ def extract_only(model, native, vocab, doc, x, n, stop, count, runtime, index, p
     runtime.raw = (index, raw, len(out), count[0], n, sha(prefix.encode()))
     return raw, dict(
         raw=raw,
-        evidence=p.resolve(raw, doc),
+        evidence=resolve_ids(raw, doc),
         generated=len(out),
         forced_tokens=guard.forced,
     )
@@ -208,7 +125,8 @@ def check_extractor(native, panel):
     """Token-level CPU replay, artificial examples only, never calls model.generate."""
     vocab = Vocabulary(native, "B1")
     checked = 0
-    for _, _, doc in panel:
+    tok = Tok()
+    for _, day, doc in panel:
         ids = EvidenceState(doc).ids
         first = ids[0]
 
@@ -221,33 +139,28 @@ def check_extractor(native, panel):
             return state.action == "complete"
 
         empty = {k: [] for k in p.KEYS}
-        synthetic = dict(
-            ids=[first],
-            actor="Example",
-            asset="BTC",
-            event="event",
-            channel="",
-            consequence="",
-            time="",
-            modality="unclear",
-            polarity="affirmed",
-        )
-        import json
-
         for dim in p.KEYS:
-            for item in ([], [synthetic]):
-                raw = json.dumps({**empty, dim: item}, separators=(",", ":"))
+            for item in ([], [first]):
+                raw = serialize_ids({**empty, dim: item})
                 require(replay(raw), "legal fixture rejected")
-                p.resolve(raw, doc)
+                resolved = resolve_ids(raw, doc)
+                require(resolved[dim] == [dict(id=k, quote=doc[k]) for k in item])
                 checked += 1
-            invalid = json.dumps(
-                {**empty, dim: ["not an object"]}, separators=(",", ":")
-            )
+            invalid = serialize_ids({**empty, dim: [first, first]})
             require(
                 not replay(invalid) and not replay("```json\n" + raw + "\n```"),
                 "invalid fixture accepted",
             )
             checked += 2
+        full = serialize_ids(dict.fromkeys(p.KEYS, ids))
+        require(
+            replay(full)
+            and len(native.encode(full, add_special_tokens=False)) + 1
+            <= check_bound(doc)
+        )
+        for k in p.KEYS:
+            full_prefix, n = prompt(tok, doc, day, k, full)
+            require(len(compare(native, tok, full_prefix)) == n)
     return checked
 
 
@@ -298,11 +211,11 @@ def execute(runtime):
             else:
                 stats = classify(model, x)
                 require(count[0] == 1)
-                ev = p.resolve(raw, doc)[k]
+                ev = resolve_ids(raw, doc)[k]
                 data = dict(
                     stats=stats,
                     evidence=ev,
-                    decision=p.reason(ev, stats["q"] >= 0.5),
+                    **decision_fields(stats["q"], ev),
                     generated=0,
                 )
         finally:
