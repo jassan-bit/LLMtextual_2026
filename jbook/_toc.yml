@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: piloto_contextual_m2
     - file: preparacion_m2
     - file: m1d_mc
     - file: m0_m1_mc
