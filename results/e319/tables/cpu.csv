@@ -1,0 +1,10 @@
+check,observed,scope
+historical_tests,65,CPU
+new_tests,11,CPU
+documents,5,preflight
+families,5,preflight
+sentences,101,preflight
+native_templates,30,base
+suffixes,60,base
+extract_tokens,5456,base
+P3_tokens,24130,empty_evidence

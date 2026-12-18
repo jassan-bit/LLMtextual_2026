@@ -1,0 +1,3 @@
+# Custodia
+
+El adaptador requiere ID y nombre exactos del repositorio privado, visibilidad privada y permiso de escritura. Se rechazan redirecciones y actualizaciones de objetos ya creados. Se deriva una clave separada por ejecución mediante HKDF-SHA256. Se usa el sobre autenticado de E3.18 con sal, secuencia y nonce por evento. La lectura verifica el contenido en el commit de escritura. El control con sustituto en memoria no prueba persistencia. Antes del primer gasto se exige recuperación remota desde otro proceso, prueba de interrupción, ancla independiente y clave duradera. Ningún secreto forma parte del cuaderno público.

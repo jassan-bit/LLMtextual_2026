@@ -1,5 +1,9 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## E3.19 · Piloto de Qwen
+
+[Registro y estado](results/e319/README.md) · [Protocolo](results/e319/protocol/registry.md) · [Capítulo](jbook/e319.md)
+
 ## E3.18 · Verificación técnica de Qwen
 
 [Informe ejecutivo](results/e318/README.md) · [Controles](results/e318/preflight_report.md) · [Artículo](results/e318/paper/paper.pdf) · [12 figuras](results/e318/atlas.pdf) · [Notebook CPU](results/e318/notebooks/E318_CPU_Verification.ipynb) · [Capítulo](jbook/e318.md)

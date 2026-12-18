@@ -1,0 +1,43 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "seed": 1701,
+  "order": "MCLRU",
+  "labels": {
+    "A": 32,
+    "B": 33
+  },
+  "cut": 0.5,
+  "panel": 5,
+  "phases": [
+    1,
+    3,
+    5
+  ],
+  "requests": 30,
+  "units_ceiling": 7,
+  "stop_new_at": 6,
+  "retries": 0,
+  "sha256": {
+    "e317/prompts/P3.txt": "eee76a9d2c3a815c44a58d6226189a1fd81e5118b419c988e54e0bb873f54ec5",
+    "e317/prompts/extract.txt": "bb16d8255d65450ad38f6f3499b69f9fdfa6220ff6136a14dd693233c5b10654",
+    "e317/rubric.json": "76677599ad43fbdcb901b7c1d4472027b7ad70f6df19aa7377e49d84e0f494dd",
+    "e317/config.json": "f05e51fed9712d6086781c53487d5e499c775425fb64f874637ff58928dad32f",
+    "e318/config/tokenizer_manifest.json": "6aa4a7a6c106bcdbc7cc5f1f54d949ff52dc0a82b6052624feea8f7d3b3eeb62",
+    "e318/config/panel_digest.json": "a5847d320467e4abadb075c34a5f5eba8b70319373da853f7d38ed2945078ef1",
+    "e317/plan.py": "3704383a0ec81dccf90906564a6fb70bff071196a90d81148987185c0ebb19cf",
+    "e317/pipeline.py": "880307a16435805efb137ccfb0bd949fe8bb5fa6fc326f4df72eee1b4b55ebd6",
+    "e318/pilot_gate.py": "3adaf4f8d2c9b722d5bd6282b707d6b365cd6d3387501868f4d77336d5ea248e",
+    "e318/binary_scoring.py": "d8e2fdc25f438e08d6fa47356abe16c4340a9751b88455b64b3dcdcf09b6b8c6",
+    "e318/secure_storage.py": "6ee7949a6e142b54d37846f6a41e9971bd019b3db3764972a51bd7e22c19f411",
+    "e318/tokenizer_audit.py": "9585ceceda8ae7879b5e0049684172617f882cc62f76932fdf5745918dd33da2",
+    "e318/common18.py": "b3959bddddb16b78491326adef578ecf76e05bda87d5c1cf83a60c1f8fadec36",
+    "e319/protocol/registry.md": "05ab8ac915f958ed10ac5080b5949e51c8d682bf63a963a2b1ba3879b6edf916",
+    "e319/requirements.txt": "d4841a09b02bf074c8da00d05351de2d9bf79011e4e3da931346291335d921c5",
+    "e319/src/control19.py": "fb0b7257d72ba93d5afb65808910b3e936dd7b2cc845410be01004508cb35370",
+    "e319/src/paired19.py": "5046414d7bca38a24d01e1755a610b087f8c5f20863e181b76c01e38c08b3352",
+    "e319/src/panel19.py": "673b7675d35cb455f6782749efe5ddbcf425e6fb2b3105103bb319a15cf4d318",
+    "e319/src/pilot19.py": "f1f73abac245a84e81aadd0cec844cf2be211f23a2ea5efbbd2236e5d88f4375",
+    "e319/src/storage19.py": "78df912a286a64abf12b55827cb00ade54db13348922a2dae94a64a9f2e56276"
+  }
+}

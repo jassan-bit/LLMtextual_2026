@@ -1,0 +1,5 @@
+# Presupuesto de ejecución
+
+El límite de esta etapa es siete unidades con inicio de nuevas solicitudes prohibido desde seis. El tiempo comienza antes de la conexión, incluye la carga y termina al confirmar la desconexión. La tarifa observada debe ser estable y la telemetría verificable. Usar el máximo entre el cargo estimado por tiempo, el descenso del saldo y el máximo ya registrado. La reserva es el mayor de tres minutos o 0,75 unidades. Antes de cada solicitud se exige margen para su duración máxima más la reserva. Extracción de hasta 300 segundos y puntuación de hasta 30. Advertir y recalcular a las cuatro unidades, revaluar el coste restante a las cinco y bloquear nuevas solicitudes a las seis. El supervisor externo deberá vigilar también bloqueos durante la carga o un forward. No hay garantía de facturación mediante el reloj local.
+
+A la tarifa histórica de 9,59 unidades/h la reserva de 0,75 equivale a 4,69 minutos. Las seis unidades se alcanzarían tras 37,54 minutos. La proyección central de E3.18 fue 1,90 unidades para 11,89 minutos. No mide el tiempo de custodia externa ni garantiza conclusión. No se ha observado una tarifa efectiva nueva.
