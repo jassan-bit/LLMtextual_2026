@@ -1,0 +1,11 @@
+# E3.17 · Registro previo de diseño y detención
+
+18 de diciembre de 2026. Base c477507642ed6ea5f8ebadafeba511c77007f60f. Solo Qwen2.5 1.5B Instruct. Pesos congelados. Llama y Gemma permanecen como controles. Cero unidades autorizadas, cero solicitudes reales y ninguna ampliación automática. La referencia ya se examinó en etapas anteriores.
+
+**Principal P3.** Una extracción común de citas por documento, seguida de cinco decisiones aisladas. P3 exige un vínculo económico explícito antes de aceptar evidencia. P2 retira solo esa instrucción reforzada. P1 es el control directo. P4 añade contrastes a P3. P0 reproduce la referencia histórica sin volver a ejecutarla. Solo se presupuesta P3. No se elige el mejor prompt a partir de los resultados del piloto.
+
+**Selección.** Sobre FULL, exigir documento completo de hasta 60 segmentos y familia no repetida. Rotar alfabéticamente las cinco fuentes y procurar equilibrar longitudes de 1–15, 16–30 y 31–60 segmentos dentro del conjunto acumulado. Resolver empates con SHA-256 de 1701 y el código del documento. Si una fuente agota sus familias, omitirla en las rondas siguientes. Reservar prefijos anidados de 5, 10 y 20 familias. Todas las dimensiones se preguntan en cada documento. No estratificar por resultados ni consultar etiquetas para elegir. Verificar referencia y texto antes de activar. Si un documento no cabe íntegro, detener y revisar, sin truncar ni sustituir.
+
+**Contraste futuro.** BA binaria agrupando las 250 posiciones, frente al diccionario congelado, con unidad de remuestreo familia. H0 diferencia ≤0, H1 >0. Los fallos y revisiones cuentan como no aciertos de su clase. Informar también cobertura, precisión y tasas de error sobre decisiones emitidas y carga de revisión. El criterio histórico S no cambia. Objetivos de 75 % por métrica binaria, MCC y kappa de 0,60 y reducción simultánea de ambos errores son aspiraciones sobre FULL. No se transfieren conteos de FULL al piloto.
+
+**Decisión.** Primera tanda de cinco únicamente técnica. Las ampliaciones son opciones de diseño y requieren nuevas autorizaciones. Ni el piloto ni FULL prueban transferencia externa. No se ajustan parámetros en el piloto. Parar ante fallos de custodia, tokenización, alineación, salida o presupuesto. No hay evidencia nueva de superioridad ni margen económico aprobado.
