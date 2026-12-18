@@ -23,3 +23,7 @@ Se reservaron 2 unidades para el consumo anterior. La A100 indicó 9,59 unidades
 Se redondeó el consumo anterior a 2,70 unidades. El contador conservador de GPU sumó 367,6 segundos, incluidos 180 segundos de margen, a 10 unidades/h. El control acumulado quedó en 3,7211 unidades. Con unos 40 segundos de auditoría en CPU a 0,08 unidades/h, la estimación conservadora acumulada es 3,722 sobre 7.
 
 El intervalo observado hasta confirmar la desconexión de A100 fue de unos 214 segundos a 9,59 unidades/h (aproximadamente 0,57 unidades). El saldo visible cambió de 390,03 a 389,52. El descenso observado y la estimación por tiempo son medidas alternativas. No se suman. El panel final indicó tarifa cero y ninguna conexión. La liquidación definitiva corresponde a Colab.
+
+## Comparación humana en CPU
+
+Se autorizó un máximo adicional de 0,1 unidades. La tarifa observada fue 0,08 unidades/h, con desconexión automática al terminar y temporizador de 25 minutos. El saldo visible pasó de 389,52 a 389,51 unidades. El descenso de 0,01 no constituye una liquidación individual del proveedor. Se confirmó tarifa cero y cero sesiones activas. No hubo inferencias adicionales.

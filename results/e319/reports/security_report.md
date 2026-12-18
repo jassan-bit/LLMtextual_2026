@@ -19,3 +19,7 @@ Se bloqueó el inicio por una respuesta HTTP inesperada al consultar los metadat
 ## Cierre del piloto completado
 
 Los 60 eventos cifrados de las 30 solicitudes se conservaron en el repositorio privado. La auditoría posterior en CPU verificó la cadena completa, su huella final y la coincidencia de las decisiones con los logits. El informe público contiene agregados. Se retiraron las celdas temporales y se verificó la desconexión. Las etiquetas humanas individuales permanecieron fuera de Colab.
+
+## Cruce con D1
+
+Se verificó la cadena cifrada del piloto y se procesó la referencia en la sesión temporal de CPU del mismo cuaderno. La frase se introdujo en un campo oculto. Se utilizaron las funciones de validación y comparación del proyecto sin pedir otro token de GitHub. Se retiraron las copias temporales del paquete de transferencia y se confirmó el cierre de la sesión. Solo se publican agregados.

@@ -2,7 +2,7 @@
 
 ## E3.19 · Piloto de Qwen
 
-Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. Falta contrastar las decisiones con la referencia humana para identificar errores.
+Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. La comparación con la referencia humana confirmó 9 verdaderos positivos, 4 verdaderos negativos, 12 falsos positivos y 0 falsos negativos. La precisión fue del 42,86 % y la exactitud del 52 %. El piloto de cinco documentos es descriptivo.
 
 [Registro y estado](results/e319/README.md) · [Protocolo](results/e319/protocol/registry.md) · [Capítulo](jbook/e319.md)
 

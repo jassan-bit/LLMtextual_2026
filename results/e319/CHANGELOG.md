@@ -19,3 +19,7 @@ Se documentó el fallo de verificación remota y se añadió el diagnóstico HTT
 ## Piloto completado
 
 Se verificaron 25 pares de logits en CPU tras completar las 30 solicitudes. Los informes recogen las decisiones agregadas, las discrepancias con las citas y el consumo acumulado. Comparación humana pendiente.
+
+## Comparación humana del piloto
+
+Se autenticó la referencia definitiva y se verificaron las métricas de las 25 posiciones. Se conservan el corte original y los registros cifrados. Se documentó el efecto de exigir citas sin aplicar ese cambio.

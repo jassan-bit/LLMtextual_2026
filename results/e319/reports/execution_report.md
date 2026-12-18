@@ -1,6 +1,6 @@
 # E3.19 · Piloto completado el 18 de diciembre de 2026
 
-Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. Falta contrastar las decisiones con la referencia humana para identificar errores.
+Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. La comparación con la referencia humana confirmó 9 verdaderos positivos, 4 verdaderos negativos, 12 falsos positivos y 0 falsos negativos. La precisión fue del 42,86 % y la exactitud del 52 %. El piloto de cinco documentos es descriptivo.
 
 | Citas del extractor | Presencia | Ausencia | Total |
 | --- | ---: | ---: | ---: |
@@ -8,7 +8,37 @@ Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. 
 | Sin cita | 6 | 3 | 9 |
 | Total | 21 | 4 | 25 |
 
-La tasa positiva fue del 84 %. Las seis positivas sin cita se conservaron y quedaron señaladas para revisión según la regla predefinida. Una posición con cita recibió una decisión negativa. Revisar estos siete desacuerdos junto con las otras 18 posiciones permite evaluar si se omitieron citas pertinentes, se eligieron fragmentos irrelevantes o falló la clasificación. La presencia de una cita por sí sola no valida la evidencia.
+## Comparación con las calificaciones humanas definitivas
+
+La verificación de D1-R1-ADJ-v1 confirmó 50 documentos, 250 decisiones y 54 revisiones. El [evaluador](../../../scripts/e319_compare.py) emparejó por documento y dimensión las 25 posiciones del piloto con las decisiones definitivas. NE indica ausencia y los grados explícitos de 0 a 3 indican presencia. Se conservaron las seis decisiones remitidas a revisión y el umbral original de 0,5 con empate positivo. Las métricas corresponden a las decisiones binarias brutas.
+
+| Referencia humana | Qwen presencia | Qwen ausencia | Total |
+| --- | ---: | ---: | ---: |
+| Presencia | 9 | 0 | 9 |
+| Ausencia | 12 | 4 | 16 |
+| Total | 21 | 4 | 25 |
+
+| Indicador | Qwen P3 | Presencia de cita como diagnóstico del extractor |
+| --- | ---: | ---: |
+| Exactitud | 52 % | 48 % |
+| Precisión | 42,86 % | 37,50 % |
+| Sensibilidad | 100 % | 66,67 % |
+| Especificidad | 25 % | 37,50 % |
+| Exactitud balanceada | 62,50 % | 52,08 % |
+| F1 | 0,6000 | 0,4800 |
+| MCC | 0,3273 | 0,0417 |
+
+El margen B − A obtuvo ROC-AUC de 0,7083, área PR trapezoidal de 0,6257 y precisión promedio (AP) de 0,6318. La prevalencia observada fue 9/25 (36 %). El ROC-AUC equivale a 102 de 144 comparaciones favorables entre positivos y negativos, contando medio punto por empate. Las posiciones de cada documento comparten contexto. Estas cifras no establecen calibración, mejora frente al modelo histórico ni generalización.
+
+### Origen de los errores
+
+Qwen marcó presencia en el 84 % de las posiciones. Detectó las nueve positivas, pero clasificó como positivas 12 de las 16 ausencias. La predicción constante de ausencia habría acertado 16/25 (64 %) y omitido las nueve positivas. El problema observado es la baja especificidad.
+
+- De las 15 decisiones positivas con cita, 6 fueron verdaderas y 9 falsas. De las 6 positivas sin cita, 3 fueron verdaderas y 3 falsas. P3 tuvo acceso al texto completo.
+- El extractor devolvió citas en 6 de las 9 posiciones humanas positivas y en 10 de las 16 negativas. Solo 1 de las 9 positivas compartió al menos un identificador de oración con la referencia. Otra oración podría aportar evidencia equivalente. Hace falta revisar el contenido para determinarlo.
+- Si se hubieran rechazado las seis positivas sin cita, quedarían 6 VP, 7 VN, 9 FP y 3 FN. La exactitud seguiría en 52 % y el F1 bajaría a 0,50. El único empate fue un falso positivo. Cambiar solo ese desempate dejaría otros 11 falsos positivos. Estos cálculos retrospectivos no modifican el protocolo.
+
+La revisión prioritaria es comprobar el vínculo económico de las citas en los nueve falsos positivos con cita. Después conviene revisar los tres aciertos sin cita para localizar omisiones del extractor. El umbral permanece congelado. No se seleccionó otro corte con estos cinco documentos.
 
 ## Cuarto intento y auditoría
 
@@ -22,7 +52,7 @@ Se releyeron 60 eventos cifrados en CPU desde el último commit privado. Se veri
 | q condicional entre A y B | 0,691758 | 0,777300 |
 | Masa conjunta de A y B | 0,978691 | 0,989101 |
 
-Hubo 18 márgenes distintos y dos posiciones en el intervalo cerrado de q entre 0,4 y 0,6. La variación de las puntuaciones no demuestra discriminación. Tampoco se ha establecido calibración. Falta emparejar las 25 posiciones con las etiquetas individuales autenticadas en el equipo del investigador. No se ajustó el umbral ni se estimaron métricas supervisadas o generalización.
+Hubo 18 márgenes distintos y dos posiciones en el intervalo cerrado de q entre 0,4 y 0,6. La comparación humana posterior utilizó los márgenes originales.
 
 ## Historial de intentos anteriores
 

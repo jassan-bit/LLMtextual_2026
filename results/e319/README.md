@@ -2,7 +2,7 @@
 
 [Protocolo](protocol/registry.md) · [Controles](reports/execution_report.md) · [Costes](reports/budget_report.md) · [Custodia](reports/security_report.md) · [Notebook público](notebooks/E319_Qwen_Pilot.ipynb) · [Código](src/) · [Pruebas](tests/)
 
-**Piloto completado.** Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. Falta contrastar las decisiones con la referencia humana para identificar errores. [Informe y tabla agregada](reports/execution_report.md).
+**Piloto completado.** Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. La comparación con la referencia humana confirmó 9 verdaderos positivos, 4 verdaderos negativos, 12 falsos positivos y 0 falsos negativos. La precisión fue del 42,86 % y la exactitud del 52 %. El piloto de cinco documentos es descriptivo. [Informe y tabla agregada](reports/execution_report.md).
 
 **Antecedentes.** El primer intento falló por formato. En el segundo, el extractor restringido produjo un prefijo válido pero agotó los 1.536 tokens al escribir el objeto 31. Ninguno de los intentos llegó a la clasificación binaria. La GPU se desconectó y ambos registros se conservaron bajo cifrado. [Diagnóstico completo](reports/execution_report.md) · [Colab E2 utilizado](../../colab/E2_GENERALIZATION.ipynb).
 
