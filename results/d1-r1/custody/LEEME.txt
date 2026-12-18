@@ -1,0 +1,2 @@
+Extrae el ZIP completo en una carpeta privada. Con Python 3 y cryptography, desde esa carpeta ejecuta en Windows: py verify_adj.py "RUTA_LOCAL\PRIVADO_D1_R1.json"
+Usa la frase solo en tu consola local. No compartas el archivo privado ni la frase. El verificador no exporta secretos ni respuestas. Comunica solo el resultado OK o el error sin rutas privadas.
