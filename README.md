@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## E3.18 · Verificación técnica de Qwen
+
+[Informe ejecutivo](results/e318/README.md) · [Controles](results/e318/preflight_report.md) · [Artículo](results/e318/paper/paper.pdf) · [12 figuras](results/e318/atlas.pdf) · [Notebook CPU](results/e318/notebooks/E318_CPU_Verification.ipynb) · [Capítulo](jbook/e318.md)
+
+Estado C. Pasaron 65 pruebas de CPU. A y B ocupan un token cada una en la plantilla fijada. La captura real, la custodia externa y el control del gasto todavía necesitan verificación operativa. El piloto sigue bloqueado. Cero inferencias y cero unidades de Colab.
+
 ## E3.17 · Detección binaria de evidencia con Qwen
 
 [Informe ejecutivo](results/e317/README.md) · [Artículo](results/e317/paper.pdf) · [Figuras](results/e317/atlas.pdf) · [Cuaderno CPU](results/e317/E317_CPU.ipynb) · [Capítulo](jbook/e317.md)

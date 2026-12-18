@@ -1,0 +1,11 @@
+problem,cause,solution,proof
+Etiqueta provisional,Solo huellas,Tokenizador fijado,test_tokenization
+Texto sin plantilla aceptado,Se verificaba solo el sufijo,Exigir envoltura exacta,test_real
+Inyección de token especial,Texto libre,Rechazar marcadores internos,test_nested
+Último token incorrecto con relleno,Índice final fijo,Máscara contigua,test_alignment
+Probabilidad condicionada,Falta masa total en decisión,Registrar log masa y masa,test_properties
+Resultado en vuelo,Corte tras inicio,Estado desconocido sin repetición,test_recovery
+Pérdida de integridad,Corrupción,Cadena autenticada,test_crypto
+Consumo sin control,Tarifa incierta,Rechazo preventivo,test_lost
+Repetición,Reinicio o reintento,Una solicitud por posición,test_panel
+Almacenamiento externo,Destino sin validar,Bloqueo,test_crypto

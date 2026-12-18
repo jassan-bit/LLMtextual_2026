@@ -1,0 +1,16 @@
+\begin{tabular}{llll}
+\toprule
+problem & cause & solution & proof \\
+\midrule
+Etiqueta provisional & Solo huellas & Tokenizador fijado & test\_tokenization \\
+Texto sin plantilla aceptado & Se verificaba solo el sufijo & Exigir envoltura exacta & test\_real \\
+Inyección de token especial & Texto libre & Rechazar marcadores internos & test\_nested \\
+Último token incorrecto con relleno & Índice final fijo & Máscara contigua & test\_alignment \\
+Probabilidad condicionada & Falta masa total en decisión & Registrar log masa y masa & test\_properties \\
+Resultado en vuelo & Corte tras inicio & Estado desconocido sin repetición & test\_recovery \\
+Pérdida de integridad & Corrupción & Cadena autenticada & test\_crypto \\
+Consumo sin control & Tarifa incierta & Rechazo preventivo & test\_lost \\
+Repetición & Reinicio o reintento & Una solicitud por posición & test\_panel \\
+Almacenamiento externo & Destino sin validar & Bloqueo & test\_crypto \\
+\bottomrule
+\end{tabular}

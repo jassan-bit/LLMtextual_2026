@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "model": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "protocol_hash": {
+      "type": "string"
+    },
+    "prompt_hash": {
+      "type": "string"
+    },
+    "panel_hash": {
+      "type": "string"
+    },
+    "run": {
+      "type": "string"
+    },
+    "issued": {
+      "type": "string"
+    },
+    "expires": {
+      "type": "string"
+    },
+    "signature": {
+      "type": "string"
+    },
+    "requests": {
+      "type": "integer"
+    },
+    "tokens_in": {
+      "type": "integer"
+    },
+    "tokens_out": {
+      "type": "integer"
+    },
+    "seconds": {
+      "type": "integer"
+    },
+    "units": {
+      "type": "number"
+    },
+    "documents": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "model",
+    "revision",
+    "protocol_hash",
+    "prompt_hash",
+    "panel_hash",
+    "run",
+    "issued",
+    "expires",
+    "signature",
+    "requests",
+    "tokens_in",
+    "tokens_out",
+    "seconds",
+    "units",
+    "documents"
+  ],
+  "additionalProperties": false
+}

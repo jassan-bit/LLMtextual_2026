@@ -1,0 +1,7 @@
+group,passed,failed,skipped
+TestLegacy,17,0,0
+test_budget,20,0,0
+test_gate,2,0,0
+test_scoring,17,0,0
+test_security,6,0,0
+test_tokenization,3,0,0

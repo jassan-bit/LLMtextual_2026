@@ -1,0 +1,26 @@
+check,status,evidence
+Integridad,PASS,SHA256SUMS
+Revisión,PASS,config/tokenizer_manifest.json
+Tokenizador,PASS,tokenizer_audit.py
+Dependencias,PASS,requirements.txt
+Plantilla,PASS,tokenizer_audit.py
+Etiquetas,PASS,tables/label_candidates.csv
+IDs,PASS,config/label_token_ids.json
+Entradas medidas,PASS,tables/lengths.csv
+Alineación sintética,PASS,raw_logits.py
+Estabilidad,PASS,tables/numerical.csv
+Esquema,PASS,../e317/evidence.schema.json
+Cifrado y recuperación,PASS,dry_run.py
+Regresión y límites,PASS,tests
+Autorización,PASS,config/execution_limits.json
+Panel,PASS,config/panel_digest.json
+Familias,PASS,../e317/plan.py
+Formulario privado,PASS,pilot_gate.py
+Entradas sin referencia,PASS,pilot_gate.py
+Secretos,PASS,preflight.py
+Bloqueo,PASS,tests/test_gate.py
+Plantilla en producción,PENDING,tokenizer_audit.py
+Logits reales,PENDING,raw_logits.py
+Custodia externa,PENDING,recovery.py
+Consumo,PENDING,budget_controller.py
+Ejecución,BLOCKED,pilot_gate.py

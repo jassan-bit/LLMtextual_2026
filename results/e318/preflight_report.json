@@ -1,0 +1,281 @@
+{
+  "state": "RUNTIME_VALIDATION_PENDING",
+  "authorized": false,
+  "checks": [
+    {
+      "id": 1,
+      "check": "Integridad",
+      "critical": true,
+      "file": "SHA256SUMS",
+      "expected": "SHA-256 local E3.17 y E3.18",
+      "observed": "SHA-256 local E3.17 y E3.18",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 2,
+      "check": "Revisión",
+      "critical": true,
+      "file": "config/tokenizer_manifest.json",
+      "expected": "SHA fijado en E3.17",
+      "observed": "SHA fijado en E3.17",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 3,
+      "check": "Tokenizador",
+      "critical": true,
+      "file": "tokenizer_audit.py",
+      "expected": "Tres huellas oficiales",
+      "observed": "Tres huellas oficiales",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 4,
+      "check": "Dependencias",
+      "critical": true,
+      "file": "requirements.txt",
+      "expected": "Versiones directas",
+      "observed": "Versiones directas",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 5,
+      "check": "Plantilla",
+      "critical": true,
+      "file": "tokenizer_audit.py",
+      "expected": "29 tokens en envoltura vacía",
+      "observed": "29 tokens en envoltura vacía",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 6,
+      "check": "Etiquetas",
+      "critical": true,
+      "file": "tables/label_candidates.csv",
+      "expected": "A/B estables en las cinco dimensiones",
+      "observed": "A/B estables en las cinco dimensiones",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 7,
+      "check": "IDs",
+      "critical": true,
+      "file": "config/label_token_ids.json",
+      "expected": "32 y 33",
+      "observed": "32 y 33",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 8,
+      "check": "Entradas medidas",
+      "critical": true,
+      "file": "tables/lengths.csv",
+      "expected": "Máximo base dentro de 6144",
+      "observed": "Máximo base dentro de 6144",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 9,
+      "check": "Alineación sintética",
+      "critical": true,
+      "file": "raw_logits.py",
+      "expected": "Ambos sentidos de padding",
+      "observed": "Ambos sentidos de padding",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 10,
+      "check": "Estabilidad",
+      "critical": true,
+      "file": "tables/numerical.csv",
+      "expected": "200 vectores dentro de tolerancia",
+      "observed": "200 vectores dentro de tolerancia",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 11,
+      "check": "Esquema",
+      "critical": true,
+      "file": "../e317/evidence.schema.json",
+      "expected": "Rúbrica congelada",
+      "observed": "Rúbrica congelada",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 12,
+      "check": "Cifrado y recuperación",
+      "critical": true,
+      "file": "dry_run.py",
+      "expected": "36 eventos autenticados",
+      "observed": "36 eventos autenticados",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 13,
+      "check": "Regresión y límites",
+      "critical": true,
+      "file": "tests",
+      "expected": "65 pruebas sin omisiones",
+      "observed": "65 pruebas sin omisiones",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 14,
+      "check": "Autorización",
+      "critical": true,
+      "file": "config/execution_limits.json",
+      "expected": "Cero unidades y cero llamadas",
+      "observed": "Cero unidades y cero llamadas",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 15,
+      "check": "Panel",
+      "critical": true,
+      "file": "config/panel_digest.json",
+      "expected": "Mismo compromiso E3.17",
+      "observed": "Mismo compromiso E3.17",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 16,
+      "check": "Familias",
+      "critical": true,
+      "file": "../e317/plan.py",
+      "expected": "Cinco familias distintas",
+      "observed": "Cinco familias distintas",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 17,
+      "check": "Formulario privado",
+      "critical": true,
+      "file": "pilot_gate.py",
+      "expected": "Huella conjunta de cinco PDF",
+      "observed": "Huella conjunta de cinco PDF",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 18,
+      "check": "Entradas sin referencia",
+      "critical": true,
+      "file": "pilot_gate.py",
+      "expected": "Solo campos previstos",
+      "observed": "Solo campos previstos",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 19,
+      "check": "Secretos",
+      "critical": true,
+      "file": "preflight.py",
+      "expected": "Sin patrones conocidos en manifiesto",
+      "observed": "Sin patrones conocidos en manifiesto",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 20,
+      "check": "Bloqueo",
+      "critical": true,
+      "file": "tests/test_gate.py",
+      "expected": "Lanzador denegado",
+      "observed": "Lanzador denegado",
+      "status": "PASS",
+      "action": "Conservar control",
+      "depends_on": "CPU"
+    },
+    {
+      "id": 21,
+      "check": "Plantilla en producción",
+      "critical": true,
+      "file": "tokenizer_audit.py",
+      "expected": "Paridad y contexto de cada cita",
+      "observed": "Sin prueba operativa",
+      "status": "PENDING",
+      "action": "Validar cada prefijo real",
+      "depends_on": "Validar cada prefijo real"
+    },
+    {
+      "id": 22,
+      "check": "Logits reales",
+      "critical": true,
+      "file": "raw_logits.py",
+      "expected": "Antes de procesadores",
+      "observed": "Sin prueba operativa",
+      "status": "PENDING",
+      "action": "Arranque autorizado",
+      "depends_on": "Arranque autorizado"
+    },
+    {
+      "id": 23,
+      "check": "Custodia externa",
+      "critical": true,
+      "file": "recovery.py",
+      "expected": "Recuperación privada y ancla externa",
+      "observed": "Sin prueba operativa",
+      "status": "PENDING",
+      "action": "Provisionar destino y clave fuera de GitHub",
+      "depends_on": "Provisionar destino y clave fuera de GitHub"
+    },
+    {
+      "id": 24,
+      "check": "Consumo",
+      "critical": true,
+      "file": "budget_controller.py",
+      "expected": "Tarifa y parada verificadas",
+      "observed": "Sin prueba operativa",
+      "status": "PENDING",
+      "action": "Integrar telemetría en entorno autorizado",
+      "depends_on": "Integrar telemetría en entorno autorizado"
+    },
+    {
+      "id": 25,
+      "check": "Ejecución",
+      "critical": true,
+      "file": "pilot_gate.py",
+      "expected": "Permiso separado y versión habilitada",
+      "observed": "Sin prueba operativa",
+      "status": "BLOCKED",
+      "action": "Nueva revisión y autorización explícita",
+      "depends_on": "Nueva revisión y autorización explícita"
+    }
+  ]
+}

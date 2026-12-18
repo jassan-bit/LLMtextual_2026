@@ -1,0 +1,1 @@
+{"execution_enabled":false,"authorized_units":0,"authorized_model_calls":0,"authorized_gpu_minutes":0,"planning_only":{"gpu":"A100","rate":9.59,"units":7,"minutes":43,"reserve_minutes":3,"max_seconds_extract":300,"max_seconds_score":30,"max_input":6144,"max_new":1536,"max_errors":1,"retries":0,"documents":5,"extract":5,"score":25,"requests":30}}

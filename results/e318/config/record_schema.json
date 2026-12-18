@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "dimension": {
+      "enum": [
+        "M",
+        "C",
+        "L",
+        "R",
+        "U",
+        "extract"
+      ]
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "labels": {
+      "const": [
+        "A",
+        "B"
+      ]
+    },
+    "ids": {
+      "const": [
+        32,
+        33
+      ]
+    },
+    "decision": {
+      "enum": [
+        "present",
+        "absent",
+        "review",
+        "failure",
+        "extracted"
+      ]
+    },
+    "review": {
+      "type": "boolean"
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "z0": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "z1": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "margin": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "q": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "p0": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "p1": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "mass": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "log_mass": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "run": {
+      "type": "string"
+    },
+    "document": {
+      "type": "string"
+    },
+    "family": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "tokenizer": {
+      "type": "string"
+    },
+    "prompt_hash": {
+      "type": "string"
+    },
+    "doc_hash": {
+      "type": "string"
+    },
+    "time": {
+      "type": "string"
+    },
+    "protocol": {
+      "type": "string"
+    },
+    "tokens_in": {
+      "type": "integer"
+    },
+    "tokens_out": {
+      "type": "integer"
+    },
+    "duration": {
+      "type": "number"
+    },
+    "memory": {
+      "type": "number"
+    },
+    "units": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "version",
+    "dimension",
+    "evidence",
+    "citations",
+    "labels",
+    "ids",
+    "decision",
+    "review",
+    "error",
+    "z0",
+    "z1",
+    "margin",
+    "q",
+    "p0",
+    "p1",
+    "mass",
+    "log_mass",
+    "run",
+    "document",
+    "family",
+    "model",
+    "revision",
+    "tokenizer",
+    "prompt_hash",
+    "doc_hash",
+    "time",
+    "protocol",
+    "tokens_in",
+    "tokens_out",
+    "duration",
+    "memory",
+    "units"
+  ],
+  "additionalProperties": false
+}

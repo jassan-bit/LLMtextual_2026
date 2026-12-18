@@ -1,0 +1,6 @@
+risk,condition,state
+Plantilla en producción,Validar cada prefijo real,PENDING
+Logits reales,Arranque autorizado,PENDING
+Custodia externa,Provisionar destino y clave fuera de GitHub,PENDING
+Consumo,Integrar telemetría en entorno autorizado,PENDING
+Ejecución,Nueva revisión y autorización explícita,BLOCKED

@@ -1,5 +1,7 @@
 # Riesgo de Bitcoin en noticias
 
+[E3.18 · Verificación técnica de Qwen](e318.md)
+
 [E3.17 · Detección binaria de evidencia con Qwen](e317.md)
 
 [E3.16 · Factibilidad y generalización](e316.md)

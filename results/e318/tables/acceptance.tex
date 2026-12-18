@@ -1,0 +1,31 @@
+\begin{tabular}{lll}
+\toprule
+check & status & evidence \\
+\midrule
+Integridad & PASS & SHA256SUMS \\
+Revisión & PASS & config/tokenizer\_manifest.json \\
+Tokenizador & PASS & tokenizer\_audit.py \\
+Dependencias & PASS & requirements.txt \\
+Plantilla & PASS & tokenizer\_audit.py \\
+Etiquetas & PASS & tables/label\_candidates.csv \\
+IDs & PASS & config/label\_token\_ids.json \\
+Entradas medidas & PASS & tables/lengths.csv \\
+Alineación sintética & PASS & raw\_logits.py \\
+Estabilidad & PASS & tables/numerical.csv \\
+Esquema & PASS & ../e317/evidence.schema.json \\
+Cifrado y recuperación & PASS & dry\_run.py \\
+Regresión y límites & PASS & tests \\
+Autorización & PASS & config/execution\_limits.json \\
+Panel & PASS & config/panel\_digest.json \\
+Familias & PASS & ../e317/plan.py \\
+Formulario privado & PASS & pilot\_gate.py \\
+Entradas sin referencia & PASS & pilot\_gate.py \\
+Secretos & PASS & preflight.py \\
+Bloqueo & PASS & tests/test\_gate.py \\
+Plantilla en producción & PENDING & tokenizer\_audit.py \\
+Logits reales & PENDING & raw\_logits.py \\
+Custodia externa & PENDING & recovery.py \\
+Consumo & PENDING & budget\_controller.py \\
+Ejecución & BLOCKED & pilot\_gate.py \\
+\bottomrule
+\end{tabular}

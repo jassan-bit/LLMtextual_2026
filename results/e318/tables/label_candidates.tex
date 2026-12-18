@@ -1,0 +1,61 @@
+\begin{tabular}{llrllllrlrr}
+\toprule
+labels & separator & stable & NE & E & n0 & n1 & distinct\_single & shared & reversible & checks \\
+\midrule
+A/B & '' & True & [32] & [33] & 1 & 1 & True & [] & True & 10 \\
+A/B & ' ' & True & [362] & [425] & 1 & 1 & True & [] & True & 10 \\
+A/B & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+A/B & ': ' & True & [25, 362] & [25, 425] & 2 & 2 & False & [25] & True & 10 \\
+A/B & ' | ' & True & [760, 362] & [760, 425] & 2 & 2 & False & [760] & True & 10 \\
+a/b & '' & True & [64] & [65] & 1 & 1 & True & [] & True & 10 \\
+a/b & ' ' & True & [264] & [293] & 1 & 1 & True & [] & True & 10 \\
+a/b & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+a/b & ': ' & True & [25, 264] & [25, 293] & 2 & 2 & False & [25] & True & 10 \\
+a/b & ' | ' & True & [760, 264] & [760, 293] & 2 & 2 & False & [760] & True & 10 \\
+0/1 & '' & True & [15] & [16] & 1 & 1 & True & [] & True & 10 \\
+0/1 & ' ' & True & [220, 15] & [220, 16] & 2 & 2 & False & [220] & True & 10 \\
+0/1 & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+0/1 & ': ' & True & [25, 220, 15] & [25, 220, 16] & 3 & 3 & False & [25, 220] & True & 10 \\
+0/1 & ' | ' & True & [760, 220, 15] & [760, 220, 16] & 3 & 3 & False & [220, 760] & True & 10 \\
+NO/YES & '' & True & [8996] & [14004] & 1 & 1 & True & [] & True & 10 \\
+NO/YES & ' ' & True & [5664] & [14080] & 1 & 1 & True & [] & True & 10 \\
+NO/YES & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+NO/YES & ': ' & True & [25, 5664] & [25, 14080] & 2 & 2 & False & [25] & True & 10 \\
+NO/YES & ' | ' & True & [760, 5664] & [760, 14080] & 2 & 2 & False & [760] & True & 10 \\
+no/yes & '' & True & [2152] & [9693] & 1 & 1 & True & [] & True & 10 \\
+no/yes & ' ' & True & [902] & [9834] & 1 & 1 & True & [] & True & 10 \\
+no/yes & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+no/yes & ': ' & True & [25, 902] & [25, 9834] & 2 & 2 & False & [25] & True & 10 \\
+no/yes & ' | ' & True & [760, 902] & [760, 9834] & 2 & 2 & False & [760] & True & 10 \\
+FALSE/TRUE & '' & True & [30351] & [20611] & 1 & 1 & True & [] & True & 10 \\
+FALSE/TRUE & ' ' & True & [7833] & [8214] & 1 & 1 & True & [] & True & 10 \\
+FALSE/TRUE & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+FALSE/TRUE & ': ' & True & [25, 7833] & [25, 8214] & 2 & 2 & False & [25] & True & 10 \\
+FALSE/TRUE & ' | ' & True & [760, 7833] & [760, 8214] & 2 & 2 & False & [760] & True & 10 \\
+false/true & '' & True & [3849] & [1866] & 1 & 1 & True & [] & True & 10 \\
+false/true & ' ' & True & [895] & [830] & 1 & 1 & True & [] & True & 10 \\
+false/true & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+false/true & ': ' & True & [25, 895] & [25, 830] & 2 & 2 & False & [25] & True & 10 \\
+false/true & ' | ' & True & [760, 895] & [760, 830] & 2 & 2 & False & [760] & True & 10 \\
+ABSENT/PRESENT & '' & True & [1867, 30658] & [74799] & 2 & 1 & False & [] & True & 10 \\
+ABSENT/PRESENT & ' ' & True & [14137, 30658] & [20952, 30658] & 2 & 2 & False & [30658] & True & 10 \\
+ABSENT/PRESENT & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+ABSENT/PRESENT & ': ' & True & [25, 14137, 30658] & [25, 20952, 30658] & 3 & 3 & False & [25, 30658] & True & 10 \\
+ABSENT/PRESENT & ' | ' & True & [760, 14137, 30658] & [760, 20952, 30658] & 3 & 3 & False & [760, 30658] & True & 10 \\
+absent/present & '' & True & [3435, 306] & [28744] & 2 & 1 & False & [] & True & 10 \\
+absent/present & ' ' & True & [27211] & [3042] & 1 & 1 & True & [] & True & 10 \\
+absent/present & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+absent/present & ': ' & True & [25, 27211] & [25, 3042] & 2 & 2 & False & [25] & True & 10 \\
+absent/present & ' | ' & True & [760, 27211] & [760, 3042] & 2 & 2 & False & [760] & True & 10 \\
+N/Y & '' & True & [45] & [56] & 1 & 1 & True & [] & True & 10 \\
+N/Y & ' ' & True & [451] & [809] & 1 & 1 & True & [] & True & 10 \\
+N/Y & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+N/Y & ': ' & True & [25, 451] & [25, 809] & 2 & 2 & False & [25] & True & 10 \\
+N/Y & ' | ' & True & [760, 451] & [760, 809] & 2 & 2 & False & [760] & True & 10 \\
+n/y & '' & True & [77] & [88] & 1 & 1 & True & [] & True & 10 \\
+n/y & ' ' & True & [308] & [379] & 1 & 1 & True & [] & True & 10 \\
+n/y & '\textbackslash n' & False & [] & [] & - & - & False & [] & False & 10 \\
+n/y & ': ' & True & [25, 308] & [25, 379] & 2 & 2 & False & [25] & True & 10 \\
+n/y & ' | ' & True & [760, 308] & [760, 379] & 2 & 2 & False & [760] & True & 10 \\
+\bottomrule
+\end{tabular}

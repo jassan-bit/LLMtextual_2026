@@ -1,0 +1,7 @@
+{
+  "kind": "synthetic software test",
+  "operations": 6,
+  "verified_transitions": 36,
+  "model_calls": 0,
+  "units_charged": 0
+}

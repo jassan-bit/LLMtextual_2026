@@ -1,0 +1,30 @@
+{
+  "passed": 65,
+  "seconds": 6.953,
+  "failed": 0,
+  "skipped": 0,
+  "peak_RSS_KiB": 260752,
+  "modules": [
+    "common18",
+    "tokenizer_audit",
+    "raw_logits",
+    "binary_scoring",
+    "label_bias",
+    "numerical_validation",
+    "secure_storage",
+    "checkpoint_manager",
+    "recovery",
+    "budget_controller",
+    "pilot_gate",
+    "dry_run",
+    "cost_estimator"
+  ],
+  "lines": [
+    373,
+    457
+  ],
+  "branches": [
+    51,
+    74
+  ]
+}
