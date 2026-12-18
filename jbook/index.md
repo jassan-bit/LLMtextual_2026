@@ -1,4 +1,7 @@
 # Riesgo de Bitcoin en noticias
+ 
+[Guía de evaluación de Qwen, Llama y Gemma](d1-cierre.md)
+
 La edición descargable incluye el PDF histórico de 32 páginas. La ampliación de E2.1 se documenta en los capítulos 201–225.
 
 
