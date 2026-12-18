@@ -2,6 +2,8 @@
 
 ## E3.19 · Piloto de Qwen
 
+El piloto se detuvo en la primera extracción por un error de formato. Se conservó la respuesta cifrada y se cerró la GPU. No se obtuvieron puntuaciones binarias.
+
 [Registro y estado](results/e319/README.md) · [Protocolo](results/e319/protocol/registry.md) · [Capítulo](jbook/e319.md)
 
 ## E3.18 · Verificación técnica de Qwen

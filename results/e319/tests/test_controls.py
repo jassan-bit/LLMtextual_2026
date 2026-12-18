@@ -106,3 +106,16 @@ def test_roundtrip_in_memory(monkeypatch):
     assert b.read(0, "0" * 64, anchor) == {"fixture": 1}
     with pytest.raises(ValueError):
         b.put(0, "0" * 64, {"fixture": 2})
+
+
+def test_failure_receipt_roundtrip():
+    """A tuple in the local exception trace becomes a list in the stored JSON."""
+    import json
+    from secure_storage import seal, unseal
+    import os
+    key=os.urandom(32)
+    h='0'*64
+    record={'state':'halted','error':('JSONDecodeError',[('file',1,'name')]),'extraction':(0,'fixture',1,1,1,'digest')}
+    wire=json.loads(json.dumps(record,allow_nan=False))
+    assert record!=wire
+    assert unseal(key,1,h,seal(key,1,h,wire))==wire

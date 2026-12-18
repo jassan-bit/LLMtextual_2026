@@ -1,3 +1,9 @@
 # Custodia
 
 El adaptador requiere ID y nombre exactos del repositorio privado, visibilidad privada y permiso de escritura. Se rechazan redirecciones y actualizaciones de objetos ya creados. Se deriva una clave separada por ejecución mediante HKDF-SHA256. Se usa el sobre autenticado de E3.18 con sal, secuencia y nonce por evento. La lectura verifica el contenido en el commit de escritura. El control con sustituto en memoria no prueba persistencia. Antes del primer gasto se exige recuperación remota desde otro proceso, prueba de interrupción, ancla independiente y clave duradera. Ningún secreto forma parte del cuaderno público.
+
+## Verificación remota realizada
+
+Se comprobó la visibilidad privada y el acceso restringido al repositorio secundario. La recuperación del registro artificial funcionó en otra sesión de Colab. El paquete de cinco entradas se autenticó en CPU y GPU. La referencia humana y las credenciales no se incluyeron en las entradas.
+
+La primera consulta dejó un inicio y un evento de parada. La escritura remota del segundo evento tuvo éxito, pero la comparación local de lectura notificó estado desconocido. El diagnóstico reproducido en CPU confirmó que las tuplas del error y la extracción se convierten a listas al serializar en JSON. Se verificaron ambos commits, la cadena de hashes y las etiquetas de autenticación desde una nueva sesión. El registro de parada conserva la generación original. Se corrigió la comparación posterior normalizando el evento antes de escribirlo, con prueba sintética de regresión. Esta corrección no modifica la salida del modelo ni valida la extracción.
