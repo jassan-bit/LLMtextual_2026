@@ -1,6 +1,6 @@
-"""Authenticated GitHub GETs, then offline evaluation in memory."""
+"""Read a pinned private snapshot via the default browser. Verify locally before unlocking."""
 
-import getpass, hashlib, http.client, io, json, math, os, sys, tempfile, warnings, zipfile
+import getpass, hashlib, time, webbrowser, io, json, math, os, sys, tempfile, warnings, zipfile
 from pathlib import Path
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
@@ -28,37 +28,48 @@ def derive(k, s, i):
     return HKDF(algorithm=SHA256(), length=32, salt=s, info=i).derive(k)
 
 
-def fetch():
-    token = (
-        os.environ.get("GH_TOKEN")
-        or os.environ.get("GITHUB_TOKEN")
-        or getpass.getpass(
-            "Token GitHub de lectura del repositorio privado (oculto): "
-        ).strip()
+def snapshot(path):
+    with zipfile.ZipFile(path) as z:
+        prefix = f"e319/{run}/"
+        entries = {
+            i.filename.partition("/")[2]: i
+            for i in z.infolist()
+            if i.filename.partition("/")[2].startswith(prefix) and not i.is_dir()
+        }
+        check(
+            len(entries) == 60
+            and all(104 <= i.file_size <= 65536 for i in entries.values())
+        )
+        return [z.read(entries[f"{prefix}{i:05}.box"]) for i in range(60)]
+
+
+def fetch(home):
+    url = f"https://github.com/jassan-bit/LLMtextual_2026_private/archive/{COMMIT}.zip"
+
+    def candidates():
+        return sorted(
+            home.glob(f"LLMtextual_2026_private-{COMMIT}*.zip"),
+            key=lambda p: p.stat().st_mtime,
+            reverse=True,
+        )
+
+    if not candidates():
+        print(
+            "Abriendo GitHub en tu navegador. Si pregunta, guarda el ZIP en Descargas sin extraerlo."
+        )
+        webbrowser.open(url)
+    for _ in range(180):
+        for p in candidates():
+            try:
+                if zipfile.is_zipfile(p):
+                    return snapshot(p)
+            except (PermissionError, FileNotFoundError, zipfile.BadZipFile):
+                continue
+        time.sleep(1)
+    print(
+        "No se encontro el ZIP en Descargas. Comprueba tu sesion en GitHub y la carpeta de descarga."
     )
-    check(bool(token))
-    conn = http.client.HTTPSConnection("api.github.com", timeout=35)
-    blobs = []
-    try:
-        for i in range(60):
-            path = f"/repos/jassan-bit/LLMtextual_2026_private/contents/e319/{run}/{i:05}.box?ref={COMMIT}"
-            conn.request(
-                "GET",
-                path,
-                headers={
-                    "Authorization": "Bearer " + token,
-                    "User-Agent": "E319-local",
-                    "Accept": "application/vnd.github.raw+json",
-                },
-            )
-            r = conn.getresponse()
-            if r.status != 200:
-                print("GitHub HTTP", r.status)
-                raise ValueError()
-            blobs.append(r.read())
-    finally:
-        conn.close()
-    return blobs
+    raise TimeoutError()
 
 
 def chain(blobs, head=HEAD):
@@ -233,10 +244,10 @@ def main():
         check(sha(archive) == ARCHIVE and private.is_file())
         step = "lectura privada de GitHub"
         print("Verificando 60 registros cifrados en GitHub...")
-        blobs = fetch()
+        blobs = fetch(home)
         chain(blobs)
         step = "autenticacion de Qwen"
-        print("GitHub cerrado. Calculo local sin red.")
+        print("60 registros verificados. Calculo local sin red.")
         secret = os.environ.get("E1_ARCHIVE_KEY") or getpass.getpass(
             "E1_ARCHIVE_KEY original (oculta): "
         )
