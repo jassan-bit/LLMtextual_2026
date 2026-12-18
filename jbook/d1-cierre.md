@@ -2,7 +2,13 @@
 
 ## Diagnóstico retrospectivo E2
 
-La prioridad actual es localizar los errores de Qwen, Llama y Gemma en los 50 documentos que el investigador ya evaluó. Se autenticaron las dos lecturas, las 54 adjudicaciones y la referencia definitiva de 250 decisiones. Los 1 700 segmentos coinciden con el paquete experimental. Las dos configuraciones de cada modelo utilizarán 59 ventanas por condición, para un total de 354 solicitudes. No hay resultados nuevos de los modelos.
+El archivo experimental contiene 354 pares de reserva y resultado, 118 por modelo. Se cotejaron los 715 objetos añadidos con GitHub. El análisis de contenido requiere autenticar los registros y cruzarlos con las 250 decisiones adjudicadas. El inventario permite comprobar la cobertura esperada de archivos. La tasa de respuestas válidas sigue pendiente.
+
+![Distribución de las 250 decisiones de referencia](e2-support.svg)
+
+El control constante 2 obtiene un error absoluto medio de 0,765 en los 81 pares numéricos y genera 169 falsas alarmas. El diccionario marca cinco casos de liquidez, todos falsos positivos, y omite las 15 referencias numéricas de incertidumbre. Estos controles ilustran por qué la evaluación distingue detección, gravedad y respaldo documental.
+
+[Tablas, matrices y límites por dimensión](https://github.com/jassan-bit/LLMtextual_2026/tree/main/results/e2_postrun) · [Cuaderno de reproducción](https://github.com/jassan-bit/LLMtextual_2026/blob/main/results/e2_postrun/support.ipynb)
 
 CLEAN conserva 41 documentos como vista principal. FULL permite describir los 50. Cada vista se obtiene de la misma ejecución. En liquidez se podrán contar falsas alarmas, pero falta evidencia humana graduada para estimar cuántos riesgos reales se detectan. Tampoco se observó el grado cero en ninguna dimensión. Por eso S quedará indefinido y el diagnóstico no podrá determinar un ganador global. La exactitud de responder siempre NE en FULL es 169 de 250, equivalente al 67,6 %. Esta estrategia omite todos los casos graduables.
 

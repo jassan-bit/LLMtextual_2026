@@ -1,0 +1,11 @@
+dim,control,human_numeric,calls,TP_min,TP_max,FP_min,FP_max,FN_min,FN_max
+M,dictionary_presence,1,8,0,1,7,8,0,1
+M,rule_presence,1,0,0,0,0,0,1,1
+C,dictionary_presence,21,7,0,7,0,7,14,21
+C,rule_presence,21,1,0,1,0,1,20,21
+L,dictionary_presence,0,5,0,0,5,5,0,0
+L,rule_presence,0,0,0,0,0,0,0,0
+R,dictionary_presence,44,33,27,33,0,6,11,17
+R,rule_presence,44,14,8,14,0,6,30,36
+U,dictionary_presence,15,0,0,0,0,0,15,15
+U,rule_presence,15,1,0,1,0,1,14,15
