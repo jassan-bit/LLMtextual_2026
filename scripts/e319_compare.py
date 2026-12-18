@@ -81,8 +81,12 @@ def chain(blobs, head=HEAD):
     check(prev.hex() == head)
 
 
-def decode(blobs, secret):
-    s = bytes.fromhex(run)
+candidate_run = sha(b"E319/P3/five/evidence/dc88e6a")[:32]
+
+
+def decode(blobs, secret, run_id=run, trace=None):
+    check(run_id in (run, candidate_run))
+    s = bytes.fromhex(run_id)
     key = derive(derive(secret, s, b"E319/store-master"), s, b"E319/private")
     rows = {}
     docs = []
@@ -96,6 +100,8 @@ def decode(blobs, secret):
         d = r["document"]
         t = r["task"]
         check(t == ["extract", *"MCLRU"][i // 2 % 6] and r["error"] is None)
+        if trace is not None:
+            trace[d, t] = (r["doc_hash"], r["prompt"], r["tokens"])
         if t == "extract":
             docs.append(d)
             continue
@@ -121,9 +127,12 @@ def decode(blobs, secret):
         and len(rows) == 25
     )
     check(
-        sum(m >= 0 for m, c in rows.values()) == 21
-        and sum(bool(c) for m, c in rows.values()) == 16
-        and sum(m >= 0 and not c for m, c in rows.values()) == 6
+        run_id == candidate_run
+        or (
+            sum(m >= 0 for m, c in rows.values()) == 21
+            and sum(bool(c) for m, c in rows.values()) == 16
+            and sum(m >= 0 and not c for m, c in rows.values()) == 6
+        )
     )
     return rows
 
@@ -231,6 +240,56 @@ def compare(rows, ref):
         FN_con_cita=count(1, 0, 1),
         TP_sin_cita=count(1, 1, 0),
         errores_en_empates=sum(m == 0 and a == 0 for a, m in zip(y, s)),
+    )
+
+
+def paired_selector(old, new, ref, original, corrected):
+    check(set(old) == set(new) and len(old) == 25)
+    check(set(original) == set(corrected) and len(original) == 30)
+    check(all(original[k][0] == corrected[k][0] for k in original))
+    check(
+        sum(original[k][1] != corrected[k][1] for k in original if k[1] == "extract")
+        == 5
+    )
+    check(
+        all(
+            (original[k][1] == corrected[k][1]) == (old[k][1] == new[k][1]) for k in old
+        )
+    )
+    a = compare(old, ref)
+    b = compare(new, ref)
+    check([a["Qwen"][k] for k in ("TP", "TN", "FP", "FN")] == [9, 4, 12, 0])
+    counts = dict(
+        fixed=0,
+        added=0,
+        retained=0,
+        lost=0,
+        persistent=0,
+        changed_citations=0,
+        unchanged_input_different_margin=0,
+        changed_decisions=0,
+    )
+    for k in old:
+        m, c = old[k]
+        v, e = new[k]
+        same = c == e
+        counts["changed_citations"] += int(not same)
+        counts["unchanged_input_different_margin"] += int(same and m != v)
+        counts["changed_decisions"] += int((m >= 0) != (v >= 0))
+        if ref[k[0]][k[1]][0] >= 0:
+            counts["retained" if v >= 0 else "lost"] += 1
+        elif m >= 0:
+            counts["persistent" if v >= 0 else "fixed"] += 1
+        elif v >= 0:
+            counts["added"] += 1
+    check(counts["persistent"] + counts["added"] == b["Qwen"]["FP"])
+    return dict(
+        summary=b,
+        counts=counts,
+        old_citations=sum(len(v[1]) for v in old.values()),
+        new_citations=sum(len(v[1]) for v in new.values()),
+        max_citations=max(len(v[1]) for v in new.values()),
+        success=b["Qwen"]["FP"] < 12 and counts["retained"] == 9,
     )
 
 

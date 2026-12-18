@@ -23,3 +23,7 @@ Los 60 eventos cifrados de las 30 solicitudes se conservaron en el repositorio p
 ## Cruce con D1
 
 Se verificó la cadena cifrada del piloto y se procesó la referencia en la sesión temporal de CPU del mismo cuaderno. La frase se introdujo en un campo oculto. Se utilizaron las funciones de validación y comparación del proyecto sin pedir otro token de GitHub. Se retiraron las copias temporales del paquete de transferencia y se confirmó el cierre de la sesión. Solo se publican agregados.
+
+## Comparación del extractor
+
+Una escritura sintética previa en CPU fue rechazada por falta de permisos. Tras habilitar temporalmente la escritura solo en el repositorio privado autorizado, se comprobó el guardado y la relectura autenticada antes de activar la GPU. Se preservó la cadena original y se usó una ruta diferente con subclaves propias. Los 60 eventos adicionales quedaron bajo cifrado. Se devolvió el permiso a solo lectura y se comprobó en GitHub. La evaluación posterior solo necesitó acceso de lectura. Los paquetes temporales de transferencia se retiraron tras la comparación.

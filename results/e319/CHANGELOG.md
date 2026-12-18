@@ -27,3 +27,7 @@ Se autenticó la referencia definitiva y se verificaron las métricas de las 25 
 ## Revisión de citas y márgenes
 
 Se documentaron las categorías de las nueve posiciones falsas positivas con cita y las distribuciones de margen por clase. Se añadió una función explícita de evaluación en CPU con secretos de Colab, sin valores de credenciales ni ejecución automática. El clasificador y el umbral permanecen congelados.
+
+## Comparación pareada del extractor
+
+El selector con exclusiones y ejemplos de frontera perdió dos verdaderos positivos a cambio de un falso positivo neto menos. No se adopta. Se conserva el código probado en su commit previo, se devuelve el cuaderno a la referencia bloqueada y se publican únicamente métricas agregadas y el comparador.

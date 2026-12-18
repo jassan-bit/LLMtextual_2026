@@ -1,4 +1,39 @@
-# E3.19 · Piloto completado el 18 de diciembre de 2026
+# E3.19 · Comparación pareada del extractor
+
+**Comparación pareada del extractor.** El cambio redujo los falsos positivos de 12 a 11 y los verdaderos positivos de 9 a 7. La exactitud bajó del 52 % al 48 %. Se conserva el extractor original como referencia. El resultado corresponde a los mismos cinco documentos y no estima generalización.
+
+## Resultado del criterio fijado antes de ejecutar
+
+El [registro previo](https://github.com/jassan-bit/LLMtextual_2026/commit/c22a9da71fb852ae3f9c443c15d46a3c805bf517) exigía menos de 12 falsos positivos y conservar los 9 verdaderos positivos. Solo se cumplió la primera condición. Los errores totales pasaron de 12 a 13. Se mantuvieron Qwen2.5-1.5B-Instruct, la revisión de pesos, BF16, A100, el panel, P3 y la decisión positiva con margen B − A ≥ 0. El cambio experimental fue la instrucción de extracción con exclusiones y casos límite.
+
+| Métrica | Original | Corregido |
+| --- | ---: | ---: |
+| Verdaderos positivos | 9 | 7 |
+| Verdaderos negativos | 4 | 5 |
+| Falsos positivos | 12 | 11 |
+| Falsos negativos | 0 | 2 |
+| Precisión | 42,86 % | 38,89 % |
+| Exactitud | 52 % | 48 % |
+| Sensibilidad | 100 % | 77,78 % |
+| Especificidad | 25 % | 31,25 % |
+| Exactitud balanceada | 62,50 % | 54,51 % |
+| F1 | 0,6000 | 0,5185 |
+| MCC | 0,3273 | 0,0965 |
+| ROC-AUC | 0,7083 | 0,6181 |
+| Área PR trapezoidal | 0,6257 | 0,5420 |
+| Precisión promedio (AP) | 0,6318 | 0,5545 |
+
+Cambiaron 5 de 25 decisiones. Dos de los 12 falsos positivos pasaron a verdaderos negativos, 10 persistieron y uno de los cuatro verdaderos negativos pasó a falso positivo. Dos de los nueve verdaderos positivos pasaron a falsos negativos. El [comparador](../../../scripts/e319_compare.py) confirmó la identidad del texto en las dos ejecuciones y comprobó que P3 solo cambió cuando cambió el conjunto de citas. Las nueve posiciones con igual entrada conservaron su margen exacto.
+
+### Qué ocurrió con la evidencia
+
+- Cambiaron los identificadores seleccionados en 16 posiciones. Las posiciones con cita bajaron de 16 a 8, aunque el total de citas subió de 16 a 30. Una sola posición concentró 23 de las 30. No se verificó que esa concentración causara los errores.
+- La cobertura con cita de las nueve posiciones positivas humanas cayó de 6 a 4. La coincidencia de al menos una oración con la referencia pasó de 1 a 0. No se presume que la referencia sea la única justificación posible.
+- Entre las 16 ausencias humanas, las posiciones con cita bajaron de 10 a 4. Los falsos positivos con cita bajaron de 9 a 4, pero los falsos positivos sin cita aumentaron de 3 a 7. P3 seguía recibiendo el texto completo. La clasificación y la presencia de cita son medidas diferentes.
+
+Se completaron 5 extracciones y 25 decisiones, 252 evaluaciones del modelo, 31.807 tokens de entrada y 227 generados. Pasaron los controles de 6, 18 y 30 solicitudes. La comparación en CPU autenticó ambas cadenas de 60 eventos y la referencia D1. Un conflicto de nombre en el lector de las dos cadenas se corrigió y verificó con tres casos sintéticos antes de la lectura final, sin repetir inferencias. No se ajustaron umbrales ni se entrenaron modelos.
+
+## Piloto original del 18 de diciembre de 2026
 
 Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. La comparación con la referencia humana confirmó 9 verdaderos positivos, 4 verdaderos negativos, 12 falsos positivos y 0 falsos negativos. La precisión fue del 42,86 % y la exactitud del 52 %. El piloto de cinco documentos es descriptivo.
 
@@ -149,7 +184,7 @@ Después del cierre se hicieron tres consultas de metadatos en CPU desde el mism
 
 ## Revisión del selector de evidencia en CPU
 
-El extractor del piloto recibía solo la inclusión de cada dimensión. P3 recibía además la exclusión. El [selector propuesto](../src/evidence_review.py) añade las exclusiones y los casos límite de la rúbrica al extractor. Pide localizar el sujeto, la exposición y la consecuencia específica, admitir estabilidad explícita y no elegir la primera oración por defecto. Señala las citas repetidas entre dimensiones para revisión, sin suprimirlas. Se conserva el formato de identificadores. Esta implementación queda fuera de la ruta congelada hasta su evaluación.
+El extractor del piloto recibía solo la inclusión de cada dimensión. P3 recibía además la exclusión. El [selector propuesto](../src/evidence_review.py) añade las exclusiones y los casos límite de la rúbrica al extractor. Pide localizar el sujeto, la exposición y la consecuencia específica, admitir estabilidad explícita y no elegir la primera oración por defecto. Señala las citas repetidas entre dimensiones para revisión, sin suprimirlas. Se conserva el formato de identificadores. Se probó por separado en la comparación descrita al inicio y no se adoptó.
 
 En CPU se comprobaron las cinco entradas con el tokenizador oficial. Suman 6.436 tokens frente a 5.161 anteriormente. La mayor tiene 1.913 de 6.144 permitidos. Las 25 preguntas P3 coinciden con las originales tanto con listas vacías como con todos los identificadores. Las 37 pruebas pasaron. Estas comprobaciones no miden el efecto predictivo del cambio.
 

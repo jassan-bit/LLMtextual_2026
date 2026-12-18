@@ -31,3 +31,9 @@ Se autorizó un máximo adicional de 0,1 unidades. La tarifa observada fue 0,08 
 ## Auditoría posterior de las citas
 
 Se mantuvo el límite adicional acumulado de 0,1 unidades. La sesión que esperaba entrada manual se interrumpió. La primera lectura del secreto agotó el tiempo de espera durante la autorización. Tras verificar el permiso del cuaderno se completó la auditoría en CPU a 0,08 unidades/h. El saldo visible al inicio y al final de esta revisión fue 389,51. El descenso visible desde el inicio de la comparación humana fue de 0,01. La interfaz indicó cero sesiones activas y tarifa cero al cierre. No se cargaron pesos ni se hizo inferencia.
+
+## Comparación del extractor en los mismos cinco documentos
+
+Se reservaron 3,85 unidades para cubrir el trabajo previo y sus comprobaciones. El contador conservador de GPU registró 313,4 segundos, que incluyen 120 segundos de margen. Con la tarifa de control de 10 unidades/h, el acumulado estimado a ese cierre fue 3,85 + 313,4 × 10 / 3.600 = 4,721 unidades. Las dos lecturas finales en CPU se limitaron a seis minutos cada una a 0,08 unidades/h. Aun reservando los doce minutos completos y redondeando, la estimación de control queda por debajo de 4,75 de 7 unidades.
+
+Se observaron unos 221 segundos hasta confirmar la desconexión de la A100 a 9,59 unidades/h. El saldo de Colab antes de la comparación fue 389,51 y al cierre 388,91. El descenso visible de 0,60 es una medida alternativa al cálculo por tiempo y puede incluir liquidaciones tardías. El panel final indicó cero sesiones activas y tarifa cero.
