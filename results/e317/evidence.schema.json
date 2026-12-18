@@ -1,0 +1,369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "M",
+    "C",
+    "L",
+    "R",
+    "U"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "M": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "actor",
+          "asset",
+          "event",
+          "channel",
+          "consequence",
+          "time",
+          "ids",
+          "modality",
+          "polarity"
+        ],
+        "properties": {
+          "actor": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "asset": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "event": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "channel": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "consequence": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "time": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{3,}$"
+            }
+          },
+          "modality": {
+            "enum": [
+              "realized",
+              "proposed",
+              "alleged",
+              "conditional",
+              "resolved",
+              "unclear"
+            ]
+          },
+          "polarity": {
+            "enum": [
+              "affirmed",
+              "negated",
+              "mixed"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "C": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "actor",
+          "asset",
+          "event",
+          "channel",
+          "consequence",
+          "time",
+          "ids",
+          "modality",
+          "polarity"
+        ],
+        "properties": {
+          "actor": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "asset": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "event": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "channel": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "consequence": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "time": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{3,}$"
+            }
+          },
+          "modality": {
+            "enum": [
+              "realized",
+              "proposed",
+              "alleged",
+              "conditional",
+              "resolved",
+              "unclear"
+            ]
+          },
+          "polarity": {
+            "enum": [
+              "affirmed",
+              "negated",
+              "mixed"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "L": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "actor",
+          "asset",
+          "event",
+          "channel",
+          "consequence",
+          "time",
+          "ids",
+          "modality",
+          "polarity"
+        ],
+        "properties": {
+          "actor": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "asset": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "event": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "channel": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "consequence": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "time": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{3,}$"
+            }
+          },
+          "modality": {
+            "enum": [
+              "realized",
+              "proposed",
+              "alleged",
+              "conditional",
+              "resolved",
+              "unclear"
+            ]
+          },
+          "polarity": {
+            "enum": [
+              "affirmed",
+              "negated",
+              "mixed"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "R": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "actor",
+          "asset",
+          "event",
+          "channel",
+          "consequence",
+          "time",
+          "ids",
+          "modality",
+          "polarity"
+        ],
+        "properties": {
+          "actor": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "asset": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "event": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "channel": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "consequence": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "time": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{3,}$"
+            }
+          },
+          "modality": {
+            "enum": [
+              "realized",
+              "proposed",
+              "alleged",
+              "conditional",
+              "resolved",
+              "unclear"
+            ]
+          },
+          "polarity": {
+            "enum": [
+              "affirmed",
+              "negated",
+              "mixed"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "U": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "actor",
+          "asset",
+          "event",
+          "channel",
+          "consequence",
+          "time",
+          "ids",
+          "modality",
+          "polarity"
+        ],
+        "properties": {
+          "actor": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "asset": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "event": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "channel": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "consequence": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "time": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{3,}$"
+            }
+          },
+          "modality": {
+            "enum": [
+              "realized",
+              "proposed",
+              "alleged",
+              "conditional",
+              "resolved",
+              "unclear"
+            ]
+          },
+          "polarity": {
+            "enum": [
+              "affirmed",
+              "negated",
+              "mixed"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

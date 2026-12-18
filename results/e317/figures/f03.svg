@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="381.6pt" viewBox="0 0 720 381.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T00:00:00+00:00</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 381.6 
+L 720 381.6 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.8488 227.685456 
+L 335.1024 227.685456 
+Q 345.5856 227.685456 345.5856 224.144208 
+L 345.5856 136.276992 
+Q 345.5856 132.735744 335.1024 132.735744 
+L 44.8488 132.735744 
+Q 34.3656 132.735744 34.3656 136.276992 
+L 34.3656 224.144208 
+Q 34.3656 227.685456 44.8488 227.685456 
+z
+" clip-path="url(#p6c3fcf5b07)" style="fill: #91d2c6; opacity: 0.55"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 375.7248 227.685456 
+L 665.9784 227.685456 
+Q 676.4616 227.685456 676.4616 224.144208 
+L 676.4616 136.276992 
+Q 676.4616 132.735744 665.9784 132.735744 
+L 375.7248 132.735744 
+Q 365.2416 132.735744 365.2416 136.276992 
+L 365.2416 224.144208 
+Q 365.2416 227.685456 375.7248 227.685456 
+z
+" clip-path="url(#p6c3fcf5b07)" style="fill: #a8bfeb; opacity: 0.55"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 44.8488 338.349456 
+L 335.1024 338.349456 
+Q 345.5856 338.349456 345.5856 334.808208 
+L 345.5856 246.940992 
+Q 345.5856 243.399744 335.1024 243.399744 
+L 44.8488 243.399744 
+Q 34.3656 243.399744 34.3656 246.940992 
+L 34.3656 334.808208 
+Q 34.3656 338.349456 44.8488 338.349456 
+z
+" clip-path="url(#p6c3fcf5b07)" style="fill: #f5ba93; opacity: 0.55"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 375.7248 338.349456 
+L 665.9784 338.349456 
+Q 676.4616 338.349456 676.4616 334.808208 
+L 676.4616 246.940992 
+Q 676.4616 243.399744 665.9784 243.399744 
+L 375.7248 243.399744 
+Q 365.2416 243.399744 365.2416 246.940992 
+L 365.2416 334.808208 
+Q 365.2416 338.349456 375.7248 338.349456 
+z
+" clip-path="url(#p6c3fcf5b07)" style="fill: #bab1df; opacity: 0.55"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #16334a" x="52.056" y="159.73776" transform="rotate(-0 52.056 159.73776)">1   Attribution</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(52.056 192.026756)">Who is affected? Which asset, market</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(52.056 204.344349)">or obligation connects the parties?</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #16334a" x="382.932" y="159.73776" transform="rotate(-0 382.932 159.73776)">2   Economic mechanism</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(382.932 192.026756)">Does the text state the consequence</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(382.932 204.344349)">required by this dimension?</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #16334a" x="52.056" y="270.40176" transform="rotate(-0 52.056 270.40176)">3   Context</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(52.056 302.690756)">Recheck timing, modality, negation</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(52.056 315.008349)">and any material exception.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #16334a" x="382.932" y="270.40176" transform="rotate(-0 382.932 270.40176)">4   Unresolved support</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(382.932 302.690756)">Route contradictions to review.</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #16334a" transform="translate(382.932 315.008349)">Do not equate a missing source with NE.</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #177465" x="39.6" y="30.528" transform="rotate(-0 39.6 30.528)">E3.17    /    03       METHOD  •  INACTIVE</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #16334a" x="39.6" y="66.3984" transform="rotate(-0 39.6 66.3984)">Four checks for a financial claim</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #16334a" x="39.6" y="89.676" transform="rotate(-0 39.6 89.676)">An existing quotation can still be irrelevant to the requested dimension.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6c3fcf5b07">
+   <rect x="32.4" y="122.112" width="655.2" height="221.328"/>
+  </clipPath>
+ </defs>
+</svg>

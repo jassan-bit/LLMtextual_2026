@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## E3.17 · Detección binaria de evidencia con Qwen
+
+[Informe ejecutivo](results/e317/README.md) · [Artículo](results/e317/paper.pdf) · [Figuras](results/e317/atlas.pdf) · [Cuaderno CPU](results/e317/E317_CPU.ipynb) · [Capítulo](jbook/e317.md)
+
+Qwen B2 produjo 119 falsas alarmas y 21 omisiones en 250 posiciones. P3 separa la extracción de citas de cinco decisiones binarias. Pasaron 17 pruebas en CPU. El piloto permanece bloqueado y no hay estimaciones nuevas de desempeño.
+
 ## E3.16 · Factibilidad y generalización
 
 [Decisiones](results/e316/README.md) · [Artículo](results/e316/paper.pdf) · [Figuras](results/e316/atlas.pdf) · [Cuaderno](results/e316/E316.ipynb) · [Capítulo](jbook/e316.md)

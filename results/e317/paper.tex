@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=14pt]{geometry}
+\usepackage{graphicx,booktabs,amsmath,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{18354B}\definecolor{sea}{HTML}{176659}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=ink}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{sea} FINANCIAL TEXT RESEARCH\quad / \quad E3.17}\rhead{\small 18 DEC 2026}\rfoot{\small Qwen binary detection protocol\quad / \quad \thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{sea}#1\par}}
+\newcommand{\chart}[1]{\par\centerline{\includegraphics[width=.91\linewidth]{figures/f#1.pdf}}}
+\begin{document}
+{\small\bfseries\color{sea} TECHNICAL STUDY \quad / \quad FROZEN DESIGN}\par
+{\raggedright\LARGE\bfseries Evidence-based binary financial risk\\detection with Qwen2.5 1.5B\par}
+{\large A retrospective diagnostic and a prospective measurement protocol\par}
+\head{1 \quad Abstract}
+An audit of 250 adjudicated decisions found that Qwen V4-B2 identified 60 of 81 supported financial cases and falsely flagged 119 of 169 unsupported cases. A proposed protocol records evidence before scoring two alternatives under identical context. It separates probability estimation, decision thresholds and evidence review. Software checks, grouped partition construction and arithmetic feasibility were completed on CPU. No model was executed. The proposed method has no measured performance.
+\head{2 \quad A binary evidence question}
+The target is whether the document supports any financial anchor for the specified dimension. Explicit stability counts as evidence. Insufficient evidence, unavailable input, review and model uncertainty are distinct. Severity is outside scope. The corpus contains 50 documents in 43 families, originally processed in 59 windows. Two readings from one evaluator were adjudicated.
+\chart{04}
+\head{3 \quad Retrospective observations}
+The original binary accuracy was 44.00\%, positive precision was 33.52\%, and balanced accuracy was 51.83\%. Specificity was only 29.59\%. The archived family bootstrap interval for balanced accuracy was 46.97--56.41\%. Exact agreement over the original five states was 25.60\%, a different endpoint.
+\newpage
+\head{4 \quad Controls and measurement limits}
+\begin{center}\small
+\begin{tabular}{lrrrrr}\toprule
+Condition & TP & TN & FP & FN & Balanced accuracy\\\midrule
+Qwen V4-B1 &81&0&169&0&50.00\%\\
+Qwen V4-B2 &60&50&119&21&51.83\%\\
+Llama V4-B2 &74&8&161&7&48.05\%\\
+Gemma V4-B2 &72&15&154&9&48.88\%\\
+Dictionary &36&152&17&45&67.19\%\\
+Rules &15&168&1&66&58.96\%\\
+Always NE &0&169&0&81&50.00\%\\
+Always numeric &81&0&169&0&50.00\%\\\bottomrule
+\end{tabular}
+\end{center}
+Qwen detected 24 more positive cases than the dictionary but correctly rejected 102 fewer negatives. The 2,755 recorded changes of the greedy maximum include syntax constraints. Their frequency does not identify the cause of financial errors. Selected token identifiers cannot recover unobserved alternative scores. The original pipeline did not record the required pre-mask vectors.
+\chart{05}
+\head{5 \quad Evidence-first representation}
+The primary candidate P3 shares an evidence extraction across five independent binary decisions. Each receives the full document and the relevant citations. The text must establish a connection among actor or market, affected asset and economic consequence. Deterministic checks validate sentence identifiers and retrieve literal passages. Semantic support remains a separate question. A positive decision lacking a traceable mechanism is routed to review. An empty extraction still receives a binary question, avoiding an automatic negative veto.
+\newpage
+\head{6 \quad Conditional label probabilities}
+Let $Z$ denote sufficient evidence, $X$ the numbered input and $E=g(X,k)$ the candidate evidence for dimension $k$. For label path $y$ let $z_{j,v}$ be the raw score of vocabulary item $v$ at its own prefix. Before structural masking,
+\[
+ \ell(y)=\sum_j \left[z_{j,y_j}-\log\sum_v\exp(z_{j,v})\right],
+ \quad s=\ell(y_1)-\ell(y_0),\quad q=(1+\exp(-s))^{-1}.
+\]
+The two paths must be disjoint. Under a shared prefix two distinct single-token alternatives need one forward pass. Longer continuations require their own histories. The normalized quantity is conditional on the candidate set. It is not automatically a calibrated estimate of financial truth.
+\chart{09}
+\head{7 \quad Bias and calibration}
+A candidate bias term $b$ would shift the margin to $s-b$. Neutral inputs and reversed label assignments require independent justification [1]. No bias value was inferred. A future temperature fit would minimize validation log loss plus $\lambda(\log T)^2$ for $T>0$ [2]. Logistic, isotonic and beta calibration are secondary options [3,4]. Fit only inside development folds. Neither a constant shift nor positive temperature scaling changes ranking. A threshold of 0.5 also preserves the sign decision under temperature scaling alone.
+
+Discrimination would be evaluated using AUROC, average precision and trapezoidal precision--recall area. Brier loss, negative log likelihood and interval reliability would assess calibration. No empirical probability curves are available for P3.
+\newpage
+\head{8 \quad Feasibility and threshold constraints}
+With $t$ true positives and $f$ false alarms, sensitivity of 75\% requires $t\geq61$ and precision of 75\% requires $3f\leq t$. Of 13,940 possible binary count pairs, 511 satisfy all specified targets including 0.60 kappa and Matthews correlation. The nearest target is 61 true positives and 20 false alarms, yielding 84.00\% accuracy and 81.74\% balanced accuracy.
+\chart{06}
+The minimum change requires preserving all 110 existing correct decisions, removing 99 false alarms and recovering one missed case. Every previously correct decision lost requires an additional recovery. At the target, at least $61\times149$ positive--negative pairs must be correctly ordered. Raising a threshold on fixed scores can only remove positive predictions. Lowering it can only add them. Both errors cannot strictly decrease through a single threshold shift on the same ranking.
+
+\head{9 \quad Inference and transfer}
+The proposed primary hypothesis compares scheduled balanced accuracy against the frozen dictionary. Review and failed outputs contribute no correct decision. A future analysis would resample complete families 10,000 times with seed 1701. Seven secondary comparisons retain their Holm positions, including non-estimable contrasts. No new significance result is reported.
+
+Membership checks reproduced 43 family holdouts, five grouped folds, five purged source holdouts and four chronological splits without family overlap. The current corpus is exposed. Market has one positive and liquidity has none. External generalization remains unidentified.
+\newpage
+\head{10 \quad Technical pilot and stopping conditions}
+A deterministic sampling rule fixed nested panels of five, ten and twenty families. The first five cover all five sources and 101 numbered sentences. Selection did not use model errors. The proposed first stage requires five shared extractions and 25 score queries, subject to verification of single-token paths, complete context and custody. No fitting is permitted on that pilot.
+\chart{15}
+The central A100 scenario uses 512 generated tokens per extraction, a hypothetical 10\% historical time share for input processing and a 25\% allowance. It gives 12.04 minutes and 1.93 historical compute units. The stress scenario gives 38.12 minutes and 6.09 units. Neither is a guaranteed cap. The exact tokenizer files were unavailable. The authorized budget is zero.
+\head{11 \quad Conclusion}
+The audit establishes a specificity deficit and a reproducible method for checking technical feasibility. It cannot establish that P3 improves detection. Execution remains blocked pending tokenizer, score, security, budget and authorization checks. No subsequent stage follows automatically.
+\head{References}
+\small
+{}[1] Zhao et al. (2021). \href{https://proceedings.mlr.press/v139/zhao21c.html}{Calibrate Before Use}. ICML.\\
+{}[2] Guo et al. (2017). \href{https://proceedings.mlr.press/v70/guo17a.html}{On Calibration of Modern Neural Networks}. ICML.\\
+{}[3] Niculescu-Mizil and Caruana (2005). \href{https://www.cs.cornell.edu/~alexn/papers/calibration.icml05.crc.rev3.pdf}{Predicting Good Probabilities With Supervised Learning}. ICML.\\
+{}[4] Kull et al. (2017). \href{https://proceedings.mlr.press/v54/kull17a.html}{Beta calibration}. AISTATS.
+\end{document}

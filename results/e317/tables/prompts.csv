@@ -1,0 +1,6 @@
+id,primary,template_characters,extractor_characters,nonempty_lines,standalone_instruction_chars,tokens,per_window_calls
+P0,False,3829,0,22,3829,NA,1
+P1,False,360,0,6,1800,NA,5
+P2,False,405,861,11,2886,NA,6
+P3,True,541,861,12,3566,NA,6
+P4,False,677,861,13,4246,NA,6
