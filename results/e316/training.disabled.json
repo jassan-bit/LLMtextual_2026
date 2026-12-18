@@ -1,0 +1,59 @@
+{
+  "enabled": false,
+  "task": "response-only SFT",
+  "method": "LoRA",
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "rank": [
+    8,
+    16
+  ],
+  "alpha_over_rank": [
+    1,
+    2
+  ],
+  "dropout": [
+    0,
+    0.05
+  ],
+  "optimizer": "AdamW",
+  "lr": [
+    5e-05,
+    0.0002
+  ],
+  "microbatch": [
+    1,
+    2
+  ],
+  "effective_batch": [
+    8,
+    16
+  ],
+  "accumulation": "effective_batch / microbatch on one device",
+  "epochs": [
+    1,
+    3
+  ],
+  "decay": [
+    0,
+    0.01
+  ],
+  "schedule": [
+    "constant",
+    "linear"
+  ],
+  "warmup": [
+    0,
+    0.05
+  ],
+  "clip": [
+    0.3,
+    1.0
+  ],
+  "early_stop": "One epoch without validation BA improvement. Stop for missing support.",
+  "selection": "Choose one specification before any run. No Cartesian grid.",
+  "loss": "masked cross entropy over answer tokens only",
+  "seed": 1701
+}

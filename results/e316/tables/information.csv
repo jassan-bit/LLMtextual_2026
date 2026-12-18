@@ -1,0 +1,4 @@
+model,TP_floor,FP_expected_floor,FP_allowed_at_floor,FP_max_any_target,BA_ceiling,exact_hits_ceiling,exact_ceiling,max_precision_nonempty
+Qwen,61,86.95238095,20,27,0.6306158229,169,0.676,0.4714285714
+Llama,75,153,25,27,0.5796990284,169,0.676,0.5
+Gemma,73,147.6666667,24,27,0.5515012053,169,0.676,0.375

@@ -1,0 +1,7 @@
+# Especificación inactiva
+
+Cada archivo de modelo indica cómo ensamblar la instrucción común. No se envió texto a un modelo. Para la primera etapa concatenar ROLE, EVIDENCE PASS, la rúbrica congelada, fecha y documento numerado. Para la segunda, ROLE, DECISION PASS, la misma rúbrica, fecha, documento y evidencia congelada. Separar los campos de datos del mensaje de control mediante serialización JSON. Usar una sola entrada user como en el lanzador histórico. No añadir tokens especiales después de aplicar la plantilla. Si falla la validación del esquema o de IDs, registrar fallo separado. La salida candidata es incompatible con el decodificador V4-B; no conectarla a ese validador.
+
+Las tres versiones usan el mismo contenido financiero, contexto, orden y presupuesto. Los ajustes particulares son diagnósticos secundarios desactivados. No se usan ejemplos extraídos de E2. La referencia principal histórica sigue siendo V4-B2. La comparación de una y dos llamadas requeriría un control de igual presupuesto y evaluación independiente. Cada salida REVIEW cuenta en cobertura.
+
+Para reducir el riesgo de que la generación del grado condicione las citas, se deben congelar primero los IDs. Antes de evaluar una decisión binaria se debe comprobar el tokenizador de la revisión exacta en el prefijo exacto, incluidos separador, espacio y terminador. Probar códigos de longitud equivalente y permutar su correspondencia únicamente bajo un protocolo posterior. La ausencia no se representa mediante cero. Los códigos 0–3 solo se usan después de confirmar evidencia.

@@ -1,0 +1,11 @@
+system,FPR,FNR,pareto_binary
+Qwen B1,1,0,True
+Qwen B2,0.7041420118,0.2592592593,True
+Llama B1,1,0,True
+Llama B2,0.9526627219,0.08641975309,True
+Gemma B1,1,0,True
+Gemma B2,0.9112426036,0.1111111111,True
+always_NE,0,1,True
+always_numeric,1,0,True
+dictionary_presence,0.100591716,0.5555555556,True
+rule_presence,0.005917159763,0.8148148148,True

@@ -1,0 +1,4 @@
+model,binary_candidates,TP_min,FP_max_any,best_case_FP_drop,nearest_TP,nearest_FP,min_gate_changes,FP_drop,FN_drop,exact_more,nearest_grade_hits_needed,BA,precision,MCC,kappa
+Qwen,511,61,27,92,61,20,100,99,1,124,39,0.8173716122,0.7530864198,0.6347432245,0.6347432245
+Llama,187,75,27,134,75,25,137,136,1,157,44,0.8889984659,0.75,0.7432212467,0.7332185886
+Gemma,237,73,27,127,73,24,131,130,1,161,43,0.8796113668,0.7525773196,0.7291610858,0.7220871257

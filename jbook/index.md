@@ -1,5 +1,7 @@
 # Riesgo de Bitcoin en noticias
 
+[E3.16 · Factibilidad y generalización](e316.md)
+
 [E3.15 · Corrección de las predicciones existentes](e315.md)
 
 [E3 · Diagnóstico de errores y diseño V5](e3-v5.md)

@@ -1,0 +1,82 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=14pt]{geometry}
+\usepackage{graphicx,booktabs,amsmath,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{18354B}\definecolor{sea}{HTML}{176659}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=ink}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{sea} FINANCIAL TEXT RESEARCH\quad / \quad E3.16}\rhead{\small 18 DEC 2026}\rfoot{\small Feasibility and generalization\quad / \quad \thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{sea}#1\par}}
+\newcommand{\chart}[1]{\par\centerline{\includegraphics[width=.91\linewidth]{figures/f#1.pdf}}}
+\begin{document}
+{\small\bfseries\color{sea} RESEARCH NOTE \quad / \quad RETROSPECTIVE FEASIBILITY}\par
+{\LARGE\bfseries Can final labels alone improve financial risk detection?\\[4pt] Information limits for three small language models\par}
+\head{Abstract}
+This analysis examines whether fixed outputs can support simultaneous improvements in financial risk detection and grading. On 250 adjudicated positions, 511 of 13,940 possible binary count pairs meet the specified binary targets. Yet no rule restricted to the final label of a single V4-B2 system can achieve 75\% positive precision. The best retrospective precision bounds are 47.14\% for Qwen, 50.00\% for Llama and 37.50\% for Gemma. The result concerns a restricted information set and a previously examined sample. No language model was run or updated.
+\head{1 \quad Distinct decisions}
+Financial screening requires deciding whether a text supports an economic conclusion. Severity is defined only for supported cases. A statement confirming timely withdrawals can support grade zero, whereas silence on withdrawals is NE. Exact state agreement requires both detection and severity to be correct.
+\chart{01}
+\head{2 \quad Evidence base}
+The frozen sample contains 50 documents, 43 event families and five dimensions. Each model and format uses the same 250 reference decisions. The 354 historical generation windows produced 1,500 document-level comparisons after consolidation. The two human readings came from the same evaluator. The adjudication includes 169 NE decisions, no grade zero and 25, 19 and 37 decisions at grades one through three.
+\newpage
+\head{3 \quad Simultaneous feasibility}
+Let $t$ count true positives and $f$ false positives. Sensitivity of at least 75\% requires $t\geq61$. Positive precision of at least 75\% requires $3f\leq t$. Enumeration over $t=0,\ldots,81$ and $f=0,\ldots,169$ verifies that these inequalities suffice for the remaining binary conditions in this panel. These include 75\% accuracy, balanced accuracy, specificity and F1, together with 0.60 binary kappa and Matthews correlation. The error-rate limits are 25\%.
+\chart{10}
+\begin{center}
+\begin{tabular}{lrrrrr}\toprule
+V4-B2 & Original TP/FP & Nearest TP/FP & FP decrease & FN decrease & Total\\\midrule
+Qwen &60/119&61/20&99&1&100\\
+Llama &74/161&75/25&136&1&137\\
+Gemma &72/154&73/24&130&1&131\\\bottomrule
+\end{tabular}
+\end{center}
+The nearest counts minimize net changes subject to strict decreases in both errors and the stated binary targets. These lower bounds do not predict the effect of any intervention. Preserving individual correct decisions could require additional information.
+
+For $h$ correct numeric grades, exact agreement equals $(169-f+h)/250$. Reaching 75\% requires $h\geq19+f$. Even perfect grading on the currently detected positives could yield only 44.0\%, 32.8\% and 34.8\% exact agreement at the respective frozen gates. Correcting severity alone cannot meet the target.
+\newpage
+\head{4 \quad What can be recovered from a discrete label?}
+Let $a_j$ and $b_j$ count numeric and NE references among positions assigned output label $j$. An output-only decision rule accepts label $j$ with weight $w_j$. For nonempty selections, the ratio of expected true positives to expected calls is
+\[
+ \frac{\sum_j w_j a_j}{\sum_j w_j(a_j+b_j)}
+ \leq \max_{j:a_j+b_j>0}\frac{a_j}{a_j+b_j}.
+\]
+The inequality follows because the left-hand side is a convex combination of column precisions. A second bound follows by choosing the positive contribution of each column independently:
+\[
+ \max_w\,\mathrm{BA}=\tfrac12+\tfrac12\sum_j\max(0,a_j/81-b_j/169).
+\]
+For nominal agreement, any deterministic relabeling can recover at most the sum of the largest cell in each prediction column.
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+V4-B2 & Positive precision ceiling & Balanced ceiling & Exact ceiling\\\midrule
+Qwen&47.14\%&63.06\%&67.60\%\\
+Llama&50.00\%&57.97\%&67.60\%\\
+Gemma&37.50\%&55.15\%&67.60\%\\\bottomrule
+\end{tabular}
+\end{center}
+The bounds apply separately to each model using only its final label, irrespective of dimension. They do not cover new information from text, source, other systems or scores. The earlier E3.15 upper bound of 129 exact hits concerns a different operation, choosing one of six existing answers. A relabeling can also emit a state that none of the six systems emitted on a given position.
+\chart{05}
+\newpage
+\head{5 \quad Generalization audit}
+Removing one source at a time from the observed margins gives balanced detection ranges of 50.21--53.15\% for Qwen, 46.13--49.31\% for Llama and 47.54--50.21\% for Gemma. These figures describe sample composition. They cannot estimate transfer after training. The DOJ and FTC strata share a family, so each corresponding source holdout excludes one additional development document.
+\chart{12}
+The code verified 43 leave-one-family-out splits, five grouped folds, five purged source splits and four expanding chronological splits. None shares a family across its boundary. The final chronological test block contains only four distinct families. No out-of-fold performance is available. Numeric liquidity has no support, and market risk has one positive. Uncertainty intervals from the previous family bootstrap remain retrospective.
+\head{6 \quad Calibration and thresholds}
+The archived pipeline used constrained greedy decoding. It retained selected token identifiers and counts of altered maxima. Alternative pre-mask log probabilities were not logged by the reviewed path. A selected token cannot identify the probabilities of rejected paths. Temperature scaling [1] requires comparable scores on separate development data. Increasing a common threshold can only remove positive decisions. Decreasing it can only add them. Consequently a single threshold change cannot strictly reduce both error counts relative to another threshold on the same scores.
+\newpage
+\head{7 \quad Conditional model and implementation}
+Let $q$ denote the probability of sufficient evidence and $u_j$ the conditional probability of reaching ordinal threshold $j$. If $1\geq u_1\geq u_2\geq u_3\geq0$, the five probabilities in order NE, 0, 1, 2 and 3 are
+\[
+ (1-q,\ q(1-u_1),\ q(u_1-u_2),\ q(u_2-u_3),\ qu_3).
+\]
+Ordered threshold models [2] motivate this decomposition. The accompanying code checks probability constraints and supports held-out temperature estimation, without fitting the frozen outputs. The design retains minimal evidence, actor, asset and economic channel before grading. Review remains separate from NE.
+\head{8 \quad Adaptation and computational limits}
+Low-rank adaptation [3] and quantized low-rank adaptation [4] reduce trainable parameters or base memory. They do not create missing reference classes. For attention query and value projections of rank eight, the reference architectures imply approximately 1.09 million, 0.85 million and 1.60 million adapter parameters. These estimates require revision-specific verification. Training cost and predictive gain remain unknown.
+\chart{15}
+\head{9 \quad Conclusion and references}
+The existing labels do not support the requested gains by simple remapping. The study identifies necessary changes without demonstrating improved generalization. The frozen outputs remain unchanged.
+
+\small
+{}[1] Guo et al. (2017). \href{https://proceedings.mlr.press/v70/guo17a.html}{On calibration of modern neural networks}. ICML.\\
+{}[2] Cao et al. (2020). \href{https://doi.org/10.1016/j.patrec.2020.11.008}{Rank consistent ordinal regression}. Pattern Recognition Letters.\\
+{}[3] Hu et al. (2022). \href{https://openreview.net/forum?id=nZeVKeeFYf9}{LoRA}. ICLR.\\
+{}[4] Dettmers et al. (2023). \href{https://arxiv.org/abs/2305.14314}{QLoRA}. NeurIPS.
+\end{document}

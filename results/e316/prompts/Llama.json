@@ -1,0 +1,21 @@
+{
+  "enabled": false,
+  "id": "B2",
+  "model": "meta-llama/Llama-3.2-1B-Instruct",
+  "revision": "9213176726f574b556790deb65791e0c5aa438b6",
+  "chat_template": "native at pinned revision",
+  "message_role": "user",
+  "apply_chat_template": {
+    "tokenize": false,
+    "add_generation_prompt": true,
+    "date_string": "13 Dec 2026"
+  },
+  "encode": {
+    "add_special_tokens": false
+  },
+  "context_reference": 131072,
+  "e2_output_limit": 2048,
+  "template": "common.txt",
+  "anchors": "anchors.csv",
+  "secondary_audit": "Check silence and incidental mentions before accepting evidence. Preserve full recall denominator."
+}

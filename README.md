@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## E3.16 · Factibilidad y generalización
+
+[Decisiones](results/e316/README.md) · [Artículo](results/e316/paper.pdf) · [Figuras](results/e316/atlas.pdf) · [Cuaderno](results/e316/E316.ipynb) · [Capítulo](jbook/e316.md)
+
+La etiqueta final aislada no permite alcanzar la precisión objetivo en el corpus actual. Se mantienen los tres modelos congelados.
+
 ## E3.15 · Diagnóstico y corrección de resultados existentes
 
 [Informe ejecutivo](results/e315/README.md) · [Artículo](results/e315/paper.pdf) · [Atlas](results/e315/atlas.pdf) · [Cuaderno](results/e315/E315.ipynb) · [Capítulo](jbook/e315.md)

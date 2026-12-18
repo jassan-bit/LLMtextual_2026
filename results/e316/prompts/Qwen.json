@@ -1,0 +1,20 @@
+{
+  "enabled": false,
+  "id": "B1",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "chat_template": "native at pinned revision",
+  "message_role": "user",
+  "apply_chat_template": {
+    "tokenize": false,
+    "add_generation_prompt": true
+  },
+  "encode": {
+    "add_special_tokens": false
+  },
+  "context_reference": 32768,
+  "e2_output_limit": 2048,
+  "template": "common.txt",
+  "anchors": "anchors.csv",
+  "secondary_audit": "Compare token paths for NE and explicit stability at each prefix. Require exposure before grade."
+}
