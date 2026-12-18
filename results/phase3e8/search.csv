@@ -1,0 +1,15 @@
+query,hits,unique_url,admissions
+site:gov.uk bitcoin liquidity withdrawals creditors Mt Gox before:2025-01-01,9,9,0
+site:canada.ca Bitcoin withdrawal suspension exchange Quadriga before:2025-01-01,5,5,0
+site:imf.org Bitcoin liquidity market depth El Salvador before:2025-01-01,8,7,0
+"""bitcoin"" ""withdrawals"" ""Creative Commons Attribution"" news liquidity exchange bankruptcy before:2025-01-01",7,7,0
+"""Bitcoin"" ""normal trading"" ""withdrawals"" exchange resumes reserves news before:2025-01-01",6,6,0
+"bitcoin ""liquidity"" ""creative commons"" spreads order book slippage bitcoin ETF report before:2025-01-01",9,9,0
+site:accc.gov.au bitcoin withdrawals liquidity before:2025-01-01,6,5,0
+site:asic.gov.au bitcoin creditors liquidation before:2025-01-01,9,9,0
+site:fma.govt.nz bitcoin liquidity funds before:2025-01-01,6,5,0
+site:mas.gov.sg bitcoin liquidity trading reserves before:2025-01-01,7,7,0
+site:gov.br bitcoin market volatility liquidity English before:2025-01-01,6,6,0
+site:resbank.co.za bitcoin liquidity market before:2025-01-01,5,5,0
+site:ecb.europa.eu Bitcoin bid-ask spreads market depth liquidity before:2025-01-01,7,7,0
+site:bis.org bitcoin stable prices market functioning before:2025-01-01,6,6,0

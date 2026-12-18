@@ -1,0 +1,10 @@
+stage,ADMITIDO,CUARENTENA,EXCLUIDO,PENDIENTE DE REVISIÓN
+ADMITIDO,66,0,0,0
+EXCLUIDO,0,0,134,0
+economic review,0,47,0,36
+history exclusion,0,1,0,1
+restricted instrument,0,18,0,12
+rights unresolved,0,25,0,143
+secondary same group,0,1,0,0
+third party hold,0,3,0,0
+version hold,0,6,0,0
