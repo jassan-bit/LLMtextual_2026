@@ -1,0 +1,51 @@
+market 2192 16 1074 corpus 135940 125897 135858
+day   fuente_id  idioma
+2023  OP         en           51
+2024  OP         en           52
+2025  OP         en           51
+2026  KAT        en        10947
+      OP         en           35
+dtype: int64
+                        N  A_historia_nueva  A_texto
+fecha_objetivo_utc                                  
+2023                   51                51      122
+2024                   52                52      140
+2025                   51                51      127
+2026                10982               112      149
+first by weekday {3: 71, 5: 32}
+source concentration {'KAT': 0.9830280172413793, 'OP': 0.01697198275862069}
+monthly range                     min   max
+fecha_objetivo_utc           
+2023                  3     5
+2024                  3     5
+2025                  3     5
+2026                  4  3657
+available pairs {2023: 363, 2024: 366, 2025: 365, 2026: 242}
+starts min / largest objective spread 3.0 0.014068612690845361
+test origins, days with new story 366 52
+0.05 GARCH-t QL all/active/inactive; hits uc ind cc dq excess [3.151700e-01 2.187890e-01 3.311310e-01 2.700000e+01 5.058200e-02
+ 1.688390e-01 5.740400e-02 4.142000e-03 1.599798e+00]
+0.05 M0 QL all/active/inactive; hits uc ind cc dq excess [ 0.320314  0.24376   0.332991 18.        0.942492  0.901987  0.989867
+  0.197758  1.837414]
+0.05 M1 QL all/active/inactive; hits uc ind cc dq excess [ 0.320537  0.204955  0.339678 18.        0.942492  0.901987  0.989867
+  0.029225  2.006041]
+0.05 M1-D QL all/active/inactive; hits uc ind cc dq excess [ 0.314381  0.187841  0.335337 24.        0.191077  0.728547  0.400569
+  0.050893  1.779562]
+0.05 M0 M1 gain, CI, approximate MDE [-0.0697 -2.7718  2.4577  3.3301]
+0.05 M1 M1-D gain, CI, approximate MDE [ 1.9204 -2.5972  6.6302  5.8234]
+0.01 GARCH-t QL all/active/inactive; hits uc ind cc dq excess [0.089063 0.081587 0.090301 3.       0.720414 0.823544 0.914928 0.989697
+ 1.306687]
+0.01 M0 QL all/active/inactive; hits uc ind cc dq excess [0.093401 0.06495  0.098112 7.       0.119098 0.60082  0.258864 0.
+ 1.532284]
+0.01 M1 QL all/active/inactive; hits uc ind cc dq excess [0.084361 0.083718 0.084468 6.       0.260387 0.654264 0.480161 0.006337
+ 0.846234]
+0.01 M1-D QL all/active/inactive; hits uc ind cc dq excess [8.606000e-02 7.720800e-02 8.752600e-02 5.000000e+00 5.048580e-01
+ 7.093840e-01 7.469170e-01 7.570000e-04 1.233106e+00]
+0.01 M0 M1 gain, CI, approximate MDE [ 9.6781 -4.4121 21.7638 16.8419]
+0.01 M1 M1-D gain, CI, approximate MDE [-2.0132 -7.7996  3.7864  7.3347]
+sensitivity ordered M0 0.01 [np.float64(9.918515249796956), np.float64(-4.103166437216274), np.float64(21.90571768852083), np.float64(16.714611832979685)]
+sensitivity ordered M0 0.05 [np.float64(-0.46055583379596143), np.float64(-3.107991394224288), np.float64(2.020493623914099), np.float64(3.239609828594555)]
+crossings GARCH-t 0
+crossings M0 20
+crossings M1 0
+crossings M1-D 0
