@@ -1,0 +1,21 @@
+B1 Qwen/Qwen2.5-1.5B-Instruct 989aa7980e4cf806f80c7fef2b1adb7bc71aa306 32768 local tokenizer verified
+B2 meta-llama/Llama-3.2-1B-Instruct 9213176726f574b556790deb65791e0c5aa438b6 131072 manifest only
+B3 google/gemma-2-2b-it 299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8 8192 manifest only
+protocol/v4b/V4-B1.schema.json a9a029172f6641cab2b6bd087ac5a95c1a8872c848237ff7c63e9be3c45aff5c
+protocol/v4b/V4-B1.txt 0dcfd31cc5eb6da3673df7d4864e6ee89e5c6113a241fed0d3e4072967b63271
+protocol/v4b/V4-B2.schema.json b4eca354dad6c02190c956a718c99a0b63e073008e363212d47ede08d810c8d6
+protocol/v4b/V4-B2.txt 4d48daa4e7e6ad2f0cc436637748a79ea4db9319d4b5f767d06f8bfdc53ee5e2
+Closed
+23 passed, 2 deselected, 1 warning in 2.35s
+3.12.16
+scipy 1.17.0
+pandas 2.2.3
+numpy 2.3.5
+scikit-learn 1.8.0
+lxml 6.1.1
+datasketch 2.0.0
+networkx 3.7
+tokenizers 0.22.2
+cryptography 50.0.0
+matplotlib 3.10.8
+CPU notebook cells executed. Monte Carlo rerun identical. Seed 1701.
