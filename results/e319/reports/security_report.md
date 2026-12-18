@@ -11,3 +11,7 @@ La primera consulta dejó un inicio y un evento de parada. La escritura remota d
 ## Ejecución con restricción de formato
 
 El nuevo espacio de registros conservó intacta la ejecución previa. Se comprobaron los dos commits de inicio y parada, su encadenamiento y la autenticidad de la generación incompleta en otra sesión. La huella del prefijo usado coincidió con la reconstrucción desde la entrada cifrada y la plantilla nativa. No se repitió ninguna solicitud ni se trasladaron registros individuales al repositorio público.
+
+## Comprobación tras cargar los pesos
+
+Se bloqueó el inicio por una respuesta HTTP inesperada al consultar los metadatos del repositorio. La revisión posterior del árbol privado confirmó que no se añadió ningún evento para este intento. Los dos intentos anteriores siguen separados. El diagnóstico solo registra el estado HTTP, si se indicó cuota agotada y si existe una instrucción de espera. Omite cuerpos, URL, valores de cabeceras y credenciales.

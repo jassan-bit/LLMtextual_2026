@@ -11,3 +11,7 @@ Se reutiliza GreedyGuard exclusivamente en la generación de evidencia. El proce
 Se ejecutó el piloto corregido con autorización expresa y presupuesto acumulado. Parada al alcanzar 1.536 tokens en la primera extracción. Recuperación en CPU confirmada. Cero pares de logits de clasificación. No se modificó P3 después del resultado.
 
 Se simplificó el extractor a identificadores de oración. Se conserva el [registro anterior](https://github.com/jassan-bit/LLMtextual_2026/tree/f77299d9c6aa450a3abb9d4796f50698ccb16bca/results/e319) con las dos paradas. Se separó la predicción binaria de la marca de revisión por falta de citas. Pruebas exclusivas de CPU. El presupuesto acumulado no se reinicia.
+
+## Parada previa a la primera extracción con identificadores
+
+Se documentó el fallo de verificación remota y se añadió el diagnóstico HTTP al Colab existente. Sin cambios en P3, selección, límites, clasificación o política de parada.

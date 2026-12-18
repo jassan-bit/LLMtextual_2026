@@ -82,3 +82,11 @@ La gramática solo permite caracteres ASCII en JSON compacto. Para n oraciones c
 Se aprobaron 36 pruebas y 100 recorridos de respuestas sintéticas con el tokenizador oficial. En la prueba exhaustiva de inclusión se cotejaron literalmente 505 referencias (101 oraciones por cinco dimensiones). Las salidas canónicas completas midieron de 287 a 862 tokens con EOS. La mayor entrada de clasificación medida al insertar todas las citas fue de 3.119 tokens bajo el límite de 6.144. Las cinco entradas del extractor sumaron 5.161 tokens y las 25 preguntas P3 sumaron 24.130 sin citas o 45.290 al incluirlas todas. Son mediciones de tamaño, no decisiones de Qwen.
 
 Se mantiene el tope acumulado de siete unidades, sin restablecerlo. No hubo GPU, generación, entrenamiento ni llamadas adicionales al modelo en esta comprobación. El piloto permanece cerrado. No se recalcularon métricas de calidad.
+
+## Intento con identificadores de oraciones
+
+La comprobación del panel cifrado y del tokenizador pasó con 5.161 tokens de entrada para las cinco extracciones y 24.130 para las preguntas sin citas. Qwen2.5-1.5B-Instruct se cargó en una A100 de 40 GB. Al volver a verificar la custodia privada, la consulta de metadatos devolvió un estado HTTP distinto de 200. El registro solo conservó la excepción y su ubicación. No permite identificar el estado exacto ni la causa.
+
+La parada ocurrió antes de llamar al modelo. Hubo cero extracciones, cero decisiones, cero pares de logits y cero reintentos. No se creó un registro de inicio para este intento. Queda sin evaluar el extractor simplificado. Tampoco se pueden estimar precisión, exactitud, falsos positivos, falsos negativos ni discriminación.
+
+Después del cierre se hicieron tres consultas de metadatos en CPU desde el mismo Colab, con pausas de 3 y 35 segundos. Las tres devolvieron HTTP 200 y verificaron identidad, privacidad y permiso de escritura declarado. No se probó ninguna escritura. El fallo no se reprodujo. El cuaderno ahora informa el estado HTTP inesperado y dos indicadores de límite de solicitudes. Se mantienen las comprobaciones y la parada inmediata. La instrumentación pasó siete casos simulados de GET y PUT. El lanzamiento sigue bloqueado.
