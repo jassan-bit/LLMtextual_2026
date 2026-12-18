@@ -38,4 +38,6 @@ MOD4|Diez candidatos|fuera de alcance|phase3e8/README.md|secuencia|3|EXP3|Manten
  df=pd.DataFrame(rows,columns='id problema evidencia archivo importancia prioridad dependencias inicial procedimiento acción resultado aceptación verificación final limitación intervención'.split())
  assert df.id.is_unique
  df.to_csv(O/'matrix.csv',index=False)
-if __name__=='__main__':matrix()
+if __name__=='__main__':
+ if (O/'matrix.csv').exists():raise FileExistsError('Preserve the reviewed matrix')
+ matrix()
