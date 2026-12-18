@@ -37,7 +37,9 @@
     "e319/src/control19.py": "fb0b7257d72ba93d5afb65808910b3e936dd7b2cc845410be01004508cb35370",
     "e319/src/paired19.py": "5046414d7bca38a24d01e1755a610b087f8c5f20863e181b76c01e38c08b3352",
     "e319/src/panel19.py": "673b7675d35cb455f6782749efe5ddbcf425e6fb2b3105103bb319a15cf4d318",
-    "e319/src/pilot19.py": "f1f73abac245a84e81aadd0cec844cf2be211f23a2ea5efbbd2236e5d88f4375",
+    "e319/src/pilot19.py": "5fe89ce2b61cab870c5a1c9cfb06b24f87e2af441148a34b8643b7f7154163ec",
     "e319/src/storage19.py": "78df912a286a64abf12b55827cb00ade54db13348922a2dae94a64a9f2e56276"
-  }
+  },
+  "historical_manifest": "0b7a6e5e46270506df08ffcfa5534ffd31a82edd",
+  "scope": "post-stop CPU verification only; no authorization to rerun"
 }

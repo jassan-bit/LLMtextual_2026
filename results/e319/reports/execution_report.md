@@ -28,3 +28,11 @@ La validación impidió que una respuesta defectuosa se convirtiera en ausencia 
 ## Decisión
 
 La corrección prioritaria propuesta es restringir únicamente la generación del extractor al esquema congelado y a identificadores del documento. La clasificación binaria debe seguir leyendo logits originales sin restricciones. Esta intervención modificaría el procedimiento de generación y requiere aprobación antes de otra ejecución. No se reanuda el piloto ni se reutiliza el registro fallido como una extracción válida.
+
+## Corrección posterior a la parada · Solo CPU
+
+El resultado anterior permanece sin cambios. Se implementó la restricción de la etapa de extracción en el [trabajador existente](../src/pilot19.py). Se reutiliza la búsqueda codiciosa por bytes del proyecto. La restricción admite JSON compacto en orden M, C, L, R, U. Cada lista puede estar vacía o contener objetos con nueve campos. Los identificadores deben corresponder a oraciones no vacías del documento, sin repeticiones y en orden numérico dentro de cada objeto. Se restringen modalidad y polaridad, y se acotan las cadenas a 300 caracteres Unicode. Se exige fin de secuencia después del cierre. Se conserva la validación estricta posterior, sin reparar ni reinterpretar la extracción histórica.
+
+Se aprobaron 25 pruebas, incluidas las dos regresiones de formato, los casos de identificadores incorrectos y el aislamiento de la llamada directa. Otras 100 comprobaciones de recorrido con el tokenizador oficial cubrieron las cinco dimensiones de los cinco textos. En cada posición se ensayaron cuatro respuestas artificiales, dos válidas y dos inválidas. Estas comprobaciones no realizaron inferencia.
+
+La restricción controla el formato. Un objeto bien formado todavía puede carecer de sustento económico, y la generación puede agotar su límite. No se ha probado la nueva ruta con pesos reales. No se modificó la función que obtiene los logits A/B. El estado sigue siendo cero pares reales y cero estimaciones de mejora. El intento previo queda cerrado.

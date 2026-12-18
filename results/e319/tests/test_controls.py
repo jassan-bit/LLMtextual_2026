@@ -113,9 +113,145 @@ def test_failure_receipt_roundtrip():
     import json
     from secure_storage import seal, unseal
     import os
-    key=os.urandom(32)
-    h='0'*64
-    record={'state':'halted','error':('JSONDecodeError',[('file',1,'name')]),'extraction':(0,'fixture',1,1,1,'digest')}
-    wire=json.loads(json.dumps(record,allow_nan=False))
-    assert record!=wire
-    assert unseal(key,1,h,seal(key,1,h,wire))==wire
+
+    key = os.urandom(32)
+    h = "0" * 64
+    record = {
+        "state": "halted",
+        "error": ("JSONDecodeError", [("file", 1, "name")]),
+        "extraction": (0, "fixture", 1, 1, 1, "digest"),
+    }
+    wire = json.loads(json.dumps(record, allow_nan=False))
+    assert record != wire
+    assert unseal(key, 1, h, seal(key, 1, h, wire)) == wire
+
+
+# Synthetic fixtures only. No language model or forward call.
+from pilot19 import EvidenceState, ExtractionGuard, Vocabulary
+import json
+
+
+def evidence_obj():
+    return dict(
+        ids=["S001", "S003"],
+        actor='Banco "Uno"',
+        asset="BTC",
+        event="Retiro",
+        channel="canal",
+        consequence="demora",
+        time="",
+        modality="conditional",
+        polarity="affirmed",
+    )
+
+
+def evidence_json(items):
+    return json.dumps(
+        dict(M=items, C=[], L=[], R=[], U=[]), ensure_ascii=False, separators=(",", ":")
+    )
+
+
+def fake_doc():
+    return {"T000": "Title", "S001": "Primera", "S002": " ", "S003": "Tercera"}
+
+
+@pytest.mark.parametrize(
+    "bad",
+    [
+        b"```json\n",
+        b'{"M":["text"]',
+        b'{"R":[]',
+        b'{"M":[{"ids":[]',
+        b'{"M":[{"ids":["S999"]',
+        b'{"M":[{"ids":["S002"]',
+        b'{"M":[{"ids":["T000"]',
+        b'{"M":[{"ids":["S001","S001"]',
+        b'{"M":[{"ids":["S003","S001"]',
+        b'{"M":[],"M":[]',
+    ],
+)
+def test_illegal_prefix(bad):
+    assert EvidenceState(fake_doc()).feed(bad) is None
+
+
+def test_strings_and_episodes():
+    obj = evidence_obj()
+    for value in ["", "a" * 300, 'Árbol / ₿\n"\\', "字" * 300]:
+        raw = evidence_json([obj, dict(obj, actor=value)])
+        state = EvidenceState(fake_doc())
+        for b in raw.encode():
+            state = state.feed(bytes([b]))
+            assert state is not None
+        assert state.action == "complete" and state.feed(b" extra") is None
+        assert p.resolve(raw, fake_doc())["M"][0]["quotes"] == ["Primera", "Tercera"]
+    for bad in [
+        [obj, obj],
+        [dict(obj, actor="a" * 301)],
+        [dict(obj, modality="bad")],
+        [dict(obj, polarity="bad")],
+    ]:
+        assert EvidenceState(fake_doc()).feed(evidence_json(bad).encode()) is None
+
+
+def test_separation():
+    import ast, inspect, pilot19
+
+    def calls(fn):
+        return [
+            n
+            for n in ast.walk(ast.parse(inspect.getsource(fn)))
+            if isinstance(n, ast.Call)
+        ]
+
+    gen = next(
+        n
+        for n in calls(pilot19.extract_only)
+        if getattr(n.func, "attr", "") == "generate"
+    )
+    assert "logits_processor" in [k.arg for k in gen.keywords]
+    forward = next(n for n in calls(classify) if getattr(n.func, "id", "") == "model")
+    assert {k.arg for k in forward.keywords} == {
+        "input_ids",
+        "attention_mask",
+        "use_cache",
+        "return_dict",
+    }
+    assert not any(getattr(n.func, "attr", "") == "generate" for n in calls(classify))
+
+
+def test_real_vocabulary_guard():
+    from transformers import AutoTokenizer
+    from tokenizer_audit import audit, F
+
+    audit()
+    tok = AutoTokenizer.from_pretrained(
+        str(F), local_files_only=True, trust_remote_code=False
+    )
+    vocab = Vocabulary(tok, "B1")
+    eos = tok.eos_token_id
+
+    def encoded(text):
+        return tok.encode(text, add_special_tokens=False)
+
+    for items in [[], [evidence_obj()]]:
+        guard = ExtractionGuard(vocab, fake_doc(), 12, [eos])
+        raw = evidence_json(items)
+        chosen = []
+        for token in encoded(raw) + [eos]:
+            scores = np.full(151936, -np.inf, dtype=np.float32)
+            scores[token] = 1
+            if token != eos:
+                scores[eos] = 4
+            if not chosen:
+                scores[encoded("```")[0]] = 5
+            assert guard.choose(scores) == token
+            guard.selected.append(token)
+            chosen.append(token)
+        assert guard.finish(chosen) == (raw, True, True)
+        assert guard.forced == len(chosen) - 1
+    g = ExtractionGuard(vocab, fake_doc(), 12, [eos])
+    g.state = g.state.feed(b'{"M":[')
+    scores = np.full(151936, -np.inf)
+    scores[encoded('"')[0]] = 90
+    scores[encoded("{")[0]] = 2
+    assert g.choose(scores) == encoded("{")[0]

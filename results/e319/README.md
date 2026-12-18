@@ -5,3 +5,5 @@
 **Escenario F.** Una generación real en A100, cero extracciones válidas y cero pares de logits. Se detuvo la ejecución sin reintentos. La respuesta se recuperó y se autenticó en CPU. El fallo de formato impidió evaluar la discriminación. [Diagnóstico y decisión](reports/execution_report.md) · [Colab E2 utilizado](../../colab/E2_GENERALIZATION.ipynb).
 
 Las [mediciones](tables/cpu.csv) usan los originales bajo custodia y la revisión congelada de Qwen. El entorno de validación de E3.18 se mantiene separado del verificador nativo de Transformers. El programa panel19.py requiere los cinco originales y la caché de archivos oficiales verificados. No se distribuyen esos materiales.
+
+**Corrección posterior a la parada.** Se incorporó generación restringida solo para el extractor. [Comprobaciones en CPU](reports/execution_report.md#corrección-posterior-a-la-parada--solo-cpu). La clasificación binaria sigue usando un forward independiente. No se repitió la solicitud fallida.
