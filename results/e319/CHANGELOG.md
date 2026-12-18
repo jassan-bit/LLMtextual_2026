@@ -15,3 +15,7 @@ Se simplificó el extractor a identificadores de oración. Se conserva el [regis
 ## Parada previa a la primera extracción con identificadores
 
 Se documentó el fallo de verificación remota y se añadió el diagnóstico HTTP al Colab existente. Sin cambios en P3, selección, límites, clasificación o política de parada.
+
+## Piloto completado
+
+Se verificaron 25 pares de logits en CPU tras completar las 30 solicitudes. Los informes recogen las decisiones agregadas, las discrepancias con las citas y el consumo acumulado. Comparación humana pendiente.

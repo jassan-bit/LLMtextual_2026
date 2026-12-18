@@ -17,3 +17,9 @@ El contador conservador llegó a 301,2 segundos, incluyendo el margen de conexi�
 ## Intento con identificadores
 
 Se reservaron 2 unidades para el consumo anterior. La A100 indicó 9,59 unidades/h. El primer control que observó la desconexión llegó a los 101 segundos desde la solicitud de conexión, equivalentes a unas 0,27 unidades a tarifa constante. El contador conservador de 242,4 segundos ya incluye 180 de margen. A 10 unidades/h, el acumulado de control fue 2 + 242,4 × 10 / 3.600 = 2,6733 unidades. La comprobación posterior en CPU ocupó unos 49 segundos a 0,08 unidades/h, aproximadamente 0,0011 adicionales. Total de planificación aproximado de 2,675 sobre 7. El saldo visible siguió en 390,03 y la tarifa al cierre fue cero. La facturación definitiva sigue pendiente de conciliación.
+
+## Cuarto intento completado
+
+Se redondeó el consumo anterior a 2,70 unidades. El contador conservador de GPU sumó 367,6 segundos, incluidos 180 segundos de margen, a 10 unidades/h. El control acumulado quedó en 3,7211 unidades. Con unos 40 segundos de auditoría en CPU a 0,08 unidades/h, la estimación conservadora acumulada es 3,722 sobre 7.
+
+El intervalo observado hasta confirmar la desconexión de A100 fue de unos 214 segundos a 9,59 unidades/h (aproximadamente 0,57 unidades). El saldo visible cambió de 390,03 a 389,52. El descenso observado y la estimación por tiempo son medidas alternativas. No se suman. El panel final indicó tarifa cero y ninguna conexión. La liquidación definitiva corresponde a Colab.

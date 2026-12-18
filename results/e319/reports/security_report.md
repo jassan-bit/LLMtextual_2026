@@ -15,3 +15,7 @@ El nuevo espacio de registros conservó intacta la ejecución previa. Se comprob
 ## Comprobación tras cargar los pesos
 
 Se bloqueó el inicio por una respuesta HTTP inesperada al consultar los metadatos del repositorio. La revisión posterior del árbol privado confirmó que no se añadió ningún evento para este intento. Los dos intentos anteriores siguen separados. El diagnóstico solo registra el estado HTTP, si se indicó cuota agotada y si existe una instrucción de espera. Omite cuerpos, URL, valores de cabeceras y credenciales.
+
+## Cierre del piloto completado
+
+Los 60 eventos cifrados de las 30 solicitudes se conservaron en el repositorio privado. La auditoría posterior en CPU verificó la cadena completa, su huella final y la coincidencia de las decisiones con los logits. El informe público contiene agregados. Se retiraron las celdas temporales y se verificó la desconexión. Las etiquetas humanas individuales permanecieron fuera de Colab.

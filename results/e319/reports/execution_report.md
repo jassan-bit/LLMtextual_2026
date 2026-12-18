@@ -1,4 +1,30 @@
-# E3.19 · Detención técnica del piloto
+# E3.19 · Piloto completado el 18 de diciembre de 2026
+
+Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. Falta contrastar las decisiones con la referencia humana para identificar errores.
+
+| Citas del extractor | Presencia | Ausencia | Total |
+| --- | ---: | ---: | ---: |
+| Con cita | 15 | 1 | 16 |
+| Sin cita | 6 | 3 | 9 |
+| Total | 21 | 4 | 25 |
+
+La tasa positiva fue del 84 %. Las seis positivas sin cita se conservaron y quedaron señaladas para revisión según la regla predefinida. Una posición con cita recibió una decisión negativa. Revisar estos siete desacuerdos junto con las otras 18 posiciones permite evaluar si se omitieron citas pertinentes, se eligieron fragmentos irrelevantes o falló la clasificación. La presencia de una cita por sí sola no valida la evidencia.
+
+## Cuarto intento y auditoría
+
+Se usó el [Colab existente](https://github.com/jassan-bit/LLMtextual_2026/blob/9134b88e491393e6075729c4c2638f642eb23596/colab/E2_GENERALIZATION.ipynb) con autorización temporal para una ejecución, sin cambiar el umbral, los pesos, los cinco documentos ni el límite de generación. En A100 de 40 GB y BF16 se completaron las 30 solicitudes lógicas sin reintentos y se verificaron las etapas 6, 18 y 30. Hubo 174 evaluaciones del modelo, 149 tokens generados por las cinco extracciones (17 a 33 por documento) y 25 evaluaciones directas de la distribución del token siguiente. La entrada sumó 30.143 tokens, 852 más que los 5.161 + 24.130 de la base sin citas.
+
+Se releyeron 60 eventos cifrados en CPU desde el último commit privado. Se verificaron secuencia, autenticación, huella final, cinco documentos distintos, orden M/C/L/R/U, un paso por clasificación y etiquetas A y B (32 y 33). En los 25 casos, la diferencia de logits B menos A reprodujo el margen y la sigmoide reprodujo q con error absoluto inferior a 10⁻¹². La regla q ≥ 0,5 asignó el único empate a presencia.
+
+| Magnitud | Media | Mediana |
+| --- | ---: | ---: |
+| Margen | 0,935 | 1,25 |
+| q condicional entre A y B | 0,691758 | 0,777300 |
+| Masa conjunta de A y B | 0,978691 | 0,989101 |
+
+Hubo 18 márgenes distintos y dos posiciones en el intervalo cerrado de q entre 0,4 y 0,6. La variación de las puntuaciones no demuestra discriminación. Tampoco se ha establecido calibración. Falta emparejar las 25 posiciones con las etiquetas individuales autenticadas en el equipo del investigador. No se ajustó el umbral ni se estimaron métricas supervisadas o generalización.
+
+## Historial de intentos anteriores
 
 18 de diciembre de 2026. Escenario F del protocolo. Se ejecutó una única solicitud de extracción y se detuvo la sesión antes de la primera clasificación binaria. Cero reintentos. No se modificaron P3, el extractor, las etiquetas ni la selección. Los datos individuales y el texto original de la respuesta permanecen fuera del repositorio público.
 

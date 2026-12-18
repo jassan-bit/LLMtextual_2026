@@ -2,7 +2,7 @@
 
 ## E3.19 · Piloto de Qwen
 
-El primer intento falló por formato. En el segundo, el extractor restringido alcanzó el límite de 1.536 tokens antes de cerrar el JSON. Se conservaron los registros cifrados y se desconectó la GPU. Ningún intento llegó a la clasificación binaria.
+Qwen2.5-1.5B-Instruct completó 5 extracciones y 25 decisiones binarias con P3. La auditoría en CPU confirmó los 25 pares de logits. Hubo 21 decisiones positivas y 4 negativas. Seis positivas carecían de cita del extractor. P3 también recibió el texto completo. Falta contrastar las decisiones con la referencia humana para identificar errores.
 
 [Registro y estado](results/e319/README.md) · [Protocolo](results/e319/protocol/registry.md) · [Capítulo](jbook/e319.md)
 
