@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: validacion_tiempo_btc
     - file: contraste_gdelt_btc
     - file: cobertura_btc_var
     - file: var_btc_cpu
