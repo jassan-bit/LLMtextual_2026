@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: m0_m1_mc
     - file: mediacloud_btc
     - file: validacion_tiempo_btc
     - file: contraste_gdelt_btc
