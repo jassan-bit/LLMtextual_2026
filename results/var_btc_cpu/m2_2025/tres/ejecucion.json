@@ -1,0 +1,50 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "bloques": [
+    14,
+    7,
+    28
+  ],
+  "replicas": 5000,
+  "semilla": 20261218,
+  "fechas": 717,
+  "inicio": "2025-01-01",
+  "fin": "2026-12-18",
+  "modelos": {
+    "M2-LL": {
+      "modelo": "meta-llama/Llama-3.2-1B-Instruct",
+      "revision": "9213176726f574b556790deb65791e0c5aa438b6",
+      "torch": "2.8.0+cpu",
+      "transformers": "4.57.3",
+      "forma": [
+        11053,
+        2048
+      ],
+      "error_norma": 1.1920928955078125e-07,
+      "sha256_matriz": "092aa9899bfec8490eaa5a2dbba80f763b1d076ba54b8c99b25e97dd6b0fdf72"
+    },
+    "M2-LG": {
+      "modelo": "google/gemma-2-2b-it",
+      "revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+      "torch": "2.8.0+cpu",
+      "transformers": "4.57.3",
+      "forma": [
+        11053,
+        2304
+      ],
+      "error_norma": 1.7881393432617188e-07,
+      "sha256_matriz": "d1799075c97163d6105451841c30e18fee2c6b6bebc71e384984e37076369d12"
+    }
+  },
+  "sha256": {
+    "metricas.csv": "a360428733595426f24825299fae15b373ae7fb28d872204b2c16f6396913b6a",
+    "contrastes.csv": "7578e8568c2351c964fbf2d6228f252ae1fa90660e222d8f55ff8944584d6297",
+    "privado_tres.npz": "743804c31157a4a28bfeea4eca8d54f5656dd71e0cba51f57556ec67fe371308",
+    "M2-LL.csv": "452e54e0981b30932cdb6c8ba02cafe1142a079df674b021cdd364f447724d2a",
+    "M2-LG.csv": "f603b6bcbb469c52dda66e3964d823b4801d22a7e5d871c091ef5b0f8790f3b9"
+  }
+}
