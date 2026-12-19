@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Dos canales financieros diarios · Piloto semántico
+
+[Informe y limitaciones](jbook/canales_diarios.md) · [Código, agregados y figura](results/var_btc_cpu/m2_2025/canales/README.md)
+
+Llama y Gemma permiten reconstruir la señal histórica y la media libre. Dar el mismo peso a ambos canales no muestra una ventaja consistente frente a la media libre. No se estimó el VaR.
+
 ## Geometría y dirección financiera · 19 de diciembre de 2026
 
 [Informe de la auditoría](jbook/auditoria_geometrica.md) · [Código, 14 tablas y 12 figuras](results/var_btc_cpu/m2_2025/geo/README.md)
