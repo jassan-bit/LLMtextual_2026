@@ -1,0 +1,7 @@
+metodo,a,b,pearson
+iniciales,7,30,0.879053849
+iniciales,30,90,0.9172872171
+iniciales,7,90,0.8092717657
+tfidf,7,30,0.778410051
+tfidf,30,90,0.763627293
+tfidf,7,90,0.6236648222
