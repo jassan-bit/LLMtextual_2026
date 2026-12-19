@@ -1,0 +1,12 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "sha256": "e24a170c32c8cdcf26d2e161455b8823b0ceca6a061004028f29b694b0d43a41",
+  "error_sim": 0.0,
+  "error_recursion": 1.3322676295501878e-14,
+  "soluciones_as": 480,
+  "controles_sim": 480,
+  "semilla": 20261218,
+  "replicas": 5000
+}
