@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: presion_textual
     - file: viabilidad_adversa
     - file: novedad_adversa
     - file: novedad_balance
