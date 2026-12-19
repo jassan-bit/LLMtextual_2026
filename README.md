@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Calibración en muestras pequeñas y excesos del VaR
+
+[Resultados e interpretación](jbook/muestra_evt.md) · [Código, figuras y tablas](results/var_btc_cpu/m2_2025/muestra_evt/README.md)
+
+La simulación distingue la prueba con cuatro rezagos de la prueba que incluye el pronóstico. En la base asimétrica, retirar el mayor exceso de 2025 reduce la media relativa un 22,32 %. No se ajustó una nueva arquitectura.
+
 ## CAViaR adaptativo, calibración dinámica y valores extremos
 
 [Revisión y decisión metodológica](jbook/revision_calibracion_evt.md) · [Matriz de 16 fuentes y BibTeX](results/var_btc_cpu/m2_2025/revision_calibracion_evt/README.md)

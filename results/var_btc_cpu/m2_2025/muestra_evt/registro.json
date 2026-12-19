@@ -1,0 +1,38 @@
+{
+  "fecha": "2026-12-19",
+  "base": "2d714afb4a6b8ce309f369e46b6b042e4600835a",
+  "equipo": "CPU",
+  "python": "3.12.16",
+  "versiones": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0"
+  },
+  "replicas": 100000,
+  "semillas": [
+    "100*periodo+100*alfa",
+    "880000+100*n+k",
+    "63000+i"
+  ],
+  "sha256": {
+    "archivados.csv": "cb3d8cb7acfbe62737ba8f7962c14afd748c666b7053aba497f4be831791f1ed",
+    "control.py": "67da6dec0125ed452ecc5c5585337ee015f4c2715daabd22b7502aded2644bd4",
+    "envolvente.csv": "e48400db4d5a663bffbc8fbf17e47aefe19e82166389454436f8a02e3368660d",
+    "excesos.csv": "ab249593df57ae1483812fddacd46144b6375a4ad85819966b693e7d1f2e50bb",
+    "excesos.py": "a8f8c3a82a08071fd86c9c50c5a9b1685b9ef0b8087a447f85f7514ab6ad59d5",
+    "figuras.py": "b52493242f8b8f592af20ad5f9abc33f0713704f602d13c1aa6ad534b40ed619",
+    "ilustracion.csv": "b2f613e973e2503e5f8820f8b080e0d6ba55e3304126c83fda57f089b9e64445",
+    "influencia.csv": "5ea25d8f91f4c51d0d856c96df6e6704dc1e23208b6e7fd28468c185bb916a44",
+    "influencia.pdf": "ad9c3ecd5db15cadda26cc6521fcd28f125b1fa92d7a4f0184f50313564c2dc0",
+    "influencia.svg": "204e45f755c89e3bde43bf291a2d1f5ad4e58993a4e3819b1b1432726a48fe09",
+    "monte.py": "9fa230982eaf7af1463ddf9c17fe198dd771f99b7303861c123e8668efa01833",
+    "multiplicidad.csv": "b18ee959a19f2799141d03bcfa65e74ad026d2bf10dc60983ab524e528defca0",
+    "nula.csv": "68650fb8c99a069b15105aec2f384eeffa34f96baa357e4931893f87466f1219",
+    "permutaciones.csv": "f685bb3d46b95e0e3c2091bc1f16db0db5beae568007c9bbb3aa3f8bb89baf5f",
+    "pruebas.csv": "fc12dcafdb47ea5e486580ce989ede81a1120ade4aa2a1c7d8d15fb30f4df0b7",
+    "tamano.pdf": "f794f67f5267d764a243799e165abc159c32c88ec3626a4a233cbf7cc4ad181b",
+    "tamano.svg": "ad781b827cc3209c53f1c90f1d2bae6105abb97eb74c01ad1e673adb3104f370",
+    "trimestres.csv": "5186387e4235dcfadfb443de78ea33cf040428b0de587855fadd519b82ec1634"
+  }
+}
