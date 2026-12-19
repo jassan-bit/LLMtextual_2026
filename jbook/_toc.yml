@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: pca_fpqr
     - file: incertidumbre_fpqr
     - file: fpqr_formato
     - file: cobertura_eventos
