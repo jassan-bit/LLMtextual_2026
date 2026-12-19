@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: novedad_balance
     - file: piloto_novedad
     - file: novedad_semantica
     - file: pca_fpqr
