@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: viabilidad_pqr
     - file: reduccion_cuantil
     - file: controles_m2
     - file: caviar_conjunto
