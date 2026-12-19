@@ -1,0 +1,7 @@
+periodo,metodo,VP_modal,FP_modal,max_VP_con_FP_no_mayor,min_FP_con_VP_mayor,max_VP_con_precision_no_menor
+total,Q,22,9,21,11,21
+total,T,22,9,18,14,15
+2025,Q,9,4,13,0,17
+2025,T,9,4,8,6,8
+2026,Q,13,5,9,13,6
+2026,T,13,5,8,24,7
