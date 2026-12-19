@@ -1,0 +1,8 @@
+metodo,medida,top1_16,victorias_112,empates_112,tasa,rango_medio
+TFIDF,lexico,11,106,0,0.9464285714,1.375
+original,vector,7,84,0,0.75,2.75
+original,PC1,2,63,0,0.5625,4.0625
+iniciales,vector,7,85,0,0.7589285714,2.6875
+iniciales,PC1,3,71,0,0.6339285714,3.5625
+tres,vector,7,85,0,0.7589285714,2.6875
+tres,PC1,5,86,0,0.7678571429,2.625

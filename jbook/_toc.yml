@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: cobertura_eventos
     - file: formato_editorial
     - file: eventos_entre_medios
     - file: dependencia_editorial
