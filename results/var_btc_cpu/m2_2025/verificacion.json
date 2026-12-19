@@ -1,0 +1,17 @@
+{
+  "n_predictions": 6570,
+  "n_fits": 216,
+  "min_converged": 3,
+  "corr_Q_S_active": -0.5145678128158854,
+  "source_empty": 0.7339987380696359,
+  "sha256": {
+    "factor_2025": "8f1e75466c4c0ffaec4c808e9e3463ce519a2115350540f472dc7c77c768ad57",
+    "pronosticos": "dd8535fde0a3f85fe363877fe465235ab4ed72ff7f05f3b13c4d1f51d28bd763",
+    "perdidas": "9244a53e8b1b656b8d23fab456c10e042857ca94875799e489656840b3d313b1",
+    "comparaciones": "3bd2d49c779744cf5682e23b8910667282a68ff71f562a3e8be65268905e9ea3",
+    "periodos": "1e66b1fce9615263d4ca723965e3456813bcf63a4be42a7d9e04bfcfa95a2118",
+    "ordenadas": "a5ecd275b3842fd135a35f3bb98ba9651c5907c45daffb12a36d86fafeb95ff9",
+    "ajustes": "2ba190d1f4e94db429a1d5d65d778cb15fc37ddb6304fda5c774dadf72d4c36e",
+    "metricas": "3a955adbeb6af7127dfd1ffc73dd14d052925dfc5ae85b7416243ea54047cfda"
+  }
+}

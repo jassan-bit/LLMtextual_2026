@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: m2_btc
     - file: validacion_mean_pca
     - file: piloto_embeddings_m2
     - file: representaciones_m2
