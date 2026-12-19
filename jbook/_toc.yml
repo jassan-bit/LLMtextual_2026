@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: validacion_mean_pca
     - file: piloto_embeddings_m2
     - file: representaciones_m2
     - file: diagnostico_contextual

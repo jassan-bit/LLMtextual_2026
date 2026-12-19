@@ -1,0 +1,14 @@
+{
+  "recovered": 64,
+  "ratio": 0.007913289029001944,
+  "max_padding": 1.5562494507515012e-06,
+  "newsbtc_to_yahoo": 34,
+  "yahoo_to_newsbtc": 35,
+  "permutation": 0.001,
+  "passed": true,
+  "seconds_validation": 40.262194993003504,
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "cpu",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.3"
+}
