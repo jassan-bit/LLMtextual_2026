@@ -1,0 +1,8 @@
+{
+  "direccion": true,
+  "episodios": true,
+  "fuentes": false,
+  "temporal": false,
+  "diccionario": true,
+  "avanzar": false
+}
