@@ -1,0 +1,5 @@
+modelo,coeficientes,desigualdades,holgura_minima
+M2-L,12,20,0.4
+M2-LQ,14,36,0.4
+M2-LL,14,36,0.4
+M2-LG,14,36,0.4

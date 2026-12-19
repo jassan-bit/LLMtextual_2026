@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: viabilidad_asx
     - file: revision_caviar
     - file: dq99
     - file: tres_llm
