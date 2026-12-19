@@ -1,0 +1,16 @@
+regla,periodo,titulares,positivos,dias_activos,dias_positivos
+regla,2024,2077,2,250,2
+regla,2025,3845,6,364,6
+regla,2026,3986,21,242,16
+regla,aplicacion,7831,27,606,22
+regla,total,9908,29,856,24
+estricto,2024,2077,1,250,1
+estricto,2025,3845,1,364,1
+estricto,2026,3986,16,242,10
+estricto,aplicacion,7831,17,606,11
+estricto,total,9908,18,856,12
+incluye_dudosos,2024,2077,2,250,2
+incluye_dudosos,2025,3845,10,364,10
+incluye_dudosos,2026,3986,30,242,22
+incluye_dudosos,aplicacion,7831,40,606,32
+incluye_dudosos,total,9908,42,856,34

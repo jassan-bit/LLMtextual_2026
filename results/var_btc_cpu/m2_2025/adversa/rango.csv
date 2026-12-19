@@ -1,0 +1,10 @@
+regla,cierre,dias,dias_A,rango_max_tres,dependencia_segura
+regla,2024-12-31,221,2,2,1
+regla,2025-12-31,585,8,3,0
+regla,2026-08-31,827,24,3,0
+estricto,2024-12-31,221,1,1,1
+estricto,2025-12-31,585,2,2,1
+estricto,2026-08-31,827,12,3,0
+incluye_dudosos,2024-12-31,221,2,2,1
+incluye_dudosos,2025-12-31,585,12,3,0
+incluye_dudosos,2026-08-31,827,34,3,0

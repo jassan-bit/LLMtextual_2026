@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: viabilidad_adversa
     - file: novedad_adversa
     - file: novedad_balance
     - file: piloto_novedad

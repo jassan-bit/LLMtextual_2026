@@ -1,0 +1,10 @@
+regla,medio,titulares,positivos,dias_positivos
+regla,bitcoin.com,998,7,6
+regla,newsbtc.com,5524,7,7
+regla,yahoo.com,3386,15,12
+estricto,bitcoin.com,998,4,4
+estricto,newsbtc.com,5524,1,1
+estricto,yahoo.com,3386,13,9
+incluye_dudosos,bitcoin.com,998,8,7
+incluye_dudosos,newsbtc.com,5524,7,7
+incluye_dudosos,yahoo.com,3386,27,22
