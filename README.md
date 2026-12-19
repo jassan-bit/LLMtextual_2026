@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Auditoría de la restricción de 0,10 y la calibración dinámica
+
+[Demostración y resultados](jbook/auditoria_limite.md) · [Código, tablas y figuras](results/var_btc_cpu/m2_2025/auditoria_limite/README.md)
+
+En las 352 fechas de 2026, cinco de seis excepciones al 99 % de AS_M2-L son inevitables con un ajuste limitado a ±10 %. Incluso la menor cota de DQ supera el umbral asintótico del 5 %. Se mantuvieron los pronósticos de CAViaR congelados.
+
 ## Corrección residual del VaR con nueve combinaciones
 
 [Informe de resultados](jbook/residual_pool.md) · [Código, figuras y tablas](results/var_btc_cpu/m2_2025/residual_pool/README.md)

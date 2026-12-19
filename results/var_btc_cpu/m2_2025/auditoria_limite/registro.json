@@ -1,0 +1,37 @@
+{
+  "fecha": "2026-12-19",
+  "base": "e80e8da9366cad69daaebcceeea714f7cd3a1e3d",
+  "equipo": "CPU",
+  "python": "3.12.16",
+  "versiones": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "CAViaR_reestimaciones": 0,
+  "LP_calibracion": 182,
+  "simulaciones_pares_por_n_k": 100000,
+  "sha256": {
+    "alcance.csv": "1e242982a08fe59a1b47a0e14e7a796ca981a83b639d996fc66214b7523dbd40",
+    "auditar.py": "dfd7888a0eb65048b5a7c933697f725e6275f5a5a542dc4abfe6907546c73842",
+    "base.csv": "26bf1ece8374697194bde9179c70774e94a2acc774ebfd973697a8b79216384a",
+    "base.py": "02576f520669019592a2c0f2c802032a0af3780562137133a2674a91476e97d2",
+    "dependencia.csv": "49c3a38e2556cfe582867fdcb68b432c1982fd89a954287c312552b76690c39c",
+    "envolvente.csv": "859db9dbfd9267815ee27a9300ace2ddd00069262a5f53e0ee5f7a12326e8eb3",
+    "envolvente.pdf": "20c35dc36acd9d6f324b0b819d2645cf0989285b2fd28be31d99fbcab24bdefe",
+    "envolvente.svg": "ce9ac654a26aa43610d21069aa1a50942bf7a1719a22ce1768d682739b43cdb8",
+    "figuras.py": "0540984cb3ded9503ec1cfd773b05780a880fe335f35eda60c3dc8253b687cde",
+    "individual.csv": "2bda7e9efdbafafd33e57bbc30b8d5b2037680b477f22851e1ce2a62edb1a7d0",
+    "limite.csv": "87ae5e36fd0c7e29b87499dadf5c8b1d9753c12065a412eba27437ab8f980de0",
+    "limite.pdf": "ab45516c4e489a195358c7bc4223c1889376b77ffc5efa616fb89708e9f20ba4",
+    "limite.svg": "486006d6ec75fc7b0315a1da85f050c4a602580797645ed98d16657a5f07e177",
+    "orden.csv": "3ce4529139191c34106282749743476d9c57a317eb28d71e3fb098bd35aa9fbc",
+    "pares.csv": "6ad26f14da8337c561e0e1a996b27a4b5fcc55cb7e04b5f3b52739b622fe0509",
+    "perfil.csv": "315f93e449bc50e4754f1226463ce9df09f83ce64f1279a2eae29ce4dc6fb1d1",
+    "separacion.pdf": "ccdf4cb0d23d39bf28e685570895ec181bb82d30d6964a3d84edb9837c861cbb",
+    "separacion.svg": "d4de005606d1541588cc55ca45b77bcf18cd9da7848fdd1344e3c43daa83c551",
+    "verificar.py": "4e63ae05c886d7f6c4391ac77d440f47d928a6babc2c59238925d51a875d03aa",
+    "vertice99.csv": "fd293098bb99c1a6a8efa810836536d43243da2c4ca0ac22dc691cbeb6d8bdb4"
+  }
+}

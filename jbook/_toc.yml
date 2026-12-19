@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: auditoria_limite
     - file: residual_pool
     - file: viabilidad_pool
     - file: canales_diarios
