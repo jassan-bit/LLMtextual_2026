@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## CAViaR adaptativo, calibración dinámica y valores extremos
+
+[Revisión y decisión metodológica](jbook/revision_calibracion_evt.md) · [Matriz de 16 fuentes y BibTeX](results/var_btc_cpu/m2_2025/revision_calibracion_evt/README.md)
+
+La comparación directa identificada en Bitcoin evalúa CAViaR–EVT al 95 % y al 97,5 %. El capítulo distingue qué puede contrastarse al 99 % con los pronósticos archivados. No se reestimaron modelos.
+
 ## Auditoría de la restricción de 0,10 y la calibración dinámica
 
 [Demostración y resultados](jbook/auditoria_limite.md) · [Código, tablas y figuras](results/var_btc_cpu/m2_2025/auditoria_limite/README.md)
