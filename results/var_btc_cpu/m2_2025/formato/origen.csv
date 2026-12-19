@@ -1,0 +1,16 @@
+metodo,medios,n,aciertos,fraccion,razon_desv_B_A
+original,bitcoin-newsbtc,16,15,0.9375,0.71554568133
+original,bitcoin-yahoo,38,28,0.73684210526,4.881311054
+original,newsbtc-yahoo,26,21,0.80769230769,5.6671637167
+iniciales,bitcoin-newsbtc,16,13,0.8125,0.96226392498
+iniciales,bitcoin-yahoo,38,27,0.71052631579,1.076682546
+iniciales,newsbtc-yahoo,26,17,0.65384615385,1.042854239
+sin_numericas,bitcoin-newsbtc,16,14,0.875,0.924081927
+sin_numericas,bitcoin-yahoo,38,31,0.81578947368,1.1205911263
+sin_numericas,newsbtc-yahoo,26,13,0.5,1.0302683671
+completo,bitcoin-newsbtc,16,14,0.875,0.9364418924
+completo,bitcoin-yahoo,38,26,0.68421052632,1.6166815223
+completo,newsbtc-yahoo,26,17,0.65384615385,1.3728335924
+completo_balance,bitcoin-newsbtc,16,14,0.875,0.84034393957
+completo_balance,bitcoin-yahoo,38,26,0.68421052632,1.5419513193
+completo_balance,newsbtc-yahoo,26,17,0.65384615385,1.680205041
