@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: identificacion_m2_lq
     - file: regimen_volatilidad
     - file: caviar_exploratorio
     - file: controles_transicion
