@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Geometría y dirección financiera · 19 de diciembre de 2026
+
+[Informe de la auditoría](jbook/auditoria_geometrica.md) · [Código, 14 tablas y 12 figuras](results/var_btc_cpu/m2_2025/geo/README.md)
+
+La proyección escalar conserva menos del 2 % de la varianza corregida de Llama y Gemma en 2024. Mantiene parte de la dirección financiera. La señal diaria también se atenúa al promediar ceros. Para Qwen se verificó la serie diaria. Queda pendiente recuperar la matriz por titular. Esta auditoría no estima ganancias de VaR.
+
 ## E3.19 · Piloto de Qwen
 
 **Comparación pareada del extractor.** El cambio redujo los falsos positivos de 12 a 11 y los verdaderos positivos de 9 a 7. La exactitud bajó del 52 % al 48 %. Se conserva el extractor original como referencia. El resultado corresponde a los mismos cinco documentos y no estima generalización.

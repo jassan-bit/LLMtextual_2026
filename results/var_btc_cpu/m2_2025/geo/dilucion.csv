@@ -1,0 +1,9 @@
+modelo,grupo,n,pasa_filtro,menor_magnitud,signo_opuesto
+Llama,D,42,5,5,2
+Llama,B,12,9,9,2
+Llama,U,34,4,3,1
+Llama,A,28,13,12,5
+Gemma,D,42,5,5,1
+Gemma,B,12,9,8,3
+Gemma,U,34,4,4,1
+Gemma,A,28,13,13,3
