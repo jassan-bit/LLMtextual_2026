@@ -1,0 +1,13 @@
+{
+  "n": 1145,
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "seconds": 126.18902212200192,
+  "device": "cpu",
+  "dtype": "torch.bfloat16",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.3",
+  "batch": 32,
+  "threads": 5,
+  "sha256": "8373b700aa398bc98c00f08357a36871be57268f3ad3a2221b59216844a523f3",
+  "design": "8b34fffe2f2d02565880e1f0ac942d0c883638273ccff895e099c942ad83f5ca"
+}
