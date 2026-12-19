@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: protocolo_var_2027
     - file: replica_abstencion
     - file: abstencion_temporal
     - file: horizonte_presion

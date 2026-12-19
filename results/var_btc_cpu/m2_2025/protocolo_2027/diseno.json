@@ -1,0 +1,102 @@
+{
+  "base": "5520b731b715c80da957b156f27a10d61986aaf2",
+  "fecha_cierre": "2026-12-18",
+  "estado": "congelado_sin_activar",
+  "desarrollo": [
+    "2024-04-23",
+    "2026-08-31"
+  ],
+  "transicion": [
+    "2026-09-01",
+    "2026-12-31"
+  ],
+  "reserva": [
+    "2027-01-01",
+    "2027-12-31"
+  ],
+  "cierre_tecnico_exclusivo": "2026-12-31T00:00:00Z",
+  "primera_lectura_desde": "2028-01-01T00:00:00Z",
+  "instrumento": "BTCUSDT",
+  "horizonte_dias": 1,
+  "modelos": {
+    "M0": [],
+    "M1": [
+      "logn"
+    ],
+    "M1-D": [
+      "logn",
+      "D"
+    ],
+    "M2-L": [
+      "logn",
+      "D",
+      "L"
+    ],
+    "M2-Q": [
+      "logn",
+      "D",
+      "Q"
+    ],
+    "M2-C": [
+      "logn",
+      "D",
+      "C"
+    ]
+  },
+  "primaria": {
+    "base": "M2-L",
+    "candidato": "M2-Q",
+    "alfa": 0.05,
+    "ganancia_minima_pct": 1,
+    "limite_inferior_95_mayor_que": 0
+  },
+  "secundaria": 0.01,
+  "rejilla": [
+    0,
+    0.5,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "bloque": 14,
+  "sensibilidad": [
+    7,
+    28
+  ],
+  "replicas": 5000,
+  "semilla": 20261218,
+  "fuentes": [
+    19027,
+    294531,
+    297880,
+    726893,
+    792636,
+    793983,
+    1183304,
+    1207118,
+    1291418,
+    1912653
+  ],
+  "revision_qwen": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "objetivos_minimos": 365,
+  "git_blobs": {
+    "protocol/risk_lexicon.csv": "4b4d406eb3dfd62608fec30c34a914cc69f16f01",
+    "results/var_btc_cpu/piloto.py": "d7f7d02130e42c1dab23a65b124fa9713713635b",
+    "results/var_btc_cpu/m0_m1_mc.py": "0885d1be876e5b971d55cd9906facf8a7d33fb71",
+    "results/var_btc_cpu/gdelt/gal_btc.py": "cc45aefcf9940c7bf9dee667b66cd4c8cb9eb3b9",
+    "results/var_btc_cpu/gdelt/validar_tiempo.py": "be9aaeaaa3f35ac4c1ef25376f676aed2721fb9c",
+    "results/var_btc_cpu/m2_preparacion/representaciones/pooling.py": "743dbef744fc20f3139d30604051881f45d58da3",
+    "results/var_btc_cpu/m2_2025/conjunto/conjunto.py": "43b98deeb46a4f2d84f014ecb66cc6bc7745899f",
+    "results/var_btc_cpu/m2_2025/conjunto/seleccion26.py": "c2774cbc1c5cc25cdff7a5a710c24f905936f6e5",
+    "results/var_btc_cpu/m2_2025/conjunto/extraer26.py": "c842ea602b68c8c17bcc2985f054b67dde9fa741",
+    "results/var_btc_cpu/m2_2025/horizonte/piloto.py": "ce70524f8bbf3a73546812911468cd8a9cc87d46",
+    "results/var_btc_cpu/m2_2025/presion/diseno.py": "e3fc9fbaf2677fdf02e6f2d68db141a847264a36",
+    "results/var_btc_cpu/m2_2025/presion/piloto.py": "0ae6d139849ecb7cd89a160dff1407a9e1ff8a50",
+    "results/var_btc_cpu/m2_2025/adversa/datos.py": "6a3c6005faf7a9619c33c1b3de3bd0620bd37c3d",
+    "results/var_btc_cpu/m2_2025/formato/analisis.py": "03682d5601425529f4ac138703214eb98504fb0b",
+    "results/var_btc_cpu/m2_2025/novedad_balance/evaluar.py": "dca406ad2706781b3afccfeaae249194f7af0898",
+    "results/var_btc_cpu/m2_2025/abstencion/piloto.py": "a10e31e2dbf7e3518d4abf3ad75a2564f27bcb9a",
+    "results/var_btc_cpu/m2_2025/replica_abstencion/evaluar.py": "56d26f719fe89ec3d59066dfd341dfd4b3934fca",
+    "results/var_btc_cpu/m2_2025/adversa/reserva.md": "8b7b9fa96cd511353561b2ae34ad4dc96293f351"
+  }
+}
