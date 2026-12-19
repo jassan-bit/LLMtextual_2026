@@ -1,0 +1,12 @@
+# Diagnóstico de dependencia editorial previo a la reducción
+
+Fijado antes de estimar las transformaciones. Es exploratorio porque 2025 y enero–agosto de 2026 ya se examinaron. No se consulta la rentabilidad. Se conservan la normalización previa por titular, el día de disponibilidad y la separación temporal del artículo.
+
+## Diseño
+
+- Estimar en las 250 fechas activas del bloque inicial y congelar todos los parámetros antes de aplicar a los dos bloques siguientes. Usar los 9908 vectores existentes. Sin inferencia, fPQR ni CAViaR.
+- Comparar la media simple, la corrección original tras PC1 por cuota de NewsBTC y una sensibilidad posterior con dos cuotas. Antes de PCA evaluar el centrado por medio, la residualización por medio con efectos fijos de fecha y la media equiponderada de medios presentes. Añadir ambas correcciones previas con equiponderación como sensibilidades.
+- Una regresión por indicadores de medio sin otros controles reproduce el centrado. Para distinguir la segunda alternativa estimar el efecto del medio usando contrastes entre titulares del mismo día de entrenamiento. Descontar solo la parte de medio, sin descontar el día en la aplicación. Evitar normalizar de nuevo tras el ajuste. Comparar también la corrección antes y después cuando la proyección es lineal y se mantiene fija.
+- Para cada método retirar un medio de los datos de aplicación, manteniendo fija su transformación de entrenamiento y su dirección. Recalcular la media y las proporciones restantes. Contar fechas perdidas. Elegir como prueba principal las fechas en que el medio estaba y queda otro disponible. Informar además todas las fechas comunes y separar 2025 y 2026. En cada caso, medir similitud de vectores diarios centrados, correlación de PC1 y concordancia de Lin para detectar cambios de escala o nivel.
+- Umbral operativo exploratorio de 0,80 para correlación y concordancia de la señal ante cada exclusión evaluable en cada periodo. Exigir también 0,80 en similitud vectorial centrada para defender estabilidad de los vectores originales corregidos. En las correcciones posteriores la matriz previa a PC1 permanece intacta. No imputar como éxito la falta de un medio. No son pruebas de significancia.
+- Medir por separado la relación de la señal con las participaciones por fuente y la estabilidad de sus varianzas. Examinar el acuerdo entre medios distintos comparando cada par en fechas comunes, sin solapamiento de titulares. Distinguir una reducción de asociación editorial de la conservación de información común. No elegir por desempeño financiero.
