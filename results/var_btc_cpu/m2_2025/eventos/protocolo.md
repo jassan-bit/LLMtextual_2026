@@ -1,0 +1,9 @@
+# Protocolo de emparejamiento entre fuentes
+
+Exploratorio. Se revisaron los candidatos antes de medir los embeddings de los pares. Se conocen los resultados previos por medio. Se conserva el calendario del estudio editorial y se usan solo los bloques de aplicación para buscar coincidencias.
+
+- Seleccionar vecinos recíprocos por coseno TF-IDF de titulares de medios distintos publicados el mismo día UTC. Vocabulario e IDF de 2024, mínimo 0,32 y dos términos compartidos tras filtrar palabras comunes. Ver pares.py.
+- De 126 candidatos, la revisión del asistente retuvo 80 pares con un hecho, declaración, anuncio o movimiento específico compatible en ambos titulares. Admitir encuadres diferentes del mismo hecho. Excluir mera temática, versiones ambiguas y contradicciones sustanciales. Sin confirmación humana ni de texto completo. Huella SHA-256 de la selección privada 1c02dafa85e728e9efcc8754dfbcbcbd06b7d661cdc48ccdb765aa6dd303a62f.
+- Comparar contra el vecino léxico más próximo por debajo del umbral del otro medio, mismo día, sustituyendo cada extremo por separado cuando haya alternativa y promediando controles por par. Pueden existir coincidencias no detectadas. Repetir en todos los candidatos y en el subconjunto revisado con coseno léxico inferior a 0,50.
+- Medida principal de proximidad entre titulares, coseno tras restar la media diaria de entrenamiento promediada entre días. Reportar también coseno original, ajustes por fuente previamente estimados, diferencias absolutas y concordancia en PC1 original. Examinar si se puede distinguir el origen de los dos titulares de cada par a partir de la diferencia media de otros días, excluyendo el mes completo de publicación. Es diagnóstico retrospectivo.
+- Describir el contraste con remuestreo por fechas de publicación, 5.000 réplicas, sin asumir independencia de pares de una misma fecha. Sin retornos, inferencias nuevas, Colab, fPQR o CAViaR. Publicar solo código y agregados.
