@@ -1,0 +1,9 @@
+{
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "soluciones": 120,
+  "error_recursion": 9.769962616701378e-15,
+  "sha256": "c06c7d8a8ec8d796416bb561cc2759565e0418b58ef48f184682de90df99774c"
+}
