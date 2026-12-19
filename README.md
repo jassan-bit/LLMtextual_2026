@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Corrección residual del VaR con nueve combinaciones
+
+[Informe de resultados](jbook/residual_pool.md) · [Código, figuras y tablas](results/var_btc_cpu/m2_2025/residual_pool/README.md)
+
+Sobre 352 fechas, los doce contrastes principales de Llama y Gemma frente a TF-IDF incluyen cero en sus intervalos del 95 %. Las nueve variantes presentan problemas de calibración dinámica al 99 %. Evaluación histórica exploratoria con reserva de 2027 intacta.
+
 ## Viabilidad de la agregación diaria · 365 días de calibración
 
 [Auditoría matemática y estadística](jbook/viabilidad_pool.md) · [Código, tablas y figuras](results/var_btc_cpu/m2_2025/viabilidad_pool/README.md)

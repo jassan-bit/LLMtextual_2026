@@ -1,0 +1,35 @@
+{
+  "fecha": "2026-12-19",
+  "base": "aa6f8accbf9d96087ba823a35564d03f2a91ea07",
+  "cpu": true,
+  "python": "3.12.16",
+  "versiones": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "calibracion": 365,
+  "evaluacion": 352,
+  "replicas": 5000,
+  "semilla": 20261218,
+  "bloques": [
+    14,
+    7,
+    28
+  ],
+  "sha256": {
+    "calibracion.csv": "91d0dc2d47bb97cd075a987b0ea67e5693ade405be8bef68828ed623a9a7dc08",
+    "contraste.pdf": "7dbf0c5c7201bacc1ba603746eff8d0b44813afee69c42d12bb7f2238d39c842",
+    "contraste.svg": "c5c7ebb5d5ce3b98da8f3fb82c7e89fc3702d3819e4f619e0a63c0536955ebe1",
+    "contrastes.csv": "ce189f8371454253cc8b54fd137671ecc1a761bb0cbcac79b6e05332206ef28e",
+    "dualidad.csv": "41e132386c1074e10555eda99d4815930b60c1dc66c0859f6ebe9242147f2cca",
+    "ejecutar.py": "f2bd70bff167b93b20fd87f7c449e91e87173c07e7ecff8e75d4e7024dbe0270",
+    "figura.py": "9f26b581330ee512270cc81954e379127a3292bdf4c4887c0ac5978a81000799",
+    "integridad.csv": "f07ba07094557cfa3c17d7a1484aa9a6c5cd7424facf752966c2009cdc4ad07a",
+    "metricas.csv": "ce09d013bac74ba280d5e3f3565768410c2c1a4e78462f343a50818d5f13bef4",
+    "omision.csv": "b6204c5aa22a74e0daef8a8802fda903c3670e534dacd436a18c26b952acf940",
+    "verificar.py": "baf5c7aa4cb481b451b88c34be21f059551cd83ffb49c720b45b6a90a3fb4dba"
+  }
+}
