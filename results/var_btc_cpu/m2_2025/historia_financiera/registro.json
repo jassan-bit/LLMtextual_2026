@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-12-19",
+  "base": "db1eb0039954dd88b7b115dcd578dd38ab46d33b",
+  "cpu": true,
+  "python": "3.12.16",
+  "versiones": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0"
+  },
+  "CAViaR_ajustes_nuevos": 0,
+  "sha256": {
+    "auditar.py": "f902d69b922fe5b3776384c958feebe84072b800c4a481311c486b1c00f35c34",
+    "calendario.csv": "e1ea268b5a27d78342702237722b9b7ef9002d3e4c6580486a10c8813e9f1f8e",
+    "gpd.csv": "2d4ef025d2a8967eef1b970715afb54c7e91cb3ff9aff7d3dd6334e5bf82b358",
+    "historia.pdf": "0fb7ab0f327d88f59a34d5e9c3db81cce67d8ce3aaffd5dcb053ed085169aec0",
+    "historia.svg": "adfa5d03ab4e2a23472a0f9dc3fc249bc341789cb9d7f56bd5cf92e751333622",
+    "origenes.csv": "2027642525aad3196f3632713e58a264fdc56800674e6ab9de441f4c1fd13259",
+    "sensibilidad.csv": "24b54236873cf60976e52ef5effbc9decca21b85ed28d8a8922f3ee856a46c27",
+    "tramos.csv": "2fece155b71630bec195d4f1661b3c0651ce336e4b52ebb0a06278364f5e6e1d",
+    "ventanas.csv": "f4de67e80cacf8923da81de272f3b4fb15eeda6720448739ec97b5f05d120e4f",
+    "verificar.py": "134a9e3be3aa24985db40a93ac6809e31cb776471c4015a89b3258051db02885"
+  }
+}

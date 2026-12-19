@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Historia financiera de Bitcoin y estabilidad de las colas
+
+[Auditoría y propuesta de referencia](jbook/historia_financiera.md) · [Calendarios, código y tablas](results/var_btc_cpu/m2_2025/historia_financiera/README.md)
+
+El calendario continuo permitiría reconstruir 731 fechas financieras en 2024–2025. No se generaron pronósticos nuevos. Las omisiones de eventos muestran sensibilidad de la forma de la Pareto generalizada en 2025.
+
 ## Calibración en muestras pequeñas y excesos del VaR
 
 [Resultados e interpretación](jbook/muestra_evt.md) · [Código, figuras y tablas](results/var_btc_cpu/m2_2025/muestra_evt/README.md)

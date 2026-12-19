@@ -1,0 +1,13 @@
+escenario,minimo_pares,primer_objetivo,meses,dias_hasta_2025,antes_2025,en_2025,esperadas_5,esperadas_1
+continuo,253,2024-01-01,24,731,366,365,36.55,7.31
+continuo,365,2024-04-01,21,640,275,365,32,6.4
+continuo,730,2025-04-01,9,275,0,275,13.75,2.75
+continuo,1000,ninguno,0,0,0,0,0,0
+reinicio,253,2022-10-01,30,905,540,365,45.25,9.05
+reinicio,365,2023-01-01,24,722,357,365,36.1,7.22
+reinicio,730,2025-04-01,9,275,0,275,13.75,2.75
+reinicio,1000,ninguno,0,0,0,0,0,0
+reparacion_hipotetica,253,2020-10-01,63,1918,1553,365,95.9,19.18
+reparacion_hipotetica,365,2021-02-01,59,1795,1430,365,89.75,17.95
+reparacion_hipotetica,730,2022-02-01,47,1430,1065,365,71.5,14.3
+reparacion_hipotetica,1000,2022-10-01,39,1188,823,365,59.4,11.88
