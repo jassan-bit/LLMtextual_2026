@@ -1,0 +1,17 @@
+alfa,grupo,excepcion,dias,aporte_d
+0.05,estres,ambas,8,0.150051746
+0.05,estres,solo_L,0,0
+0.05,estres,solo_Q,0,0
+0.05,estres,ninguna,116,-0.1676358999
+0.05,resto,ambas,33,-0.6189708961
+0.05,resto,solo_L,1,-0.006952943857
+0.05,resto,solo_Q,4,-0.121294593
+0.05,resto,ninguna,555,-0.2599262577
+0.01,estres,ambas,2,-0.03317339232
+0.01,estres,solo_L,0,0
+0.01,estres,solo_Q,0,0
+0.01,estres,ninguna,122,-0.121333071
+0.01,resto,ambas,8,0.5170492159
+0.01,resto,solo_L,1,0.2294763577
+0.01,resto,solo_Q,0,0
+0.01,resto,ninguna,584,-0.1481243917

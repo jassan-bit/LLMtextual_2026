@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: regimen_volatilidad
     - file: caviar_exploratorio
     - file: controles_transicion
     - file: protocolo_var_2027
