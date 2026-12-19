@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: eventos_entre_medios
     - file: dependencia_editorial
     - file: estabilidad_fpqr
     - file: vd608
