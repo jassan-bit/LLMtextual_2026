@@ -1,0 +1,7 @@
+# Protocolo de PCA multicomponente y dirección fPQR
+
+Exploración de periodos conocidos. Se conservan el panel VD y las tres representaciones del [piloto](../fpqr_formato/protocolo.md). Principal, ajuste de iniciales. Reestimar formato y aprender PCA únicamente sobre el bloque inicial de 2024, con igual peso por fecha en PCA. Congelar sin blanqueo los primeros 2, 5, 10, 20, 50 y 100 ejes. Publicar toda la rejilla y comparar con el espacio completo. No seleccionar por resultados de VaR. Sin otros LLM, inferencias, Colab o cambios a CAViaR.
+
+- En cada subespacio calcular la primera dirección por puntuación condicional, conservar el signo y medir la fracción de norma del gradiente original proyectada. Repetir las 18 exclusiones completas y de solo excepciones, tres medios, comparación entre periodos y control del diccionario, con los mismos umbrales y decisión conjunta. PC1 de diagnóstico se reestima dentro del espacio congelado.
+- Repetir [bootstrap y rotaciones](../fpqr_incertidumbre/protocolo.md) con los mismos sorteos, 10.000 réplicas y 88.088 rotaciones. Añadir cola del máximo de todas las variantes incluyendo las tres referencias completas.
+- Repetir las simulaciones previas con ambas verdades originales, ruido generado en el espacio completo y proyectado junto a la señal. Mantener escala, tamaños, semillas y criterio de 0,80. Comparar frente a la verdad original y entre réplicas, incluyendo el límite de recuperación impuesto por cada proyección. No confundir el acuerdo en un subespacio con la recuperación del vector real.
