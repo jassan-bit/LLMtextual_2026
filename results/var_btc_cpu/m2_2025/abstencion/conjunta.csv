@@ -1,0 +1,15 @@
+muestra,regla,bajas_futuras,alertas,VP,FP,precision,sensibilidad
+principal,Q0,12,27,8,19,0.2962962963,0.6666666667
+principal,modal,12,14,7,7,0.5,0.5833333333
+principal,Q25,12,19,8,11,0.4210526316,0.6666666667
+principal,Q10,12,23,8,15,0.347826087,0.6666666667
+principal,Q40,12,14,6,8,0.4285714286,0.5
+principal,Q_T,12,13,6,7,0.4615384615,0.5
+principal,Q_modal,12,10,7,3,0.7,0.5833333333
+complemento,Q0,16,21,9,12,0.4285714286,0.5625
+complemento,modal,16,31,14,17,0.4516129032,0.875
+complemento,Q25,16,17,6,11,0.3529411765,0.375
+complemento,Q10,16,20,8,12,0.4,0.5
+complemento,Q40,16,17,6,11,0.3529411765,0.375
+complemento,Q_T,16,18,9,9,0.5,0.5625
+complemento,Q_modal,16,21,9,12,0.4285714286,0.5625

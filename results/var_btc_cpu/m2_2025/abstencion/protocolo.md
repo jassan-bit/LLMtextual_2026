@@ -1,0 +1,9 @@
+# Piloto de abstención temporal
+
+Diseño fijado localmente antes del cálculo, con conocimiento de los resultados del estudio binario. Exploratorio. Solo CPU y representaciones ya existentes. Se conserva la señal de horizonte h y el signo de dirección Q. No se consultan retornos ni la reserva.
+
+- Regla principal Q25. Calcular el percentil 25 de |h| en los 2.077 titulares de 2024, sin usar etiquetas posteriores. Abstenerse dentro de esa banda, incluidos los límites. Fuera, positivo significa expectativa y negativo significa vigente o realizado. El margen mide distancia geométrica, sin calibración probabilística.
+- Controles Q original y filtro modal. Sensibilidad con percentiles 10 y 40. Comparar también abstención por desacuerdo entre Q y TF-IDF o entre Q y modal. Sin seleccionar retrospectivamente un ganador.
+- Reutilizar la referencia interna de 200 titulares. Medir sobre los 116 claros. Informar por separado los 84 restantes y el complemento de 100 seleccionado por modalidad. Comparar por año, medio y dirección. Medir cobertura, precisión de alertas, sensibilidad sobre todas las expectativas, errores y abstenciones por clase. Comparar también la alerta conjunta de expectativa y baja con signo Q positivo.
+- Criterios operativos exploratorios elegidos para este piloto. Reducir los 30 FP originales manteniendo al menos 80 % de las 31 detecciones y 70 % de cobertura clara. Para desplazar al filtro exigir además como máximo 9 FP, al menos 22 detecciones y precisión no inferior a 22/31. Analizar el cambio en precisión con 5.000 remuestreos por fecha. Contrastar los FP con descartar al azar igual cantidad de alertas Q. Informar si los casos mixtos o insuficientes reciben más abstenciones que los claros.
+- Medir cobertura diaria de los 7.831 titulares de aplicación. Conservar la contribución de las abstenciones separada, sin sustituirlas por realizados. Solo agregados públicos. Ningún pase automático a VaR.
