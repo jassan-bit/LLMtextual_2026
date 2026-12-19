@@ -1,0 +1,3 @@
+modelo,d,rango_medias,nulidad_min_lineal,error_historico,sd_2024
+Llama,2048,364,1684,9.887923813e-17,0.1207328417
+Gemma,2304,364,1940,9.974659987e-17,0.1334187174

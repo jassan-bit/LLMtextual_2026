@@ -1,5 +1,11 @@
 # Cinco señales de riesgo de Bitcoin a partir de noticias
 
+## Viabilidad de la agregación diaria · 365 días de calibración
+
+[Auditoría matemática y estadística](jbook/viabilidad_pool.md) · [Código, tablas y figuras](results/var_btc_cpu/m2_2025/viabilidad_pool/README.md)
+
+La media fue la regla menos sensible a eliminar un titular. La atención cruzada escalar se solapa con la atención fija y su interacción con volatilidad. No se entrenaron modelos ni se comparó rendimiento predictivo.
+
 ## Dos canales financieros diarios · Piloto semántico
 
 [Informe y limitaciones](jbook/canales_diarios.md) · [Código, agregados y figura](results/var_btc_cpu/m2_2025/canales/README.md)
