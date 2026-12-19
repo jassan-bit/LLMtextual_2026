@@ -3,6 +3,7 @@ root: index
 parts:
   - caption: Investigación
     chapters:
+    - file: controles_m2
     - file: caviar_conjunto
     - file: diagnostico_m2
     - file: m2_btc
