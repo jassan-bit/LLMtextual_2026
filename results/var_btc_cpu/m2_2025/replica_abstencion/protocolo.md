@@ -1,0 +1,5 @@
+# Réplica interna por fechas excluidas
+
+Se mantienen ambas reglas y controles originales, umbral de dirección cero y criterios de lectura de presion_validacion. Sin datos financieros. Cien titulares aleatorios y ochenta de vocabulario de deterioro, máximo uno por fecha. Excluir fechas de calibración y de las tres lecturas previas, y similitud de caracteres de al menos 0,85 con esos titulares o los ya elegidos. El vocabulario de deterioro incluye movimientos realizados y expresiones direccionales. No usar el filtro modal para seleccionar. No combinar las muestras.
+ 
+Lectura del asistente con predicciones, fecha, medio y estrato ocultos. Congelar antes de calcular resultados. No constituye una referencia humana o temporal futura. El objetivo es replicar la reducción de falsas alertas de baja futura sin perder aciertos frente al eje binario y comparar con el filtro modal. Informar sensibilidad sobre todas las bajas futuras, precisión, abstención, errores de horizonte y alertas entre mixtos e insuficientes. Contrastes descriptivos pareados por fecha. Sin optimizar umbrales ni escoger otro candidato.

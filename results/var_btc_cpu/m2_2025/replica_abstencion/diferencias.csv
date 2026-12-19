@@ -1,0 +1,9 @@
+muestra,regla,metrica,replicas,p025,p975
+azar,Q25,precision,5000,-0.21112179,0.33333333
+azar,Q25,sensibilidad,5000,-0.52941176,0
+azar,consenso,precision,4999,0.071428571,0.625
+azar,consenso,sensibilidad,5000,-0.27272727,0
+deterioro,Q25,precision,4999,-0.1758565,0.27777778
+deterioro,Q25,sensibilidad,5000,-0.29411765,0
+deterioro,consenso,precision,4978,0.038461538,0.76470588
+deterioro,consenso,sensibilidad,5000,-0.29411765,0
